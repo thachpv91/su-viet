@@ -9080,6 +9080,757 @@
           "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
         }
       ]
+    },
+    {
+      "id": 1700,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1890,
+      "end": 1890,
+      "title": "Nguyễn Sinh Cung chào đời",
+      "summary": "Ngày 19/5/1890, Nguyễn Sinh Cung, sau này là Chủ tịch Hồ Chí Minh, sinh tại Kim Liên, huyện Nam Đàn, tỉnh Nghệ An. Những năm đầu đời, Người sống gần ông bà ngoại.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1701,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1895,
+      "end": 1895,
+      "title": "Theo gia đình vào Huế",
+      "summary": "Từ Nghệ An, gia đình đưa Nguyễn Sinh Cung vào Huế. Đây là lần đầu Người sống ở kinh đô, trước khi trở lại đây để đi học.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1702,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1901,
+      "end": 1901,
+      "title": "Trở về Nghệ An",
+      "summary": "Sau khi mẹ mất, Nguyễn Sinh Cung theo cha về quê. Trong thời gian này, Người mang tên Nguyễn Tất Thành, học chữ Hán và theo cha đi nhiều nơi.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1703,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1906,
+      "end": 1906,
+      "title": "Trở lại Huế học tập",
+      "summary": "Nguyễn Tất Thành theo cha vào Huế lần thứ hai. Người học ở trường Pháp – Việt rồi tiếp tục học tại Trường Quốc học Huế.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1704,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1909,
+      "end": 1909,
+      "title": "Đến Bình Định",
+      "summary": "Tháng 6/1909, Nguyễn Tất Thành theo cha vào Bình Định. Chặng tiếp theo của hành trình về phía Nam là Phan Thiết.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1705,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1910,
+      "end": 1910,
+      "title": "Dạy học tại Trường Dục Thanh",
+      "summary": "Tại Phan Thiết, Nguyễn Tất Thành làm giáo viên Trường Dục Thanh. Tháng 2/1911, Người vào Sài Gòn, nơi khởi đầu chuyến đi ra nước ngoài.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1706,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1912,
+      "end": 1912,
+      "title": "Những năm lao động ở nước ngoài",
+      "summary": "Trong giai đoạn 1912–1917, Nguyễn Tất Thành đi qua nhiều nước ở châu Á, châu Âu, châu Phi và châu Mỹ. Người vừa làm việc để sinh sống vừa tìm hiểu đời sống của người lao động.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1707,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1917,
+      "end": 1917,
+      "title": "Từ Anh trở lại Pháp",
+      "summary": "Cuối năm 1917, Nguyễn Tất Thành trở lại Pháp. Người tham gia hoạt động của người Việt ở Pháp và phong trào công nhân Pháp.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1708,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1921,
+      "end": 1921,
+      "title": "Tham gia sáng lập Hội Liên hiệp thuộc địa",
+      "summary": "Nguyễn Ái Quốc cùng những người yêu nước đến từ các thuộc địa của Pháp lập hội. Từ tổ chức này ra đời một tờ báo chung của những người dân thuộc địa.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1709,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1922,
+      "end": 1922,
+      "title": "Báo Người cùng khổ ra đời",
+      "summary": "Tháng 4/1922, Hội Liên hiệp thuộc địa xuất bản Le Paria. Tờ báo gắn hoạt động viết báo của Nguyễn Ái Quốc với phong trào đấu tranh ở các thuộc địa.",
+      "type": "Văn hóa",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1710,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1923,
+      "end": 1923,
+      "title": "Sang Liên Xô",
+      "summary": "Tháng 6/1923, Nguyễn Ái Quốc rời Pháp sang Liên Xô làm việc tại Quốc tế Cộng sản. Tháng 10, Người tham dự hội nghị của Quốc tế Nông dân.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1711,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1924,
+      "end": 1924,
+      "title": "Đến Quảng Châu",
+      "summary": "Tháng 11/1924, Nguyễn Ái Quốc đến Quảng Châu, Trung Quốc. Đây là nơi Người tổ chức các lớp huấn luyện cho thanh niên Việt Nam trong những năm tiếp theo.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1712,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1925,
+      "end": 1925,
+      "title": "Thành lập Hội Việt Nam Cách mạng Thanh niên",
+      "summary": "Nguyễn Ái Quốc thành lập Hội tại Quảng Châu và trực tiếp giảng dạy các lớp huấn luyện. Những bài giảng này là cơ sở của tác phẩm Đường Kách mệnh.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1713,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1925,
+      "end": 1925,
+      "title": "Bản án chế độ thực dân Pháp",
+      "summary": "Tác phẩm của Nguyễn Ái Quốc xuất bản tại Paris. Nhiều bài báo Người từng viết được tập hợp trong cuốn sách.",
+      "type": "Văn học",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1714,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1928,
+      "end": 1928,
+      "title": "Hoạt động trong cộng đồng Việt kiều ở Xiêm",
+      "summary": "Từ tháng 7/1928 đến tháng 11/1929, Nguyễn Ái Quốc hoạt động trong cộng đồng người Việt yêu nước ở Xiêm, nay là Thái Lan.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1715,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1931,
+      "end": 1931,
+      "title": "Bị bắt tại Hồng Kông",
+      "summary": "Tháng 6/1931, chính quyền Anh bắt giam Nguyễn Ái Quốc tại Hồng Kông. Hai nguồn thống nhất về tháng bị bắt nhưng ghi khác nhau về thời điểm trả tự do. Bảo tàng Hồ Chí Minh ghi cuối năm 1932, chuyên trang Hồ Chí Minh ghi đầu năm 1933.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1716,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1934,
+      "end": 1934,
+      "title": "Nghiên cứu tại Moskva",
+      "summary": "Từ năm 1934 đến 1938, Nguyễn Ái Quốc nghiên cứu các vấn đề dân tộc và thuộc địa tại Moskva, Liên Xô.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1717,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1938,
+      "end": 1938,
+      "title": "Sang Trung Quốc chuẩn bị về nước",
+      "summary": "Tháng 10/1938, Nguyễn Ái Quốc rời Liên Xô, sang Trung Quốc và nối lại liên lạc với tổ chức Đảng để chuẩn bị trở về Việt Nam.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1718,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1941,
+      "end": 1941,
+      "title": "Nguyễn Ái Quốc về nước",
+      "summary": "Ngày 28/1/1941, Nguyễn Ái Quốc trở về Việt Nam qua cột mốc 108 ở Trường Hà, Hà Quảng, Cao Bằng sau hành trình bắt đầu năm 1911. Từ đây, Người trực tiếp chỉ đạo phong trào cách mạng trong nước.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1719,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1941,
+      "end": 1941,
+      "title": "Hội nghị Trung ương lần thứ tám",
+      "summary": "Từ 10 đến 19/5/1941, Nguyễn Ái Quốc triệu tập và chủ trì hội nghị tại Khuổi Nặm, Pắc Bó, Cao Bằng. Nhiệm vụ giải phóng dân tộc được đặt lên hàng đầu, gắn với việc thành lập Mặt trận Việt Minh.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1720,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1942,
+      "end": 1942,
+      "title": "Sang Trung Quốc với tên Hồ Chí Minh",
+      "summary": "Tháng 8/1942, Hồ Chí Minh sang Trung Quốc để tìm kiếm sự phối hợp quốc tế chống phát xít. Người bị bắt và giam tại nhiều nhà lao ở Quảng Tây, nơi ra đời Nhật ký trong tù.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1721,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1943,
+      "end": 1943,
+      "title": "Được trả tự do tại Trung Quốc",
+      "summary": "Tháng 9/1943, Hồ Chí Minh được trả tự do sau hơn một năm bị giam. Tháng 9/1944, Người trở lại căn cứ Cao Bằng.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        }
+      ]
+    },
+    {
+      "id": 1722,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1944,
+      "end": 1944,
+      "title": "Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân",
+      "summary": "Tháng 12/1944, Hồ Chí Minh chỉ thị thành lập đội vũ trang này. Đây là tiền thân của Quân đội nhân dân Việt Nam.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1723,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1945,
+      "end": 1945,
+      "title": "Từ Cao Bằng về Tân Trào",
+      "summary": "Tháng 5/1945, Hồ Chí Minh đến Tân Trào, Tuyên Quang. Tại đây, Quốc dân Đại hội tháng 8 bầu Người làm Chủ tịch Ủy ban Dân tộc giải phóng Việt Nam.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1724,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1946,
+      "end": 1946,
+      "title": "Chủ tịch Chính phủ Liên hiệp kháng chiến",
+      "summary": "Ngày 2/3/1946, Chính phủ Liên hiệp kháng chiến được thành lập với Hồ Chí Minh làm Chủ tịch. Ngày 3/11, Quốc hội giao Người thành lập Chính phủ mới.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1725,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1948,
+      "end": 1948,
+      "title": "Lời kêu gọi thi đua ái quốc",
+      "summary": "Ngày 11/6/1948, tại Định Hóa, Thái Nguyên, Chủ tịch Hồ Chí Minh phát động phong trào thi đua ái quốc. Người kêu gọi từng người dân góp sức bằng chính công việc hằng ngày.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/chu-tich-ho-chi-minh-nguoi-dat-nen-mong-cho-phong-trao-thi-dua-yeu-nuoc.htm",
+          "label": "Chủ tịch Hồ Chí Minh - Người đặt nền móng cho phong trào thi đua yêu nước"
+        }
+      ]
+    },
+    {
+      "id": 1726,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1950,
+      "end": 1950,
+      "title": "Quan sát trận Đông Khê",
+      "summary": "Tháng 9/1950, Chủ tịch Hồ Chí Minh ra mặt trận trong Chiến dịch Biên giới. Người trực tiếp theo dõi trận đánh mở màn ở Đông Khê.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/thu-tuong-pham-minh-chinh-dang-huong-tuong-nho-chu-tich-ho-chi-minh-tai-khu-di-tich-quoc-gia-dac-biet-dia-diem-chien-thang-bien-gioi-nam-1950.htm",
+          "label": "Thủ tướng Phạm Minh Chính dâng hương tưởng nhớ Chủ tịch Hồ Chí Minh tại Khu di tích quốc gia đặc biệt địa điểm chiến thắng Biên giới năm 1950"
+        },
+        {
+          "url": "https://sknc.qdnd.vn/theo-dong-su-kien/bac-ho-di-chien-dich-bien-gioi-503082",
+          "label": "Quân đội nhân dân · Bác Hồ đi Chiến dịch Biên giới"
+        }
+      ]
+    },
+    {
+      "id": 1727,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1951,
+      "end": 1951,
+      "title": "Được bầu làm Chủ tịch Đảng Lao động Việt Nam",
+      "summary": "Tháng 2/1951, tại Đại hội II, Hồ Chí Minh được bầu làm Chủ tịch Ban Chấp hành Trung ương Đảng Lao động Việt Nam.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://nguyentandung.chinhphu.vn/Home/TIEU-SU-CHU-TOCH-HO-CHI-MINH-1890--1969/20111/12034.vgp",
+          "label": "Cổng Thông tin điện tử Chính phủ · Tiểu sử Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1728,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1954,
+      "end": 1954,
+      "title": "Gặp cán bộ, chiến sĩ tại Đền Hùng",
+      "summary": "Ngày 19/9/1954, Chủ tịch Hồ Chí Minh gặp cán bộ, chiến sĩ Đại đoàn Quân Tiên Phong tại Đền Hùng. Người nhắc bộ đội về trách nhiệm giữ nước của thế hệ hôm nay.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/hinh-anh-bac-ho-o-den-hung.htm",
+          "label": "Hình ảnh Bác Hồ ở Đền Hùng"
+        }
+      ]
+    },
+    {
+      "id": 1729,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1958,
+      "end": 1958,
+      "title": "Chuyển về nhà sàn ở Phủ Chủ tịch",
+      "summary": "Ngày 17/5/1958, Chủ tịch Hồ Chí Minh chuyển sang sinh sống và làm việc tại ngôi nhà sàn trong khu vườn Phủ Chủ tịch.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/bien-nien-tieu-su/p-528.htm",
+          "label": "Bảo tàng Hồ Chí Minh · Biên niên ngày 17/5/1958"
+        }
+      ]
+    },
+    {
+      "id": 1730,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1959,
+      "end": 1959,
+      "title": "Phát động Tết trồng cây",
+      "summary": "Ngày 28/11/1959, Chủ tịch Hồ Chí Minh đề xuất tổ chức Tết trồng cây. Người đặt việc trồng cây mỗi mùa xuân trong kế hoạch lâu dài nhằm cải thiện cảnh quan và đời sống.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/lam-theo-loi-day-cua-bac-ho-mua-xuan-la-tet-trong-cay-lam-cho-dat-nuoc-cang-ngay-cang-xuan.htm",
+          "label": "Làm theo lời dạy của Bác Hồ: “Mùa xuân là Tết trồng cây làm cho đất nước càng ngày càng xuân”"
+        }
+      ]
+    },
+    {
+      "id": 1731,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1960,
+      "end": 1960,
+      "title": "Đại hội III của Đảng",
+      "summary": "Tháng 9/1960, Đại hội III bầu lại Hồ Chí Minh làm Chủ tịch Ban Chấp hành Trung ương Đảng Lao động Việt Nam.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        }
+      ]
+    },
+    {
+      "id": 1732,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1962,
+      "end": 1962,
+      "title": "Trở lại Đền Hùng",
+      "summary": "Ngày 19/8/1962, Chủ tịch Hồ Chí Minh trở lại Đền Hùng. Hai chuyến thăm năm 1954 và 1962 được lưu lại trong các tư liệu ảnh của khu di tích.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/hinh-anh-bac-ho-o-den-hung.htm",
+          "label": "Hình ảnh Bác Hồ ở Đền Hùng"
+        }
+      ]
+    },
+    {
+      "id": 1733,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1965,
+      "end": 1965,
+      "title": "Viết Di chúc",
+      "summary": "Năm 1965, Chủ tịch Hồ Chí Minh viết bản Di chúc có chữ ký chứng kiến của Lê Duẩn. Đây là văn bản chính được dùng khi công bố Di chúc năm 1969.",
+      "type": "Văn học",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/nua-the-ky-luu-tru-giu-gin-va-xuat-ban-di-chuc-bac-ho.htm",
+          "label": "Nửa thế kỷ lưu trữ, giữ gìn và xuất bản Di chúc Bác Hồ"
+        }
+      ]
+    },
+    {
+      "id": 1734,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1966,
+      "end": 1966,
+      "title": "Lời kêu gọi ngày 17/7",
+      "summary": "Ngày 17/7/1966, Chủ tịch Hồ Chí Minh ra lời kêu gọi gửi đồng bào và chiến sĩ cả nước. Người khẳng định quyết tâm bảo vệ độc lập, tự do.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/bien-nien-tieu-su/p-739.htm",
+          "label": "Bảo tàng Hồ Chí Minh · Biên niên ngày 17/7/1966"
+        }
+      ]
+    },
+    {
+      "id": 1735,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1968,
+      "end": 1968,
+      "title": "Bổ sung Di chúc",
+      "summary": "Chủ tịch Hồ Chí Minh viết thêm nội dung cho Di chúc. Một số đoạn viết năm 1968 và 1969 được sử dụng cùng bản năm 1965 khi công bố.",
+      "type": "Văn học",
+      "sources": [
+        {
+          "url": "https://baotanghochiminh.vn/nua-the-ky-luu-tru-giu-gin-va-xuat-ban-di-chuc-bac-ho.htm",
+          "label": "Nửa thế kỷ lưu trữ, giữ gìn và xuất bản Di chúc Bác Hồ"
+        }
+      ]
+    },
+    {
+      "id": 1736,
+      "status": "published",
+      "revision": 1,
+      "country": 0,
+      "color": 0,
+      "topic": "ho-chi-minh",
+      "start": 1969,
+      "end": 1969,
+      "title": "Chủ tịch Hồ Chí Minh qua đời",
+      "summary": "Ngày 2/9/1969, Chủ tịch Hồ Chí Minh qua đời tại Hà Nội, hưởng thọ 79 tuổi. Ngày này cũng là dịp kỷ niệm 24 năm Người đọc Tuyên ngôn Độc lập tại Ba Đình.",
+      "type": "Sự kiện",
+      "sources": [
+        {
+          "url": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+          "label": "Tiểu sử Chủ tịch Hồ Chí Minh (1890 - 1969)"
+        },
+        {
+          "url": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+          "label": "Đề cương tuyên truyền kỷ niệm 130 năm ngày sinh Chủ tịch Hồ Chí Minh"
+        },
+        {
+          "url": "https://nguyentandung.chinhphu.vn/Home/TIEU-SU-CHU-TOCH-HO-CHI-MINH-1890--1969/20111/12034.vgp",
+          "label": "Cổng Thông tin điện tử Chính phủ · Tiểu sử Chủ tịch Hồ Chí Minh"
+        }
+      ]
     }
   ]
 }
