@@ -9831,6 +9831,280 @@
           "label": "Cổng Thông tin điện tử Chính phủ · Tiểu sử Chủ tịch Hồ Chí Minh"
         }
       ]
+    },
+    {
+      "id": 1740,
+      "start": 1911,
+      "end": 1911,
+      "title": "Võ Nguyên Giáp ra đời",
+      "summary": "Võ Nguyên Giáp, tên khai sinh là Võ Giáp, sinh ngày 25/8/1911 tại làng An Xá, xã Lộc Thủy, huyện Lệ Thủy, Quảng Bình.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "25/8/1911",
+      "type": "Nhân vật",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1741,
+      "start": 1936,
+      "end": 1936,
+      "title": "Hoạt động báo chí ở Hà Nội",
+      "summary": "Trong thời kỳ Mặt trận Dân chủ, Võ Nguyên Giáp tham gia biên tập các báo ở Hà Nội, trong đó có Tiến lên, Tập hợp và Tin tức.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "1936",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1742,
+      "start": 1939,
+      "end": 1939,
+      "title": "Dạy sử tại trường Thăng Long",
+      "summary": "Võ Nguyên Giáp dạy lịch sử tại trường tư thục Thăng Long ở Hà Nội.",
+      "sources": [
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "5/1939",
+      "type": "Nhân vật",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1743,
+      "start": 1940,
+      "end": 1940,
+      "title": "Gặp Nguyễn Ái Quốc",
+      "summary": "Võ Nguyên Giáp được cử sang Trung Quốc và gặp Nguyễn Ái Quốc. Đầu năm 1941, ông về nước hoạt động tại căn cứ Cao – Bắc – Lạng.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "1940",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1744,
+      "start": 1945,
+      "end": 1945,
+      "title": "Tham gia Chính phủ lâm thời",
+      "summary": "Tại Đại hội Quốc dân Tân Trào, Võ Nguyên Giáp được bầu vào Ủy ban Dân tộc giải phóng Việt Nam. Ông giữ chức Bộ trưởng Bộ Nội vụ trong Chính phủ lâm thời.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "8/1945",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1745,
+      "start": 1948,
+      "end": 1948,
+      "title": "Phong quân hàm Đại tướng",
+      "summary": "Chủ tịch Hồ Chí Minh ký Sắc lệnh 110/SL ngày 20/1/1948, phong Võ Nguyên Giáp quân hàm Đại tướng kể từ ngày ký. Lễ trao quân hàm diễn ra ngày 28/5/1948.",
+      "sources": [
+        {
+          "label": "Chủ tịch nước · Sắc lệnh số 110/SL (1948)",
+          "url": "https://vanban.chinhphu.vn/default.aspx?docid=650&pageid=27160",
+          "section": "Ngày ban hành và trích yếu",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html",
+          "section": "Các đoạn về vai trò trong hai cuộc kháng chiến",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "20/1 và 28/5/1948",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1746,
+      "start": 1954,
+      "end": 1954,
+      "title": "Đổi phương châm tại Điện Biên Phủ",
+      "summary": "Ngày 26/1/1954, Đại tướng Võ Nguyên Giáp và Đảng ủy Mặt trận thống nhất hoãn cuộc tiến công, chuyển sang phương châm “đánh chắc, tiến chắc”. Bộ đội trở về vị trí tập kết để chuẩn bị lại.",
+      "sources": [
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Một quyết định mang tính lịch sử (2014)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/15973/mot-quyet-djinh-mang-tinh-lich-su-cua-djai-tuong-vo-nguyen-giap.html",
+          "section": "Đoạn về cuộc họp Đảng ủy Mặt trận",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "26/1/1954",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1747,
+      "start": 1955,
+      "end": 1955,
+      "title": "Phó Thủ tướng kiêm Bộ trưởng Quốc phòng",
+      "summary": "Từ tháng 9/1955 đến tháng 12/1979, Võ Nguyên Giáp đảm nhiệm đồng thời chức Phó Thủ tướng và Bộ trưởng Bộ Quốc phòng.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "9/1955",
+      "type": "Nhân vật",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1748,
+      "start": 1980,
+      "end": 1980,
+      "title": "Phó Thủ tướng thường trực",
+      "summary": "Từ tháng 1/1980, Võ Nguyên Giáp là Phó Thủ tướng thường trực. Từ tháng 4/1981 đến tháng 12/1986, ông giữ chức Phó Chủ tịch Hội đồng Bộ trưởng.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+          "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+          "section": "Niên biểu tiểu sử",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Đề cương kỷ niệm 110 năm ngày sinh (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/72343/dje-cuong-tuyen-truyen-ky-niem-110-nam-ngay-sinh-djai-tuong-vo-nguyen-giap.html",
+          "section": "Phần I, Tóm tắt tiểu sử",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "1/1980",
+      "type": "Nhân vật",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
+    },
+    {
+      "id": 1749,
+      "start": 2013,
+      "end": 2013,
+      "title": "Đại tướng Võ Nguyên Giáp qua đời",
+      "summary": "Ông qua đời ngày 4/10/2013 tại Bệnh viện Trung ương Quân đội 108. Lễ Quốc tang diễn ra ngày 12 và 13/10, lễ an táng tổ chức tại Vũng Chùa, Quảng Bình.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Tin buồn và thông báo Quốc tang (2013)",
+          "url": "https://baochinhphu.vn/dai-tuong-vo-nguyen-giap-tu-tran-102150437.htm",
+          "section": "Thông cáo và thông báo lễ tang",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Điện tử Chính phủ · Tiễn đưa Đại tướng về quê hương Quảng Bình (2013)",
+          "url": "https://baochinhphu.vn/tien-dua-dai-tuong-ve-que-huong-quang-binh-102150937.htm",
+          "section": "Mở đầu và tường thuật an táng tại Vũng Chùa – Đảo Yến",
+          "accessed": "2026-12-23"
+        }
+      ],
+      "dateLabel": "4/10/2013",
+      "type": "Sự kiện",
+      "country": 0,
+      "color": 3,
+      "topic": "vo-nguyen-giap",
+      "revision": 1,
+      "status": "published"
     }
   ]
 }

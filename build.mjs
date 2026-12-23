@@ -48,13 +48,13 @@ for(const [id,,key,img] of data.hcmLibrary.images){
 }
 for(const [id,,,,,link] of data.hcmLibrary.works){assert(!id||ids.has(id));url(link)}
 for(const route of data.hcmLibrary.routes)for(const [,,x,y,id] of route)assert(ids.has(id)&&Number.isFinite(x)&&Number.isFinite(y))
-if(patch?.giap){
- const giap=patch.giap
+{
+ const giap=JSON.parse(readFileSync('data/giap.json','utf8'))
  const recordsById=new Map(data.records.map(r=>[r.id,r]))
  const photos=JSON.parse(readFileSync('data/giap-photos.json','utf8'))
  for(const photo of photos){
   assert(photo.caption&&photo.credit&&Number.isInteger(photo.year)&&photo.year>=giap.start&&photo.year<=giap.end)
-  url(photo.url);url(photo.source)
+  assert(!photo.url);url(photo.source)
  }
  for(const id of giap.linkedIds)assert(recordsById.has(id))
  for(const campaign of giap.campaigns){
@@ -65,7 +65,7 @@ if(patch?.giap){
  data.giap={...giap,photos}
 }
 const html=readFileSync('src/template.html','utf8')
- .replace('V13</title>',data.giap?'V17 · Bản nháp</title>':'V13</title>')
+ .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
  .replace('DYNASTY_CSS',()=>readFileSync('src/dynasties.css','utf8'))
  .replace('DYNASTY_JS',()=>readFileSync('src/dynasties.js','utf8'))
  .replace('DEPTH_CSS',()=>readFileSync('src/depth.css','utf8'))

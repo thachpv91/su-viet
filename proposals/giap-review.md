@@ -1,6 +1,6 @@
 # Đối chiếu tư liệu tuyến Đại tướng Võ Nguyên Giáp
 
-Tra cứu ngày 23/12/2026. Tuyến kết nối các mốc hiện có với mười mốc tiểu sử mới. Nội dung mới nằm trong bản nháp để người duyệt kiểm tra.
+Tra cứu ngày 23/12/2026. Tuyến kết nối các mốc hiện có với mười mốc tiểu sử mới. Bản V17 đã được chủ dự án chấp thuận. Bảng dưới ghi lại bước đối chiếu bản nháp. Các nguồn đã cập nhật nằm trong data/history.json và data/giap.json.
 
 | ID và thay đổi | Nguồn, URL và mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm cần kiểm tra |
 |---|---|---|---|---|
@@ -20,8 +20,8 @@ Tra cứu ngày 23/12/2026. Tuyến kết nối các mốc hiện có với mư�
 | #265 · Bổ sung ngữ cảnh trong tuyến | [Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)](https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211), Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch<br>[Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại (2021)](https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html), Các đoạn về vai trò trong hai cuộc kháng chiến | Trên cương vị Bộ trưởng Quốc phòng, Võ Nguyên Giáp cùng Quân ủy Trung ương và Bộ Quốc phòng tham mưu chỉ đạo chiến dịch phòng không Hà Nội – Hải Phòng. | Đối chiếu bài Báo QĐND về tham mưu tập thể và bài bảo tàng về chỉ đạo phòng không. | Giữ lược đồ và diễn biến hiện có. |
 | #267 · Bổ sung ngữ cảnh trong tuyến | [Báo Điện tử Chính phủ · Đại tướng Võ Nguyên Giáp chỉ đạo cuộc tổng tiến công và nổi dậy mùa xuân 1975 (2011)](https://baochinhphu.vn/dai-tuong-vo-nguyen-giap-chi-dao-cuoc-tong-tien-cong-va-noi-day-mua-xuan-1975-10274296.htm), Các đoạn kết về chỉ đạo chiến lược và Bộ chỉ huy Chiến dịch Hồ Chí Minh<br>[Bảo tàng Lịch sử Quốc gia · Đại tướng Võ Nguyên Giáp (2013)](https://baotanglichsu.vn/vi/Articles/3098/15187/djai-tuong-vo-nguyen-giap-niem-tu-hao-cua-djang-nha-nuoc-quan-doi-va-nhan-dan-ta.html), Đoạn về cuộc Tổng tiến công Mùa Xuân 1975 | Võ Nguyên Giáp tham gia chỉ đạo ở cấp chiến lược. Đại tướng Văn Tiến Dũng là Tư lệnh Chiến dịch Hồ Chí Minh, Phạm Hùng là Chính ủy. | Bài của Báo Điện tử Chính phủ dẫn hồi ký của Hoàng Văn Thái. Bài của bảo tàng đối chiếu vai trò chỉ đạo. Đề nghị người có chuyên môn duyệt. | Giữ lược đồ và diễn biến hiện có. |
 
-## Kết luận đề xuất
+## Rà soát phát hành V17
 
-**Chuyển chuyên gia** với các nhận định về chiến tranh và trách nhiệm cá nhân. Người duyệt cần kiểm tra quyền dùng ảnh tư liệu trước khi phát hành. Mỗi ảnh dẫn tới chú thích và nguồn đăng ảnh.
+Đối chiếu Sắc lệnh 110/SL với Bảo tàng Lịch sử Quốc gia để phân biệt ngày ký 20/1 và lễ trao quân hàm 28/5/1948. Đối chiếu vai trò chỉ huy với Báo Quân đội nhân dân và Báo Chính phủ. Tách vai trò chỉ đạo chiến lược năm 1975 khỏi chỉ huy trực tiếp chiến dịch. Đã thay các nguồn phụ không xác minh được trong dữ liệu phát hành. AI hỗ trợ đối chiếu, không có xác nhận thẩm định của cơ quan nhà nước.
 
-AI hỗ trợ tra cứu, diễn đạt và tích hợp giao diện. Bảng ghi vị trí đọc trong nguồn và các điểm cần người duyệt xác nhận.
+Chưa có văn bản cho phép sao chép ảnh. Chỉ dẫn bài gốc VietnamPlus, không nhúng hay phân phối ảnh. Đã sửa chú thích mốc 13/3/1954 theo bài gốc.

@@ -164,3 +164,7 @@ Nguồn dưới đây được ghi trong dữ liệu dự án. Mỗi dòng tươ
 - [Bảo tàng Lịch sử Quốc gia · Ba bảo vật quốc gia](https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html) — bìa và trang đầu Đường Kách mệnh, bìa Nhật ký trong tù và bản thảo Lời kêu gọi toàn quốc kháng chiến.
 - Các ảnh trên được tải từ trang của bảo tàng khi xem. Chưa xác nhận quyền phân phối lại. Không áp dụng giấy phép Sử Việt cho những ảnh này.
 - Nền địa lý từ [Natural Earth 1:110m Land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/), phạm vi công cộng. Vị trí khái quát và đường nối minh họa do Sử Việt biên soạn. Nguồn từng tác phẩm được ghi trong data/hcm-library.json.
+
+## Đại tướng Võ Nguyên Giáp
+
+[Phóng sự ảnh VietnamPlus/TTXVN](https://www.vietnamplus.vn/dai-tuong-vo-nguyen-giap-nguoi-anh-ca-cua-quan-doi-nhan-dan-viet-nam-post612021.vnp) · [Điều kiện sử dụng](https://www.vietnamplus.vn/ho-tro.vnp). 12 mục tra cứu dẫn đến bài gốc, không lưu hoặc nhúng ảnh. Các tác giả giữ quyền theo ghi công tại nguồn.

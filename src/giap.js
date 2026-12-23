@@ -38,13 +38,9 @@ function giapIndex(tab=0){
 
 function giapPhotos(index=-1){
  const photos=giap.photos
- const zoomed=index>=0
- const photoCards=photos.map(({caption,url,source,credit,year},i)=>{
-  if(zoomed&&i!==index)return ''
-  return `<figure><button onclick="giapPhotos(${zoomed?-1:i})" aria-label="${zoomed?'Thu nhỏ':'Phóng to'} · ${safe(caption)}"><img loading="${zoomed?'eager':'lazy'}" referrerpolicy="no-referrer" src="${safe(url)}" alt="${safe(caption)}" onerror="this.replaceWith(document.createTextNode('Mở nguồn để xem ảnh'))"></button><figcaption>${safe(caption)}<br><a target="_blank" rel="noopener" href="${safe(source)}">${safe(credit)} ↗</a><button class="box" onclick="giapYears(${year-3},${year+3})">Xem trục năm ${year}</button></figcaption></figure>`
- }).join('')
- const browse=zoomed?`<div class="stepNav"><button class="box" onclick="giapPhotos(${index-1})" ${index===0?'disabled':''}>Ảnh trước</button><button class="box" onclick="giapPhotos()">Tất cả ảnh (${photos.length})</button><button class="box" onclick="giapPhotos(${index+1})" ${index===photos.length-1?'disabled':''}>Ảnh tiếp</button></div>`:''
- show('Ảnh tư liệu · Võ Nguyên Giáp',giapNav(2)+browse+`<div class="archives ${zoomed?'expanded':''}">${photoCards}</div>`)
+ const cards=photos.map(({caption,source,credit,year},i)=>`<section id="giapPhoto${i}"><small>${year}</small><p>${safe(caption)}</p><a href="${safe(source)}" rel="noopener" target="_blank">Xem tại VietnamPlus ↗</a><small>${safe(credit)}</small><br><button class="box" onclick="giapYears(${year-3},${year+3})">Trên trục năm</button></section>`).join('')
+ show('Ảnh tư liệu · Võ Nguyên Giáp',giapNav(2)+'<p>12 mốc trong bộ ảnh của VietnamPlus (TTXVN). Mở bài gốc rồi tìm theo năm để xem ảnh.</p><div class="booklist">'+cards+'</div>')
+ if(index>=0)document.getElementById('giapPhoto'+index)?.scrollIntoView({block:'center'})
  modal.classList.add('atlas')
 }
 
