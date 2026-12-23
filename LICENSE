@@ -1,54 +1,62 @@
-SỬ VIỆT — GIẤY PHÉP SỬ DỤNG PHI THƯƠNG MẠI 1.0
+SỬ VIỆT — GIẤY PHÉP VÀ QUYỀN GIẢNG DẠY
 
-1. Phạm vi
+Dự án: https://github.com/thachpv91/su-viet
+Chủ thể quyền: thachpv và những người đóng góp đối với phần họ sở hữu.
 
-Các chủ thể quyền của Sử Việt cấp phép trong phạm vi quyền mình nắm giữ
-đối với mã nguồn, giao diện, nội dung biên soạn và cách tuyển chọn, sắp xếp
-dữ liệu nguyên gốc thuộc dự án. Mỗi người đóng góp giữ quyền đối với phần
-mình sáng tạo. Đây là giấy phép riêng của dự án.
+1. Phần mềm — PolyForm Noncommercial License 1.0.0
 
-2. Quyền sử dụng miễn phí
+Mã nguồn, mã giao diện, công cụ dựng và kiểm thử của Sử Việt được cấp
+phép theo PolyForm Noncommercial 1.0.0. Giấy phép cho phép các mục đích
+phi thương mại và các trường hợp khác được nêu trong văn bản, bao gồm
+việc cơ sở giáo dục sử dụng phần mềm bất kể nguồn tài trợ. Khi phân phối,
+hãy chuyển kèm điều khoản hoặc URL của giấy phép và các thông báo bắt buộc.
 
-Bạn được sử dụng, sao chép, nghiên cứu, sửa đổi, chia sẻ và triển khai
-phần được cấp phép trên toàn thế giới cho mục đích phi thương mại, kể cả
-tự học, giảng dạy miễn phí và đóng góp cải tiến cho cộng đồng, miễn là
-tuân thủ các điều kiện dưới đây. Giấy phép này không độc quyền.
+Required Notice: Sử Việt — thachpv và những người đóng góp (https://github.com/thachpv91/su-viet)
 
-3. Điều kiện khi chia sẻ hoặc triển khai
+Toàn văn: LICENSES/PolyForm-Noncommercial-1.0.0.md
+https://polyformproject.org/licenses/noncommercial/1.0.0/
 
-Giữ nguyên giấy phép này, các thông báo bản quyền, ghi công và đường dẫn
-nguồn. Ghi rõ tên Sử Việt và https://github.com/thachpv91/su-viet tại nơi
-người dùng dễ tìm. Nêu rõ các thay đổi của bạn và không gây hiểu nhầm rằng
-bản sửa đổi là phiên bản chính thức hoặc được dự án bảo trợ. Khi phân phối
-lại phần được cấp phép, kể cả trong bản sửa đổi, phải giữ điều kiện phi
-thương mại đối với phần đó.
+2. Nội dung nguyên gốc — CC BY-NC 4.0
 
-4. Sử dụng thương mại cần được phép trước
+Phần thuyết minh, bài viết, câu hỏi, chú thích, đồ họa và cách tuyển chọn,
+sắp xếp dữ liệu nguyên gốc do dự án có quyền cấp phép được chia sẻ theo
+Creative Commons Ghi công – Phi thương mại 4.0 Quốc tế (CC BY-NC 4.0).
+Bạn có thể sao chép, chia sẻ và chuyển thể cho mục đích phi thương mại.
+Khi chia sẻ, ghi công Sử Việt và tác giả được nêu, giữ thông tin nguồn,
+thông báo và liên kết giấy phép, ghi rõ thay đổi nếu có theo điều khoản
+CC BY-NC 4.0. Không ngụ ý dự án hoặc tác giả bảo trợ cho bản của bạn.
 
-Giấy phép này không cấp quyền sử dụng phần được bảo hộ để thu lợi thương
-mại trực tiếp hoặc gián tiếp cho mình hay bên khác. Các trường hợp cần
-được chủ thể quyền liên quan cho phép trước bằng văn bản bao gồm bán bản
-sao, tích hợp vào sản phẩm thương mại, khóa học thu phí, dịch vụ thuê bao,
-trang kiếm tiền từ quảng cáo, triển khai có thu phí cho khách hàng hoặc
-dùng bản miễn phí để tiếp thị cho sản phẩm thương mại.
+Toàn văn: LICENSES/CC-BY-NC-4.0.txt
+https://creativecommons.org/licenses/by-nc/4.0/
 
-Để hỏi về giấy phép riêng, liên hệ người quản lý qua
-https://github.com/thachpv91/su-viet/issues và nêu phần muốn sử dụng,
-mục đích và mô hình kinh doanh. Không đưa thông tin mật lên Issue công khai.
-Gửi yêu cầu hoặc không nhận được phản hồi không đồng nghĩa với được phép.
+3. Quyền bổ sung đối với nội dung dùng trong trường học
 
-5. Ngoại lệ và quyền của bên thứ ba
+Ngoài các quyền tại mục 2, chủ thể quyền cho phép miễn phí các trường học,
+cơ sở giáo dục, giáo viên, giảng viên và người học sử dụng nội dung tại
+mục 2 để dạy và học trong chương trình của trường, kể cả trường tư thục,
+trường có thu học phí và lớp học do giáo viên được trả lương phụ trách.
+Không cần xin phép từng lần. Quyền này áp dụng cho cả lớp trực tiếp
+và trực tuyến, bao gồm trình chiếu, in và phát tài liệu, chuyển thể thành
+bài giảng, đề kiểm tra và chia sẻ trên hệ thống học tập nội bộ của trường.
+Hãy ghi công, dẫn nguồn và nêu thay đổi như ở mục 2.
 
-Giấy phép này không hạn chế việc sử dụng riêng các sự kiện, niên đại,
-dữ kiện lịch sử, tư liệu thuộc phạm vi công cộng hoặc quyền sử dụng đã có
-theo pháp luật, điều khoản nền tảng hay giấy phép độc lập khác. Ảnh, bản đồ
-nền, văn bản trích dẫn, tài liệu liên kết và thành phần của bên thứ ba tuân
-theo điều kiện riêng của từng nguồn. Xem CREDITS.md và ghi chú tại từng mục.
-Không cấp quyền độc quyền đối với tên, nhãn hiệu hoặc tư liệu của bên khác.
+Quyền bổ sung này không tự cho phép bán riêng học liệu, cấp phép lại cho
+nhà cung cấp thương mại hoặc tích hợp nội dung vào sản phẩm bán cho trường.
+Quyền này không sửa đổi hoặc thu hẹp bất kỳ quyền nào theo hai giấy phép
+chuẩn ở trên.
 
-6. Chấm dứt và trách nhiệm
+4. Phạm vi và tư liệu bên thứ ba
 
-Nếu bạn vi phạm điều kiện trên, quyền được cấp theo giấy phép này chấm dứt.
-Trong giới hạn pháp luật cho phép, tài liệu được cung cấp theo hiện trạng,
-không kèm bảo đảm về độ chính xác, tính đầy đủ hoặc sự phù hợp cho từng
-mục đích. Mọi quyền chưa được cấp rõ ràng đều được bảo lưu.
+Mỗi thành phần trong bản dựng HTML, kể cả nội dung nhúng, giữ giấy phép
+của thành phần gốc. Dữ kiện lịch sử tự thân, tài liệu thuộc phạm vi công
+cộng và các quyền sử dụng theo luật không bị hạn chế bởi thông báo này.
+Ảnh, bản đồ nền, tác phẩm, trích đoạn, âm thanh và tài liệu của bên thứ ba
+giữ điều kiện riêng. Kiểm tra CREDITS.md và nguồn từng mục trước khi dùng.
+Quyền bổ sung ở mục 3 không cấp quyền đối với các tư liệu này.
+
+5. Xin phép riêng
+
+Nếu mục đích sử dụng nằm ngoài các quyền đã cấp, hãy xin phép bằng văn bản
+từ chủ thể quyền liên quan. Có thể liên hệ người quản lý Sử Việt qua
+https://github.com/thachpv91/su-viet/issues để trao đổi về giấy phép riêng.
+Không đăng thông tin mật lên Issue công khai.

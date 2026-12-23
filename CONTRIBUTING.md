@@ -33,9 +33,6 @@ Người duyệt kiểm tra nguồn, ngày, trùng lặp, quyền sử dụng v�
 
 ## Quyền đối với đóng góp mới
 
-Khi gửi mã hoặc nội dung nguyên gốc để tích hợp, hãy xác nhận bạn có quyền
-cấp phép phần đó theo [giấy phép phi thương mại của Sử Việt](LICENSE).
-Bạn vẫn giữ quyền với phần mình sáng tạo. Nêu riêng thành phần của bên thứ
-ba cùng tác giả, nguồn, giấy phép và điều kiện sử dụng. Người duyệt cần
-kiểm tra tính tương thích trước khi nhận. Việc gửi góp ý không chuyển giao
-quyền sở hữu hay mặc nhiên cho phép dùng thương mại.
+Khi gửi đóng góp để tích hợp, hãy xác nhận bạn có quyền áp dụng [LICENSE](LICENSE) cho phần nguyên gốc của mình. Mã phần mềm dùng PolyForm Noncommercial 1.0.0. Nội dung dùng CC BY-NC 4.0 cùng quyền giảng dạy bổ sung tại mục 3, bao gồm trường thu học phí. Bạn giữ quyền sở hữu phần mình sáng tạo.
+
+Liệt kê riêng tác giả, nguồn và điều kiện của tư liệu bên thứ ba để người duyệt kiểm tra. Gửi góp ý không chuyển giao quyền sở hữu.
