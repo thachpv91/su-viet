@@ -1,10 +1,25 @@
 const library=pack.hcmLibrary
 const repoURL='https://github.com/thachpv91/su-viet'
 function projectInfo(){
- show('Giới thiệu Sử Việt','<p>Dự án cộng đồng giúp bạn tìm hiểu lịch sử Việt Nam trong tương quan với thế giới.</p><p>Khởi xướng và phát triển · <a href="https://github.com/thachpv91" target="_blank" rel="noopener">thachpv</a></p><p>Bài viết có nguồn tham khảo riêng. Ảnh tư liệu ghi nguồn tại từng mục. Trang cũng sử dụng tranh minh họa AI.</p><h3>Quyền sử dụng</h3><p>Mã và nội dung nguyên gốc của Sử Việt được chia sẻ cho mục đích phi thương mại. Vui lòng xin phép bằng văn bản trước khi sử dụng thương mại. Tư liệu bên thứ ba có điều kiện riêng.</p>'+citations(['CONTRIBUTING.md','CREDITS.md'].map((path,i)=>({url:repoURL+'/blob/main/'+path,label:['Cách đóng góp','Nguồn và ghi công'][i]})))+'<button class="box" onclick="showLicense()">Giấy phép phi thương mại</button>')
+ show('Giới thiệu Sử Việt',`
+  <p>Dự án cộng đồng giúp bạn tìm hiểu lịch sử Việt Nam trong tương quan với thế giới.</p>
+  <p>Khởi xướng và phát triển · <a href="https://github.com/thachpv91" target="_blank" rel="noopener">thachpv</a></p>
+  <h3>Dùng trong lớp học</h3>
+  <p>Giáo viên và học sinh được dùng Sử Việt miễn phí, kể cả ở trường tư có thu học phí. Bạn có thể trình chiếu, in tài liệu, soạn bài giảng và chia sẻ trong lớp trực tuyến của trường mà không cần xin phép từng lần.</p>
+  <h3>Giấy phép</h3>
+  <p><strong>Mã nguồn</strong> · PolyForm Noncommercial 1.0.0</p>
+  <p><strong>Nội dung nguyên gốc</strong> · CC BY-NC 4.0 và quyền giảng dạy bổ sung. Khi chia sẻ, hãy ghi công, dẫn nguồn, kèm giấy phép và nêu thay đổi nếu có.</p>
+  <p>Ảnh và tư liệu bên thứ ba có điều kiện riêng. Xem nguồn tại từng bài. Trang cũng sử dụng tranh minh họa AI.</p>
+  <button class="box" onclick="showLicense()">Xem điều khoản sử dụng</button>
+  ${citations(['CONTRIBUTING.md','CREDITS.md'].map((path,i)=>({url:repoURL+'/blob/main/'+path,label:['Cách đóng góp','Nguồn và ghi công'][i]})))}`)
 }
 function showLicense(){
- show('Giấy phép Sử Việt','<div class="licenseText">'+safe(library.license)+'</div><button class="box" onclick="projectInfo()">‹ Giới thiệu</button>')
+ const links=citations([
+  {label:'PolyForm Noncommercial 1.0.0',url:repoURL+'/blob/main/LICENSES/PolyForm-Noncommercial-1.0.0.md'},
+  {label:'CC BY-NC 4.0',url:'https://creativecommons.org/licenses/by-nc/4.0/deed.vi'},
+  {label:'Liên hệ về quyền sử dụng',url:repoURL+'/issues'}
+ ])
+ show('Giấy phép Sử Việt',links+'<div class="licenseText">'+safe(library.license)+'</div><button class="box" onclick="projectInfo()">‹ Giới thiệu</button>')
 }
 function libraryNav(active=-1){
  return '<div class="resources hnav">'+['Niên biểu','Hành trình','Ảnh tư liệu','Tác phẩm'].map((t,i)=>'<button aria-pressed="'+(active===i)+'" onclick="'+['hcmIndex()','journey()','archivePhotos()','shelfWorks()'][i]+'">'+t+'</button>').join('')+'</div>'

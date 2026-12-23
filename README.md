@@ -1,7 +1,5 @@
 # Sử Việt
 
-**Chỉ sử dụng phi thương mại.** Xem [giấy phép Sử Việt](LICENSE) và [quyền đối với tư liệu](CREDITS.md). Muốn đưa mã hoặc nội dung được bảo hộ vào sản phẩm thương mại, cần xin phép trước bằng văn bản.
-
 Sử Việt là dự án cộng đồng giúp người học khám phá lịch sử Việt Nam trên dòng thời gian tương tác, kết nối các triều đại, nhân vật, sự kiện và văn hóa Việt Nam với lịch sử thế giới.
 
 [Mở Sử Việt](https://thachpv91.github.io/su-viet/) · [Checklist kiểm chứng dành cho AI Agent](AGENTS.md)
@@ -9,6 +7,22 @@ Sử Việt là dự án cộng đồng giúp người học khám phá lịch s
 [Hướng dẫn đóng góp thủ công hoặc bằng AI](CONTRIBUTING.md) · [Bản nháp mẫu](examples/cai-cach.json)
 
 Mở index.html trực tiếp. Thêm #viet-nam vào URL để xem sáu dòng chủ đề. GitHub Pages dùng thư mục docs trên nhánh main. Chạy `node verify.mjs && node build.mjs --pages` và kiểm tra thay đổi trong docs trước khi phát hành. Góp ý trên Pages được gửi công khai qua GitHub Issues.
+
+## Giấy phép và sử dụng tại trường học
+
+**Giáo viên và học sinh được dùng Sử Việt miễn phí trong lớp, kể cả ở trường tư có thu học phí.** Bạn có thể trình chiếu timeline, in phiếu học tập, chuyển thể phần thuyết minh thành bài giảng và chia sẻ trên hệ thống nội bộ của trường. Không cần xin phép từng lần.
+
+| Thành phần | Điều khoản |
+| --- | --- |
+| Mã nguồn, giao diện phần mềm và công cụ | [PolyForm Noncommercial 1.0.0](LICENSES/PolyForm-Noncommercial-1.0.0.md) cho phép sử dụng phi thương mại và các trường hợp được liệt kê, gồm cơ sở giáo dục bất kể nguồn tài trợ. |
+| Nội dung nguyên gốc của Sử Việt | [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt) cho phép chia sẻ và chuyển thể phi thương mại có ghi công. [Mục 3 của LICENSE](LICENSE) cấp thêm quyền dạy và học tại trường. |
+| Ảnh, bản đồ nền, tác phẩm và tư liệu của bên thứ ba | Xem [ghi công](CREDITS.md) và điều kiện tại nguồn từng mục. Quyền bổ sung cho trường học chỉ áp dụng cho nội dung mà dự án có quyền cấp phép. |
+
+Ví dụ ghi công khi soạn phiếu học tập
+
+> Chuyển thể từ [Sử Việt](https://thachpv91.github.io/su-viet/) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · Đã rút gọn và bổ sung câu hỏi.
+
+Ghi thêm tên tác giả, đường dẫn bài gốc và thông báo quyền nếu có. Việc bán riêng học liệu hoặc tích hợp vào sản phẩm thương mại bán cho trường nằm ngoài quyền giảng dạy bổ sung. Xem [LICENSE](LICENSE) và [liên hệ dự án](https://github.com/thachpv91/su-viet/issues) nếu cần xin phép riêng.
 
 ## Soạn và xem thử
 
