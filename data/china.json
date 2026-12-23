@@ -1,0 +1,1113 @@
+[
+  {
+    "title": "Cuối thời Đá cũ",
+    "start": -16000,
+    "end": -10000,
+    "type": "Giai đoạn",
+    "summary": "Điểm đầu trục chỉ là mốc minh họa. Tại hang Tiên Nhân ở Giang Tây, các nhà khảo cổ tìm thấy dấu tích gốm cách nay khoảng 19.000–20.000 năm, sớm hơn cả mốc này.",
+    "sources": [
+      {
+        "label": "Đại học Bắc Kinh · Đồ gốm hang Tiên Nhân",
+        "url": "https://ir.pku.edu.cn/handle/20.500.11897/543476"
+      },
+      {
+        "label": "The Met · Thời Đá mới ở Trung Quốc",
+        "url": "https://www.metmuseum.org/essays/neolithic-period-in-china"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Thời Đá mới",
+    "start": -10000,
+    "end": -2000,
+    "type": "Giai đoạn",
+    "summary": "Cư dân dần định cư và làm nông. Các cộng đồng ở lưu vực Hoàng Hà và hạ lưu Trường Giang phát triển những truyền thống làm gốm, chế tác ngọc khác nhau. Niên đại chuyển tiếp thay đổi theo vùng.",
+    "sources": [
+      {
+        "label": "The Met · Thời Đá mới ở Trung Quốc",
+        "url": "https://www.metmuseum.org/essays/neolithic-period-in-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ 8000 đến 2000 TCN",
+        "url": "https://www.metmuseum.org/toah/ht/02/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Sơ kỳ đồ đồng",
+    "start": -2000,
+    "end": -1600,
+    "type": "Giai đoạn",
+    "summary": "Nhị Lý Đầu ở Hà Nam là một trung tâm sớm có đền, mộ lớn và kỹ thuật chế tác đồng. Một số nghiên cứu liên hệ di chỉ với nhà Hạ được nhắc trong cổ sử, nhưng việc đồng nhất hai bên chưa được xác nhận.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ 2000 đến 1000 TCN",
+        "url": "https://www.metmuseum.org/toah/ht/03/eac.html"
+      },
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Thương",
+    "start": -1600,
+    "end": -1046,
+    "type": "Giai đoạn",
+    "summary": "Nhà Thương kiểm soát một vùng rộng ở miền bắc Trung Quốc. Di tích đô thành và đồ đồng nghi lễ cho thấy mối liên hệ giữa quyền lực của người cai trị và việc thờ cúng tổ tiên.",
+    "sources": [
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ 2000 đến 1000 TCN",
+        "url": "https://www.metmuseum.org/toah/ht/03/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Tây Chu",
+    "start": -1046,
+    "end": -770,
+    "type": "Giai đoạn",
+    "summary": "Người Chu từ phía thượng lưu Hoàng Hà đánh bại nhà Thương. Giai đoạn Tây Chu kết thúc khi triều đình chuyển về phía đông, tới Lạc Dương.",
+    "sources": [
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Xuân Thu",
+    "start": -770,
+    "end": -475,
+    "type": "Giai đoạn",
+    "summary": "Nhà Chu dời đô đến Lạc Dương. Thời Đông Chu bắt đầu, quyền vua suy giảm và các nước chư hầu ngày càng tự chủ. Mốc chuyển sang Chiến Quốc theo niên biểu của The Met.",
+    "sources": [
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Chiến Quốc",
+    "start": -475,
+    "end": -221,
+    "type": "Giai đoạn",
+    "summary": "Bảy nước lớn cạnh tranh quyền lực. Vương triều Đông Chu chấm dứt năm 256 TCN, trong khi các nước còn giao tranh đến khi Tần thống nhất năm 221 TCN.",
+    "sources": [
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Tần",
+    "start": -221,
+    "end": -206,
+    "type": "Giai đoạn",
+    "summary": "Sau khi thôn tính sáu nước còn lại, Doanh Chính lấy hiệu Tần Thủy Hoàng. Triều đại tồn tại ngắn nhưng để lại những công trình lớn, trong đó có khu lăng với đội quân đất nung.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ]
+  },
+  {
+    "title": "Tây Hán",
+    "start": -206,
+    "end": 9,
+    "type": "Giai đoạn",
+    "summary": "Mốc 206 TCN theo niên biểu của The Met, bao gồm giai đoạn tranh hùng sau Tần. Triều Tây Hán đóng đô ở Trường An. Năm 111 TCN, quân Hán thôn tính Nam Việt, trong đó có đất Âu Lạc cũ.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      },
+      {
+        "label": "Giờ học lịch sử tại Bảo tàng Lịch sử quốc gia với chủ đề “10 thế kỷ đầu công nguyên - Thời kỳ chống Bắc thuộc”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Tân và chuyển tiếp",
+    "start": 9,
+    "end": 25,
+    "type": "Giai đoạn",
+    "summary": "Vương Mãng lập nhà Tân năm 9 và mất quyền năm 23. Hai năm tiếp theo là giai đoạn chuyển tiếp trước khi nhà Hán khôi phục quyền lực năm 25.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ thế kỷ I đến V",
+        "url": "https://www.metmuseum.org/toah/ht/05/eac.html"
+      },
+      {
+        "label": "The Met · Danh sách vua Trung Quốc",
+        "url": "https://www.metmuseum.org/toah/hd/chem/hd_chem.htm"
+      },
+      {
+        "label": "Đại học Pittsburgh · Nhà Tân của Vương Mãng",
+        "url": "https://d-scholarship.pitt.edu/downloads/4cf2f0d8-4b1b-41d3-96a5-1409fdd3efac?locale=en#page=4"
+      }
+    ]
+  },
+  {
+    "title": "Đông Hán",
+    "start": 25,
+    "end": 220,
+    "type": "Giai đoạn",
+    "summary": "Nhà Hán khôi phục quyền lực và đặt kinh đô ở Lạc Dương. Ở vùng đất Âu Lạc cũ, Hai Bà Trưng nổi dậy chống chính quyền Đông Hán năm 40.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ thế kỷ I đến V",
+        "url": "https://www.metmuseum.org/toah/ht/05/eac.html"
+      },
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Tam Quốc",
+    "start": 220,
+    "end": 265,
+    "type": "Giai đoạn",
+    "summary": "Sau khi nhà Hán sụp đổ, Ngụy, Thục và Ngô tranh quyền. Mốc 265 đánh dấu Tây Tấn thay Ngụy, không phải lúc thống nhất hoàn toàn. Đông Ngô còn tồn tại đến năm 280.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ thế kỷ I đến V",
+        "url": "https://www.metmuseum.org/toah/ht/05/eac.html"
+      },
+      {
+        "label": "Bảo tàng ĐH Princeton · Niên biểu Trung Quốc",
+        "url": "https://static.artmuseum.princeton.edu/asian-art/china/timeline"
+      }
+    ]
+  },
+  {
+    "title": "Tây Tấn và Đông Tấn",
+    "start": 265,
+    "end": 420,
+    "type": "Giai đoạn",
+    "summary": "Tây Tấn có một thời gian ngắn thống nhất đất nước. Từ năm 317, triều Đông Tấn ở phía nam cùng tồn tại với nhiều chính quyền ở phía bắc, trong đó có Bắc Ngụy từ năm 386.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ thế kỷ I đến V",
+        "url": "https://www.metmuseum.org/toah/ht/05/eac.html"
+      },
+      {
+        "label": "Bảo tàng ĐH Princeton · Niên biểu Trung Quốc",
+        "url": "https://static.artmuseum.princeton.edu/asian-art/china/timeline"
+      }
+    ]
+  },
+  {
+    "title": "Nam Bắc triều",
+    "start": 420,
+    "end": 581,
+    "type": "Giai đoạn",
+    "summary": "Mốc 420 theo thời điểm kết thúc Đông Tấn ở phía nam. Các triều đại phía bắc đã hình thành từ trước. Nhà Tùy ra đời ở miền bắc năm 581 nhưng phải tới năm 589 mới thống nhất hai miền.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ thế kỷ I đến V",
+        "url": "https://www.metmuseum.org/toah/ht/05/eac.html"
+      },
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Tùy",
+    "start": 581,
+    "end": 618,
+    "type": "Giai đoạn",
+    "summary": "Dương Kiên lập nhà Tùy ở miền bắc rồi thống nhất hai miền năm 589. Trong cùng khoảng thời gian, chính quyền Vạn Xuân ở đất Việt chấm dứt năm 602.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "TỪ VĂN LANG ĐẾN THĂNG LONG – QUÁ TRÌNH TÌM CHỌN KINH ĐÔ MUÔN ĐỜI CỦA ĐẤT NƯỚC",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/7097/tu-van-lang-djen-thang-long-qua-trinh-tim-chon-kinh-djo-muon-doi-cua-djat-nuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Đường",
+    "start": 618,
+    "end": 907,
+    "type": "Giai đoạn",
+    "summary": "Lý Uyên lập nhà Đường năm 618. Trường An đón thương nhân và sứ bộ từ nhiều vùng châu Á. Khung này gộp cả thời Võ Tắc Thiên trị vì. Trước khi nhà Đường kết thúc, họ Khúc đã giành quyền tự chủ ở đất Việt năm 905.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      },
+      {
+        "label": "The Met · Nhà Đường (618–907)",
+        "url": "https://www.metmuseum.org/essays/tang-dynasty-618-906"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      }
+    ]
+  },
+  {
+    "title": "Gốm màu Ngưỡng Thiều",
+    "start": -5000,
+    "end": -5000,
+    "type": "Văn hóa",
+    "summary": "Khoảng thiên niên kỷ V TCN, cư dân ở lưu vực Hoàng Hà tạo hình đồ đựng bằng cách xếp các dải đất sét rồi làm nhẵn bề mặt. Gốm tô màu là nét nổi bật của văn hóa Ngưỡng Thiều.",
+    "sources": [
+      {
+        "label": "The Met · Thời Đá mới ở Trung Quốc",
+        "url": "https://www.metmuseum.org/essays/neolithic-period-in-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ 8000 đến 2000 TCN",
+        "url": "https://www.metmuseum.org/toah/ht/02/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đồ đồng ở An Dương",
+    "start": -1300,
+    "end": -1300,
+    "type": "Nghệ thuật",
+    "summary": "Khoảng 1300 TCN, An Dương ở Hà Nam trở thành kinh đô nhà Thương. Thợ đúc ghép nhiều phần khuôn gốm để làm đồ đựng thức ăn và rượu dùng trong nghi lễ.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ 2000 đến 1000 TCN",
+        "url": "https://www.metmuseum.org/toah/ht/03/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Chu dời đô",
+    "start": -770,
+    "end": -770,
+    "type": "Sự kiện",
+    "summary": "Việc chuyển kinh đô sang Lạc Dương đánh dấu bước chuyển từ Tây Chu sang Đông Chu. Nhiều nước chư hầu dần tự quyết công việc của mình.",
+    "sources": [
+      {
+        "label": "The Met · Các triều Thương, Chu và thời đại đồ đồng",
+        "url": "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+      },
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ]
+  },
+  {
+    "title": "Khổng Tử",
+    "start": -551,
+    "end": -551,
+    "type": "Nhân vật",
+    "summary": "Năm sinh theo niên đại truyền thống của Khổng Tử (551–479 TCN). Ông vừa là nhà giáo vừa là nhà tư tưởng có ảnh hưởng lâu dài đến cách bàn về đạo đức và chính trị.",
+    "sources": [
+      {
+        "label": "Bách khoa Triết học Stanford · Khổng Tử",
+        "url": "https://plato.stanford.edu/entries/confucius/"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Khuất Nguyên và Sở từ",
+    "start": -300,
+    "end": -300,
+    "type": "Văn học",
+    "summary": "Mốc minh họa thời Khuất Nguyên sống. Nhiều bài thơ của nước Sở được gắn với tên ông. Tuyển tập Sở từ được biên soạn muộn hơn, vào thời Hán.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Tần Thủy Hoàng",
+    "start": -221,
+    "end": -221,
+    "type": "Nhân vật",
+    "summary": "Sau khi đánh bại sáu đối thủ, Doanh Chính xưng hoàng đế. Lăng mộ của ông được bảo vệ bởi hàng nghìn tượng binh sĩ đất nung có kích thước gần bằng người thật.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 1000 TCN đến năm 1",
+        "url": "https://www.metmuseum.org/toah/ht/04/eac.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Hán chiếm Nam Việt",
+    "start": -111,
+    "end": -111,
+    "type": "Sự kiện",
+    "summary": "Cuộc tiến công của Tây Hán kết thúc chính quyền họ Triệu ở Nam Việt. Đất Âu Lạc cũ chuyển sang dưới quyền nhà Hán.",
+    "sources": [
+      {
+        "label": "Giờ học lịch sử tại Bảo tàng Lịch sử quốc gia với chủ đề “10 thế kỷ đầu công nguyên - Thời kỳ chống Bắc thuộc”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Đông Hán tái chiếm đất Việt",
+    "start": 43,
+    "end": 43,
+    "type": "Sự kiện",
+    "summary": "Quân Đông Hán do Mã Viện chỉ huy đánh bại chính quyền Trưng Vương. Một số lực lượng tại Cửu Chân tiếp tục kháng cự.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Khởi nghĩa chống Đông Ngô",
+    "start": 248,
+    "end": 248,
+    "type": "Sự kiện",
+    "summary": "Khi Ngụy, Thục và Ngô còn tranh quyền, Triệu Thị Trinh cùng Triệu Quốc Đạt phát động khởi nghĩa chống Đông Ngô ở Cửu Chân.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa của Triệu Thị Trinh",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html"
+      },
+      {
+        "label": "Bảo tàng ĐH Princeton · Niên biểu Trung Quốc",
+        "url": "https://static.artmuseum.princeton.edu/asian-art/china/timeline"
+      }
+    ]
+  },
+  {
+    "title": "Lý Bí chống nhà Lương",
+    "start": 542,
+    "end": 542,
+    "type": "Sự kiện",
+    "summary": "Trong thời Nam Bắc triều, Lý Bí lãnh đạo cuộc khởi nghĩa chống chính quyền nhà Lương ở Giao Châu. Hai năm sau, ông lập nước Vạn Xuân.",
+    "sources": [
+      {
+        "label": "Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Tùy thống nhất hai miền",
+    "start": 589,
+    "end": 589,
+    "type": "Sự kiện",
+    "summary": "Dương Kiên, tức Tùy Văn Đế, hoàn tất việc thống nhất miền bắc và miền nam, tám năm sau khi lập triều Tùy.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      }
+    ]
+  },
+  {
+    "title": "Huyền Trang sang Ấn Độ",
+    "start": 629,
+    "end": 629,
+    "type": "Nhân vật",
+    "summary": "Nhà sư Huyền Trang lên đường sang Ấn Độ. Sau hành trình 629–645, việc dịch kinh của ông góp phần thúc đẩy sự phát triển Phật giáo ở Trung Quốc.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      }
+    ]
+  },
+  {
+    "title": "Tượng Phật ở Long Môn",
+    "start": 673,
+    "end": 673,
+    "type": "Nghệ thuật",
+    "summary": "Khoảng 672–675, một tượng Phật Tỳ Lô Giá Na lớn cùng các tượng hầu cận được tạo tác ở Long Môn, với sự bảo trợ của Võ Tắc Thiên.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Thơ Đường",
+    "start": 750,
+    "end": 750,
+    "type": "Văn học",
+    "summary": "Mốc giữa thế kỷ VIII minh họa thời kỳ sáng tác của Vương Duy, Lý Bạch và Đỗ Phủ. Thơ trữ tình và hình ảnh thiên nhiên là một phần quan trọng của văn học thời Đường.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "An Lộc Sơn nổi dậy",
+    "start": 755,
+    "end": 755,
+    "type": "Sự kiện",
+    "summary": "Cuộc nổi dậy do tướng An Lộc Sơn khởi phát làm suy yếu quyền lực của triều Đường. Triều đình tiếp tục tồn tại đến năm 907.",
+    "sources": [
+      {
+        "label": "The Met · Trung Quốc từ năm 500 đến 1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/eac.html"
+      },
+      {
+        "label": "The Met · Nhà Đường (618–907)",
+        "url": "https://www.metmuseum.org/essays/tang-dynasty-618-906"
+      }
+    ]
+  },
+  {
+    "title": "Họ Khúc giành quyền tự chủ",
+    "start": 905,
+    "end": 905,
+    "type": "Sự kiện",
+    "summary": "Khi nhà Đường sắp chấm dứt, Khúc Thừa Dụ giành quyền tự chủ ở đất Việt. Mốc này mở đầu một giai đoạn mới trước chiến thắng Bạch Đằng năm 938.",
+    "sources": [
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "The Met · Nhà Đường (618–907)",
+        "url": "https://www.metmuseum.org/essays/tang-dynasty-618-906"
+      }
+    ]
+  },
+  {
+    "title": "Ngũ Đại Thập Quốc",
+    "start": 907,
+    "end": 960,
+    "type": "Giai đoạn",
+    "summary": "Sau khi nhà Đường sụp đổ, ở miền Bắc lần lượt có Hậu Lương, Hậu Đường, Hậu Tấn, Hậu Hán và Hậu Chu. Nhiều chính quyền khác tồn tại song song. Năm 960 đánh dấu sự kết thúc của Ngũ Đại, không phải tất cả các nước đều chấm dứt ngay năm ấy.",
+    "sources": [
+      {
+        "label": "The Met · List of Rulers of China",
+        "url": "https://www.metmuseum.org/de/toah/hd/chem/hd_chem.htm"
+      },
+      {
+        "label": "The Met · China, 500–1000 A.D.",
+        "url": "https://www.metmuseum.org/de/toah/ht/06/eac"
+      }
+    ],
+    "replaceId": 15
+  },
+  {
+    "title": "Bắc Tống",
+    "start": 960,
+    "end": 1127,
+    "type": "Giai đoạn",
+    "summary": "Tống Thái Tổ mở đầu vương triều đóng đô ở Khai Phong. Nhà Tống cùng tồn tại với nhà Liêu ở phía bắc và sau đó là nhà Kim. Kinh tế, kỹ thuật in và hội họa phát triển.",
+    "sources": [
+      {
+        "label": "The Met · List of Rulers of China",
+        "url": "https://www.metmuseum.org/de/toah/hd/chem/hd_chem.htm"
+      },
+      {
+        "label": "The Met · China, 500–1000 A.D.",
+        "url": "https://www.metmuseum.org/de/toah/ht/06/eac"
+      },
+      {
+        "label": "The Met · Northern Song Dynasty (960–1127) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/ko/essays/northern-song-dynasty-960-1127"
+      },
+      {
+        "label": "blogs.loc.gov · The History of Printing in Asia According to Library of Congress Asian Collections – Part 1",
+        "url": "https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/"
+      }
+    ],
+    "replaceId": 16
+  },
+  {
+    "title": "Nam Tống",
+    "start": 1127,
+    "end": 1279,
+    "type": "Giai đoạn",
+    "summary": "Sau khi mất kinh đô ở miền Bắc, triều Tống chuyển xuống phía nam, đặt trung tâm ở Lâm An, tức Hàng Châu. Nhà Kim cai trị phần lớn miền Bắc trước khi bị Mông Cổ đánh bại. Từ 1271 đến 1279, Nam Tống và Nguyên tồn tại song song.",
+    "sources": [
+      {
+        "label": "The Met · Southern Song Dynasty (1127–1279) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/zh/essays/southern-song-dynasty-1127-1279"
+      },
+      {
+        "label": "The Met · List of Rulers of China",
+        "url": "https://www.metmuseum.org/de/toah/hd/chem/hd_chem.htm"
+      },
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/07/eac.html"
+      }
+    ],
+    "replaceId": 17
+  },
+  {
+    "title": "Nhà Nguyên",
+    "start": 1279,
+    "end": 1368,
+    "type": "Giai đoạn",
+    "summary": "Hốt Tất Liệt đã đặt quốc hiệu Đại Nguyên từ năm 1271. Thanh thời gian bắt đầu ở 1279, khi Nguyên đánh bại Nam Tống. Dưới thời Nguyên, các họa sĩ văn nhân phát triển lối vẽ đề cao nét bút gần với thư pháp.",
+    "sources": [
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/07/eac.html"
+      },
+      {
+        "label": "The Met · Yuan Dynasty (1271–1368) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/yuan-dynasty-1271-1368"
+      }
+    ],
+    "replaceId": 18
+  },
+  {
+    "title": "Nhà Minh",
+    "start": 1368,
+    "end": 1644,
+    "type": "Giai đoạn",
+    "summary": "Chu Nguyên Chương lập triều Minh. Thời Vĩnh Lạc, triều đình xây Tử Cấm Thành ở Bắc Kinh và cử Trịnh Hòa vượt biển. Năm 1644 đánh dấu sự thay đổi chính quyền ở Bắc Kinh, không phải ngày mọi lực lượng nhà Minh biến mất.",
+    "sources": [
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/07/eac.html"
+      },
+      {
+        "label": "whc.unesco.org · Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/439"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tìm thấy mộ nhà thám hiểm vĩ đại đầu tiên của TQ",
+        "url": "https://baotanglichsu.vn/VI/Articles/3128/6548/tim-thay-mo-nha-tham-hiem-vi-djai-djau-tien-cua-tq.html"
+      },
+      {
+        "label": "The Met · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      }
+    ],
+    "replaceId": 19
+  },
+  {
+    "title": "Nhà Thanh",
+    "start": 1644,
+    "end": 1912,
+    "type": "Giai đoạn",
+    "summary": "Mốc 1644 tính từ khi nhà Thanh kiểm soát Bắc Kinh. Các vua Khang Hy, Càn Long bảo trợ hội họa cung đình. Sang thế kỷ XIX, nhà Thanh phải ký nhiều hiệp ước với các cường quốc. Cách mạng Tân Hợi năm 1911 dẫn đến việc hoàng đế thoái vị năm 1912.",
+    "sources": [
+      {
+        "label": "The Met · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      },
+      {
+        "label": "The Met · When the Manchus Ruled China",
+        "url": "https://www.metmuseum.org/exhibitions/listings/2002/qing-dynasty-painting"
+      },
+      {
+        "label": "Office of the Historian · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      },
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1911",
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Trung Hoa Dân quốc ở đại lục",
+    "start": 1912,
+    "end": 1949,
+    "type": "Giai đoạn",
+    "summary": "Chế độ cộng hòa ra đời sau Cách mạng Tân Hợi. Xung đột giữa Quốc dân đảng và Đảng Cộng sản đan xen với chiến tranh chống Nhật. Mốc 1949 chỉ sự chuyển giao quyền kiểm soát phần lớn đại lục, khi chính phủ Trung Hoa Dân quốc rút sang Đài Loan.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1911",
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      },
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Trung Quốc sau năm 1949",
+    "start": 1949,
+    "end": 1978,
+    "type": "Giai đoạn",
+    "summary": "Nước Cộng hòa Nhân dân Trung Hoa ra đời ở Bắc Kinh. Năm 1971, Đại hội đồng Liên Hợp Quốc quyết định vấn đề đại diện của Trung Quốc. Sau đó, quan hệ giữa Bắc Kinh và Washington dần thay đổi.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      },
+      {
+        "label": "digitallibrary.un.org · United Nations Juridical Yearbook 1971 · Resolution 2758",
+        "url": "https://digitallibrary.un.org/record/842601/files/ST_LEG_SER.C_9-EN.pdf#page=52"
+      },
+      {
+        "label": "Office of the Historian · Rapprochement with China, 1972",
+        "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+      }
+    ]
+  },
+  {
+    "title": "Cải cách và mở cửa",
+    "start": 1978,
+    "end": 2026,
+    "type": "Giai đoạn",
+    "summary": "Trung Quốc bắt đầu cải cách kinh tế và mở rộng quan hệ với thị trường thế giới từ năm 1978. Các mốc đối chiếu gồm bình thường hóa quan hệ với Việt Nam năm 1991 và gia nhập WTO năm 2001. Đây là phân kỳ kinh tế trong lịch sử nước Cộng hòa Nhân dân Trung Hoa.",
+    "sources": [
+      {
+        "label": "Báo Chính phủ · Việt Nam, Trung Quốc chia sẻ kinh nghiệm xây dựng Đảng và phát triển đất nước",
+        "url": "https://baochinhphu.vn/viet-nam-trung-quoc-chia-se-kinh-nghiem-xay-dung-dang-va-phat-trien-dat-nuoc-102301242.htm"
+      },
+      {
+        "label": "worldbank.org · China",
+        "url": "https://www.worldbank.org/ext/en/country/china"
+      },
+      {
+        "label": "Báo Chính phủ · Đường biên giới đất liền hòa bình, hữu nghị, hợp tác Việt Nam-Trung Quốc",
+        "url": "https://baochinhphu.vn/duong-bien-gioi-dat-lien-hoa-binh-huu-nghi-hop-tac-viet-nam-trung-quoc-10235326.htm"
+      },
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/thewto_E/countries_E/china_E.htm"
+      }
+    ],
+    "ongoing": true
+  },
+  {
+    "title": "Tống Thái Tổ",
+    "start": 960,
+    "end": 960,
+    "type": "Nhân vật",
+    "summary": "Tống Thái Tổ lập nhà Tống, khép lại chuỗi năm triều đại ngắn ở miền Bắc. Nhà Liêu của người Khiết Đan vẫn tồn tại song song ở phía bắc.",
+    "sources": [
+      {
+        "label": "The Met · List of Rulers of China",
+        "url": "https://www.metmuseum.org/de/toah/hd/chem/hd_chem.htm"
+      },
+      {
+        "label": "The Met · China, 500–1000 A.D.",
+        "url": "https://www.metmuseum.org/de/toah/ht/06/eac"
+      }
+    ]
+  },
+  {
+    "title": "Quân Tống ở phòng tuyến Như Nguyệt",
+    "start": 1077,
+    "end": 1077,
+    "type": "Sự kiện",
+    "summary": "Quân Tống do Quách Quỳ chỉ huy tiến vào Đại Việt. Phòng tuyến sông Như Nguyệt của quân Đại Việt dưới sự chỉ huy của Lý Thường Kiệt đã chặn bước tiến của quân Tống.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Như Nguyệt - nơi gắn liền những chiến công hiển hách",
+        "url": "https://baotanglichsu.vn/VI/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html"
+      }
+    ]
+  },
+  {
+    "title": "Triều Tống chuyển về phương nam",
+    "start": 1127,
+    "end": 1127,
+    "type": "Sự kiện",
+    "summary": "Quân Kim chiếm kinh đô Khai Phong. Triều đình Tống được dựng lại ở miền Nam. Hàng Châu về sau trở thành kinh đô và trung tâm hội họa của Nam Tống.",
+    "sources": [
+      {
+        "label": "The Met · Southern Song Dynasty (1127–1279) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/zh/essays/southern-song-dynasty-1127-1279"
+      },
+      {
+        "label": "The Met · List of Rulers of China",
+        "url": "https://www.metmuseum.org/de/toah/hd/chem/hd_chem.htm"
+      }
+    ]
+  },
+  {
+    "title": "Hốt Tất Liệt lập nhà Nguyên",
+    "start": 1271,
+    "end": 1271,
+    "type": "Sự kiện",
+    "summary": "Hốt Tất Liệt đặt quốc hiệu Đại Nguyên khi triều Nam Tống vẫn kiểm soát vùng đất ở miền Nam. Phải tám năm nữa cuộc chinh phục Nam Tống mới kết thúc.",
+    "sources": [
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/07/eac.html"
+      },
+      {
+        "label": "The Met · Yuan Dynasty (1271–1368) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/yuan-dynasty-1271-1368"
+      }
+    ],
+    "replaceId": 58
+  },
+  {
+    "title": "Nam Tống sụp đổ",
+    "start": 1279,
+    "end": 1279,
+    "type": "Sự kiện",
+    "summary": "Quân Nguyên hoàn tất cuộc chinh phục Nam Tống. Mốc này phân biệt thời điểm đặt quốc hiệu Đại Nguyên với thời điểm kết thúc sự tồn tại song song của hai triều đại.",
+    "sources": [
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/07/eac.html"
+      },
+      {
+        "label": "The Met · Southern Song Dynasty (1127–1279) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/zh/essays/southern-song-dynasty-1127-1279"
+      }
+    ],
+    "replaceId": 56
+  },
+  {
+    "title": "Thủy quân Nguyên thất bại ở Bạch Đằng",
+    "start": 1288,
+    "end": 1288,
+    "type": "Sự kiện",
+    "summary": "Khi rút khỏi Đại Việt, đoàn thuyền quân Nguyên lọt vào trận địa trên sông Bạch Đằng. Chiến thắng của quân Trần gắn với việc lợi dụng thủy triều và bố trí bãi cọc.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
+        "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cọc Bạch Đằng",
+        "url": "https://baotanglichsu.vn/vi/Articles/1002/28186/coc-bach-djang.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Minh thành lập",
+    "start": 1368,
+    "end": 1368,
+    "type": "Sự kiện",
+    "summary": "Chu Nguyên Chương lên ngôi, lấy niên hiệu Hồng Vũ. Nhà Minh thay thế chính quyền nhà Nguyên tại Trung Nguyên.",
+    "sources": [
+      {
+        "label": "The Met · China, 1000–1400 A.D.",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/07/eac.html"
+      }
+    ],
+    "replaceId": 59
+  },
+  {
+    "title": "Trịnh Hòa vượt biển",
+    "start": 1405,
+    "end": 1405,
+    "type": "Nhân vật",
+    "summary": "Trịnh Hòa khởi đầu chuỗi bảy chuyến đi biển của triều Minh từ năm 1405 đến 1433. Các hạm đội đi qua nhiều cảng ở châu Á và đến tận Đông Phi.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tìm thấy mộ nhà thám hiểm vĩ đại đầu tiên của TQ",
+        "url": "https://baotanglichsu.vn/VI/Articles/3128/6548/tim-thay-mo-nha-tham-hiem-vi-djai-djau-tien-cua-tq.html"
+      }
+    ]
+  },
+  {
+    "title": "Tử Cấm Thành ở Bắc Kinh",
+    "start": 1420,
+    "end": 1420,
+    "type": "Nghệ thuật",
+    "summary": "Quần thể cung điện được xây từ năm 1406 đến 1420 theo lệnh Minh Thành Tổ. Cách bố trí điện, sân và cổng phản ánh nghi lễ cùng trật tự của triều đình Minh và Thanh.",
+    "sources": [
+      {
+        "label": "whc.unesco.org · Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/439"
+      }
+    ]
+  },
+  {
+    "title": "Hội thề Đông Quan",
+    "start": 1427,
+    "end": 1427,
+    "type": "Sự kiện",
+    "summary": "Ngày 10/12, đại diện nghĩa quân Lam Sơn và quân Minh hội thề ở Đông Quan. Hai bên thỏa thuận để quân Minh rút khỏi Đại Việt, kết thúc cuộc chiến bằng giải pháp thương lượng.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Thanh vào Bắc Kinh",
+    "start": 1644,
+    "end": 1644,
+    "type": "Sự kiện",
+    "summary": "Trong lúc chính quyền Minh tan rã tại kinh đô, quân Mãn tiến vào Bắc Kinh. Triều Thanh lấy nơi đây làm trung tâm quyền lực và tiếp tục mở rộng phạm vi cai trị.",
+    "sources": [
+      {
+        "label": "The Met · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      },
+      {
+        "label": "whc.unesco.org · Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/439"
+      }
+    ]
+  },
+  {
+    "title": "Quân Thanh thất bại tại Ngọc Hồi – Đống Đa",
+    "start": 1789,
+    "end": 1789,
+    "type": "Sự kiện",
+    "summary": "Mùa xuân Kỷ Dậu, quân Tây Sơn dưới sự chỉ huy của Hoàng đế Quang Trung đánh bại quân Thanh ở Ngọc Hồi và Đống Đa, giải phóng Thăng Long.",
+    "sources": [
+      {
+        "label": "Báo Chính phủ · Lễ hội kỷ niệm 224 năm chiến thắng Ngọc Hồi – Đống Đa",
+        "url": "https://baochinhphu.vn/le-hoi-ky-niem-224-nam-chien-thang-ngoc-hoi-dong-da-102138562.htm"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp ước Nam Kinh",
+    "start": 1842,
+    "end": 1842,
+    "type": "Sự kiện",
+    "summary": "Chiến tranh thuốc phiện lần thứ nhất kết thúc. Nhà Thanh phải mở năm cảng cho thương nhân Anh và nhượng đảo Hồng Kông cho Anh.",
+    "sources": [
+      {
+        "label": "Office of the Historian · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      }
+    ]
+  },
+  {
+    "title": "Phong trào Nghĩa Hòa Đoàn",
+    "start": 1900,
+    "end": 1900,
+    "type": "Sự kiện",
+    "summary": "Phong trào chống ảnh hưởng nước ngoài lan tới Bắc Kinh. Các cường quốc đưa quân can thiệp, làm cuộc khủng hoảng của triều Thanh thêm sâu sắc.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Open Door Policy and the Boxer Rebellion",
+        "url": "https://history.state.gov/milestones/1899-1913/hay-and-china"
+      },
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1911",
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng Tân Hợi",
+    "start": 1911,
+    "end": 1911,
+    "type": "Sự kiện",
+    "summary": "Khởi nghĩa Vũ Xương tháng 10 thúc đẩy nhiều địa phương đoạn tuyệt với nhà Thanh. Đầu năm sau, chính quyền cộng hòa ra đời và hoàng đế cuối cùng thoái vị.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1911",
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Tôn Trung Sơn",
+    "start": 1912,
+    "end": 1912,
+    "type": "Nhân vật",
+    "summary": "Tôn Trung Sơn trở thành tổng thống lâm thời đầu tiên của Trung Hoa Dân quốc. Trong quá trình thương lượng để hoàng đế nhà Thanh thoái vị, ông đồng ý nhường chức cho Viên Thế Khải.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1911",
+        "url": "https://history.state.gov/milestones/1899-1913/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập Đảng Cộng sản Trung Quốc",
+    "start": 1921,
+    "end": 1921,
+    "type": "Sự kiện",
+    "summary": "Đảng Cộng sản Trung Quốc ra đời năm 1921. Trong các thập niên tiếp theo, tổ chức này có những giai đoạn hợp tác và xung đột với Quốc dân đảng.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh Trung – Nhật lan rộng",
+    "start": 1937,
+    "end": 1937,
+    "type": "Sự kiện",
+    "summary": "Sau khi Nhật Bản chiếm Mãn Châu năm 1931, xung đột tiếp tục leo thang. Năm 1937, chiến tranh lan rộng, thúc đẩy Quốc dân đảng và Đảng Cộng sản hợp tác chống Nhật.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Mao Trạch Đông",
+    "start": 1949,
+    "end": 1949,
+    "type": "Nhân vật",
+    "summary": "Ngày 1/10 tại Bắc Kinh, Mao Trạch Đông tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa. Chính phủ Trung Hoa Dân quốc rút sang Đài Loan cuối năm đó.",
+    "sources": [
+      {
+        "label": "Office of the Historian · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Thiết lập quan hệ ngoại giao Việt Nam – Trung Quốc",
+    "start": 1950,
+    "end": 1950,
+    "type": "Sự kiện",
+    "summary": "Ngày 18/1, nước Việt Nam Dân chủ Cộng hòa và nước Cộng hòa Nhân dân Trung Hoa chính thức thiết lập quan hệ ngoại giao.",
+    "sources": [
+      {
+        "label": "Báo Chính phủ · Kỷ niệm 76 năm Ngày thiết lập quan hệ ngoại giao Việt Nam - Trung Quốc",
+        "url": "https://baochinhphu.vn/ky-niem-76-nam-ngay-thiet-lap-quan-he-ngoai-giao-viet-nam-trung-quoc-102260118091550339.htm"
+      }
+    ]
+  },
+  {
+    "title": "Nghị quyết 2758 của Liên Hợp Quốc",
+    "start": 1971,
+    "end": 1971,
+    "type": "Sự kiện",
+    "summary": "Ngày 25/10, Đại hội đồng thông qua Nghị quyết 2758, công nhận đại diện của Chính phủ Cộng hòa Nhân dân Trung Hoa là đại diện hợp pháp duy nhất của Trung Quốc tại Liên Hợp Quốc.",
+    "sources": [
+      {
+        "label": "digitallibrary.un.org · United Nations Juridical Yearbook 1971 · Resolution 2758",
+        "url": "https://digitallibrary.un.org/record/842601/files/ST_LEG_SER.C_9-EN.pdf#page=52"
+      }
+    ]
+  },
+  {
+    "title": "Tổng thống Mỹ Nixon thăm Trung Quốc",
+    "start": 1972,
+    "end": 1972,
+    "type": "Sự kiện",
+    "summary": "Chuyến thăm của Richard Nixon và Thông cáo Thượng Hải đánh dấu bước tiến trong quá trình cải thiện quan hệ Trung – Mỹ. Hai nước chính thức thiết lập quan hệ ngoại giao năm 1979.",
+    "sources": [
+      {
+        "label": "Office of the Historian · Rapprochement with China, 1972",
+        "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+      },
+      {
+        "label": "Office of the Historian · China - Countries - Office of the Historian",
+        "url": "https://history.state.gov/countries/china/china-us-relations"
+      }
+    ]
+  },
+  {
+    "title": "Khởi đầu cải cách và mở cửa",
+    "start": 1978,
+    "end": 1978,
+    "type": "Sự kiện",
+    "summary": "Trung Quốc chuyển trọng tâm sang phát triển kinh tế, từng bước cải cách cơ chế quản lý và mở rộng giao thương với thế giới.",
+    "sources": [
+      {
+        "label": "Báo Chính phủ · Việt Nam, Trung Quốc chia sẻ kinh nghiệm xây dựng Đảng và phát triển đất nước",
+        "url": "https://baochinhphu.vn/viet-nam-trung-quoc-chia-se-kinh-nghiem-xay-dung-dang-va-phat-trien-dat-nuoc-102301242.htm"
+      },
+      {
+        "label": "worldbank.org · China",
+        "url": "https://www.worldbank.org/ext/en/country/china"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh biên giới Việt – Trung",
+    "start": 1979,
+    "end": 1979,
+    "type": "Sự kiện",
+    "summary": "Ngày 17/2, quân Trung Quốc tiến công dọc biên giới phía Bắc Việt Nam. Quân dân Việt Nam chiến đấu bảo vệ lãnh thổ. Xung đột biên giới còn kéo dài sau đợt giao tranh đầu tiên.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 40 năm Cuộc chiến đấu bảo vệ biên giới phía Bắc: Những ký ức không quên",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/69623/40-nam-cuoc-chien-djau-bao-ve-bien-gioi-phia-bac-nhung-ky-uc-khong-quen.html"
+      },
+      {
+        "label": "Báo Chính phủ · Thủ tướng dâng hương tưởng niệm các Anh hùng, liệt sĩ đã hy sinh trong cuộc chiến tranh bảo vệ biên giới",
+        "url": "https://baochinhphu.vn/thu-tuong-dang-huong-tuong-niem-cac-anh-hung-liet-si-da-hy-sinh-trong-cuoc-chien-tranh-bao-ve-bien-gioi-102220126190222862.htm"
+      }
+    ]
+  },
+  {
+    "title": "Bình thường hóa quan hệ Việt – Trung",
+    "start": 1991,
+    "end": 1991,
+    "type": "Sự kiện",
+    "summary": "Việt Nam và Trung Quốc bình thường hóa quan hệ vào cuối năm 1991. Đàm phán về đường biên giới trên đất liền sau đó được nối lại và dẫn tới hiệp ước năm 1999.",
+    "sources": [
+      {
+        "label": "Báo Chính phủ · Đường biên giới đất liền hòa bình, hữu nghị, hợp tác Việt Nam-Trung Quốc",
+        "url": "https://baochinhphu.vn/duong-bien-gioi-dat-lien-hoa-binh-huu-nghi-hop-tac-viet-nam-trung-quoc-10235326.htm"
+      }
+    ]
+  },
+  {
+    "title": "Trung Quốc gia nhập WTO",
+    "start": 2001,
+    "end": 2001,
+    "type": "Sự kiện",
+    "summary": "Ngày 11/12, Trung Quốc trở thành thành viên Tổ chức Thương mại Thế giới, một mốc trong quá trình hội nhập kinh tế quốc tế sau cải cách và mở cửa.",
+    "sources": [
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/thewto_E/countries_E/china_E.htm"
+      },
+      {
+        "label": "worldbank.org · China",
+        "url": "https://www.worldbank.org/ext/en/country/china"
+      }
+    ]
+  }
+]

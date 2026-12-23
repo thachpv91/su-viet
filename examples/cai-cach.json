@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": 168,
+      "country": 0,
+      "status": "draft",
+      "revision": 2,
+      "color": 3,
+      "title": "Phát hành tiền giấy",
+      "start": 1396,
+      "end": 1396,
+      "type": "Sự kiện",
+      "summary": "Năm 1396, dưới triều Trần, Hồ Quý Ly cho phát hành tiền giấy Thông bảo hội sao. Mốc này diễn ra bốn năm trước khi nhà Hồ thành lập.",
+      "sources": [
+        {
+          "label": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+        }
+      ]
+    }
+  ]
+}

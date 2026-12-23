@@ -1,0 +1,657 @@
+[
+  {
+    "title": "Giao thương xuyên đại dương",
+    "start": 1500,
+    "end": 1760,
+    "type": "Giai đoạn",
+    "summary": "Từ thế kỷ XVI, các tuyến hàng hải nối châu Á, châu Âu và châu Mỹ mở rộng cùng hoạt động xâm chiếm thuộc địa. Trong khi đó, những đế chế lớn như Mughal ở Nam Á và Thanh ở Đông Á phát triển theo những lộ trình riêng.",
+    "sources": [
+      {
+        "label": "loc.gov · Spanish and Portuguese Exploration in the Americas",
+        "url": "https://www.loc.gov/classroom-materials/spanish-and-portuguese-exploration-in-the-americas/"
+      },
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "label": "metmuseum.org · South Asia, 1400–1600 A.D.",
+        "url": "https://www.metmuseum.org/ko/toah/ht/08/ssa"
+      },
+      {
+        "label": "metmuseum.org · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      }
+    ],
+    "replaceId": 14
+  },
+  {
+    "title": "Cách mạng và công nghiệp hóa",
+    "start": 1760,
+    "end": 1914,
+    "type": "Giai đoạn",
+    "summary": "Khoảng nửa sau thế kỷ XVIII, máy móc dần thay đổi sản xuất. Các cuộc cách mạng ở Bắc Mỹ, Pháp và Mỹ Latinh đặt ra vấn đề quyền công dân và độc lập. Sang thế kỷ XIX, các đế quốc tăng cường xâm nhập châu Á và châu Phi.",
+    "sources": [
+      {
+        "label": "blog.sciencemuseum.org.uk · James Watt and the separate condenser - Science Museum Blog",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      },
+      {
+        "label": "archives.gov · Declaration of Independence (1776)",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      },
+      {
+        "label": "elysee.fr · The Declaration of the Rights of Man and of the Citizen",
+        "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen"
+      },
+      {
+        "label": "blogs.loc.gov · Para el Bicentenario de la Batalla de Boyacá",
+        "url": "https://blogs.loc.gov/international-collections/2019/07/para-el-bicentenario-de-la-batalla-de-boyac/"
+      },
+      {
+        "label": "history.state.gov · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      },
+      {
+        "label": "unesdoc.unesco.org · General History of Africa VII",
+        "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=53"
+      }
+    ]
+  },
+  {
+    "title": "Hai cuộc thế chiến",
+    "start": 1914,
+    "end": 1945,
+    "type": "Giai đoạn",
+    "summary": "Chiến tranh thế giới thứ nhất làm thay đổi trật tự quốc tế. Giữa hai cuộc chiến, Hội Quốc Liên ra đời nhưng không ngăn được các cuộc xung đột mới. Đại khủng hoảng kinh tế và chiến tranh tiếp tục làm đảo lộn đời sống nhiều xã hội.",
+    "sources": [
+      {
+        "label": "loc.gov · Origin of the War",
+        "url": "https://www.loc.gov/collections/world-war-i-rotogravures/articles-and-essays/events-and-statistics/origin-of-the-war/"
+      },
+      {
+        "label": "un.org · Predecessor: The League of Nations",
+        "url": "https://www.un.org/en/node/129822"
+      },
+      {
+        "label": "federalreservehistory.org · The Great Depression",
+        "url": "https://www.federalreservehistory.org/essays/great-depression"
+      },
+      {
+        "label": "encyclopedia.ushmm.org · Invasion of Poland, Fall 1939",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+      },
+      {
+        "label": "archives.gov · Surrender of Japan (1945)",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh lạnh và giải phóng dân tộc",
+    "start": 1945,
+    "end": 1991,
+    "type": "Giai đoạn",
+    "summary": "Sau Chiến tranh thế giới thứ hai, Liên Hợp Quốc ra đời. Đối đầu Mỹ – Liên Xô đan xen với phong trào giành độc lập ở Á, Phi và sự hình thành các tổ chức khu vực như ASEAN.",
+    "sources": [
+      {
+        "label": "un.org · UN Charter",
+        "url": "https://www.un.org/en/about-us/un-charter"
+      },
+      {
+        "label": "history.state.gov · The Truman Doctrine",
+        "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+      },
+      {
+        "label": "un.org · From Independence to Long-term Stability: United Nations Efforts in Africa",
+        "url": "https://www.un.org/en/node/25787"
+      },
+      {
+        "label": "asean.org · History - ASEAN Main Portal",
+        "url": "https://asean.org/the-founding-of-asean/"
+      },
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      }
+    ]
+  },
+  {
+    "title": "Thế giới sau Chiến tranh lạnh",
+    "start": 1991,
+    "end": 2026,
+    "type": "Giai đoạn",
+    "summary": "Liên Xô tan rã, trật tự hai cực kết thúc. Các nước mở rộng hợp tác thương mại và cùng giải quyết những vấn đề vượt biên giới như phát triển bền vững, y tế và an ninh quốc tế.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      },
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/theWTO_e/thewto_e.htm"
+      },
+      {
+        "label": "un.org · UN adopts new Global Goals, charting sustainable development for people and planet by 2030",
+        "url": "https://www.un.org/development/desa/en/news/sustainable/un-adopts-new-global-goals.html"
+      },
+      {
+        "label": "who.int · Coronavirus disease (COVID-19) pandemic",
+        "url": "https://www.who.int/europe/emergencies/situations/covid-19"
+      },
+      {
+        "label": "un.org · Home",
+        "url": "https://www.un.org/pact-for-the-future/en"
+      }
+    ],
+    "ongoing": true
+  },
+  {
+    "title": "Martin Luther và Cải cách tôn giáo",
+    "start": 1517,
+    "end": 1517,
+    "type": "Nhân vật",
+    "summary": "Tại các vùng nói tiếng Đức, Martin Luther công bố 95 luận đề chất vấn việc bán ân xá. Cuộc tranh luận trở thành một mốc mở đầu phong trào Cải cách tôn giáo ở Tây Âu.",
+    "sources": [
+      {
+        "label": "loc.gov · Ninety-Five Theses.",
+        "url": "https://www.loc.gov/item/2021667736/"
+      }
+    ]
+  },
+  {
+    "title": "Vương triều Mughal ở Ấn Độ",
+    "start": 1526,
+    "end": 1526,
+    "type": "Sự kiện",
+    "summary": "Babur đánh bại Ibrahim Lodi trong trận Panipat, đặt nền móng cho vương triều Mughal ở Bắc Ấn. Triều đình Mughal về sau là một trung tâm bảo trợ nghệ thuật quan trọng.",
+    "sources": [
+      {
+        "label": "metmuseum.org · South Asia, 1400–1600 A.D.",
+        "url": "https://www.metmuseum.org/ko/toah/ht/08/ssa"
+      }
+    ]
+  },
+  {
+    "title": "Tuyến thương mại xuyên Thái Bình Dương",
+    "start": 1565,
+    "end": 1565,
+    "type": "Sự kiện",
+    "summary": "Từ nửa sau thế kỷ XVI, tàu buôn Tây Ban Nha kết nối Philippines với Mexico. Bạc từ châu Mỹ được đổi lấy lụa, đồ sứ và các mặt hàng châu Á.",
+    "sources": [
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "label": "tile.loc.gov · Philippines – Country Profile",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Philippines.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "title": "Manila trở thành thủ phủ thuộc địa",
+    "start": 1571,
+    "end": 1571,
+    "type": "Sự kiện",
+    "summary": "Tây Ban Nha đặt thủ phủ ở Manila. Cảng này trở thành một đầu mối giao thương quan trọng giữa Đông Nam Á, Trung Quốc và châu Mỹ.",
+    "sources": [
+      {
+        "label": "tile.loc.gov · Philippines – Country Profile",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Philippines.pdf#page=2"
+      },
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Thanh kiểm soát Bắc Kinh",
+    "start": 1644,
+    "end": 1644,
+    "type": "Sự kiện",
+    "summary": "Người Mãn tiến vào Bắc Kinh trong lúc nhà Minh sụp đổ. Nhà Thanh từng bước mở rộng quyền kiểm soát trên lãnh thổ Trung Quốc.",
+    "sources": [
+      {
+        "label": "metmuseum.org · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      }
+    ]
+  },
+  {
+    "title": "James Watt cải tiến máy hơi nước",
+    "start": 1769,
+    "end": 1769,
+    "type": "Nhân vật",
+    "summary": "James Watt được cấp bằng sáng chế cho bộ ngưng tụ riêng. Cải tiến giúp máy hơi nước giảm tiêu hao nhiên liệu, mở rộng khả năng ứng dụng ngoài lĩnh vực khai mỏ.",
+    "sources": [
+      {
+        "label": "blog.sciencemuseum.org.uk · James Watt and the separate condenser - Science Museum Blog",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      }
+    ]
+  },
+  {
+    "title": "Tuyên ngôn Độc lập của Hoa Kỳ",
+    "start": 1776,
+    "end": 1776,
+    "type": "Sự kiện",
+    "summary": "Ngày 4/7, Đại hội Lục địa thông qua Tuyên ngôn Độc lập. Mười ba thuộc địa ở Bắc Mỹ tuyên bố tách khỏi Anh, nêu nguyên tắc bình đẳng và các quyền cơ bản của con người.",
+    "sources": [
+      {
+        "label": "archives.gov · Declaration of Independence (1776)",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng Pháp và quyền công dân",
+    "start": 1789,
+    "end": 1789,
+    "type": "Sự kiện",
+    "summary": "Ngày 26/8, Quốc hội Lập hiến Pháp thông qua Tuyên ngôn Nhân quyền và Dân quyền. Văn kiện đề cao tự do, bình đẳng về quyền và chủ quyền quốc gia.",
+    "sources": [
+      {
+        "label": "elysee.fr · The Declaration of the Rights of Man and of the Citizen",
+        "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen"
+      }
+    ]
+  },
+  {
+    "title": "Haiti giành độc lập",
+    "start": 1804,
+    "end": 1804,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/1, Haiti tuyên bố độc lập khỏi Pháp sau cuộc cách mạng chống chế độ nô lệ và ách thuộc địa tại vùng Caribe.",
+    "sources": [
+      {
+        "label": "history.state.gov · Haiti - Countries - Office of the Historian",
+        "url": "https://history.state.gov/countries/haiti"
+      },
+      {
+        "label": "history.state.gov · Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+        "url": "https://history.state.gov/milestones/1784-1800/haitian-rev"
+      }
+    ]
+  },
+  {
+    "title": "Simón Bolívar và trận Boyacá",
+    "start": 1819,
+    "end": 1819,
+    "type": "Nhân vật",
+    "summary": "Ngày 7/8, lực lượng giành độc lập chiến thắng ở Boyacá. Ba ngày sau, Simón Bolívar tiến vào Bogotá, đánh dấu bước ngoặt của cuộc đấu tranh chống ách cai trị Tây Ban Nha tại Tân Granada.",
+    "sources": [
+      {
+        "label": "blogs.loc.gov · Para el Bicentenario de la Batalla de Boyacá",
+        "url": "https://blogs.loc.gov/international-collections/2019/07/para-el-bicentenario-de-la-batalla-de-boyac/"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp ước Nam Kinh",
+    "start": 1842,
+    "end": 1842,
+    "type": "Sự kiện",
+    "summary": "Sau Chiến tranh thuốc phiện lần thứ nhất, nhà Thanh ký hiệp ước với Anh, mở năm cảng cho hoạt động thương mại và nhượng đảo Hồng Kông cho Anh.",
+    "sources": [
+      {
+        "label": "history.state.gov · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      }
+    ]
+  },
+  {
+    "title": "Duy tân Minh Trị ở Nhật Bản",
+    "start": 1868,
+    "end": 1868,
+    "type": "Sự kiện",
+    "summary": "Sau khi Mạc phủ trao trả quyền lực, chính quyền mới nhân danh Thiên hoàng Minh Trị tiến hành cải cách. Lời thề năm điều năm 1868 nhấn mạnh việc bàn việc nước và tiếp thu tri thức từ bên ngoài.",
+    "sources": [
+      {
+        "label": "ndl.go.jp · Initial Steps toward a Constitutional State",
+        "url": "https://www.ndl.go.jp/modern/e/cha1/"
+      }
+    ]
+  },
+  {
+    "title": "Hội nghị Berlin về châu Phi",
+    "start": 1884,
+    "end": 1884,
+    "type": "Sự kiện",
+    "summary": "Hội nghị diễn ra từ năm 1884 đến 1885. Các cường quốc thỏa thuận những quy tắc liên quan đến việc chiếm hữu thuộc địa, thúc đẩy quá trình phân chia châu Phi.",
+    "sources": [
+      {
+        "label": "unesdoc.unesco.org · General History of Africa VII",
+        "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=53"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh thế giới thứ nhất bùng nổ",
+    "start": 1914,
+    "end": 1914,
+    "type": "Sự kiện",
+    "summary": "Vụ ám sát Thái tử Áo – Hung ở Sarajevo châm ngòi cho khủng hoảng ngoại giao. Cuối tháng 7, Áo – Hung tuyên chiến với Serbia. Các liên minh quân sự kéo nhiều nước vào chiến tranh.",
+    "sources": [
+      {
+        "label": "loc.gov · Origin of the War",
+        "url": "https://www.loc.gov/collections/world-war-i-rotogravures/articles-and-essays/events-and-statistics/origin-of-the-war/"
+      },
+      {
+        "label": "iwm.org.uk · August 1914",
+        "url": "https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng tháng Mười Nga",
+    "start": 1917,
+    "end": 1917,
+    "type": "Sự kiện",
+    "summary": "Tại Petrograd, lực lượng Bolshevik do Lenin lãnh đạo lật đổ Chính phủ lâm thời. Thắng lợi diễn ra vào tháng Mười theo lịch Nga đương thời, tương ứng tháng 11 dương lịch.",
+    "sources": [
+      {
+        "label": "loc.gov · Internal Workings of the Soviet Union - Revelations from the Russian Archives",
+        "url": "https://www.loc.gov/exhibits/archives/intn.html"
+      },
+      {
+        "label": "tile.loc.gov · The Russian Revolution and Civil War",
+        "url": "https://tile.loc.gov/storage-services/master/gmd/gmd7/g7001/g7001s/2017588308.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "title": "Đình chiến trên Mặt trận phía Tây",
+    "start": 1918,
+    "end": 1918,
+    "type": "Sự kiện",
+    "summary": "Ngày 11/11, thỏa thuận đình chiến giữa Đức và các nước Đồng minh có hiệu lực, đánh dấu sự kết thúc chiến sự chính của Chiến tranh thế giới thứ nhất.",
+    "sources": [
+      {
+        "label": "loc.gov · Today in History - November 11",
+        "url": "https://www.loc.gov/item/today-in-history/november-11/"
+      }
+    ]
+  },
+  {
+    "title": "Hòa ước Versailles và Hội Quốc Liên",
+    "start": 1919,
+    "end": 1919,
+    "type": "Sự kiện",
+    "summary": "Hòa ước Versailles ký sau Chiến tranh thế giới thứ nhất bao gồm Công ước Hội Quốc Liên. Tổ chức này hướng tới giải quyết tranh chấp giữa các nước bằng biện pháp hòa bình.",
+    "sources": [
+      {
+        "label": "un.org · Predecessor: The League of Nations",
+        "url": "https://www.un.org/en/node/129822"
+      }
+    ]
+  },
+  {
+    "title": "Đại khủng hoảng kinh tế",
+    "start": 1929,
+    "end": 1929,
+    "type": "Sự kiện",
+    "summary": "Kinh tế Mỹ suy giảm và thị trường cổ phiếu sụp đổ vào tháng 10. Khủng hoảng ngân hàng và thất nghiệp gia tăng, kéo theo một thời kỳ suy thoái kinh tế trên quy mô quốc tế.",
+    "sources": [
+      {
+        "label": "federalreservehistory.org · The Great Depression",
+        "url": "https://www.federalreservehistory.org/essays/great-depression"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh thế giới thứ hai ở châu Âu",
+    "start": 1939,
+    "end": 1939,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/9, Đức Quốc xã xâm lược Ba Lan. Hai ngày sau, Anh và Pháp tuyên chiến với Đức. Tại châu Á, chiến sự giữa Nhật Bản và Trung Quốc đã lan rộng từ năm 1937.",
+    "sources": [
+      {
+        "label": "encyclopedia.ushmm.org · Invasion of Poland, Fall 1939",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+      },
+      {
+        "label": "history.state.gov · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Indonesia tuyên bố độc lập",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 17/8, Indonesia tuyên bố độc lập. Mốc này cùng với Cách mạng tháng Tám ở Việt Nam cho thấy phong trào giải phóng dân tộc dâng cao tại Đông Nam Á khi chiến tranh sắp kết thúc.",
+    "sources": [
+      {
+        "label": "baochinhphu.vn · Điện mừng Quốc khánh Indonesia",
+        "url": "https://baochinhphu.vn/dien-mung-quoc-khanh-indonesia-10225081715142088.htm"
+      },
+      {
+        "label": "baotanglichsu.vn · Cách mạng Tháng Tám: Bản hùng ca bất diệt trong đấu tranh giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/74881/cach-mang-thang-tam-ban-hung-ca-bat-diet-trong-djau-tranh-giai-phong-dan-toc.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhật Bản ký văn kiện đầu hàng",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 2/9, đại diện Nhật Bản ký văn kiện đầu hàng trên chiến hạm Missouri ở vịnh Tokyo. Chiến tranh thế giới thứ hai chính thức kết thúc.",
+    "sources": [
+      {
+        "label": "archives.gov · Surrender of Japan (1945)",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+      }
+    ]
+  },
+  {
+    "title": "Liên Hợp Quốc ra đời",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Hiến chương Liên Hợp Quốc được ký tại San Francisco ngày 26/6 và có hiệu lực ngày 24/10. Tổ chức mới có nhiệm vụ gìn giữ hòa bình và phát triển hợp tác quốc tế.",
+    "sources": [
+      {
+        "label": "un.org · UN Charter",
+        "url": "https://www.un.org/en/about-us/un-charter"
+      }
+    ]
+  },
+  {
+    "title": "Ấn Độ và Pakistan giành độc lập",
+    "start": 1947,
+    "end": 1947,
+    "type": "Sự kiện",
+    "summary": "Tháng 8, sự cai trị của Anh trên tiểu lục địa Ấn Độ kết thúc với sự ra đời của hai quốc gia Ấn Độ và Pakistan. Việc phân chia lãnh thổ để lại nhiều tranh chấp, trong đó có Kashmir.",
+    "sources": [
+      {
+        "label": "history.state.gov · The India–Pakistan War of 1965",
+        "url": "https://history.state.gov/milestones/1961-1968/india-pakistan-war"
+      }
+    ]
+  },
+  {
+    "title": "Học thuyết Truman",
+    "start": 1947,
+    "end": 1947,
+    "type": "Sự kiện",
+    "summary": "Tổng thống Mỹ Harry Truman đề nghị Quốc hội viện trợ Hy Lạp và Thổ Nhĩ Kỳ. Chính sách này là một mốc trong quá trình hình thành thế đối đầu giữa Mỹ và Liên Xô.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Truman Doctrine",
+        "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+      }
+    ]
+  },
+  {
+    "title": "Tuyên ngôn Quốc tế Nhân quyền",
+    "start": 1948,
+    "end": 1948,
+    "type": "Văn hóa",
+    "summary": "Ngày 10/12 tại Paris, Đại hội đồng Liên Hợp Quốc thông qua bản tuyên ngôn gồm 30 điều, nêu các quyền và tự do cơ bản của con người.",
+    "sources": [
+      {
+        "label": "un.org · Universal Declaration of Human Rights",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      }
+    ]
+  },
+  {
+    "title": "Nước Cộng hòa Nhân dân Trung Hoa ra đời",
+    "start": 1949,
+    "end": 1949,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/10 tại Bắc Kinh, Mao Trạch Đông tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa sau thắng lợi của Đảng Cộng sản Trung Quốc trong nội chiến.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Năm châu Phi",
+    "start": 1960,
+    "end": 1960,
+    "type": "Sự kiện",
+    "summary": "Nhiều nước châu Phi giành độc lập trong năm 1960. Cùng năm, Đại hội đồng Liên Hợp Quốc thông qua tuyên bố về trao trả độc lập cho các nước và dân tộc thuộc địa.",
+    "sources": [
+      {
+        "label": "un.org · From Independence to Long-term Stability: United Nations Efforts in Africa",
+        "url": "https://www.un.org/en/node/25787"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập ASEAN",
+    "start": 1967,
+    "end": 1967,
+    "type": "Sự kiện",
+    "summary": "Ngày 8/8 tại Bangkok, đại diện Indonesia, Malaysia, Philippines, Singapore và Thái Lan ký tuyên bố thành lập Hiệp hội các quốc gia Đông Nam Á. Việt Nam gia nhập năm 1995.",
+    "sources": [
+      {
+        "label": "asean.org · History - ASEAN Main Portal",
+        "url": "https://asean.org/the-founding-of-asean/"
+      },
+      {
+        "label": "vpcp.chinhphu.vn · Kỷ niệm 15 năm ngày Việt Nam gia nhập ASEAN",
+        "url": "https://vpcp.chinhphu.vn/ky-niem-15-nam-ngay-viet-nam-gia-nhap-asean-1154787.htm"
+      }
+    ]
+  },
+  {
+    "title": "Neil Armstrong và Apollo 11",
+    "start": 1969,
+    "end": 1969,
+    "type": "Nhân vật",
+    "summary": "Neil Armstrong và Buzz Aldrin đặt chân lên Mặt Trăng trong sứ mệnh Apollo 11. Michael Collins điều khiển tàu chỉ huy trên quỹ đạo Mặt Trăng.",
+    "sources": [
+      {
+        "label": "nasa.gov · What Was the Apollo Program? - NASA",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/"
+      }
+    ]
+  },
+  {
+    "title": "Bức tường Berlin mở cửa",
+    "start": 1989,
+    "end": 1989,
+    "type": "Sự kiện",
+    "summary": "Ngày 9/11, các cửa khẩu trên bức tường chia cắt Berlin được mở. Sự kiện trở thành biểu tượng cho những thay đổi ở châu Âu vào cuối Chiến tranh lạnh.",
+    "sources": [
+      {
+        "label": "un.org · \"Trophy of Civil Rights\" - Kani Alavi (Germany - 2002)",
+        "url": "https://www.un.org/en/visitor-centre-new-york/berlin-wall"
+      }
+    ]
+  },
+  {
+    "title": "Liên Xô tan rã",
+    "start": 1991,
+    "end": 1991,
+    "type": "Sự kiện",
+    "summary": "Tháng 12, Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết chấm dứt tồn tại. Sự kiện đánh dấu bước chuyển lớn trong quan hệ quốc tế sau nhiều thập niên đối đầu hai cực.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      }
+    ]
+  },
+  {
+    "title": "Nelson Mandela và Nam Phi dân chủ",
+    "start": 1994,
+    "end": 1994,
+    "type": "Nhân vật",
+    "summary": "Sau cuộc bầu cử dân chủ đa chủng tộc tháng 4, Nelson Mandela trở thành tổng thống da đen đầu tiên của Nam Phi. Đất nước bước vào thời kỳ hậu apartheid.",
+    "sources": [
+      {
+        "label": "un.org · Building on the Legacy of Nelson Mandela",
+        "url": "https://www.un.org/en/node/80762"
+      },
+      {
+        "label": "southafrica.un.org · The United Nations in South Africa",
+        "url": "https://southafrica.un.org/en/about/about-the-un"
+      }
+    ]
+  },
+  {
+    "title": "Tổ chức Thương mại Thế giới ra đời",
+    "start": 1995,
+    "end": 1995,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/1, WTO bắt đầu hoạt động, tạo khuôn khổ đàm phán và thực hiện các quy tắc thương mại quốc tế. Việt Nam gia nhập năm 2007.",
+    "sources": [
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/theWTO_e/thewto_e.htm"
+      },
+      {
+        "label": "xaydungchinhsach.chinhphu.vn · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      }
+    ]
+  },
+  {
+    "title": "Chương trình nghị sự 2030",
+    "start": 2015,
+    "end": 2015,
+    "type": "Sự kiện",
+    "summary": "Các thành viên Liên Hợp Quốc thông qua 17 Mục tiêu Phát triển bền vững, kết nối những nhiệm vụ như xóa nghèo, nâng cao chất lượng giáo dục và bảo vệ môi trường.",
+    "sources": [
+      {
+        "label": "un.org · UN adopts new Global Goals, charting sustainable development for people and planet by 2030",
+        "url": "https://www.un.org/development/desa/en/news/sustainable/un-adopts-new-global-goals.html"
+      }
+    ]
+  },
+  {
+    "title": "Đại dịch COVID-19",
+    "start": 2020,
+    "end": 2020,
+    "type": "Sự kiện",
+    "summary": "Ngày 11/3, Tổ chức Y tế Thế giới xác định COVID-19 đã trở thành đại dịch. Sự lây lan qua nhiều châu lục đặt ra nhu cầu phối hợp y tế giữa các quốc gia.",
+    "sources": [
+      {
+        "label": "who.int · Coronavirus disease (COVID-19) pandemic",
+        "url": "https://www.who.int/europe/emergencies/situations/covid-19"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp ước vì Tương lai",
+    "start": 2024,
+    "end": 2024,
+    "type": "Sự kiện",
+    "summary": "Tại Hội nghị Thượng đỉnh Tương lai, các nước thành viên Liên Hợp Quốc thông qua văn kiện về hợp tác đa phương, phát triển bền vững, công nghệ số và trách nhiệm với các thế hệ sau.",
+    "sources": [
+      {
+        "label": "un.org · Home",
+        "url": "https://www.un.org/pact-for-the-future/en"
+      }
+    ]
+  }
+]

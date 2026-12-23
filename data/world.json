@@ -1,0 +1,1111 @@
+[
+  {
+    "title": "Từ săn bắt đến trồng trọt",
+    "start": -16000,
+    "end": -3200,
+    "type": "Giai đoạn",
+    "summary": "Trục bắt đầu ở khoảng 16.000 TCN để tiện so sánh, khi thời Đá cũ đã kéo dài từ rất lâu. Khoảng 12.000 năm trước, một số cộng đồng bắt đầu làm nông nghiệp. Quá trình này diễn ra vào những thời điểm khác nhau tùy vùng.",
+    "sources": [
+      {
+        "label": "UNESCO · Nghệ thuật hang động miền bắc Tây Ban Nha",
+        "url": "https://whc.unesco.org/en/list/310"
+      },
+      {
+        "label": "Smithsonian · Nông nghiệp và đời sống con người",
+        "url": "https://humanorigins.si.edu/education/fun-facts/how-strong-are-we"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đô thị và chữ viết cổ",
+    "start": -3200,
+    "end": -500,
+    "type": "Giai đoạn",
+    "summary": "Khung so sánh lấy chữ viết sơ kỳ ở Lưỡng Hà làm mốc. Các đô thị lưu vực sông Ấn và công trình ở Ai Cập cho thấy những cách tổ chức xã hội khác nhau. Mốc 500 TCN chỉ giúp chia trục để đọc.",
+    "sources": [
+      {
+        "label": "The Met · Nguồn gốc chữ viết",
+        "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+      },
+      {
+        "label": "The Met · Ai Cập thời Cổ vương quốc",
+        "url": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
+      },
+      {
+        "label": "UNESCO · Di tích khảo cổ Mohenjo-daro",
+        "url": "https://whc.unesco.org/en/list/138"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Các nhà nước cổ đại",
+    "start": -500,
+    "end": 476,
+    "type": "Giai đoạn",
+    "summary": "Từ khoảng 500 TCN, có thể đối chiếu nền dân chủ ở Athens với các đế chế Maurya, Tần và La Mã. Năm 476 đánh dấu biến động ở Tây Âu, không phải thời điểm kết thúc chung của các nền văn minh cổ.",
+    "sources": [
+      {
+        "label": "The Met · Hy Lạp cổ đại",
+        "url": "https://www.metmuseum.org/toah/ht/04/eusb.html"
+      },
+      {
+        "label": "The Met · Nam Á thiên niên kỷ I TCN",
+        "url": "https://www.metmuseum.org/toah/ht/04/ssa.html"
+      },
+      {
+        "label": "The Met · Nhà Tần (221–206 TCN)",
+        "url": "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"
+      },
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Từ La Mã đến Baghdad",
+    "start": 476,
+    "end": 1000,
+    "type": "Giai đoạn",
+    "summary": "Năm 476 đánh dấu sự kết thúc của Tây La Mã theo cách phân kỳ quen dùng. Trong cùng khoảng thời gian, cộng đồng Hồi giáo hình thành ở bán đảo Ả Rập, Baghdad trở thành kinh đô và các đô thị Maya phát triển ở châu Mỹ.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      },
+      {
+        "label": "The Met · Bán đảo Ả Rập, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wap.html"
+      },
+      {
+        "label": "The Met · Lưỡng Hà, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wam.html"
+      },
+      {
+        "label": "The Met · Thần linh trong nghệ thuật Maya",
+        "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 11
+  },
+  {
+    "title": "Các vương quốc và đế chế",
+    "start": 1000,
+    "end": 1300,
+    "type": "Giai đoạn",
+    "summary": "Khoảng 1000–1300 là khung đối chiếu giữa các khu vực. Ở Đông Nam Á có những kinh đô Khmer tại Angkor. Phía nam châu Phi có Đại Zimbabwe. Trên thảo nguyên châu Á, các bộ lạc Mông Cổ thống nhất năm 1206.",
+    "sources": [
+      {
+        "label": "UNESCO · Angkor",
+        "url": "https://whc.unesco.org/en/list/668"
+      },
+      {
+        "label": "UNESCO · Di tích Đại Zimbabwe",
+        "url": "https://whc.unesco.org/en/list/364"
+      },
+      {
+        "label": "National Geographic Education · Các đại hãn Mông Cổ",
+        "url": "https://education.nationalgeographic.org/resource/mongol-khans/"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 12
+  },
+  {
+    "title": "Giao lưu liên vùng",
+    "start": 1300,
+    "end": 1500,
+    "type": "Giai đoạn",
+    "summary": "Các mốc 1300 và 1500 là quy ước. Có thể theo dõi giao lưu qua hành trình của vua Mali đến Mecca, sự chuyển giao quyền lực ở Constantinople và chuyến vượt Đại Tây Dương của Columbus.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật và các đế quốc vùng Sahel",
+        "url": "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/inside-the-exhibition"
+      },
+      {
+        "label": "The Met · Đế quốc Ottoman",
+        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire"
+      },
+      {
+        "label": "The Met · Trung Mỹ và Caribe, 1400–1600",
+        "url": "https://www.metmuseum.org/toah/ht/08/canc.html"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 13
+  },
+  {
+    "title": "Bước đầu làm nông nghiệp",
+    "start": -10000,
+    "end": -10000,
+    "type": "Văn hóa",
+    "summary": "Khoảng 12.000 năm trước, một số cộng đồng chuyển dần từ săn bắt và hái lượm sang làm nông. Việc định cư làm thay đổi nhịp lao động và đời sống hằng ngày.",
+    "sources": [
+      {
+        "label": "Smithsonian · Nông nghiệp và đời sống con người",
+        "url": "https://humanorigins.si.edu/education/fun-facts/how-strong-are-we"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Chữ viết sơ kỳ ở Lưỡng Hà",
+    "start": -3200,
+    "end": -3200,
+    "type": "Văn hóa",
+    "summary": "Những bảng đất sét thuộc văn hóa Uruk ghi lại các dấu hiệu tiền thân của chữ hình nêm. Mốc khoảng 3200 TCN chỉ một giai đoạn phát triển, không phải năm phát minh ra chữ viết.",
+    "sources": [
+      {
+        "label": "The Met · Nguồn gốc chữ viết",
+        "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đô thị Mohenjo-daro",
+    "start": -2600,
+    "end": -2600,
+    "type": "Văn hóa",
+    "summary": "Trong thiên niên kỷ III TCN, Mohenjo-daro ở lưu vực sông Ấn có các khu phố và công trình xây bằng gạch. Mốc năm minh họa giai đoạn đô thị cổ này phát triển.",
+    "sources": [
+      {
+        "label": "UNESCO · Di tích khảo cổ Mohenjo-daro",
+        "url": "https://whc.unesco.org/en/list/138"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đại kim tự tháp Giza",
+    "start": -2550,
+    "end": -2550,
+    "type": "Nghệ thuật",
+    "summary": "Đại kim tự tháp ở Giza gắn với pharaon Khufu của Ai Cập thời Cổ vương quốc. Mốc khoảng 2550 TCN dựa trên niên đại trị vì của ông.",
+    "sources": [
+      {
+        "label": "The Met · Ai Cập thời Cổ vương quốc",
+        "url": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Cải cách ở Athens",
+    "start": -508,
+    "end": -508,
+    "type": "Sự kiện",
+    "summary": "Trong khoảng 508–507 TCN, Cleisthenes tiến hành cải cách chính trị ở Athens, tiếp nối những thay đổi từ thời Solon và đặt nền móng cho thể chế dân chủ tại thành bang này.",
+    "sources": [
+      {
+        "label": "The Met · Hy Lạp cổ đại",
+        "url": "https://www.metmuseum.org/toah/ht/04/eusb.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Ashoka và Phật giáo",
+    "start": -260,
+    "end": -260,
+    "type": "Nhân vật",
+    "summary": "Vua Ashoka của đế quốc Maurya ở Nam Á chuyển sang Phật giáo sau chiến tranh Kalinga. Mốc khoảng 260 TCN gắn với biến cố đó.",
+    "sources": [
+      {
+        "label": "The Met · Nam Á thiên niên kỷ I TCN",
+        "url": "https://www.metmuseum.org/toah/ht/04/ssa.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Tần thống nhất Trung Hoa",
+    "start": -221,
+    "end": -221,
+    "type": "Sự kiện",
+    "summary": "Sau khi đánh bại các nước đối địch, vua Tần lấy hiệu Tần Thủy Hoàng. Trung Hoa bước sang thời kỳ đế chế thống nhất.",
+    "sources": [
+      {
+        "label": "The Met · Nhà Tần (221–206 TCN)",
+        "url": "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"
+      }
+    ]
+  },
+  {
+    "title": "Octavian nhận tước hiệu Augustus",
+    "start": -27,
+    "end": -27,
+    "type": "Sự kiện",
+    "summary": "Viện Nguyên lão La Mã trao tước hiệu Augustus cho Octavian. Đây là mốc thường dùng để mở đầu thời đế chế La Mã.",
+    "sources": [
+      {
+        "label": "The Met · Đế quốc La Mã",
+        "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d"
+      }
+    ]
+  },
+  {
+    "title": "Nghệ thuật Maya cổ điển",
+    "start": 250,
+    "end": 250,
+    "type": "Nghệ thuật",
+    "summary": "Giai đoạn cổ điển của người Maya ở Trung Mỹ thường được đặt trong khoảng 250–900. Các nghệ nhân trong những đô thị hoàng gia thể hiện thế giới thần linh qua nhiều tác phẩm.",
+    "sources": [
+      {
+        "label": "The Met · Thần linh trong nghệ thuật Maya",
+        "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Tây La Mã sụp đổ",
+    "start": 476,
+    "end": 476,
+    "type": "Sự kiện",
+    "summary": "Odoacer phế truất Romulus Augustulus và trở thành vua ở Ý. Sự kiện này thường được chọn làm mốc kết thúc đế chế La Mã ở phương Tây.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      }
+    ]
+  },
+  {
+    "title": "Cuộc di cư đến Medina",
+    "start": 622,
+    "end": 622,
+    "type": "Sự kiện",
+    "summary": "Muhammad cùng những người đi theo ông chuyển tới Medina. Cuộc di cư này, gọi là Hijra, mở đầu niên đại Hồi giáo.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ả Rập, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wap.html"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập Baghdad",
+    "start": 762,
+    "end": 762,
+    "type": "Sự kiện",
+    "summary": "Triều Abbasid lập kinh đô mới ở Baghdad, thuộc vùng Lưỡng Hà. Trung tâm chính trị của đế chế chuyển từ Syria về phía đông.",
+    "sources": [
+      {
+        "label": "The Met · Lưỡng Hà, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wam.html"
+      }
+    ]
+  },
+  {
+    "title": "Các kinh đô Angkor",
+    "start": 850,
+    "end": 850,
+    "type": "Nghệ thuật",
+    "summary": "Từ thế kỷ IX đến thế kỷ XV, các vua Khmer lần lượt xây dựng kinh đô tại vùng Angkor ở Campuchia ngày nay. Mốc minh họa thế kỷ IX, không phải năm xây đền Angkor Wat.",
+    "sources": [
+      {
+        "label": "UNESCO · Angkor",
+        "url": "https://whc.unesco.org/en/list/668"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đại Zimbabwe",
+    "start": 1050,
+    "end": 1050,
+    "type": "Văn hóa",
+    "summary": "Dấu tích cư trú trên khu đồi đá ở Đại Zimbabwe trải dài từ thế kỷ XI đến thế kỷ XV. Những bức tường đá còn lại cho thấy quy mô xây dựng của cư dân miền nam châu Phi.",
+    "sources": [
+      {
+        "label": "UNESCO · Di tích Đại Zimbabwe",
+        "url": "https://whc.unesco.org/en/list/364"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Trận Hastings",
+    "start": 1066,
+    "end": 1066,
+    "type": "Sự kiện",
+    "summary": "Ngày 14 tháng 10, quân của William xứ Normandy đánh bại vua Harold II trong trận Hastings. Thắng lợi mở đường cho cuộc chinh phục nước Anh của người Norman.",
+    "sources": [
+      {
+        "label": "English Heritage · Trận Hastings năm 1066",
+        "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/"
+      }
+    ],
+    "replaceId": 45
+  },
+  {
+    "title": "Thành Cát Tư Hãn",
+    "start": 1206,
+    "end": 1206,
+    "type": "Nhân vật",
+    "summary": "Tại hội nghị các thủ lĩnh năm 1206, các bộ lạc trên thảo nguyên Mông Cổ thống nhất dưới quyền Temüjin và xác nhận tước hiệu Thành Cát Tư Hãn của ông.",
+    "sources": [
+      {
+        "label": "National Geographic Education · Các đại hãn Mông Cổ",
+        "url": "https://education.nationalgeographic.org/resource/mongol-khans/"
+      }
+    ],
+    "replaceId": 48
+  },
+  {
+    "title": "Đại hiến chương Magna Carta",
+    "start": 1215,
+    "end": 1215,
+    "type": "Sự kiện",
+    "summary": "Tại Anh, vua John chấp thuận các điều khoản của Magna Carta. Văn kiện nêu nguyên tắc nhà vua và chính quyền phải tuân theo pháp luật.",
+    "sources": [
+      {
+        "label": "Quốc hội Anh · Magna Carta",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+      }
+    ],
+    "replaceId": 46
+  },
+  {
+    "title": "Mansa Musa hành hương",
+    "start": 1324,
+    "end": 1324,
+    "type": "Nhân vật",
+    "summary": "Vua Mansa Musa của Mali đi qua Cairo trên đường hành hương đến Mecca. Hành trình giúp mở rộng quan hệ giữa Tây Phi và các vùng khác trong thế giới Hồi giáo.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật và các đế quốc vùng Sahel",
+        "url": "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/inside-the-exhibition"
+      }
+    ]
+  },
+  {
+    "title": "Dịch hạch ở châu Âu",
+    "start": 1348,
+    "end": 1348,
+    "type": "Sự kiện",
+    "summary": "Khoảng năm 1348, đợt dịch hạch được gọi là Cái chết Đen hoành hành ở châu Âu. Những đợt dịch khác còn tái diễn trong nhiều thập kỷ.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật trung đại – tài liệu cho giáo viên",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=190"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Machu Picchu của người Inca",
+    "start": 1450,
+    "end": 1450,
+    "type": "Nghệ thuật",
+    "summary": "Người Inca xây dựng Machu Picchu ở vùng núi Andes, Peru ngày nay, trong thế kỷ XV. Mốc 1450 minh họa cho thế kỷ này, không xác định năm khởi công.",
+    "sources": [
+      {
+        "label": "UNESCO · Thánh địa Machu Picchu",
+        "url": "https://whc.unesco.org/en/list/274"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Constantinople thất thủ",
+    "start": 1453,
+    "end": 1453,
+    "type": "Sự kiện",
+    "summary": "Quân Ottoman dưới quyền Sultan Mehmed II chiếm Constantinople, kinh đô của đế chế Byzantine. Thành phố nay là Istanbul ở Thổ Nhĩ Kỳ.",
+    "sources": [
+      {
+        "label": "The Met · Đế quốc Ottoman",
+        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire"
+      }
+    ],
+    "replaceId": 47
+  },
+  {
+    "title": "Kinh Thánh Gutenberg",
+    "start": 1455,
+    "end": 1455,
+    "type": "Văn hóa",
+    "summary": "Khoảng 1454–1455, Johannes Gutenberg và Johann Fust in Kinh Thánh tại Mainz. Đây là một dấu mốc của kỹ thuật in sách bằng chữ rời ở châu Âu.",
+    "sources": [
+      {
+        "label": "Thư viện Quốc hội Hoa Kỳ · Kinh Thánh Gutenberg",
+        "url": "https://guides.loc.gov/gutenberg"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Columbus đến vùng Caribe",
+    "start": 1492,
+    "end": 1492,
+    "type": "Sự kiện",
+    "summary": "Ngày 12 tháng 10, đoàn thuyền của Christopher Columbus đến một đảo trong quần đảo Bahamas sau hành trình vượt Đại Tây Dương. Người bản địa đã sinh sống tại đây từ trước.",
+    "sources": [
+      {
+        "label": "The Met · Trung Mỹ và Caribe, 1400–1600",
+        "url": "https://www.metmuseum.org/toah/ht/08/canc.html"
+      }
+    ]
+  },
+  {
+    "title": "Giao thương xuyên đại dương",
+    "start": 1500,
+    "end": 1760,
+    "type": "Giai đoạn",
+    "summary": "Từ thế kỷ XVI, các tuyến hàng hải nối châu Á, châu Âu và châu Mỹ mở rộng cùng hoạt động xâm chiếm thuộc địa. Trong khi đó, những đế chế lớn như Mughal ở Nam Á và Thanh ở Đông Á phát triển theo những lộ trình riêng.",
+    "sources": [
+      {
+        "label": "loc.gov · Spanish and Portuguese Exploration in the Americas",
+        "url": "https://www.loc.gov/classroom-materials/spanish-and-portuguese-exploration-in-the-americas/"
+      },
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "label": "metmuseum.org · South Asia, 1400–1600 A.D.",
+        "url": "https://www.metmuseum.org/ko/toah/ht/08/ssa"
+      },
+      {
+        "label": "metmuseum.org · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      }
+    ],
+    "replaceId": 14
+  },
+  {
+    "title": "Cách mạng và công nghiệp hóa",
+    "start": 1760,
+    "end": 1914,
+    "type": "Giai đoạn",
+    "summary": "Khoảng nửa sau thế kỷ XVIII, máy móc dần thay đổi sản xuất. Các cuộc cách mạng ở Bắc Mỹ, Pháp và Mỹ Latinh đặt ra vấn đề quyền công dân và độc lập. Sang thế kỷ XIX, các đế quốc tăng cường xâm nhập châu Á và châu Phi.",
+    "sources": [
+      {
+        "label": "blog.sciencemuseum.org.uk · James Watt and the separate condenser - Science Museum Blog",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      },
+      {
+        "label": "archives.gov · Declaration of Independence (1776)",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      },
+      {
+        "label": "elysee.fr · The Declaration of the Rights of Man and of the Citizen",
+        "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen"
+      },
+      {
+        "label": "blogs.loc.gov · Para el Bicentenario de la Batalla de Boyacá",
+        "url": "https://blogs.loc.gov/international-collections/2019/07/para-el-bicentenario-de-la-batalla-de-boyac/"
+      },
+      {
+        "label": "history.state.gov · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      },
+      {
+        "label": "unesdoc.unesco.org · General History of Africa VII",
+        "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=53"
+      }
+    ]
+  },
+  {
+    "title": "Hai cuộc thế chiến",
+    "start": 1914,
+    "end": 1945,
+    "type": "Giai đoạn",
+    "summary": "Chiến tranh thế giới thứ nhất làm thay đổi trật tự quốc tế. Giữa hai cuộc chiến, Hội Quốc Liên ra đời nhưng không ngăn được các cuộc xung đột mới. Đại khủng hoảng kinh tế và chiến tranh tiếp tục làm đảo lộn đời sống nhiều xã hội.",
+    "sources": [
+      {
+        "label": "loc.gov · Origin of the War",
+        "url": "https://www.loc.gov/collections/world-war-i-rotogravures/articles-and-essays/events-and-statistics/origin-of-the-war/"
+      },
+      {
+        "label": "un.org · Predecessor: The League of Nations",
+        "url": "https://www.un.org/en/node/129822"
+      },
+      {
+        "label": "federalreservehistory.org · The Great Depression",
+        "url": "https://www.federalreservehistory.org/essays/great-depression"
+      },
+      {
+        "label": "encyclopedia.ushmm.org · Invasion of Poland, Fall 1939",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+      },
+      {
+        "label": "archives.gov · Surrender of Japan (1945)",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh lạnh và giải phóng dân tộc",
+    "start": 1945,
+    "end": 1991,
+    "type": "Giai đoạn",
+    "summary": "Sau Chiến tranh thế giới thứ hai, Liên Hợp Quốc ra đời. Đối đầu Mỹ – Liên Xô đan xen với phong trào giành độc lập ở Á, Phi và sự hình thành các tổ chức khu vực như ASEAN.",
+    "sources": [
+      {
+        "label": "un.org · UN Charter",
+        "url": "https://www.un.org/en/about-us/un-charter"
+      },
+      {
+        "label": "history.state.gov · The Truman Doctrine",
+        "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+      },
+      {
+        "label": "un.org · From Independence to Long-term Stability: United Nations Efforts in Africa",
+        "url": "https://www.un.org/en/node/25787"
+      },
+      {
+        "label": "asean.org · History - ASEAN Main Portal",
+        "url": "https://asean.org/the-founding-of-asean/"
+      },
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      }
+    ]
+  },
+  {
+    "title": "Thế giới sau Chiến tranh lạnh",
+    "start": 1991,
+    "end": 2026,
+    "type": "Giai đoạn",
+    "summary": "Liên Xô tan rã, trật tự hai cực kết thúc. Các nước mở rộng hợp tác thương mại và cùng giải quyết những vấn đề vượt biên giới như phát triển bền vững, y tế và an ninh quốc tế.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      },
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/theWTO_e/thewto_e.htm"
+      },
+      {
+        "label": "un.org · UN adopts new Global Goals, charting sustainable development for people and planet by 2030",
+        "url": "https://www.un.org/development/desa/en/news/sustainable/un-adopts-new-global-goals.html"
+      },
+      {
+        "label": "who.int · Coronavirus disease (COVID-19) pandemic",
+        "url": "https://www.who.int/europe/emergencies/situations/covid-19"
+      },
+      {
+        "label": "un.org · Home",
+        "url": "https://www.un.org/pact-for-the-future/en"
+      }
+    ],
+    "ongoing": true
+  },
+  {
+    "title": "Martin Luther và Cải cách tôn giáo",
+    "start": 1517,
+    "end": 1517,
+    "type": "Nhân vật",
+    "summary": "Tại các vùng nói tiếng Đức, Martin Luther công bố 95 luận đề chất vấn việc bán ân xá. Cuộc tranh luận trở thành một mốc mở đầu phong trào Cải cách tôn giáo ở Tây Âu.",
+    "sources": [
+      {
+        "label": "loc.gov · Ninety-Five Theses.",
+        "url": "https://www.loc.gov/item/2021667736/"
+      }
+    ]
+  },
+  {
+    "title": "Vương triều Mughal ở Ấn Độ",
+    "start": 1526,
+    "end": 1526,
+    "type": "Sự kiện",
+    "summary": "Babur đánh bại Ibrahim Lodi trong trận Panipat, đặt nền móng cho vương triều Mughal ở Bắc Ấn. Triều đình Mughal về sau là một trung tâm bảo trợ nghệ thuật quan trọng.",
+    "sources": [
+      {
+        "label": "metmuseum.org · South Asia, 1400–1600 A.D.",
+        "url": "https://www.metmuseum.org/ko/toah/ht/08/ssa"
+      }
+    ]
+  },
+  {
+    "title": "Tuyến thương mại xuyên Thái Bình Dương",
+    "start": 1565,
+    "end": 1565,
+    "type": "Sự kiện",
+    "summary": "Từ nửa sau thế kỷ XVI, tàu buôn Tây Ban Nha kết nối Philippines với Mexico. Bạc từ châu Mỹ được đổi lấy lụa, đồ sứ và các mặt hàng châu Á.",
+    "sources": [
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "label": "tile.loc.gov · Philippines – Country Profile",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Philippines.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "title": "Manila trở thành thủ phủ thuộc địa",
+    "start": 1571,
+    "end": 1571,
+    "type": "Sự kiện",
+    "summary": "Tây Ban Nha đặt thủ phủ ở Manila. Cảng này trở thành một đầu mối giao thương quan trọng giữa Đông Nam Á, Trung Quốc và châu Mỹ.",
+    "sources": [
+      {
+        "label": "tile.loc.gov · Philippines – Country Profile",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Philippines.pdf#page=2"
+      },
+      {
+        "label": "metmuseum.org · The Manila Galleon Trade (1565–1815) - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Thanh kiểm soát Bắc Kinh",
+    "start": 1644,
+    "end": 1644,
+    "type": "Sự kiện",
+    "summary": "Người Mãn tiến vào Bắc Kinh trong lúc nhà Minh sụp đổ. Nhà Thanh từng bước mở rộng quyền kiểm soát trên lãnh thổ Trung Quốc.",
+    "sources": [
+      {
+        "label": "metmuseum.org · The Qing Dynasty (1644–1911): Painting - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/essays/the-qing-dynasty-1644-1911-painting"
+      }
+    ]
+  },
+  {
+    "title": "James Watt cải tiến máy hơi nước",
+    "start": 1769,
+    "end": 1769,
+    "type": "Nhân vật",
+    "summary": "James Watt được cấp bằng sáng chế cho bộ ngưng tụ riêng. Cải tiến giúp máy hơi nước giảm tiêu hao nhiên liệu, mở rộng khả năng ứng dụng ngoài lĩnh vực khai mỏ.",
+    "sources": [
+      {
+        "label": "blog.sciencemuseum.org.uk · James Watt and the separate condenser - Science Museum Blog",
+        "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+      }
+    ]
+  },
+  {
+    "title": "Tuyên ngôn Độc lập của Hoa Kỳ",
+    "start": 1776,
+    "end": 1776,
+    "type": "Sự kiện",
+    "summary": "Ngày 4/7, Đại hội Lục địa thông qua Tuyên ngôn Độc lập. Mười ba thuộc địa ở Bắc Mỹ tuyên bố tách khỏi Anh, nêu nguyên tắc bình đẳng và các quyền cơ bản của con người.",
+    "sources": [
+      {
+        "label": "archives.gov · Declaration of Independence (1776)",
+        "url": "https://www.archives.gov/milestone-documents/declaration-of-independence"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng Pháp và quyền công dân",
+    "start": 1789,
+    "end": 1789,
+    "type": "Sự kiện",
+    "summary": "Ngày 26/8, Quốc hội Lập hiến Pháp thông qua Tuyên ngôn Nhân quyền và Dân quyền. Văn kiện đề cao tự do, bình đẳng về quyền và chủ quyền quốc gia.",
+    "sources": [
+      {
+        "label": "elysee.fr · The Declaration of the Rights of Man and of the Citizen",
+        "url": "https://www.elysee.fr/en/french-presidency/the-declaration-of-the-rights-of-man-and-of-the-citizen"
+      }
+    ]
+  },
+  {
+    "title": "Haiti giành độc lập",
+    "start": 1804,
+    "end": 1804,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/1, Haiti tuyên bố độc lập khỏi Pháp sau cuộc cách mạng chống chế độ nô lệ và ách thuộc địa tại vùng Caribe.",
+    "sources": [
+      {
+        "label": "history.state.gov · Haiti - Countries - Office of the Historian",
+        "url": "https://history.state.gov/countries/haiti"
+      },
+      {
+        "label": "history.state.gov · Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+        "url": "https://history.state.gov/milestones/1784-1800/haitian-rev"
+      }
+    ]
+  },
+  {
+    "title": "Simón Bolívar và trận Boyacá",
+    "start": 1819,
+    "end": 1819,
+    "type": "Nhân vật",
+    "summary": "Ngày 7/8, lực lượng giành độc lập chiến thắng ở Boyacá. Ba ngày sau, Simón Bolívar tiến vào Bogotá, đánh dấu bước ngoặt của cuộc đấu tranh chống ách cai trị Tây Ban Nha tại Tân Granada.",
+    "sources": [
+      {
+        "label": "blogs.loc.gov · Para el Bicentenario de la Batalla de Boyacá",
+        "url": "https://blogs.loc.gov/international-collections/2019/07/para-el-bicentenario-de-la-batalla-de-boyac/"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp ước Nam Kinh",
+    "start": 1842,
+    "end": 1842,
+    "type": "Sự kiện",
+    "summary": "Sau Chiến tranh thuốc phiện lần thứ nhất, nhà Thanh ký hiệp ước với Anh, mở năm cảng cho hoạt động thương mại và nhượng đảo Hồng Kông cho Anh.",
+    "sources": [
+      {
+        "label": "history.state.gov · China and the First Opium War",
+        "url": "https://history.state.gov/milestones/1830-1860/china-1"
+      }
+    ]
+  },
+  {
+    "title": "Duy tân Minh Trị ở Nhật Bản",
+    "start": 1868,
+    "end": 1868,
+    "type": "Sự kiện",
+    "summary": "Sau khi Mạc phủ trao trả quyền lực, chính quyền mới nhân danh Thiên hoàng Minh Trị tiến hành cải cách. Lời thề năm điều năm 1868 nhấn mạnh việc bàn việc nước và tiếp thu tri thức từ bên ngoài.",
+    "sources": [
+      {
+        "label": "ndl.go.jp · Initial Steps toward a Constitutional State",
+        "url": "https://www.ndl.go.jp/modern/e/cha1/"
+      }
+    ]
+  },
+  {
+    "title": "Hội nghị Berlin về châu Phi",
+    "start": 1884,
+    "end": 1884,
+    "type": "Sự kiện",
+    "summary": "Hội nghị diễn ra từ năm 1884 đến 1885. Các cường quốc thỏa thuận những quy tắc liên quan đến việc chiếm hữu thuộc địa, thúc đẩy quá trình phân chia châu Phi.",
+    "sources": [
+      {
+        "label": "unesdoc.unesco.org · General History of Africa VII",
+        "url": "https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_a3e2c52b-d5f9-46ed-b4e3-824ac3da4282?_=184296engo.pdf&from=1&to=889#page=53"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh thế giới thứ nhất bùng nổ",
+    "start": 1914,
+    "end": 1914,
+    "type": "Sự kiện",
+    "summary": "Vụ ám sát Thái tử Áo – Hung ở Sarajevo châm ngòi cho khủng hoảng ngoại giao. Cuối tháng 7, Áo – Hung tuyên chiến với Serbia. Các liên minh quân sự kéo nhiều nước vào chiến tranh.",
+    "sources": [
+      {
+        "label": "loc.gov · Origin of the War",
+        "url": "https://www.loc.gov/collections/world-war-i-rotogravures/articles-and-essays/events-and-statistics/origin-of-the-war/"
+      },
+      {
+        "label": "iwm.org.uk · August 1914",
+        "url": "https://www.iwm.org.uk/sites/default/files/press-release/4_August_1914_Factsheet.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng tháng Mười Nga",
+    "start": 1917,
+    "end": 1917,
+    "type": "Sự kiện",
+    "summary": "Tại Petrograd, lực lượng Bolshevik do Lenin lãnh đạo lật đổ Chính phủ lâm thời. Thắng lợi diễn ra vào tháng Mười theo lịch Nga đương thời, tương ứng tháng 11 dương lịch.",
+    "sources": [
+      {
+        "label": "loc.gov · Internal Workings of the Soviet Union - Revelations from the Russian Archives",
+        "url": "https://www.loc.gov/exhibits/archives/intn.html"
+      },
+      {
+        "label": "tile.loc.gov · The Russian Revolution and Civil War",
+        "url": "https://tile.loc.gov/storage-services/master/gmd/gmd7/g7001/g7001s/2017588308.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "title": "Đình chiến trên Mặt trận phía Tây",
+    "start": 1918,
+    "end": 1918,
+    "type": "Sự kiện",
+    "summary": "Ngày 11/11, thỏa thuận đình chiến giữa Đức và các nước Đồng minh có hiệu lực, đánh dấu sự kết thúc chiến sự chính của Chiến tranh thế giới thứ nhất.",
+    "sources": [
+      {
+        "label": "loc.gov · Today in History - November 11",
+        "url": "https://www.loc.gov/item/today-in-history/november-11/"
+      }
+    ]
+  },
+  {
+    "title": "Hòa ước Versailles và Hội Quốc Liên",
+    "start": 1919,
+    "end": 1919,
+    "type": "Sự kiện",
+    "summary": "Hòa ước Versailles ký sau Chiến tranh thế giới thứ nhất bao gồm Công ước Hội Quốc Liên. Tổ chức này hướng tới giải quyết tranh chấp giữa các nước bằng biện pháp hòa bình.",
+    "sources": [
+      {
+        "label": "un.org · Predecessor: The League of Nations",
+        "url": "https://www.un.org/en/node/129822"
+      }
+    ]
+  },
+  {
+    "title": "Đại khủng hoảng kinh tế",
+    "start": 1929,
+    "end": 1929,
+    "type": "Sự kiện",
+    "summary": "Kinh tế Mỹ suy giảm và thị trường cổ phiếu sụp đổ vào tháng 10. Khủng hoảng ngân hàng và thất nghiệp gia tăng, kéo theo một thời kỳ suy thoái kinh tế trên quy mô quốc tế.",
+    "sources": [
+      {
+        "label": "federalreservehistory.org · The Great Depression",
+        "url": "https://www.federalreservehistory.org/essays/great-depression"
+      }
+    ]
+  },
+  {
+    "title": "Chiến tranh thế giới thứ hai ở châu Âu",
+    "start": 1939,
+    "end": 1939,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/9, Đức Quốc xã xâm lược Ba Lan. Hai ngày sau, Anh và Pháp tuyên chiến với Đức. Tại châu Á, chiến sự giữa Nhật Bản và Trung Quốc đã lan rộng từ năm 1937.",
+    "sources": [
+      {
+        "label": "encyclopedia.ushmm.org · Invasion of Poland, Fall 1939",
+        "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939"
+      },
+      {
+        "label": "history.state.gov · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Indonesia tuyên bố độc lập",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 17/8, Indonesia tuyên bố độc lập. Mốc này cùng với Cách mạng tháng Tám ở Việt Nam cho thấy phong trào giải phóng dân tộc dâng cao tại Đông Nam Á khi chiến tranh sắp kết thúc.",
+    "sources": [
+      {
+        "label": "baochinhphu.vn · Điện mừng Quốc khánh Indonesia",
+        "url": "https://baochinhphu.vn/dien-mung-quoc-khanh-indonesia-10225081715142088.htm"
+      },
+      {
+        "label": "baotanglichsu.vn · Cách mạng Tháng Tám: Bản hùng ca bất diệt trong đấu tranh giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/74881/cach-mang-thang-tam-ban-hung-ca-bat-diet-trong-djau-tranh-giai-phong-dan-toc.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhật Bản ký văn kiện đầu hàng",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 2/9, đại diện Nhật Bản ký văn kiện đầu hàng trên chiến hạm Missouri ở vịnh Tokyo. Chiến tranh thế giới thứ hai chính thức kết thúc.",
+    "sources": [
+      {
+        "label": "archives.gov · Surrender of Japan (1945)",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+      }
+    ]
+  },
+  {
+    "title": "Liên Hợp Quốc ra đời",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Hiến chương Liên Hợp Quốc được ký tại San Francisco ngày 26/6 và có hiệu lực ngày 24/10. Tổ chức mới có nhiệm vụ gìn giữ hòa bình và phát triển hợp tác quốc tế.",
+    "sources": [
+      {
+        "label": "un.org · UN Charter",
+        "url": "https://www.un.org/en/about-us/un-charter"
+      }
+    ]
+  },
+  {
+    "title": "Ấn Độ và Pakistan giành độc lập",
+    "start": 1947,
+    "end": 1947,
+    "type": "Sự kiện",
+    "summary": "Tháng 8, sự cai trị của Anh trên tiểu lục địa Ấn Độ kết thúc với sự ra đời của hai quốc gia Ấn Độ và Pakistan. Việc phân chia lãnh thổ để lại nhiều tranh chấp, trong đó có Kashmir.",
+    "sources": [
+      {
+        "label": "history.state.gov · The India–Pakistan War of 1965",
+        "url": "https://history.state.gov/milestones/1961-1968/india-pakistan-war"
+      }
+    ]
+  },
+  {
+    "title": "Học thuyết Truman",
+    "start": 1947,
+    "end": 1947,
+    "type": "Sự kiện",
+    "summary": "Tổng thống Mỹ Harry Truman đề nghị Quốc hội viện trợ Hy Lạp và Thổ Nhĩ Kỳ. Chính sách này là một mốc trong quá trình hình thành thế đối đầu giữa Mỹ và Liên Xô.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Truman Doctrine",
+        "url": "https://history.state.gov/milestones/1945-1952/truman-doctrine"
+      }
+    ]
+  },
+  {
+    "title": "Tuyên ngôn Quốc tế Nhân quyền",
+    "start": 1948,
+    "end": 1948,
+    "type": "Văn hóa",
+    "summary": "Ngày 10/12 tại Paris, Đại hội đồng Liên Hợp Quốc thông qua bản tuyên ngôn gồm 30 điều, nêu các quyền và tự do cơ bản của con người.",
+    "sources": [
+      {
+        "label": "un.org · Universal Declaration of Human Rights",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      }
+    ]
+  },
+  {
+    "title": "Nước Cộng hòa Nhân dân Trung Hoa ra đời",
+    "start": 1949,
+    "end": 1949,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/10 tại Bắc Kinh, Mao Trạch Đông tuyên bố thành lập nước Cộng hòa Nhân dân Trung Hoa sau thắng lợi của Đảng Cộng sản Trung Quốc trong nội chiến.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Chinese Revolution of 1949",
+        "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+      }
+    ]
+  },
+  {
+    "title": "Năm châu Phi",
+    "start": 1960,
+    "end": 1960,
+    "type": "Sự kiện",
+    "summary": "Nhiều nước châu Phi giành độc lập trong năm 1960. Cùng năm, Đại hội đồng Liên Hợp Quốc thông qua tuyên bố về trao trả độc lập cho các nước và dân tộc thuộc địa.",
+    "sources": [
+      {
+        "label": "un.org · From Independence to Long-term Stability: United Nations Efforts in Africa",
+        "url": "https://www.un.org/en/node/25787"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập ASEAN",
+    "start": 1967,
+    "end": 1967,
+    "type": "Sự kiện",
+    "summary": "Ngày 8/8 tại Bangkok, đại diện Indonesia, Malaysia, Philippines, Singapore và Thái Lan ký tuyên bố thành lập Hiệp hội các quốc gia Đông Nam Á. Việt Nam gia nhập năm 1995.",
+    "sources": [
+      {
+        "label": "asean.org · History - ASEAN Main Portal",
+        "url": "https://asean.org/the-founding-of-asean/"
+      },
+      {
+        "label": "vpcp.chinhphu.vn · Kỷ niệm 15 năm ngày Việt Nam gia nhập ASEAN",
+        "url": "https://vpcp.chinhphu.vn/ky-niem-15-nam-ngay-viet-nam-gia-nhap-asean-1154787.htm"
+      }
+    ]
+  },
+  {
+    "title": "Neil Armstrong và Apollo 11",
+    "start": 1969,
+    "end": 1969,
+    "type": "Nhân vật",
+    "summary": "Neil Armstrong và Buzz Aldrin đặt chân lên Mặt Trăng trong sứ mệnh Apollo 11. Michael Collins điều khiển tàu chỉ huy trên quỹ đạo Mặt Trăng.",
+    "sources": [
+      {
+        "label": "nasa.gov · What Was the Apollo Program? - NASA",
+        "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/"
+      }
+    ]
+  },
+  {
+    "title": "Bức tường Berlin mở cửa",
+    "start": 1989,
+    "end": 1989,
+    "type": "Sự kiện",
+    "summary": "Ngày 9/11, các cửa khẩu trên bức tường chia cắt Berlin được mở. Sự kiện trở thành biểu tượng cho những thay đổi ở châu Âu vào cuối Chiến tranh lạnh.",
+    "sources": [
+      {
+        "label": "un.org · \"Trophy of Civil Rights\" - Kani Alavi (Germany - 2002)",
+        "url": "https://www.un.org/en/visitor-centre-new-york/berlin-wall"
+      }
+    ]
+  },
+  {
+    "title": "Liên Xô tan rã",
+    "start": 1991,
+    "end": 1991,
+    "type": "Sự kiện",
+    "summary": "Tháng 12, Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết chấm dứt tồn tại. Sự kiện đánh dấu bước chuyển lớn trong quan hệ quốc tế sau nhiều thập niên đối đầu hai cực.",
+    "sources": [
+      {
+        "label": "history.state.gov · The Collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      }
+    ]
+  },
+  {
+    "title": "Nelson Mandela và Nam Phi dân chủ",
+    "start": 1994,
+    "end": 1994,
+    "type": "Nhân vật",
+    "summary": "Sau cuộc bầu cử dân chủ đa chủng tộc tháng 4, Nelson Mandela trở thành tổng thống da đen đầu tiên của Nam Phi. Đất nước bước vào thời kỳ hậu apartheid.",
+    "sources": [
+      {
+        "label": "un.org · Building on the Legacy of Nelson Mandela",
+        "url": "https://www.un.org/en/node/80762"
+      },
+      {
+        "label": "southafrica.un.org · The United Nations in South Africa",
+        "url": "https://southafrica.un.org/en/about/about-the-un"
+      }
+    ]
+  },
+  {
+    "title": "Tổ chức Thương mại Thế giới ra đời",
+    "start": 1995,
+    "end": 1995,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/1, WTO bắt đầu hoạt động, tạo khuôn khổ đàm phán và thực hiện các quy tắc thương mại quốc tế. Việt Nam gia nhập năm 2007.",
+    "sources": [
+      {
+        "label": "wto.org · WTO",
+        "url": "https://www.wto.org/english/theWTO_e/thewto_e.htm"
+      },
+      {
+        "label": "xaydungchinhsach.chinhphu.vn · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      }
+    ]
+  },
+  {
+    "title": "Chương trình nghị sự 2030",
+    "start": 2015,
+    "end": 2015,
+    "type": "Sự kiện",
+    "summary": "Các thành viên Liên Hợp Quốc thông qua 17 Mục tiêu Phát triển bền vững, kết nối những nhiệm vụ như xóa nghèo, nâng cao chất lượng giáo dục và bảo vệ môi trường.",
+    "sources": [
+      {
+        "label": "un.org · UN adopts new Global Goals, charting sustainable development for people and planet by 2030",
+        "url": "https://www.un.org/development/desa/en/news/sustainable/un-adopts-new-global-goals.html"
+      }
+    ]
+  },
+  {
+    "title": "Đại dịch COVID-19",
+    "start": 2020,
+    "end": 2020,
+    "type": "Sự kiện",
+    "summary": "Ngày 11/3, Tổ chức Y tế Thế giới xác định COVID-19 đã trở thành đại dịch. Sự lây lan qua nhiều châu lục đặt ra nhu cầu phối hợp y tế giữa các quốc gia.",
+    "sources": [
+      {
+        "label": "who.int · Coronavirus disease (COVID-19) pandemic",
+        "url": "https://www.who.int/europe/emergencies/situations/covid-19"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp ước vì Tương lai",
+    "start": 2024,
+    "end": 2024,
+    "type": "Sự kiện",
+    "summary": "Tại Hội nghị Thượng đỉnh Tương lai, các nước thành viên Liên Hợp Quốc thông qua văn kiện về hợp tác đa phương, phát triển bền vững, công nghệ số và trách nhiệm với các thế hệ sau.",
+    "sources": [
+      {
+        "label": "un.org · Home",
+        "url": "https://www.un.org/pact-for-the-future/en"
+      }
+    ]
+  }
+]

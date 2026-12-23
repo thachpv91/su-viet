@@ -1,0 +1,508 @@
+[
+  {
+    "title": "Thời tiền sử",
+    "start": -16000,
+    "end": -2000,
+    "type": "Giai đoạn",
+    "summary": "Con người đã có mặt trên đất Việt Nam từ thời Đá cũ, sớm hơn nhiều so với điểm đầu của trục. Khoảng 16.000 TCN là mốc minh họa văn hóa Hòa Bình. Những di tích từ miền núi đến ven biển cho thấy cư dân thích nghi với nhiều môi trường khác nhau.",
+    "sources": [
+      {
+        "label": "Việt Nam thời tiền sử",
+        "url": "https://baotanglichsu.vn/vi/Articles/4009/viet-nam-thoi-tien-su"
+      },
+      {
+        "label": "‘Văn hóa Hòa Bình’: Nền văn hóa tiền sử độc đáo",
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/48948/van-hoa-hoa-binh-nen-van-hoa-tien-su-djoc-djao.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Văn hóa Hòa Bình",
+    "start": -16000,
+    "end": -16000,
+    "type": "Văn hóa",
+    "summary": "Khoảng 18.000 đến 7.500 năm trước, cư dân săn bắt, hái lượm và ghè đẽo cuội suối thành công cụ. Vỏ ốc, xương thú và dấu bếp lửa còn lại trong các tầng đất giúp tái hiện bữa ăn của họ.",
+    "sources": [
+      {
+        "label": "‘Văn hóa Hòa Bình’: Nền văn hóa tiền sử độc đáo",
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/48948/van-hoa-hoa-binh-nen-van-hoa-tien-su-djoc-djao.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Thời kim khí sơ kỳ",
+    "start": -2000,
+    "end": -700,
+    "type": "Giai đoạn",
+    "summary": "Khoảng bốn nghìn năm trước, các cộng đồng ở miền Bắc bắt đầu sử dụng đồng. Các văn hóa Phùng Nguyên, Đồng Đậu và Gò Mun cho thấy quá trình chuyển đổi kéo dài, có phần tiếp nối sang thời dựng nước.",
+    "sources": [
+      {
+        "label": "Các văn hóa Tiền Đông Sơn: Phùng Nguyên, Đồng Đậu, Gò Mun, khoảng 4.000 - 2.500 năm cách ngày nay",
+        "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+      },
+      {
+        "label": "Nhà nước Văn Lang - Âu Lạc",
+        "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Gốm và đồ đá Phùng Nguyên",
+    "start": -2000,
+    "end": -2000,
+    "type": "Văn hóa",
+    "summary": "Ngay khi bắt đầu biết đến đồng, người Phùng Nguyên vẫn làm trang sức và công cụ đá rất tinh xảo. Họ dùng bàn xoay để làm gốm, rồi khắc vạch và chấm thành dải hoa văn.",
+    "sources": [
+      {
+        "label": "Các văn hóa Tiền Đông Sơn: Phùng Nguyên, Đồng Đậu, Gò Mun, khoảng 4.000 - 2.500 năm cách ngày nay",
+        "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Văn Lang",
+    "start": -700,
+    "end": -208,
+    "type": "Giai đoạn",
+    "summary": "Theo cách phân kỳ của Bảo tàng Lịch sử Quốc gia, khoảng thế kỷ VII TCN, nhà nước Văn Lang hình thành với trung tâm ở Phong Châu. Truyền thuyết thời Hùng Vương và hiện vật khảo cổ là hai loại tư liệu cần phân biệt.",
+    "sources": [
+      {
+        "label": "Nhà nước Văn Lang - Âu Lạc",
+        "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      },
+      {
+        "label": "Thời kỳ tiền Thăng Long",
+        "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Trống đồng Đông Sơn",
+    "start": -500,
+    "end": -500,
+    "type": "Nghệ thuật",
+    "summary": "Khoảng 2.500 năm trước, kỹ thuật đúc đồng của cư dân Đông Sơn thể hiện rõ qua trống đồng. Các công cụ, vũ khí và nhạc khí cùng thời giúp hình dung đời sống của cư dân Văn Lang và Âu Lạc.",
+    "sources": [
+      {
+        "label": "Văn hóa Đông Sơn, khoảng 2.500 - 2.000 năm cách ngày nay",
+        "url": "https://baotanglichsu.vn/vi/Articles/4017/van-hoa-djong-son-khoang-2-500-2-000-nam-cach-ngay-nay"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Văn hóa Sa Huỳnh",
+    "start": -500,
+    "end": -500,
+    "type": "Văn hóa",
+    "summary": "Tại miền Trung, cư dân Sa Huỳnh chôn người chết trong chum kèm đồ tùy táng. Khuyên tai và hạt chuỗi cho thấy tay nghề chế tác cũng như quan hệ trao đổi với những vùng khác ở Đông Nam Á.",
+    "sources": [
+      {
+        "label": "Văn hóa Sa Huỳnh, khoảng 2.500 - 2.000 năm cách ngày nay",
+        "url": "https://baotanglichsu.vn/vi/Articles/4018/van-hoa-sa-huynh-khoang-2-500-2-000-nam-cach-ngay-nay"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Văn hóa Đồng Nai",
+    "start": -500,
+    "end": -500,
+    "type": "Văn hóa",
+    "summary": "Ở hạ lưu sông Đồng Nai, các nhà khảo cổ tìm thấy công cụ sắt trong mộ vò. Đồ trang sức bằng thủy tinh, vàng và đá quý cho thấy cư dân đã làm nhiều nghề thủ công.",
+    "sources": [
+      {
+        "label": "Văn hóa Đồng Nai, khoảng 2.500 - 2.000 năm cách ngày nay",
+        "url": "https://baotanglichsu.vn/vi/Articles/4019/van-hoa-djong-nai-khoang-2-500-2-000-nam-cach-ngay-nay"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Âu Lạc",
+    "start": -208,
+    "end": -179,
+    "type": "Giai đoạn",
+    "summary": "Cuối thế kỷ III TCN, Thục Phán thống nhất các nhóm cư dân Âu Việt và Lạc Việt, lập nước Âu Lạc và chọn Cổ Loa làm kinh đô. Năm 208 TCN là một cách quy ước mốc chuyển tiếp.",
+    "sources": [
+      {
+        "label": "Nhà nước Văn Lang - Âu Lạc",
+        "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      },
+      {
+        "label": "Thời kỳ tiền Thăng Long",
+        "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "An Dương Vương",
+    "start": -208,
+    "end": -179,
+    "type": "Vua",
+    "summary": "Thục Phán, tức An Dương Vương, gắn với sự ra đời của Âu Lạc và kinh đô Cổ Loa. Khoảng trị vì ở đây theo cách tính trong bài Thời kỳ tiền Thăng Long.",
+    "sources": [
+      {
+        "label": "Nhà nước Văn Lang - Âu Lạc",
+        "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+      },
+      {
+        "label": "Thời kỳ tiền Thăng Long",
+        "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Bắc thuộc trước Hai Bà Trưng",
+    "start": -179,
+    "end": 40,
+    "type": "Giai đoạn",
+    "summary": "Sau khi Triệu Đà chiếm Âu Lạc, vùng đất cũ thuộc Nam Việt. Năm 111 TCN, nhà Hán đánh bại Nam Việt và đặt bộ máy cai trị. Dòng này theo diễn biến ở miền Bắc và Bắc Trung Bộ.",
+    "sources": [
+      {
+        "label": "Thời kỳ tiền Thăng Long",
+        "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
+      },
+      {
+        "label": "Giờ học lịch sử tại Bảo tàng Lịch sử quốc gia với chủ đề “10 thế kỷ đầu công nguyên - Thời kỳ chống Bắc thuộc”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+      },
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhà Hán thôn tính Nam Việt",
+    "start": -111,
+    "end": -111,
+    "type": "Sự kiện",
+    "summary": "Nhà Triệu ở Nam Việt sụp đổ. Vùng đất cũ của Âu Lạc chuyển từ ách cai trị của Nam Việt sang nhà Hán.",
+    "sources": [
+      {
+        "label": "Giờ học lịch sử tại Bảo tàng Lịch sử quốc gia với chủ đề “10 thế kỷ đầu công nguyên - Thời kỳ chống Bắc thuộc”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Óc Eo và vương quốc Phù Nam",
+    "start": 1,
+    "end": 1,
+    "type": "Văn hóa",
+    "summary": "Mốc đầu Công nguyên minh họa giai đoạn văn hóa Óc Eo điển hình từ thế kỷ I đến VII ở Nam Bộ. Óc Eo – Ba Thê là một trung tâm quan trọng của Phù Nam. Di tích văn hóa Óc Eo phân bố rộng hơn biên giới vương quốc.",
+    "sources": [
+      {
+        "label": "Vương quốc Phù Nam: Lật giở từng 'trang sử đất'",
+        "url": "https://baotanglichsu.vn/VI/Articles/3101/73300/vuong-quoc-phu-nam-lat-gio-tung-trang-su-djat.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Chính quyền Trưng Vương",
+    "start": 40,
+    "end": 43,
+    "type": "Giai đoạn",
+    "summary": "Cuộc nổi dậy chống Đông Hán đưa Trưng Trắc lên ngôi. Chính quyền ở Mê Linh tồn tại trong thời gian ngắn trước khi quân Đông Hán do Mã Viện chỉ huy đánh chiếm lại.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Trưng Vương",
+    "start": 40,
+    "end": 43,
+    "type": "Vua",
+    "summary": "Trưng Trắc được suy tôn làm vua sau thắng lợi của nghĩa quân. Bà đặt kinh đô tại Mê Linh.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Khởi nghĩa Hai Bà Trưng",
+    "start": 40,
+    "end": 40,
+    "type": "Sự kiện",
+    "summary": "Từ Hát Môn, Trưng Trắc và Trưng Nhị phát động khởi nghĩa chống chính quyền Đông Hán. Nhiều lực lượng địa phương hưởng ứng, giúp nghĩa quân nhanh chóng giành quyền kiểm soát vùng đất Âu Lạc cũ.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Từ Đông Hán đến nhà Lương",
+    "start": 43,
+    "end": 544,
+    "type": "Giai đoạn",
+    "summary": "Sau thất bại của Hai Bà Trưng, các triều đại phương Bắc tiếp tục cai trị. Hai cuộc nổi dậy lớn trong giai đoạn này là khởi nghĩa Bà Triệu chống Đông Ngô và khởi nghĩa Lý Bí chống nhà Lương.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html"
+      }
+    ]
+  },
+  {
+    "title": "Lâm Ấp và buổi đầu Champa",
+    "start": 192,
+    "end": 192,
+    "type": "Sự kiện",
+    "summary": "Năm 192 thường được dùng làm mốc mở đầu lịch sử Champa ở miền Trung, gắn với tên gọi Lâm Ấp. Văn hóa Chăm phát triển trên nền tảng Sa Huỳnh và tiếp nhận nhiều ảnh hưởng qua giao lưu khu vực.",
+    "sources": [
+      {
+        "label": "Sưu tập nghệ thuật Champa (từ thế kỷ 7 đến thế kỷ 16)",
+        "url": "https://baotanglichsu.vn/vi/Articles/4014/suu-tap-nghe-thuat-champa-tu-the-ky-7-djen-the-ky-16"
+      }
+    ]
+  },
+  {
+    "title": "Bà Triệu",
+    "start": 248,
+    "end": 248,
+    "type": "Nhân vật",
+    "summary": "Triệu Thị Trinh cùng Triệu Quốc Đạt tập hợp nghĩa quân ở vùng núi Nưa. Năm 248, cuộc khởi nghĩa chống Đông Ngô được người dân Cửu Chân hưởng ứng.",
+    "sources": [
+      {
+        "label": "Cuộc khởi nghĩa của Triệu Thị Trinh",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      }
+    ]
+  },
+  {
+    "title": "Đền tháp Mỹ Sơn",
+    "start": 350,
+    "end": 350,
+    "type": "Nghệ thuật",
+    "summary": "Mốc minh họa thế kỷ IV, khi khu đền tháp Mỹ Sơn của Champa bắt đầu phát triển. Trong nhiều thế kỷ, đây là một trung tâm tôn giáo quan trọng, nơi kiến trúc và điêu khắc thể hiện ảnh hưởng của Ấn Độ giáo.",
+    "sources": [
+      {
+        "label": "Thánh địa Mỹ Sơn",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/17335/thanh-djia-my-son.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Khởi nghĩa Lý Bí",
+    "start": 542,
+    "end": 542,
+    "type": "Sự kiện",
+    "summary": "Đầu năm 542, nghĩa quân do Lý Bí chỉ huy đánh đuổi chính quyền nhà Lương và chiếm Long Biên. Hai năm sau, ông xưng đế và đặt quốc hiệu Vạn Xuân.",
+    "sources": [
+      {
+        "label": "Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      }
+    ]
+  },
+  {
+    "title": "Vạn Xuân",
+    "start": 544,
+    "end": 602,
+    "type": "Giai đoạn",
+    "summary": "Lý Bí xưng hoàng đế, đặt niên hiệu Thiên Đức và quốc hiệu Vạn Xuân. Triệu Quang Phục tiếp tục cuộc chiến bảo vệ nền độc lập. Đến thời Lý Phật Tử, chính quyền Vạn Xuân duy trì tới năm 602.",
+    "sources": [
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "TỪ VĂN LANG ĐẾN THĂNG LONG – QUÁ TRÌNH TÌM CHỌN KINH ĐÔ MUÔN ĐỜI CỦA ĐẤT NƯỚC",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/7097/tu-van-lang-djen-thang-long-qua-trinh-tim-chon-kinh-djo-muon-doi-cua-djat-nuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Lý Nam Đế",
+    "start": 544,
+    "end": 548,
+    "type": "Vua",
+    "summary": "Lý Bí là người mở đầu triều Tiền Lý. Khi phải lui về động Khuất Lão, ông giao việc chỉ huy kháng chiến cho Triệu Quang Phục.",
+    "sources": [
+      {
+        "label": "Vua Lý Nam Đế (503-548) người mở đầu Triều Tiền Lý",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/18076/vua-ly-nam-dje-503-548-nguoi-mo-djau-trieu-tien-ly.html"
+      }
+    ]
+  },
+  {
+    "title": "Triệu Quang Phục",
+    "start": 548,
+    "end": 548,
+    "type": "Nhân vật",
+    "summary": "Khi Lý Nam Đế mất, Triệu Quang Phục đã được giao binh quyền. Ông tiếp tục kháng chiến và về sau xưng Triệu Việt Vương.",
+    "sources": [
+      {
+        "label": "Vua Lý Nam Đế (503-548) người mở đầu Triều Tiền Lý",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/18076/vua-ly-nam-dje-503-548-nguoi-mo-djau-trieu-tien-ly.html"
+      },
+      {
+        "label": "TỪ VĂN LANG ĐẾN THĂNG LONG – QUÁ TRÌNH TÌM CHỌN KINH ĐÔ MUÔN ĐỜI CỦA ĐẤT NƯỚC",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/7097/tu-van-lang-djen-thang-long-qua-trinh-tim-chon-kinh-djo-muon-doi-cua-djat-nuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Bắc thuộc sau Vạn Xuân",
+    "start": 602,
+    "end": 905,
+    "type": "Giai đoạn",
+    "summary": "Sau khi Vạn Xuân chấm dứt, cuộc đấu tranh giành quyền tự chủ tiếp diễn. Dưới thời Đường có các cuộc khởi nghĩa do Mai Thúc Loan, Phùng Hưng lãnh đạo. Đầu thế kỷ X, họ Khúc giành quyền cai quản.",
+    "sources": [
+      {
+        "label": "TỪ VĂN LANG ĐẾN THĂNG LONG – QUÁ TRÌNH TÌM CHỌN KINH ĐÔ MUÔN ĐỜI CỦA ĐẤT NƯỚC",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/7097/tu-van-lang-djen-thang-long-qua-trinh-tim-chon-kinh-djo-muon-doi-cua-djat-nuoc.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "Những hiểu lầm về Mai Hắc Đế",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/6483/nhung-hieu-lam-ve-mai-hac-dje.html"
+      },
+      {
+        "label": "Chuyện về Phùng Hưng của đất Đường Lâm hai vua",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/12335/chuyen-ve-phung-hung-cua-djat-djuong-lam-hai-vua.html"
+      }
+    ]
+  },
+  {
+    "title": "Mai Thúc Loan",
+    "start": 713,
+    "end": 713,
+    "type": "Nhân vật",
+    "summary": "Mai Thúc Loan lãnh đạo cuộc nổi dậy chống nhà Đường và xưng Mai Hắc Đế. Mốc 713 theo cách tính cuộc khởi nghĩa kéo dài từ 713 đến 722.",
+    "sources": [
+      {
+        "label": "Những hiểu lầm về Mai Hắc Đế",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/6483/nhung-hieu-lam-ve-mai-hac-dje.html"
+      },
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Phùng Hưng",
+    "start": 766,
+    "end": 766,
+    "type": "Nhân vật",
+    "summary": "Phùng Hưng phát động khởi nghĩa chống nhà Đường rồi tiến đánh Tống Bình. Năm 766 là đầu khoảng 766–779 được nêu trong tư liệu, chưa xác định chính xác năm khởi binh.",
+    "sources": [
+      {
+        "label": "Chuyện về Phùng Hưng của đất Đường Lâm hai vua",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/12335/chuyen-ve-phung-hung-cua-djat-djuong-lam-hai-vua.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Từ họ Khúc đến Ngô Quyền",
+    "start": 905,
+    "end": 939,
+    "type": "Giai đoạn",
+    "summary": "Năm 905, Khúc Thừa Dụ giành quyền tự chủ. Sau những cải cách của Khúc Hạo, các cuộc tiến công của Nam Hán đặt chính quyền tự chủ trước thử thách. Dương Đình Nghệ rồi Ngô Quyền lần lượt đánh bại quân Nam Hán.",
+    "sources": [
+      {
+        "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+        "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10"
+      },
+      {
+        "label": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+      },
+      {
+        "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+      }
+    ]
+  },
+  {
+    "title": "Khúc Hạo",
+    "start": 907,
+    "end": 907,
+    "type": "Nhân vật",
+    "summary": "Khúc Hạo tổ chức lại việc quản lý dân cư, hộ tịch và thuế. Những cải cách này cho thấy họ Khúc đã chủ động điều hành bộ máy cai quản ở địa phương.",
+    "sources": [
+      {
+        "label": "Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Nam Hán chiếm Đại La",
+    "start": 930,
+    "end": 930,
+    "type": "Sự kiện",
+    "summary": "Quân Nam Hán đánh bại chính quyền họ Khúc và chiếm Đại La. Chỉ một năm sau, một tướng cũ của họ Khúc đem quân từ châu Ái ra phản công.",
+    "sources": [
+      {
+        "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+      }
+    ]
+  },
+  {
+    "title": "Dương Đình Nghệ",
+    "start": 931,
+    "end": 931,
+    "type": "Nhân vật",
+    "summary": "Từ châu Ái, Dương Đình Nghệ đánh đuổi quân Nam Hán, khôi phục quyền tự chủ. Năm 937, ông bị Kiều Công Tiễn sát hại.",
+    "sources": [
+      {
+        "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+      }
+    ]
+  },
+  {
+    "title": "Chiến thắng Bạch Đằng",
+    "start": 938,
+    "end": 938,
+    "type": "Sự kiện",
+    "summary": "Ngô Quyền cho đóng cọc ở cửa sông, dùng thuyền nhẹ nhử quân Nam Hán khi triều lên rồi phản công lúc nước rút. Mùa xuân năm sau, ông xưng vương và chọn Cổ Loa làm kinh đô.",
+    "sources": [
+      {
+        "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html"
+      }
+    ]
+  }
+]

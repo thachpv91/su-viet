@@ -1,0 +1,779 @@
+{
+  "campaigns": [
+    {
+      "id": 177,
+      "period": 10,
+      "title": "Nam – Bắc triều và cuộc giành lại Thăng Long",
+      "steps": [
+        {
+          "when": "1540",
+          "place": "Nghệ An",
+          "lat": 18.67,
+          "lon": 105.67,
+          "text": "Nguyễn Kim đưa quân từ Ai Lao về đánh Nghệ An. Những người ủng hộ việc khôi phục triều Lê có thêm địa bàn tập hợp lực lượng."
+        },
+        {
+          "when": "1543",
+          "place": "Tây Đô, Thanh Hóa",
+          "lat": 20.078,
+          "lon": 105.605,
+          "text": "Lực lượng Lê Trung hưng chiếm Tây Đô. Từ căn cứ ở Thanh Hóa, Nam triều đối đầu với nhà Mạc đang giữ Đông Đô."
+        },
+        {
+          "when": "1591–1592",
+          "place": "Đông Kinh, Thăng Long",
+          "lat": 21.035,
+          "lon": 105.84,
+          "text": "Trịnh Tùng huy động quân đánh vào vùng kinh thành. Năm 1592, quân Lê – Trịnh giành quyền kiểm soát Thăng Long, Mạc Mậu Hợp bị bắt."
+        },
+        {
+          "when": "1593",
+          "place": "Hoàng thành Thăng Long",
+          "lat": 21.035,
+          "lon": 105.84,
+          "text": "Vua Lê Thế Tông từ Thanh Hóa trở lại kinh đô. Họ Trịnh nắm thực quyền quân sự. Các lực lượng nhà Mạc vẫn tiếp tục hoạt động, về sau còn giữ đất ở Cao Bằng."
+        }
+      ],
+      "sources": [
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "Nhà Nguyễn - lịch sử thăng trầm của một dòng họ - Kỳ 1",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/5089/nha-nguyen-lich-su-thang-tram-cua-mot-dong-ho-ky-1.html"
+        },
+        {
+          "label": "Giải án thảm 'Vua Lê bất lực... nhìn Chúa Trịnh giết con'",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/9500/giai-an-tham-vua-le-bat-luc-nhin-chua-trinh-giet-con.html"
+        }
+      ],
+      "span": "1540–1593"
+    },
+    {
+      "id": 178,
+      "period": 161,
+      "title": "Chiến tranh Trịnh – Nguyễn và phòng tuyến Đàng Trong",
+      "steps": [
+        {
+          "when": "1627",
+          "place": "Sông Nhật Lệ, Quảng Bình",
+          "lat": 17.47,
+          "lon": 106.635,
+          "text": "Quân Trịnh và quân Nguyễn giao chiến trên bờ sông. Sau trận đánh, chúa Nguyễn Phúc Nguyên tìm cách gia cố con đường từ phía bắc vào Đàng Trong."
+        },
+        {
+          "when": "1630",
+          "place": "Lũy Trường Dục, Quảng Ninh, Quảng Bình",
+          "lat": 17.38,
+          "lon": 106.61,
+          "text": "Chúa Nguyễn cho xây lũy theo kế của Đào Duy Từ. Công trình dựa vào địa hình núi, sông và vùng trũng để hạn chế hướng tiến quân của đối phương."
+        },
+        {
+          "when": "1631",
+          "place": "Lũy Đầu Mâu – Nhật Lệ, Đồng Hới",
+          "lat": 17.47,
+          "lon": 106.62,
+          "text": "Phòng tuyến được mở rộng từ chân núi Đầu Mâu về phía cửa Nhật Lệ. Những đoạn lũy nối nhau giúp kiểm soát cả đường bộ và đường sông."
+        },
+        {
+          "when": "1672",
+          "place": "Sông Gianh, Quảng Bình",
+          "lat": 17.747,
+          "lon": 106.421,
+          "text": "Hai bên ngừng giao chiến sau nhiều lần tiến quân. Sông Gianh trở thành ranh giới quen thuộc khi nói về Đàng Ngoài và Đàng Trong."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Khám phá ‘Định Bắc Trường Thành’",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/9159/kham-pha-djinh-bac-truong-thanh.html"
+        },
+        {
+          "label": "Mến dòng sông Gianh biết danh Lũy Thầy",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66293/men-dong-song-gianh-biet-danh-luy-thay.html"
+        },
+        {
+          "label": "Vài nét về Khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+        }
+      ],
+      "span": "1627–1672"
+    },
+    {
+      "id": 185,
+      "period": 162,
+      "title": "Trận thủy chiến Rạch Gầm – Xoài Mút",
+      "steps": [
+        {
+          "when": "Cuối năm 1784",
+          "place": "Trà Tân, thượng lưu Mỹ Tho",
+          "lat": 10.33,
+          "lon": 106.11,
+          "text": "Quân Xiêm cùng lực lượng Nguyễn Ánh đóng ở Trà Tân, chuẩn bị tiến xuống Mỹ Tho theo dòng sông Tiền."
+        },
+        {
+          "when": "Tháng 1/1785",
+          "place": "Mỹ Tho",
+          "lat": 10.352,
+          "lon": 106.36,
+          "text": "Nguyễn Huệ đưa quân Tây Sơn vào Mỹ Tho. Ông chọn khúc sông có nhiều nhánh rạch và cù lao ở phía thượng lưu làm nơi phục kích."
+        },
+        {
+          "when": "Rạng sáng 19/1/1785",
+          "place": "Rạch Gầm – Xoài Mút",
+          "lat": 10.335,
+          "lon": 106.245,
+          "text": "Đoàn thuyền đối phương đi vào đoạn sông giữa hai cửa rạch. Từ những vị trí giấu quân bên bờ, lực lượng Tây Sơn đồng loạt khai hỏa."
+        },
+        {
+          "when": "Cùng buổi sáng",
+          "place": "Cù lao Thới Sơn và sông Tiền",
+          "lat": 10.333,
+          "lon": 106.303,
+          "text": "Hỏa lực trên bờ, trên thuyền và ở cù lao phối hợp với thủy binh từ các nhánh sông và Mỹ Tho. Đội hình thuyền Xiêm bị chia cắt, không thể tiếp tục tiến xuống Mỹ Tho."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Di tích lịch sử Rạch Gầm - Xoài Mút",
+          "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+        },
+        {
+          "label": "10 trận thủy chiến kinh điển trong sử Việt (2)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        }
+      ],
+      "span": "1784–1785"
+    },
+    {
+      "id": 188,
+      "period": 162,
+      "title": "Các hướng tiến công Ngọc Hồi – Đống Đa",
+      "steps": [
+        {
+          "when": "22/12/1788",
+          "place": "Phú Xuân, Huế",
+          "lat": 16.432,
+          "lon": 107.596,
+          "text": "Nhận tin quân Thanh tiến vào Thăng Long, Nguyễn Huệ lên ngôi, lấy niên hiệu Quang Trung rồi đưa quân ra Bắc."
+        },
+        {
+          "when": "Tháng Chạp năm Mậu Thân",
+          "place": "Tam Điệp, Ninh Bình",
+          "lat": 20.15,
+          "lon": 105.915,
+          "text": "Đại quân hội với lực lượng đã rút khỏi Thăng Long. Từ khu vực tập kết, quân Tây Sơn chia nhiều hướng tiến về kinh thành."
+        },
+        {
+          "when": "Mùng 5 Tết Kỷ Dậu",
+          "place": "Đồn Ngọc Hồi, phía nam Thăng Long",
+          "lat": 20.919,
+          "lon": 105.848,
+          "text": "Quang Trung trực tiếp chỉ huy đạo chủ lực đánh vào đồn Ngọc Hồi, phá tuyến phòng thủ trên đường từ phía nam vào Thăng Long."
+        },
+        {
+          "when": "Cùng sáng mùng 5",
+          "place": "Khương Thượng – Đống Đa",
+          "lat": 21.011,
+          "lon": 105.824,
+          "text": "Một đạo quân khác đã vượt sông Tô Lịch, bí mật áp sát từ phía tây nam. Quân Tây Sơn đánh vào đồn Đống Đa đồng thời với hướng Ngọc Hồi."
+        },
+        {
+          "when": "Mùng 5 Tết Kỷ Dậu",
+          "place": "Thăng Long",
+          "lat": 21.035,
+          "lon": 105.84,
+          "text": "Các hướng phòng thủ của quân Thanh thất thủ. Quân Tây Sơn tiến vào Thăng Long, kết thúc chiến dịch đầu xuân."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kỷ niệm 225 năm (1789-2014), Hoàng đế Quang Trung-Nguyễn Huệ đại phá quân xâm lược Mãn Thanh",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/15721/ky-niem-225-nam-1789-2014-hoang-dje-quang-trung-nguyen-hue-djai-pha-quan-xam-luoc-man-thanh.html"
+        },
+        {
+          "label": "Chiến thắng Đống Đa - Thăng Long đầu Xuân Kỷ Dậu (1789) ​",
+          "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/chien-thang-dong-da-thang-long-dau-xuan-ky-dau-1789-764936"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        }
+      ],
+      "span": "1788–1789"
+    },
+    {
+      "id": 228,
+      "period": 220,
+      "title": "Đà Nẵng chống liên quân Pháp – Tây Ban Nha",
+      "steps": [
+        {
+          "when": "1/9/1858",
+          "place": "Cửa Hàn, Đà Nẵng",
+          "lat": 16.109,
+          "lon": 108.222,
+          "text": "Liên quân dùng hỏa lực tàu chiến bắn vào các đồn canh cửa biển và khu vực bán đảo Sơn Trà, mở đầu cuộc xâm lược."
+        },
+        {
+          "when": "Đầu tháng 9/1858",
+          "place": "Thành An Hải và Điện Hải",
+          "lat": 16.076,
+          "lon": 108.221,
+          "text": "Hai thành phòng thủ ở hai bờ sông Hàn bị tiến công. Khi phòng tuyến đầu tiên bị phá vỡ, quân triều Nguyễn phải bố trí lại lực lượng."
+        },
+        {
+          "when": "Mùa thu 1858",
+          "place": "Phòng tuyến Liên Trì",
+          "lat": 16.047,
+          "lon": 108.206,
+          "text": "Nguyễn Tri Phương tổ chức đắp thêm đồn lũy, từng bước áp sát và hạn chế khả năng tiến sâu vào đất liền của liên quân."
+        },
+        {
+          "when": "Tháng 3/1860",
+          "place": "Vịnh Đà Nẵng",
+          "lat": 16.128,
+          "lon": 108.19,
+          "text": "Sau hơn một năm rưỡi không đạt mục tiêu ở Đà Nẵng, liên quân rút khỏi mặt trận này. Chiến sự vẫn tiếp diễn ở Nam Kỳ."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng vào thành Đà Nẵng",
+          "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+        },
+        {
+          "label": "Liên quân Pháp - Tây Ban Nha nổ súng đánh thành Đà Nẵng mở đầu cuộc xâm lược Việt Nam lần thứ nhất 9/1858",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68063/lien-quan-phap-tay-ban-nha-no-sung-djanh-thanh-dja-nang-mo-djau-cuoc-xam-luoc-viet-nam-lan-thu-nhat-9-1858.html"
+        },
+        {
+          "label": "Nguyễn Tri Phương và nghệ thuật quân sự chống ngoại xâm",
+          "url": "https://baodanang.vn/nguyen-tri-phuong-va-nghe-thuat-quan-su-chong-ngoai-xam-3121436.html"
+        },
+        {
+          "label": "Dấu ấn triều Nguyễn tại Cửa Hàn: Gợi mở không gian di sản cho đô thị tương lai",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/76390/dau-an-trieu-nguyen-tai-cua-han-goi-mo-khong-gian-di-san-cho-djo-thi-tuong-lai.html"
+        }
+      ],
+      "span": "1858–1860"
+    }
+  ],
+  "relations": [
+    {
+      "a": 305,
+      "b": 82,
+      "period": 10,
+      "text": "Năm 1527, Mạc Đăng Dung ép Lê Cung Hoàng nhường ngôi, chấm dứt thời Lê sơ và lập triều Mạc.",
+      "sources": [
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        }
+      ]
+    },
+    {
+      "a": 305,
+      "b": 306,
+      "period": 10,
+      "text": "Mạc Đăng Dung nhường ngôi cho con là Mạc Đăng Doanh rồi giữ vị trí Thái thượng hoàng.",
+      "sources": [
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        }
+      ]
+    },
+    {
+      "a": 306,
+      "b": 175,
+      "period": 10,
+      "text": "Nguyễn Bỉnh Khiêm đỗ Trạng nguyên năm 1535, dưới triều Mạc Đăng Doanh. Khoa thi này cho thấy nhà Mạc vẫn duy trì việc tuyển quan qua thi cử.",
+      "sources": [
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        },
+        {
+          "label": "Nhà Mạc: Được mùa thi cử",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65155/nha-mac-djuoc-mua-thi-cu.html"
+        }
+      ]
+    },
+    {
+      "a": 306,
+      "b": 310,
+      "period": 10,
+      "text": "Khi Mạc Đăng Doanh giữ ngôi ở Thăng Long, Nguyễn Kim tôn Lê Trang Tông lên ngôi năm 1533 để khôi phục nhà Lê. Hai triều đình cùng tồn tại từ đó.",
+      "sources": [
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        },
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        }
+      ]
+    },
+    {
+      "a": 309,
+      "b": 313,
+      "period": 10,
+      "text": "Mạc Mậu Hợp giữ ngôi ở Bắc triều, còn Lê Thế Tông đứng đầu Nam triều. Trịnh Tùng chỉ huy quân nhà Lê chiếm Thăng Long năm 1592, mở đường cho Lê Thế Tông trở về kinh đô.",
+      "sources": [
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "Giải án thảm 'Vua Lê bất lực... nhìn Chúa Trịnh giết con'",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/9500/giai-an-tham-vua-le-bat-luc-nhin-chua-trinh-giet-con.html"
+        }
+      ]
+    },
+    {
+      "a": 325,
+      "b": 187,
+      "period": 161,
+      "text": "Lê Hiển Tông gả công chúa Ngọc Hân cho Nguyễn Huệ khi quân Tây Sơn ra Bắc năm 1786. Cuộc hôn nhân gắn hai gia đình cầm quyền trong thời điểm phủ chúa Trịnh vừa sụp đổ.",
+      "sources": [
+        {
+          "label": "Thăng Long - Hà Nội thời Tây Sơn",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        }
+      ]
+    },
+    {
+      "a": 325,
+      "b": 326,
+      "period": 161,
+      "text": "Lê Chiêu Thống là cháu đích tôn của Lê Hiển Tông. Ông nối ngôi sau khi ông nội qua đời giữa lúc quyền lực ở Bắc Hà biến động.",
+      "sources": [
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "Thăng Long - Hà Nội thời Tây Sơn",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html"
+        }
+      ]
+    },
+    {
+      "a": 326,
+      "b": 187,
+      "period": 162,
+      "text": "Lê Chiêu Thống trở lại Thăng Long dựa vào quân Thanh. Sau khi Quang Trung – Nguyễn Huệ đánh bại quân Thanh đầu năm 1789, Lê Chiêu Thống chạy sang Trung Quốc.",
+      "sources": [
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        }
+      ]
+    },
+    {
+      "a": 184,
+      "b": 187,
+      "period": 162,
+      "text": "Nguyễn Nhạc là anh của Nguyễn Huệ. Khi Nguyễn Huệ lên ngôi Quang Trung ở Phú Xuân, Nguyễn Nhạc vẫn giữ ngôi Thái Đức ở vùng Quy Nhơn.",
+      "sources": [
+        {
+          "label": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        },
+        {
+          "label": "Triều Tây Sơn (1778 - 1802)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802"
+        },
+        {
+          "label": "Thành Hoàng Đế - Kinh đô vương triều Tây Sơn",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/12506/thanh-hoang-dje-kinh-djo-vuong-trieu-tay-son.html"
+        },
+        {
+          "label": "Thăng Long - Hà Nội thời Tây Sơn (1788 - 1802)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65379/thang-long-ha-noi-thoi-tay-son1788-1802.html"
+        },
+        {
+          "label": "Vài nét về Khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+        }
+      ]
+    },
+    {
+      "a": 187,
+      "b": 190,
+      "period": 162,
+      "text": "Nguyễn Ánh cầu viện quân Xiêm trong cuộc đối đầu với Tây Sơn. Nguyễn Huệ chỉ huy quân Tây Sơn đánh bại lực lượng này ở Rạch Gầm – Xoài Mút năm 1785.",
+      "sources": [
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        },
+        {
+          "label": "Di tích lịch sử Rạch Gầm - Xoài Mút",
+          "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+        },
+        {
+          "label": "10 trận thủy chiến kinh điển trong sử Việt (2)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66590/10-tran-thuy-chien-kinh-djien-trong-su-viet-2.html"
+        }
+      ]
+    },
+    {
+      "a": 187,
+      "b": 189,
+      "period": 162,
+      "text": "Nguyễn Quang Toản nối ngôi sau khi cha là Quang Trung – Nguyễn Huệ mất năm 1792. Niên hiệu Cảnh Thịnh được dùng từ năm sau.",
+      "sources": [
+        {
+          "label": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+        },
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        }
+      ]
+    },
+    {
+      "a": 189,
+      "b": 190,
+      "period": 162,
+      "text": "Nguyễn Quang Toản là vị vua cuối cùng của triều Tây Sơn. Năm 1802, Nguyễn Ánh đánh bại Tây Sơn và lập triều Nguyễn, lấy niên hiệu Gia Long.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        },
+        {
+          "label": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+        }
+      ]
+    },
+    {
+      "a": 190,
+      "b": 331,
+      "period": 163,
+      "text": "Minh Mạng, tên húy Nguyễn Phúc Đảm, là con trai của Gia Long – Nguyễn Ánh. Ông kế vị năm 1820.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        }
+      ]
+    },
+    {
+      "a": 331,
+      "b": 193,
+      "period": 163,
+      "text": "Năm 1820, Minh Mạng cử Nguyễn Du làm chánh sứ sang Trung Quốc. Nguyễn Du qua đời tại Huế khi chưa kịp lên đường.",
+      "sources": [
+        {
+          "label": "Thân thế và sự nghiệp của Đại thi hào Nguyễn Du (1765 -1820)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/18842/than-the-va-su-nghiep-cua-djai-thi-hao-nguyen-du-1765-1820.html"
+        }
+      ]
+    },
+    {
+      "a": 331,
+      "b": 332,
+      "period": 163,
+      "text": "Thiệu Trị là con trưởng của Minh Mạng. Khi lên ngôi năm 1841, Thiệu Trị tiếp tục nhiều quy chế do vua cha đặt ra.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        }
+      ]
+    },
+    {
+      "a": 332,
+      "b": 333,
+      "period": 163,
+      "text": "Tự Đức là con trai của Thiệu Trị. Ông kế vị năm 1847 và trị vì khi liên quân Pháp – Tây Ban Nha tiến công Đà Nẵng năm 1858.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        },
+        {
+          "label": "Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng vào thành Đà Nẵng",
+          "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+        }
+      ]
+    },
+    {
+      "a": 334,
+      "b": 335,
+      "period": 221,
+      "text": "Sau khi Kiến Phúc qua đời năm 1884, em trai ông là Ưng Lịch được đưa lên ngôi, lấy niên hiệu Hàm Nghi.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+        }
+      ]
+    },
+    {
+      "a": 337,
+      "b": 338,
+      "period": 221,
+      "text": "Duy Tân là con của Thành Thái. Sau khi lần lượt bị phế truất, cả hai cha con bị đưa đi đày ở đảo Réunion năm 1916.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+        }
+      ]
+    },
+    {
+      "a": 236,
+      "b": 237,
+      "period": 221,
+      "text": "Phan Bội Châu vận động thanh niên sang Nhật học tập để chuẩn bị giành độc lập. Phan Châu Trinh đặt trọng tâm vào mở mang dân trí và cải cách xã hội.",
+      "sources": [
+        {
+          "label": "Phan Châu Trinh với tư tưởng canh tân đất nước",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66923/phan-chau-trinh-voi-tu-tuong-canh-tan-djat-nuoc.html"
+        },
+        {
+          "label": "Phan Châu Trinh – đại diện tri thức Việt Nam đầu thế kỷ XX",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66932/phan-chau-trinh-djai-dien-tri-thuc-viet-nam-djau-the-ky-xx.html"
+        }
+      ]
+    },
+    {
+      "a": 236,
+      "b": 239,
+      "period": 221,
+      "text": "Phan Bội Châu từng tìm gặp Hoàng Hoa Thám để bàn cách phối hợp, kết nối phong trào yêu nước đầu thế kỷ XX với căn cứ Yên Thế.",
+      "sources": [
+        {
+          "label": "Tướng quân Hoàng Hoa Thám- linh hồn của cuộc khởi nghĩa Yên Thế",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/15307/tuong-quan-hoang-hoa-tham-linh-hon-cua-cuoc-khoi-nghia-yen-the.html"
+        }
+      ]
+    },
+    {
+      "a": 237,
+      "b": 239,
+      "period": 221,
+      "text": "Phan Châu Trinh từng đến gặp Hoàng Hoa Thám để bàn việc hỗ trợ giữa các phong trào, dù hai người chọn những phương thức đấu tranh khác nhau.",
+      "sources": [
+        {
+          "label": "Tướng quân Hoàng Hoa Thám- linh hồn của cuộc khởi nghĩa Yên Thế",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/15307/tuong-quan-hoang-hoa-tham-linh-hon-cua-cuoc-khoi-nghia-yen-the.html"
+        },
+        {
+          "label": "Phan Châu Trinh với tư tưởng canh tân đất nước",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66923/phan-chau-trinh-voi-tu-tuong-canh-tan-djat-nuoc.html"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": 10,
+      "text": "Khi Nguyễn Bỉnh Khiêm đỗ Trạng nguyên ở Thăng Long năm 1535, nhà Lê đã được khôi phục hai năm. Triều Mạc vừa duy trì khoa cử để tuyển người làm quan vừa phải đối phó với lực lượng của Nguyễn Kim. Đến năm 1543, việc quân Lê chiếm Tây Đô ở Thanh Hóa làm cục diện Nam – Bắc triều hiện rõ trên bản đồ.",
+      "sources": [
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        },
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "Nhà Mạc: Được mùa thi cử",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65155/nha-mac-djuoc-mua-thi-cu.html"
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "text": "Năm 1592 đánh dấu việc quân Lê – Trịnh giành lại Thăng Long. Sang năm sau vua Lê mới trở về kinh đô. Việc quyết định quân sự nằm nhiều trong tay họ Trịnh. Ở phía nam, các chúa Nguyễn xây hệ thống lũy quanh Đồng Hới để giữ Đàng Trong. Hai quá trình này giải thích vì sao bản đồ thay đổi ngay trong một triều đại.",
+      "sources": [
+        {
+          "label": "XX. Nhà Lê Trung Hưng: 255 năm (1533-1788)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+        },
+        {
+          "label": "Nhà Nguyễn - lịch sử thăng trầm của một dòng họ - Kỳ 1",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/5089/nha-nguyen-lich-su-thang-tram-cua-mot-dong-ho-ky-1.html"
+        },
+        {
+          "label": "Mến dòng sông Gianh biết danh Lũy Thầy",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66293/men-dong-song-gianh-biet-danh-luy-thay.html"
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "text": "Có ba mốc thường gặp khi đọc về Tây Sơn. Năm 1771, Nguyễn Nhạc khởi binh. Năm 1778, ông xưng đế, lấy niên hiệu Thái Đức. Năm 1788, Nguyễn Huệ lên ngôi ở Phú Xuân, lấy niên hiệu Quang Trung. Hai anh em cùng giữ ngôi ở hai trung tâm quyền lực khác nhau trong một khoảng thời gian.",
+      "sources": [
+        {
+          "label": "Văn bản Quang Trung lưu giữ tại Bảo tàng Lịch sử Quốc gia",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/18710/van-ban-quang-trung-luu-giu-tai-bao-tang-lich-su-quoc-gia.html"
+        },
+        {
+          "label": "XXI. Nhà Tây Sơn 24 năm 1778-1802, kinh đô Phú Xuân (Huế)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+        },
+        {
+          "label": "Triều Tây Sơn (1778 - 1802)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802"
+        },
+        {
+          "label": "Thành Hoàng Đế - Kinh đô vương triều Tây Sơn",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/12506/thanh-hoang-dje-kinh-djo-vuong-trieu-tay-son.html"
+        },
+        {
+          "label": "Thăng Long - Hà Nội thời Tây Sơn (1788 - 1802)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65379/thang-long-ha-noi-thoi-tay-son1788-1802.html"
+        },
+        {
+          "label": "Vài nét về Khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "text": "Gia Long chọn Phú Xuân làm kinh đô. Dưới thời Minh Mạng, cải cách hành chính đưa các địa phương vào hệ thống tỉnh. Khi so sánh các bản đồ đầu thế kỷ XIX, cần lưu ý sự thay đổi tên gọi và địa giới trong các năm 1831–1832. Tại Huế, cung điện và thành lũy vẫn tiếp tục được xây dựng qua nhiều đời vua.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+        },
+        {
+          "label": "Những Kim Bảo đời vua Gia Long (1802-1819)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3101/71301/nhung-kim-bao-djoi-vua-gia-long-1802-1819.html"
+        },
+        {
+          "label": "Khai mạc triển lãm “Kinh thành Huế - Dấu xưa còn lại”",
+          "url": "https://baotanglichsu.vn/vi/Articles/3091/74435/khai-mac-trien-lam-kinh-thanh-hue-dau-xua-con-lai.html"
+        },
+        {
+          "label": "Tổ chức chính quyền địa phương thời Minh Mệnh",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/11163/to-chuc-chinh-quyen-djia-phuong-thoi-minh-menh.html"
+        },
+        {
+          "label": "Tầm nhìn chiến lược về biển đảo của vua Minh Mạng qua hình ảnh trên Cửu đỉnh",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/17715/tam-nhin-chien-luoc-ve-bien-djao-cua-vua-minh-mang-qua-hinh-anh-tren-cuu-djinh.html"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "text": "Tại Đà Nẵng, quân triều Nguyễn cầm chân liên quân đến tháng 3/1860. Trong khi đó, chiến sự đã lan tới Gia Định. Sau hòa ước năm 1862, Trương Định vẫn tổ chức kháng chiến ở Gò Công. Trường hợp này cho thấy quyết định ngoại giao của triều đình và hoạt động kháng chiến tại địa phương có thể đi theo những hướng khác nhau.",
+      "sources": [
+        {
+          "label": "Nguyễn Tri Phương và nghệ thuật quân sự chống ngoại xâm",
+          "url": "https://baodanang.vn/nguyen-tri-phuong-va-nghe-thuat-quan-su-chong-ngoai-xam-3121436.html"
+        },
+        {
+          "label": "Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+        },
+        {
+          "label": "Hòa ước Nhâm Tuất (1862), hòa ước bất bình đẳng “ đầu tiên” giữa Việt Nam và Pháp",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68017/hoa-uoc-nham-tuat-1862-hoa-uoc-bat-binh-djang-djau-tien-giua-viet-nam-va-phap.html"
+        },
+        {
+          "label": "Tháng 9/1861. Trương Định (Trương Công Định) khởi nghĩa chống Pháp ở Gia Định.",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "text": "Sau Hòa ước Giáp Thân, triều đình Huế vẫn có vua nhưng chủ quyền bị hạn chế. Chiếu Cần Vương năm 1885 kêu gọi giúp vua chống Pháp. Đến đầu thế kỷ XX, các nhà yêu nước còn tìm cách đào tạo thanh niên, mở trường và liên lạc với những căn cứ kháng chiến như Yên Thế.",
+      "sources": [
+        {
+          "label": "XXII. Nhà Nguyễn 143 năm (1802-1945), quốc hiệu Việt Nam (từ Minh Mạng là Đại Nam),…",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+        },
+        {
+          "label": "Phan Châu Trinh với tư tưởng canh tân đất nước",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/66923/phan-chau-trinh-voi-tu-tuong-canh-tan-djat-nuoc.html"
+        },
+        {
+          "label": "Tướng quân Hoàng Hoa Thám- linh hồn của cuộc khởi nghĩa Yên Thế",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/15307/tuong-quan-hoang-hoa-tham-linh-hon-cua-cuoc-khoi-nghia-yen-the.html"
+        },
+        {
+          "label": "Cách đây 129 năm (6/6/1884-6/6/2013)-Triều đình Nguyễn ký Hòa ước Giáp Thân 1884 (còn có tên khác là Hòa ước Patenotre ) với thực dân Pháp.",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/14428/cach-djay-129-nam-6-6-1884-6-6-2013-trieu-djinh-nguyen-ky-hoa-uoc-giap-than-1884-con-co-ten-khac-la-hoa-uoc-patenotre-voi-thuc-dan-phap.html"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "text": "Trước khi chỉ huy mặt trận Đà Nẵng, Nguyễn Tri Phương từng tham gia bố phòng cửa biển này. Kinh nghiệm địa hình giúp ông xây dựng tuyến phòng ngự mới khi An Hải và Điện Hải thất thủ. Sau đó, ông tiếp tục chỉ huy tại Gia Định và giữ thành Hà Nội năm 1873.",
+      "sources": [
+        {
+          "label": "Nguyễn Tri Phương và nghệ thuật quân sự chống ngoại xâm",
+          "url": "https://baodanang.vn/nguyen-tri-phuong-va-nghe-thuat-quan-su-chong-ngoai-xam-3121436.html"
+        },
+        {
+          "label": "Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "text": "Khoa thi năm 1535 dưới thời Mạc Đăng Doanh đưa Nguyễn Bỉnh Khiêm vào hàng quan lại của Bắc triều. Bên cạnh sự nghiệp chính trị, thơ chữ Hán và chữ Nôm của ông còn cho thấy một đời sống trí thức phong phú giữa thời nội chiến.",
+      "sources": [
+        {
+          "label": "Nhà Mạc: Được mùa thi cử",
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/6367/nha-mac-djuoc-mua-thi-cu.html"
+        },
+        {
+          "label": "Những ông trạng tài ba thời Mạc (1)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14623/nhung-ong-trang-tai-ba-thoi-mac-1.html"
+        },
+        {
+          "label": "XIX. Nhà Mạc 65 năm (1527-1592), kinh đô Đông Đô (Hà Nội)",
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xix.-nha-mac-65-nam-1527-1592-kinh-do-dong-do-ha-noi-.html"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "text": "Năm 1785, Nguyễn Huệ chỉ huy trận thủy chiến tại Rạch Gầm – Xoài Mút khi chưa xưng đế. Năm 1788, ông lên ngôi ở Phú Xuân rồi dẫn quân ra Bắc. Vì vậy người chỉ huy trong hai chiến dịch thường được gọi bằng hai tên khác nhau là Nguyễn Huệ và Quang Trung.",
+      "sources": [
+        {
+          "label": "Di tích lịch sử Rạch Gầm - Xoài Mút",
+          "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+        },
+        {
+          "label": "Kỷ niệm 225 năm (1789-2014), Hoàng đế Quang Trung-Nguyễn Huệ đại phá quân xâm lược Mãn Thanh",
+          "url": "https://baotanglichsu.vn/vi/Articles/3097/15721/ky-niem-225-nam-1789-2014-hoang-dje-quang-trung-nguyen-hue-djai-pha-quan-xam-luoc-man-thanh.html"
+        }
+      ]
+    }
+  ]
+}

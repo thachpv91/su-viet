@@ -1,0 +1,1018 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sử Việt · Dòng thời gian · V13</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#302c25;font:14px Arial,sans-serif;--red:#a83724;--line:#ded9cc;--side:142px}button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:8px}button:hover{color:var(--red);filter:brightness(.95)}svg{width:18px;height:18px;flex:none}header,nav,.flex,.tools,footer,.brand,.hero{display:flex;align-items:center;gap:12px}header{height:70px;background:#fffef9;border-bottom:1px solid var(--line);padding:0 4%;gap:42px}.brand{font:bold 28px Georgia;color:#902f20}.brand svg{width:42px;height:42px}nav{height:100%;gap:28px}nav button{height:100%;font-weight:600;color:#726c60}.active{color:var(--red);box-shadow:inset 0 -3px}main{width:92%;margin:auto;max-width:1660px}.right{margin-left:auto}.search,.box,.group,.circle{background:#fffef9;border:1px solid var(--line);border-radius:9px;height:38px;padding:0 13px}.search{background:#f8f7f1;color:#787469;width:275px;justify-content:start}.circle{width:34px;border-radius:50%;padding:0}.hero{height:134px;position:relative;isolation:isolate}.hero canvas{position:absolute;width:65%;height:100%;right:0;z-index:-1}h1,h2,h3{font-family:Georgia,'Times New Roman',serif;margin:0}h1{font-size:clamp(34px,3vw,52px);letter-spacing:-1px}.sub{color:#756e60;margin-top:9px;font-size:15px}.panel{background:#fffef9;border:1px solid #dcd6c8;box-shadow:0 4px 14px #59432208;border-radius:15px;overflow:hidden}.tools{position:relative;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}.primary{background:var(--red);color:white!important;border:0}.group{display:flex;padding:0;align-items:center;overflow:hidden}.group button{width:38px;height:100%}.group button:hover,.box:hover,.item:hover{background:#f6f2e9}.primary:hover{background:#922a19}.range{position:absolute;left:50%;transform:translateX(-50%);gap:18px}.range b{font: bold 21px Georgia}.group span{padding:0 12px;border-inline:1px solid var(--line);font-size:13px}.row{display:grid;grid-template-columns:var(--side) minmax(0,1fr);border-bottom:1px solid var(--line)}.label{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#fbf9f3;border-right:1px solid var(--line);position:relative;color:var(--ink)}.label strong{font:bold 20px Georgia}.label>svg{width:38px;height:38px}.label button{position:absolute;right:9px;top:9px;color:#999184}.plot{position:relative;overflow:hidden;touch-action:pan-y;user-select:none;cursor:grab}.plot:active{cursor:grabbing}.axis{height:53px;background:#faf8f1}.axis .label{color:#817967;font-size:12px;letter-spacing:2px}.tick,.grid,.cursor{position:absolute;height:100%;border-left:1px dashed #e7e3d9;pointer-events:none}.tick{height:10px;bottom:0;border-left:1px solid #c8bfad}.tick span{position:absolute;bottom:16px;transform:translateX(-50%);color:#625c50;font-size:13px}.minor{height:5px}.bar{position:absolute;top:19px;height:54px;border:1px solid #0001;border-radius:7px;flex-direction:column;gap:3px;white-space:nowrap;overflow:hidden;font:bold 17px Georgia}.bar small{font:12px Arial;opacity:.86}.bar:hover,.card:hover{box-shadow:0 0 0 2px currentColor;z-index:5}.king{height:30px;font:12px Arial;top:78px}.card{position:absolute;display:flex;justify-content:flex-start;text-align:left;background:#fffefa;border:1px solid #ded9ce;box-shadow:0 3px 6px #48391a0a;border-radius:9px;height:88px;padding:6px;gap:12px;line-height:1.35;font-weight:600;padding-right:10px}:root{--art:url(data:image/jpeg;base64,ART_DATA)}.pic{background-image:var(--art);background-size:300% 200%;height:100%;width:32%;flex:none;border-radius:5px}.card small{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}.dot{position:absolute;transform:translate(-50%,-50%);background:var(--ink);width:10px;height:10px;border-radius:50%;border:2px solid #fffef9;box-shadow:0 0 0 1px var(--ink)}.cursor{top:0;border-left:1px solid #ae402e99}.cursor b{position:absolute;transform:translateX(-50%);background:var(--red);color:white;border-radius:6px;padding:6px 10px;top:11px}.mini{height:72px}.mini .label{font-size:13px;color:#736c60}.strip{position:relative;margin:14px 22px;background:#efebe0;border-radius:5px;touch-action:none}.window{position:absolute;top:-3px;bottom:-3px;background:#b5472910;border:1.5px solid var(--red);border-radius:5px;cursor:grab}.handle{position:absolute;top:50%;transform:translate(-50%,-50%);background:var(--red);width:13px;height:26px;border-radius:4px;color:white;font:12px Arial;cursor:ew-resize}.strip small{position:absolute;top:15px;color:#756d60;transform:translateX(-50%)}footer{font-size:13px;color:#797264;padding:18px 0;flex-wrap:wrap}dialog{color:inherit;border:none;border-radius:16px;padding:26px;background:#fffef9;width:min(490px,94vw);max-height:88vh}dialog::backdrop{background:#28221955}dialog h2{font-size:26px;margin:6px 0 20px}dialog p{line-height:1.65;font-size:16px}dialog .pic{height:210px;width:100%}.item{display:flex;width:100%;justify-content:space-between;text-align:left;padding:13px 0;border-bottom:1px solid var(--line)}.item small,dialog small{color:#926046}dialog input{padding:10px;width:100%;margin-bottom:12px}dialog .circle{float:right}dialog h3{margin-top:22px}dialog .box{margin:4px}a{color:var(--red)}
+@media(max-width:960px){body{--side:106px}.tools{flex-wrap:wrap}.range{order:-1;position:static;transform:none;width:100%;justify-content:center}.hero canvas{opacity:.55}header{gap:20px}.search{width:38px;padding:9px}.search span,header .search small{display:none}.label strong{font-size:17px}}
+@media(max-width:650px){body{--side:73px}main{width:96%}header{padding:0 3%;gap:12px;height:60px}.brand{font-size:21px;gap:5px}.brand svg{width:32px}nav{gap:15px}nav span,.hide,.sub{display:none}.hero{height:90px}.tools{padding:10px;gap:8px}.flex{gap:5px}.box{padding:0 8px;gap:4px}.group button{width:30px}.label strong{font-size:14px}.label>svg{width:28px}.card{font-size:12px;gap:6px}.mini .label{font-size:11px}.bar{font-size:14px}.hero canvas{opacity:.4}.search{width:34px;padding:7px}footer{font-size:11px}.range{gap:20px}}
+body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+header{height:58px;flex:none;padding:0 20px;position:relative;isolation:isolate}
+#land{position:absolute;right:23%;width:36%;height:100%;opacity:.45;z-index:-1}
+main,.panel,#chart{display:flex;flex-direction:column;min-height:0;flex:1;margin:0;width:100%;max-width:none}
+.panel{border:0;border-radius:0}.tools{padding:10px 16px}
+footer{padding:9px 16px;font-size:12px}
+#lanes{overflow:auto;flex:1;min-height:0;overscroll-behavior:contain;scrollbar-width:thin}
+.plot{touch-action:none}.mini,.axis{flex:none}.mini{height:62px;border-top:1px solid var(--line)!important}.strip small{top:10px}
+#workspace{display:flex;flex:1;min-height:0}main{min-width:0;container-type:inline-size}
+aside{width:clamp(345px,29vw,448px);border-left:1px solid var(--line);background:#fffefa;box-shadow:-5px 0 20px #3625140a;z-index:6;display:flex;flex-direction:column}
+aside[hidden]{display:none}
+#article{padding:0 20px 24px;overflow:auto;overscroll-behavior:contain}
+#article p{line-height:1.6;font-size:15px}#article h2{font-size:28px;margin:6px 0 16px}#article h3{margin:20px 0 10px}
+#article>.pic{width:100%;height:185px;border-radius:10px}#article small{color:#94624b}
+#grip{padding:10px 18px;display:flex;align-items:center;gap:12px;color:#786855;touch-action:none}
+.rail{display:flex;gap:10px;overflow:auto;padding-bottom:10px;scrollbar-width:thin;scroll-snap-type:x proximity}
+.rail button{display:block;flex:none;width:157px;padding:9px;text-align:left;border-radius:9px;border:1px solid var(--line);scroll-snap-align:start;line-height:1.4;background:#faf7ef}
+.rail .pic{width:100%;height:73px;margin-bottom:8px}.rail small{display:block;margin-bottom:4px}
+.selected{outline:2px solid var(--red);outline-offset:-2px;z-index:2}
+@container(max-width:930px){.tools{flex-wrap:wrap}.range{position:static;transform:none;order:-1;width:100%;justify-content:center}.hide,footer{display:none}}
+@media(max-width:800px){aside{position:fixed;bottom:0;left:0;width:100%;height:50dvh;border-radius:18px 18px 0 0;box-shadow:0 -6px 28px #34261526}
+#grip{cursor:ns-resize;position:relative}#grip:before{content:'';position:absolute;top:8px;left:45%;width:10%;height:5px;border-radius:9px;background:#cec7b8}
+#land,footer{display:none}header{padding:0 10px}.tools{padding:6px 9px}.mini{height:52px}.strip small{top:6px}.axis{height:46px}}
+#article>.pic,.rail .pic{overflow:hidden;background-image:none;position:relative}
+#article>.pic:after,.rail .pic:after{content:'';position:absolute;width:100%;aspect-ratio:1;top:50%;left:0;transform:translateY(-50%);background:var(--art) no-repeat;background-position:inherit;background-size:300% 200%}
+@media(max-width:800px){#article>.pic{height:145px}#article>.pic:after{top:66%}}
+#dock{flex:none;background:#f6f3eb;border-top:1px solid var(--line);padding:9px 16px 10px}
+#dock:not([hidden])~footer{display:none}
+.dockhead{display:flex;gap:8px;align-items:center;margin-bottom:7px}
+.dockhead strong{font: bold 17px Georgia;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dockhead button{width:26px;height:26px}
+#deck{display:flex;overflow-x:auto;gap:10px;scrollbar-width:none;touch-action:pan-x;cursor:grab;user-select:none;padding:1px}
+#deck button{flex:0 0 214px;height:78px;justify-content:flex-start;border:1px solid var(--line);background:#fffefa;border-radius:10px;padding:8px;text-align:left;line-height:1.25;gap:10px;cursor:inherit}
+#deck button:hover{border-color:var(--red)}#deck button.selected{background:#fff1e9}
+#deck small{display:block;color:#91614a;margin-bottom:4px;font-weight:400}
+#deck .pic{width:59px}
+.tile{width:44px;height:46px;flex:none;display:grid;place-items:center;background:#efe9d9;color:#87684e;border-radius:7px}
+.tile svg{width:24px;height:24px}
+#article details{border-top:1px solid var(--line);padding:0 1px}
+#article summary{font-weight:600;font-size:15px;cursor:pointer;padding:14px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'＋';float:right;color:var(--red)}
+details[open]>summary{color:var(--red)}details[open]>summary:after{content:'−'}
+#article details p{margin-top:0;font-size:14px}
+#article details .item{padding:10px 0}
+#article .actions{display:flex;gap:6px;margin:12px 0 16px}
+#article .actions button{margin:0;padding:0 10px}
+#article>.pic{height:145px}#article>.pic:after{top:66%}
+#article h2{margin-bottom:4px}
+.meta{display:block;margin-bottom:12px}
+#article a{display:block;line-height:1.45;margin-bottom:12px}
+@media(max-width:800px){
+#dock{padding:6px 10px calc(6px + env(safe-area-inset-bottom));z-index:7}
+#deck button{height:66px;flex-basis:185px;font-size:13px}#deck .pic{width:48px}
+.dockhead{margin-bottom:4px}.dockhead strong{font-size:15px}
+aside{bottom:calc(112px + env(safe-area-inset-bottom));height:39dvh;max-height:calc(100dvh - 130px - env(safe-area-inset-bottom))}
+#article>.pic{height:95px}#grip{padding:4px 14px}#article h2{font-size:22px}
+}
+#solo{color:var(--red);font-weight:600}
+.study .label{gap:5px;text-align:center;padding:4px}
+.study .label button{position:static;display:flex;flex-direction:column;gap:4px;color:var(--ink);font-weight:bold;font-size:14px}
+.study .label small{font-weight:400;font-size:12px;color:#797466}
+.study .bar{top:50%;transform:translateY(-50%);height:52%;min-height:32px}
+.note{position:absolute;top:50%;transform:translateY(-45%);height:min(76px,76%);font-size:14px;background:#fffefa;box-shadow:0 2px 6px #4422000a;border:1px solid var(--line);border-radius:9px;justify-content:flex-start;text-align:left;padding:7px;gap:9px;line-height:1.28}
+.note:hover{border-color:var(--ink)}.note b{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.note small{display:block;font-size:12px;color:var(--ink);margin-bottom:3px}
+.note .pic{width:29%}.note .pin{position:absolute;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--ink)}
+.study .cursor{z-index:3;opacity:.55}.study .cursor:before{content:'';position:absolute;border-radius:50%;background:var(--red);height:5px;width:5px;left:-3px}
+.work{padding:12px;background:#f6f3ea;border-radius:8px;margin-bottom:10px}.work a,.work button{margin-top:8px}.work a{margin-bottom:0!important}.work button{color:var(--red)}
+@media(max-width:800px){.study .label button{font-size:12px}.note{font-size:13px}.study .label small{font-size:10px}#solo{font-size:12px}.tools .box{padding:0 6px}}
+@media(max-width:440px){.tools{gap:4px;padding:5px}.tools .flex{gap:3px}.tools .box{font-size:12px;padding:0 4px}.tools .group button{width:25px}#filter svg{display:none}}
+button.milestone{position:absolute;top:23px;border:1px solid #dbb4a3;background:#fff7ee;color:#84311e;border-radius:7px;font-size:13px;height:34px;gap:5px;padding:0 7px;white-space:nowrap}
+.milestone span{overflow:hidden;text-overflow:ellipsis}
+.milestone:hover,.milestone.selected{background:#a83724;color:white}
+.nodes{height:65px;position:absolute;width:100%;left:0;z-index:4;background:#fdf9f0e3}
+.nodes svg{position:absolute;width:100%;height:100%;pointer-events:none}
+#article .chapter{padding:12px 0;display:block;border-top:1px solid var(--line);width:100%;text-align:left;line-height:1.45}
+.chapter strong{color:var(--red);display:block;margin-bottom:5px}
+FEEDBACK_STYLE
+
+.eraWrap{width:100%;overflow:hidden;display:flex;background:#fffdf7;align-items:stretch;flex:none;border-bottom:1px solid var(--line)}#eras{border:none;flex:1;min-width:0}#course{font-weight:600;color:var(--red);padding:0 15px;border-right:1px solid var(--line);flex:none}
+@media(max-width:800px){#course{width:72px;padding:0}#workspace:has(aside:not([hidden])) .eraWrap{display:none}
+#article details>p{font-size:15px}.study .label button{padding:5px 0}
+#workspace:has(aside:not([hidden])) #lanes{padding-bottom:var(--space,42dvh)}
+}
+@media(max-width:800px) and (max-height:520px){.eraWrap{display:none}}
+@container(max-width:1080px){.range{gap:3px}.tools{padding-inline:6px}.tools .flex{gap:5px}.tools .box{padding:0 7px}}
+#eras{display:flex;align-items:center;gap:7px;overflow:auto;scrollbar-width:none;background:#fffdf7;border-bottom:1px solid var(--line);padding:7px 15px;flex:1 1 0px;min-width:0;position:relative;border:none}
+#eras button,.preset{border-radius:18px;padding:8px 13px;font-size:13px;background:#f4f1e7;flex:none;white-space:nowrap;color:#5c5140}
+#eras .current{background:#903824;color:#fff}
+.preset{margin:3px}
+.tick span,.cursor b,.strip small{white-space:nowrap}
+#article a{overflow-wrap:anywhere}#article p,.chapter{line-height:1.55}
+#datesBtn{min-height:36px}.range>button:not(#datesBtn){width:34px;height:36px}
+.label button.all{position:static;display:block;font-size:13px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;min-height:34px}
+.card span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
+.label button[title="Ẩn dòng"]{padding:7px;top:2px;right:1px}
+.study .bar,.bar{line-height:1.2}
+@media(max-width:800px){
+body{--side:72px;overscroll-behavior:none}
+header{height:52px;padding:0 9px;gap:8px}.tools{gap:3px;padding:2px 7px 6px}
+#eras{padding:5px 8px;gap:5px}#eras button{font-size:13px;min-height:34px}
+#datesBtn b{font-size:17px}.range{gap:8px}
+#lanes{scroll-padding-bottom:8px}.card{font-size:14px}
+#chart .mini{display:none}.axis{height:44px}.tick span{font-size:12px}
+#chart{padding-bottom:env(safe-area-inset-bottom)}body:has(aside:not([hidden])) #chart{padding-bottom:0}
+#grip{padding:13px 12px 4px;font-size:14px}#grip:before{top:5px}
+#article{padding:0 15px 16px}#article summary{padding:14px 0}#article details p{font-size:16px}
+#article>.pic{height:112px}
+#article h2{font-size:23px;margin-top:5px}
+aside{height:40dvh}#article .actions{flex-wrap:wrap}
+#chart .label strong{font-size:14px}#chart .study .label button{min-height:48px}
+#workspace:has(aside:not([hidden])) #lanes{padding-bottom:42dvh}
+#workspace:has(aside:not([hidden])) #eras{display:none}
+#deck button{height:68px}.note small{line-height:1.2}
+dialog{padding:18px;max-height:90dvh}dialog input{font-size:16px}
+.tools .group button{width:35px}.tools .box{min-height:36px}
+#filter{max-width:76px;white-space:nowrap;overflow:hidden}#filter svg{display:none}
+.tools>div:last-child>.box{display:none}
+.study .bar{min-height:38px}
+}
+@media(max-width:370px){.tools .primary svg{display:none}.tools .group button{width:28px}.tools .box{font-size:12px}#feedbackUI{font-size:11px}}
+@media(max-width:800px) and (max-height:520px){
+header{height:40px}.tools{flex-wrap:nowrap}.range{width:auto;order:0}.tools .range b{font-size:14px}
+#eras{display:none}aside{width:53%;left:auto;right:0;height:100dvh!important;max-height:100dvh;bottom:0}
+body:has(aside:not([hidden])) #dock{width:47%}#grip:before{display:none}
+}
+.bar span{max-width:100%;overflow:hidden;text-overflow:ellipsis;padding:0 2px}
+.bar:not(.king) span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;white-space:normal;line-height:1.15}
+.study .bar{max-height:62px}
+.study .bar span{font-size:clamp(12px,1em,16px)}
+.study .cursor{z-index:0}
+#article .source{font-size:13px}
+@media(max-width:800px){.study .bar span{font-size:13px}.study .bar{height:62%}#datesBtn{max-width:70vw}.tick span{font-size:11px}}
+DEPTH_CSS
+
+DYNASTY_CSS
+
+
+#land,footer{display:none!important}
+header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:24px}.tools{background:#fffefa;padding:7px 18px;border-bottom:none}
+.tools .primary{background:white;color:var(--red);border:1px solid #dcc8bf}
+#eras,.eraWrap{background:#fffefa}#eras{padding:4px 12px 10px}#eras button{font-size:13px;padding:7px 12px}
+#course,#mapLibrary{font-size:13px;margin-bottom:6px}#chart{background:#efeee8}
+.multi{display:flex;flex-direction:column;gap:8px;padding:8px 0;scrollbar-width:none}
+.multi::-webkit-scrollbar{display:none}
+.independent{position:relative;flex:none;background:#fffefa;border-block:1px solid #e0ded6;color:var(--ink);overflow:hidden}
+.laneTitle{position:absolute;left:0;top:0;bottom:0;width:142px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.countryName{flex-direction:column;color:var(--ink);gap:8px;font:bold 19px Georgia}
+.countryName svg{width:35px;height:35px}
+.countInfo,.directory{color:#746e64;font-size:13px;gap:1px;min-height:28px}
+.countInfo svg{width:14px}.directory{color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 22%,white);border-radius:18px;padding:3px 12px}
+.laneTitle button:hover{text-decoration:underline}
+.comparePlot{position:absolute;bottom:0;overflow:visible;isolation:isolate}
+.eraBand{position:absolute;width:100%;height:35px}
+.eraSlice{height:100%;position:absolute;top:0;color:var(--ink);font-size:13px;font-weight:bold;white-space:nowrap;overflow:hidden;border-radius:6px;background:color-mix(in srgb,var(--ink) 8%,#fffefa);gap:10px}
+.eraSlice:nth-child(even){background:color-mix(in srgb,var(--ink) 13%,#fffefa)}
+.eraSlice.currentEra{background:color-mix(in srgb,var(--ink) 17%,#fffefa);box-shadow:inset 0 -2px var(--ink)}
+.eraSlice:hover,.entry:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.eraSlice small{font-size:12px;font-weight:400}
+.baseline{position:absolute;top:76px;left:0;width:100%;height:1px;background:color-mix(in srgb,var(--ink) 44%,#e3dfd4)}
+.mark{position:absolute;bottom:0;height:5px;width:1px;background:#d3d0c7}
+.mark.big{height:9px;background:#9d9a90}.mark span{position:absolute;bottom:12px;transform:translateX(-50%);white-space:nowrap;color:#6f6a60;font:12px Arial}
+.pointer{position:absolute;transform:translateX(-50%);bottom:5px;background:var(--ink);padding:4px 8px;border-radius:6px;color:white;font-size:13px;white-space:nowrap}
+.pointer:after{content:'';width:7px;height:7px;position:absolute;bottom:-3px;left:calc(50% - 3.5px);transform:rotate(45deg);background:var(--ink)}
+.connector{position:absolute;left:0;width:100%;stroke:var(--ink);stroke-opacity:.52;stroke-width:1.3;fill:none;pointer-events:none}
+.pinpoint{position:absolute;transform:translate(-50%,-43%);height:8px;width:8px;border-radius:50%;background:var(--ink);border:1px solid white;box-shadow:0 0 0 1px var(--ink)}
+.pinpoint.on{height:11px;width:11px}
+.entry{position:absolute;display:flex;gap:11px;height:70px;justify-content:flex-start;text-align:left;padding:8px;border-radius:10px;background:#fffefa;border:1px solid #eae6df;line-height:1.28}
+.entry i{background:color-mix(in srgb,var(--ink) 7%,#fffefa);border-radius:8px;width:38px;height:42px;display:grid;place-items:center;flex:none}
+.entry i svg{height:23px;width:23px}.entry img.pic{height:100%;width:29%;object-fit:cover;flex:none;border-radius:6px}
+.entry small{font-size:13px;color:var(--ink);font-weight:bold;margin-bottom:3px;display:block}
+.entry b{font-size:14px;font-weight:500;color:#302e29;display:-webkit-box;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.entry.highlight{border-color:color-mix(in srgb,var(--ink) 48%,white);background:color-mix(in srgb,var(--ink) 4%,#fffefa)}
+.entry.highlight b{font-weight:bold}.entry.bookCard b{font-size:13px;color:#64517e}
+.emptyLane{position:absolute;top:105px;text-align:center;width:100%;font-size:13px;color:#777267}
+.stacked .laneTitle{left:12px;right:12px;top:0;height:37px;flex-direction:row;justify-content:flex-start;width:auto;gap:10px}
+.stacked .countryName{flex-direction:row;gap:6px;font: bold 15px Arial}
+.stacked .countryName svg{height:21px;width:21px}.stacked .countInfo{margin-left:auto;font-size:12px;order:3}
+.stacked .directory{border:none;padding:0 4px;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.stacked .entry{height:53px;border:none;padding:3px 4px;gap:7px}
+.stacked .entry.highlight{box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 25%,white)}
+.stacked .entry i{width:27px;height:34px}.stacked .entry i svg{width:18px;height:18px}
+.stacked .entry small{margin:0;font-size:12px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.stacked .entry b{font-size:13px;line-height:1.2}.stacked .entry img.pic{height:39px;width:34px}
+.stacked .eraSlice{font-size:12px;gap:4px}.stacked .eraSlice small{font-size:11px}
+#lanes:not(.multi){background:#fffefa}
+@media(max-width:800px){header{padding:0 10px;height:45px;gap:10px}.brand{font-size:21px}.tools{padding:2px 8px 6px}.tools .range{height:34px}#eras{padding:4px 8px 6px}#eras button{font-size:12px;min-height:30px;padding:5px 10px}#mapLibrary,#course{margin:0;padding:0 9px;width:auto;font-size:12px}.multi{padding-top:5px;gap:6px}}
+@media(max-width:365px){.tools{padding-inline:3px}.tools .box{font-size:11px!important}.stacked .entry i{display:none}}.tools .primary{color:var(--red)!important}.tools .primary:hover{background:#f8ede6}
+.tools .group #scale{display:inline-flex;width:auto;white-space:nowrap;font-size:13px;padding:0 10px;border-inline:1px solid var(--line)}
+#scale:after{content:'⌄';font-size:12px}
+.stripList{width:100%;overflow-x:auto;display:flex;align-items:center;gap:8px;height:41px;scrollbar-width:thin;white-space:nowrap;touch-action:pan-x;overscroll-behavior-x:contain}
+.extraRows{position:absolute;width:100%;left:0}
+.stripList strong{font-weight:500;font-size:12px;color:#736b61;position:sticky;left:0;background:#fffefa;padding-right:5px;z-index:1}
+.stripList button{background:#f7f5ee;padding:5px 9px;border-radius:7px;font-size:13px;flex:none;min-height:30px;gap:6px}
+.stripList button:hover{background:#eee9dd}
+.stripList svg{width:15px;height:15px}
+.stripList small{font-size:12px;color:#726c62}.stripList .bookCard{color:#61437e;background:#f7f2fa}
+.kingList{height:36px}.kingList button{color:#705124;background:#fbf4e4}
+.beats button{background:#faeee6}.tiesList button{color:#286353;background:#edf5f1}
+.multi .entry span{min-width:0}
+@media(max-width:800px){.tools .group #scale{font-size:12px;padding:0 5px;gap:3px}.tools .group button{width:26px}.tools .box{font-size:12px;padding:0 6px}.stripList{scrollbar-width:none}.tools .flex{gap:4px}}
+@media(max-width:480px){.tools #solo{display:none}.tools .flex{gap:6px}.tools .group button{width:30px}}
+@media(max-width:365px){.tools .flex{gap:3px}.tools .group button{width:25px}.tools .group #scale{padding:0 3px}.eraSlice{font-size:11px!important}}
+
+#chart .mini{display:grid;height:54px;background:#fffefa;border-top:1px solid var(--line)!important;flex:none}
+#chart .mini .label{border:none;background:transparent}
+.mini .label button{position:static;min-height:40px;color:#6f6454}
+.mini .strip{margin:13px 24px 13px 8px;cursor:pointer;user-select:none}
+.mini .strip small{top:50%;transform:translate(-50%,-50%);font-size:12px;pointer-events:none}
+.mini .handle{height:30px;width:16px;touch-action:none;left:0}
+.mini .handle:after{content:'';position:absolute;inset:-6px -5px}
+.mini .handle:last-child{left:100%}
+#chart{user-select:none;-webkit-user-select:none}
+#chart img{-webkit-user-drag:none}
+#chart.panning,#chart.panning *{cursor:grabbing!important}
+#chart.resizing,#chart.resizing *{cursor:ew-resize!important}
+#chart .soloRibbon{top:50%;transform:translateY(-50%);height:42px;z-index:2}
+.soloRibbon .eraSlice{font-size:14px}
+#lanes .study[data-track="0"] .cursor{pointer-events:none}
+@media(max-width:800px){
+#chart .mini{height:46px;grid-template-columns:0 1fr}
+#chart .mini .label{display:none}
+#chart .mini .strip{grid-column:2;margin:11px 18px}
+.mini .handle{width:18px;height:28px}
+.mini .strip small{font-size:11px}
+.soloRibbon .eraSlice{font-size:12px;gap:4px}
+}
+#singleName{font-weight:600;font-size:14px;white-space:nowrap}
+#singleName[hidden]{display:none}
+.rowChoice{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:6px}
+.rowChoice button:first-child{flex:1;justify-content:flex-start;min-height:54px;font-size:16px;text-align:left;color:var(--ink);font-weight:600}
+.rowChoice small{display:block;color:#776d5b;font-size:12px;font-weight:400;margin:4px 0 8px}
+.rowChoice i{display:grid;place-items:center;border:1px solid #c7c1b7;width:21px;height:21px;border-radius:6px;flex:none;font:15px Arial}
+.rowChoice [aria-pressed=true] i{color:white;background:var(--ink);border-color:var(--ink)}
+.rowChoice button:last-child{padding:7px 10px;font-size:13px;color:#63594d;border-radius:8px;border:1px solid var(--line);min-height:36px;white-space:nowrap}
+.rowChoice button:hover{background:#f6f3eb}
+.faithBand{width:100%;height:100%;background:#f7efd9;color:#805b1e;border-radius:7px;font-size:14px}
+.faithBand span{font-weight:400;font-size:13px}
+.kingCluster{position:absolute;top:10px;height:56px;flex-direction:column;gap:4px;font-size:13px;background:#f7f0df;color:#72511e;border-radius:7px;border:1px solid #e0d4bb}
+.kingCluster small{font-size:12px}.kingCluster:hover{border-color:currentColor}
+.noEvents{display:grid;gap:14px;padding:30px 12px;text-align:center;justify-items:center;color:#695f53}
+.noEvents button{height:auto;white-space:normal;min-height:42px}
+.study .beats{height:100%}
+.study .note span{min-width:0}
+.study .note small{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+@media(max-width:600px){
+#singleName{position:absolute;top:5px;left:8px;font-size:12px;height:28px}
+.tools:has(#singleName:not([hidden])) .range{justify-content:flex-end;gap:0}
+.tools:has(#singleName:not([hidden])) #datesBtn b{font-size:14px}
+.tools:has(#singleName:not([hidden])) .range button:not(#datesBtn){width:23px}
+.tools:has(#singleName:not([hidden])) #solo{display:flex}
+.faithBand{font-size:12px;gap:4px}.faithBand span{font-size:11px}
+.faithBand svg{width:15px}
+}
+@media(max-width:380px){.tools:has(#singleName:not([hidden])) .primary{font-size:0!important;min-width:32px}.tools:has(#singleName:not([hidden])) .primary svg{display:block}}
+#modal.faithDialog{width:min(645px,96vw);padding:20px;max-height:92dvh;overflow:hidden;display:flex;flex-direction:column}
+#modal.faithDialog:not([open]){display:none}
+.faithDialog>.circle{position:absolute;right:12px;top:12px}
+.faithDialog h2{font-size:22px;margin:0 0 14px}
+.lessonTabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px}
+.lessonTabs button,.defaultAction{background:#f2eee5;border-radius:8px;min-height:38px;padding:7px 11px;font-size:14px}
+.lessonTabs [aria-pressed=true]{background:#805919;color:white}
+.lessonContent{overflow:auto;overscroll-behavior:contain;padding:8px 4px 12px 0}
+.lessonContent p{font-size:15px;line-height:1.5;margin:8px 0 14px}
+.lessonContent .item{white-space:normal;text-align:right;font-size:14px;gap:10px}
+.lessonContent .item span{text-align:left;min-width:48%}
+.lesson{padding:14px 0;border-top:1px solid var(--line)}
+.lesson small{color:#87581a;font-weight:bold;font-size:13px}
+.lesson h3{margin:7px 0;font-size:18px}
+.lessonContent a,.lesson button,.defaultAction{color:#216151;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.lesson button{margin:0 10px;min-height:36px}
+.rowChoice button:last-child{white-space:nowrap;flex:none}
+@media(max-width:550px){#modal.faithDialog{padding:15px}.lessonTabs button{padding:6px 9px;font-size:13px}.rowChoice span{font-size:14px}.rowChoice button:last-child{font-size:12px;padding:6px}.lessonContent .item{font-size:13px}.lesson button{margin-left:0}.tools #solo{white-space:nowrap}}
+#modal .zoomAll{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;width:100%;text-align:left;min-height:48px;border-radius:10px;padding:12px;background:#9b3724;color:white;font-weight:600;margin-bottom:8px}
+#modal .zoomAll small{color:#fff4ec;font-size:14px;font-weight:400}
+#modal .zoomAll:hover{background:#802d1b}
+@media(max-width:440px){#modal .zoomAll{grid-template-columns:auto 1fr}#modal .zoomAll small{grid-column:2}#feedbackUI{padding:0 6px}header{gap:5px}}
+</style>
+<header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
+<nav><button class="active" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
+<div class="flex right"><button id="feedbackUI" class="box" onclick="feedbackFor()">Góp ý UI</button><button class="search" aria-label="Tìm kiếm" data-i="search" onclick="search()"><span>Tìm nhân vật, sự kiện...</span><small class="right">⌘ K</small></button><button class="circle" onclick="help()" aria-label="Hướng dẫn">?</button></div><canvas id="land"></canvas></header><div id="workspace"><main><section class="panel"><div class="tools"><div class="flex"><button class="box primary" data-i="plus" aria-label="Chọn dòng lịch sử" onclick="choose()">Chọn dòng</button><button id="singleName" hidden onclick="chooseFocus()"></button><button class="box" id="solo" onclick="toggleSolo()">Chỉ Việt Nam</button><button class="box" data-i="filter" id="filter" onclick="filters()">Bộ lọc</button></div>
+<div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
+<div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button></div></div>
+<div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
+<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="suggest" onclick="feedbackFor(selected)">Góp ý bài này</button><button class="circle right" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
+<dialog id="modal"></dialog>
+<script>
+const $=s=>document.getElementById(s),icons={plus:'M5 12H19M12 5V19',minus:'M5 12H19',left:'M15 5L8 12L15 19',right:'M9 5L16 12L9 19',search:'M18 18L22 22M19 11A8 8 0 1 1 3 11A8 8 0 1 1 19 11',time:'M3 12H21M6 8V16M12 4V20M18 8V16',save:'M6 3H18V21L12 17L6 21Z',fit:'M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15',filter:'M3 7H7M11 7H21M3 17H13M17 17H21M7 5H11V9H7ZM13 15H17V19H13Z',world:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',vn:'M12 1V4M4 9Q10 8 12 4Q14 8 20 9H4M6 10V12M18 10V12M2 14Q9 13 12 10Q15 13 22 14L20 16H4ZM5 16V21H19V16M10 21V17H14V21M2 22H22',x:'M6 6L18 18M18 6L6 18'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[k]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(b=>b.insertAdjacentHTML('afterbegin',icon(b.dataset.i)))
+const names=['Việt Nam','Thế giới','Trung Quốc','Nhật Bản','Anh','Phật giáo'],colors=['#a63726','#286353','#435881','#976223','#765187','#89600e'],pal=[['#ede0c1','#705222'],['#d5e6de','#28594d'],['#f4d8cb','#913c2a'],['#e7e0ef','#624e79'],['#d6e4ee','#345570']]
+let rows=[0,1],start=950,end=1550,year=1288,cat='',marks=[],db=[]
+try{marks=JSON.parse(localStorage.suviet||'[]')}catch{}
+const pack=HISTORY_DATA
+const safe=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+const observances='https://accesstoinsight.org/ptf/dhamma/sila/uposatha'
+const earlyTeachings='https://accesstoinsight.org/lib/authors/nanamoli/wheel017'
+const pali='https://accesstoinsight.org/tipitaka/'
+const oxford='https://academic.oup.com/reference/62340/reference-article-abstract/554140598'
+const sermons=[
+ ['Kinh Chuyển Pháp Luân','SN 56.11','Rằm Āsāḷha · khoảng hai tháng sau khi thành đạo','Tại vườn Nai ở Isipatana, gần Vārāṇasī, Đức Phật giảng cho năm người từng cùng tu khổ hạnh. Bài kinh trình bày Trung đạo, Bát chánh đạo và Tứ thánh đế.','sn/sn56/sn56.011.than.html'],
+ ['Kinh Vô Ngã Tướng','SN 22.59','Bài giảng thứ hai · sau khi chuyển pháp luân','Vẫn tại vườn Nai, Đức Phật hướng năm vị đệ tử xem xét sắc, thọ, tưởng, hành và thức. Bài kinh hỏi liệu có thể coi những gì biến đổi và ngoài quyền kiểm soát là tự ngã hay không.','sn/sn22/sn22.059.than.html'],
+ ['Kinh Lửa','SN 35.28','Vài tháng sau hai bài giảng đầu','Tại Gayāsīsa, vùng Gayā, Đức Phật thuyết cho một nghìn vị tỳ-kheo. Hình ảnh lửa diễn tả cách tham, sân và si chi phối trải nghiệm qua sáu giác quan.','sn/sn35/sn35.028.nymo.html'],
+ ['Kinh Nhập Tức, Xuất Tức Niệm','MN 118','Rằm Komudī · sau một mùa an cư kéo dài thêm một tháng','Tại Sāvatthī, Đức Phật hướng dẫn 16 bước thực tập chánh niệm với hơi thở. Bài kinh cho biết dịp thuyết giảng nhưng không xác định được năm dương lịch.','mn/mn.118.than.html'],
+ ['Kinh Đại Bát Niết-bàn','DN 16','Hành trình cuối đời · kết thúc tại Kusinārā','Bản kinh Pāli thuật nhiều cuộc đối thoại trên chặng đường cuối, qua Vesālī và Beluva đến Kusinārā. Kinh ghi lại những lời căn dặn trước khi Đức Phật nhập Niết-bàn.','dn/dn.16.1-6.vaji.html']
+]
+const holyDays=[
+ ['Māgha Pūjā','Rằm Māgha · thường vào tháng 2','Tưởng niệm cuộc hội họp của 1.250 vị A-la-hán trước Đức Phật.'],
+ ['Vesākha Pūjā · Vesak','Rằm Vesākha · thường vào tháng 5','Theo truyền thống Theravāda, lễ Vesak tưởng niệm ba sự kiện trong những năm khác nhau của cuộc đời Đức Phật gồm đản sinh, thành đạo và nhập Niết-bàn.'],
+ ['Āsāḷha Pūjā','Rằm Āsāḷha · thường vào tháng 7','Kỷ niệm lần chuyển pháp luân đầu tiên tại vườn Nai. Kỳ an cư mùa mưa thường bắt đầu vào ngày kế tiếp.'],
+ ['Pavāraṇā · Tự tứ','Cuối mùa an cư · thường vào tháng 10','Đánh dấu ngày kết thúc kỳ an cư mùa mưa của chư tăng.'],
+ ['Kaṭhina · Dâng y','Trong tháng sau lễ Tự tứ','Cư sĩ dâng vải may y và vật dụng cho Tăng đoàn sau mùa an cư. Ngày tổ chức tùy từng tự viện.'],
+ ['Ngày Ānāpānasati','Rằm sau lễ Tự tứ · thường vào tháng 11','Gắn với dịp Đức Phật hướng dẫn chánh niệm hơi thở được ghi trong bài kinh MN 118.']
+]
+
+for(const r of pack.records)db[r.id]={id:r.id,t:safe(r.title),a:r.start,b:r.end,r:r.country,type:r.type,c:r.color,img:r.image,d:safe(r.summary),record:r}
+DEPTH_JS
+DYNASTY_JS
+
+const isBook=e=>e.type==='Văn học'
+const bookMark='<svg class="bookMark" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>'
+const topic=e=>e.record.topic==='theravada'
+const faith=e=>topic(e)||e.record.topic==="mahayana"||[50,54,411,527,528].includes(e.id)
+const onLine=(e,r)=>r===5?faith(e):e.r===r
+const lineFor=e=>rows.includes(5)&&faith(e)&&!rows.includes(e.r)?5:e.r
+const inView=e=>e.b>=start&&e.a<=end&&(e.a===e.b||e.a<end&&e.b>start)
+const teachings=()=>db.filter(faith).sort((a,b)=>a.a-b.a)
+const series=()=>db.filter(topic).sort((a,b)=>a.a-b.a)
+function showThera(){faithIndex(4)}
+function subject(e){
+ if(!faith(e))return ''
+ const tab=e.record.topic==='mahayana'?3:e.id>=1611&&e.id<=1615?1:topic(e)?4:0
+ return '<button class="box topicBtn" onclick="faithIndex('+tab+')">Phật giáo · '+['Niên biểu','Bài kinh','Ngày lễ','Đại thừa','Theravāda'][tab]+'</button>'
+}
+function chip(e){return isBook(e)?bookMark:pic(e)}
+function kind(e){return isBook(e)?'bookCard':topic(e)?'dhamma':''}
+
+function workCard(w){
+ return '<div class="work"><b>'+safe(w.title)+'</b><br>'+(w.authorId!=null?`<button onclick="jump(${w.authorId})">${safe(w.author)} ›</button>`:safe(w.author))+(w.url?`<a href="${safe(w.url)}" rel="noopener" target="_blank">Đọc tác phẩm ↗</a>`:'')+'</div>'
+}
+function downloadRecord(i){
+ let a=document.createElement('a'),r=pack.records.find(t=>t.id===i)
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({schemaVersion:1,records:[r]},null,2)],{type:'application/json'}))
+ a.download='su-viet-'+i+'-v'+r.revision+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+const limit=(n,a,b)=>Math.min(b,Math.max(a,n)),pic=e=>thumb(e)??(e.img==null?'':`<div class="pic" style="background-position:${e.img%3*50}% ${e.img>2?100:0}%"></div>`)
+const MIN=-16000,MAX=2026,SPAN=MAX-MIN
+const fmt=a=>a<0?(-a)+' TCN':String(a||1)
+const eraList=[['Tiền sử',MIN,-700],['Văn Lang · Âu Lạc',-700,-179],['Bắc thuộc',-179,939],['Ngô đến Lê sơ',939,1527],['Thế kỷ XVI–XVIII',1500,1802],['Nhà Nguyễn',1802,1945],['1858–1945',1858,1945],['1945–1975',1945,1975],['Sau 1975',1975,MAX]]
+function gotoYears(a,b){modal.close();dismiss();cat='';year=Math.round((a+b)/2)||1;set(a,b);$('lanes').scrollTop=0}
+function eraButtons(cls=''){return eraList.map(([name,a,b])=>`<button type="button" class="${cls}" onclick="gotoYears(${a},${b})">${name}</button>`).join('')}
+$('eras').innerHTML=eraButtons()
+$('eras').insertAdjacentHTML('beforebegin','<div class="eraWrap" id="eraWrap"></div>')
+$('eraWrap').append($('eras'))
+$('eraWrap').insertAdjacentHTML('afterbegin','<button id="course" title="Học theo chủ đề" onclick="course()">Ôn tập</button><button id="mapLibrary" onclick="atlas()">Lược đồ</button>')
+function countryList(r){if(r===5)return faithIndex();show(names[r]+' · '+fmt(start)+' – '+fmt(end),items(db.filter(e=>e.r===r&&e.a<=end&&e.b>=start&&(!cat||cat===e.type||e.type==='Giai đoạn')).sort((a,b)=>a.a-b.a)))}
+let overviewBounds=null
+function miniRange(a,b){
+ const size=Math.min(SPAN,(b-a)*3)
+ return [Math.round(limit((a+b-size)/2,MIN,MAX-size)),size]
+}
+function overview(){
+ const span=end-start
+ if(!overviewBounds||start<overviewBounds[0]||end>overviewBounds[0]+overviewBounds[1]||overviewBounds[1]>span*6||overviewBounds[1]<span*1.25)
+   overviewBounds=miniRange(start,end)
+ const [base,size]=drag?.mini?drag.domain:overviewBounds
+ const n=chart.clientWidth<500?3:chart.clientWidth<850?4:6
+ const lo=100*(start-base)/size,hi=100*(end-base)/size
+ let labels=''
+ for(let i=1;i<=n;i++){
+  let pct=100*i/(n+1),t=Math.round(base+size*i/(n+1))
+  if(!t||Math.min(Math.abs(pct-lo),Math.abs(pct-hi))*(chart.clientWidth-(innerWidth<=800?36:180))/100<(t<0?43:29))continue
+  labels+='<small style="left:'+pct+'%">'+fmt(t)+'</small>'
+ }
+ return `<div class="row mini"><div class="label"><button onclick="dates()">Khoảng năm</button></div><div class="strip" data-base="${base}" data-size="${size}" aria-label="Thước thời gian chung">${labels}<div class="window" style="left:${lo}%;width:${hi-lo}%" title="${fmt(start)} – ${fmt(end)}"><button class="handle" aria-label="Đổi năm bắt đầu" data-edge="l">Ⅱ</button><button class="handle" aria-label="Đổi năm kết thúc" data-edge="r">Ⅱ</button></div></div></div>`
+}
+function set(a,b){let s=limit(Math.round(b-a),5,SPAN);start=limit(Math.round(a),MIN,MAX-s);if(start===0)start=s===MAX?-1:1;end=Math.min(MAX,start+s);if(!end)end=1;if(year<start||year>end)year=Math.round((start+end)/2)||1;draw()}
+function zoom(k,f=.5){let s=end-start,n=limit(s*k,5,SPAN);set(start+(s-n)*f,start+(s-n)*f+n)}
+function move(k){let delta=k*(end-start);set(start+delta,end+delta)}
+function home(){year=1288;set(950,1550)}
+function resetAll(){
+ modal.close();rows=[0,1];previousRows=[0,1];cat='';compact=false;overviewBounds=null
+ try{localStorage.removeItem('sv13-compact');history.replaceState(null,'',location.pathname)}catch{}
+ dismiss();home();$('lanes').scrollTop=0
+}
+let previousRows=[0,1]
+const solo=()=>rows.length===1
+function inspectLine(r,overview=false){
+ if(!solo())previousRows=rows.slice()
+ rows=[r];cat='';modal.close();dismiss()
+ if(overview)gotoYears(-680,2000)
+ $('lanes').scrollTop=0
+}
+function toggleSolo(){
+ if(!solo())return inspectLine(rows.includes(0)?0:rows[0])
+ rows=[...new Set([...previousRows,...rows])]
+ if(rows.length<2)rows.push(rows[0]===0?1:0)
+ cat='';modal.close();dismiss();$('lanes').scrollTop=0
+}
+function faithIndex(tab=0){
+ const tabs=['Niên biểu','Bài kinh','Ngày lễ','Đại thừa','Theravāda']
+ const link=(url,text)=>'<a target="_blank" rel="noopener" href="'+url+'">'+text+' ↗</a>'
+ const reading=(name,date,desc,footer)=>'<section class="lesson"><small>'+date+'</small><h3>'+name+'</h3><p>'+desc+'</p>'+footer+'</section>'
+ let body
+ if(tab===0)body='<button class="box" onclick="if(!rows.includes(5))rows.push(5);gotoYears(-680,2000)">Đối chiếu toàn bộ mốc trên trục</button><p>Các niên đại truyền thống và khoảng thế kỷ được ghi riêng trong từng mục.</p>'+items(teachings())
+ if(tab===1)body='<p>Thời điểm dưới đây dựa vào trình tự được truyền lại trong kinh điển Pāli. Bài giảng chưa rõ năm được trình bày theo dịp thuyết pháp.</p>'+sermons.map(([name,code,time,desc,path],i)=>reading(name+' · '+code,time,desc,link(pali+path,'Đọc kinh bằng tiếng Anh')+(i===3?'':'<button onclick="jump('+(1611+i)+')">Xem trên trục</button>'))).join('')+link(earlyTeachings,'Nguồn về ba bài pháp đầu')
+ if(tab===2)body='<p>Ngày lễ theo lịch trăng. Tháng dương lịch chỉ là gợi ý và có thể khác theo năm, quốc gia hoặc tự viện.</p>'+holyDays.map(([name,date,desc],i)=>reading(name,date,desc,i===2||i===5?'<button onclick="faithIndex(1)">Đọc các bài kinh liên quan</button>':'')).join('')+link(observances,'Nguồn · Access to Insight')
+ if(tab===3)body='<p>Đại thừa hình thành dần qua nhiều thế kỷ. Các mốc dưới đây phân biệt thời kỳ xuất hiện, bản chép còn lại và thời điểm dịch kinh.</p><button class="box" onclick="if(!rows.includes(5))rows.push(5);gotoYears(-680,460)">So với thời Đức Phật</button>'+items([db[1600],db[1615],...teachings().filter(e=>e.record.topic==="mahayana")])+link(oxford,'Tổng quan nghiên cứu · Oxford')
+ if(tab===4)body='<p>Sáu kỳ kết tập theo cách đếm Theravāda. Hai kỳ đầu dựa trên mốc nhập Niết-bàn khoảng 543 TCN của một truyền thống. Niên đại lịch sử của Đức Phật chưa thống nhất.</p>'+items(series())
+ show('Phật giáo','<div class="lessonTabs">'+tabs.map((t,i)=>'<button aria-pressed="'+(i===tab)+'" onclick="faithIndex('+i+')">'+t+'</button>').join('')+'</div><div class="lessonContent">'+body+'</div>')
+ modal.classList.add('faithDialog')
+}
+
+
+function faithBand(){
+ return '<button class="faithBand" onclick="faithIndex()">'+icon('wheel')+'<b>Phật giáo</b><span>'+teachings().length+' mốc · Kinh và lễ</span>'+icon('right')+'</button>'
+}
+function chooseFocus(){
+ show('Xem chi tiết một dòng',names.map((n,r)=>`<button class="item" onclick="inspectLine(${r})">${n}${icon('right')}</button>`).join(''))
+}
+function changeLine(r){
+ if(rows.includes(r)){if(rows.length>1){previousRows=rows.slice();rows=rows.filter(i=>i!==r)}}else rows.push(r)
+ cat='';dismiss();choose()
+}
+function finishLines(){
+ modal.close()
+ const lanes=$('lanes')
+ if(rows.includes(5)&&!solo())lanes.scrollTop=lanes.scrollHeight
+ else lanes.scrollTop=0
+}
+const tracks=[
+ ['Thời kỳ',['Giai đoạn'],'#a83724'],
+ ['Các đời vua',['Vua'],'#886224'],
+ ['Sự kiện',['Sự kiện'],'#a83724'],
+ ['Nhân vật',['Nhân vật'],'#286353'],
+ ['Văn học',['Văn học'],'#655086'],
+ ['Văn hóa và nghệ thuật',['Văn hóa','Nghệ thuật'],'#386987']
+]
+function trackData(i){return db.filter(e=>onLine(e,rows[0])&&tracks[i][1].includes(e.type)&&inView(e)).sort((a,b)=>a.a-b.a)}
+function showTrack(i){
+ if(rows[0]===5&&i===0)return faithIndex()
+ if(rows[0]===0&&i===0)return houseIndex()
+ const data=trackData(i)
+ show(names[rows[0]]+' · '+tracks[i][0],(i===1&&rows[0]===0?'<button class="box" onclick="houseIndex()">Theo triều đại</button>':'')+items(data))
+}
+function major(e){return ['Sự kiện','Nhân vật'].includes(e.type)}
+const containsYear=(phase,y)=>phase.a<=y&&(y<phase.b||phase.record.ongoing&&y===phase.b)
+const closingPhase=e=>e.record.closesPeriod&&db.find(p=>p&&p.type==='Giai đoạn'&&p.r===e.r&&p.b===e.a)
+const relatedYear=(phase,e)=>containsYear(phase,e.a)||phase.b===e.a&&phase.r===e.r&&e.record.closesPeriod
+function phase(){
+ let e=db[selected];if(!e)return
+ return e.type==='Giai đoạn'?e:closingPhase(e)||db.find(j=>j&&j.r===e.r&&j.type==='Giai đoạn'&&containsYear(j,e.a))
+}
+function nodeStrip(r,w,x,top){
+ let f=phase();if(!f||r!==f.r)return ''
+ let data=db.filter(e=>e.r===r&&major(e)&&relatedYear(f,e)&&e.a>=start&&e.a<=end).sort((a,b)=>a.a-b.a)
+ if(!data.length)return ''
+ let groups=[]
+ for(let e of data){
+ let last=groups.at(-1)
+ if(last&&last[0].a===e.a)last.push(e);else groups.push([e])
+ }
+ let size=Math.max(1,Math.floor(w/(start<0?205:112)))
+ while(groups.length>size){
+ let gaps=groups.slice(1).map((g,i)=>g[0].a-groups[i].at(-1).a)
+ let i=gaps.indexOf(Math.min(...gaps));groups[i].push(...groups.splice(i+1,1)[0])
+ }
+ let cw=Math.min(196,w/groups.length-8),last=-4
+ let buttons=groups.map((g,i)=>{
+ let a=g[0].a,b=g.at(-1).a,p=x((a+b)/2),l=limit(p-cw/2,last+8,w-(groups.length-i)*(cw+8)+4)
+ last=l+cw
+ let key=g.length===1&&topic(g[0])?stamp(g[0]):a===b?fmt(a):fmt(a)+'–'+fmt(b),ids=g.map(j=>j.id)
+ let action=g.length===1?'jump('+ids[0]+')':"show('Năm "+key+"',items(["+ids+"].map(i=>db[i])))"
+ return `<svg><path d="M${p} 6 L${l+cw/2} 24" stroke="#b36048"/><circle cx="${p}" cy="6" r="4" fill="#a83724"/></svg><button class="milestone ${ids.includes(selected)?'selected':''}" title="${g.map(e=>e.t).join(' · ')}" style="width:${cw}px;left:${l}px" onclick="${action}"><b>${key}</b><span>${g.length>1?'+'+g.length:g[0].t}</span></button>`
+ }).join('')
+ return `<div class="nodes" style="top:${top}px">${buttons}</div>`
+}
+function study(area,w,x,grid,cursor){
+ const r=rows[0],sections=tracks.map((_,i)=>trackData(i))
+ const visible=tracks.map((t,i)=>i).filter(i=>i===0||sections[i].length&&(i===1||(!compact||i===2)&&(!cat||tracks[i][1].includes(cat))))
+ const noData=visible.length===1
+ const beats=end-start<=5?sections[2].filter(e=>e.record.campaign).map(e=>'<div class="stripList beats"><strong>Diễn biến</strong>'+e.record.campaign.steps.map((p,j)=>`<button onclick="battle(${e.id},${j})"><b>${safe(p.when)}</b>${safe(p.place)}</button>`).join('')+'</div>').join(''):''
+ const nodes=beats||nodeStrip(r,w,x,0)
+ const h=limit(Math.floor((area-71-(nodes?65:0))/Math.max(1,visible.length-1))-1,86,165)
+
+ return visible.map(i=>{
+ let [label,types,ink]=tracks[i],data=sections[i],body='';if(i===0)ink=colors[r]
+ let height=h
+ if(i===0){
+ height=70
+ body='<div class="eraBand soloRibbon">'+ribbon(data,x,w,r)+'</div>'
+ }else if(i===1){
+ height=78
+ const count=Math.max(1,Math.floor(w/142))
+ const bands=Array.from({length:count},()=>[])
+ for(let e of data){
+  const mid=(Math.max(e.a,start)+Math.min(e.b,end))/2
+  bands[limit(Math.floor(x(mid)*count/w),0,count-1)].push(e)
+ }
+ body=bands.map((group,j)=>{
+  if(!group.length)return ''
+  const e=group.find(e=>e.id===selected)||group.find(e=>containsYear(e,year))||group[0]
+  const more=group.length>1
+  const action=more?"show('Các đời vua',items(["+group.map(g=>g.id)+"].map(i=>db[i])))":'detail('+e.id+')'
+  return `<button class="kingCluster" style="width:${w/count-8}px;left:${j*w/count+4}px" onclick="${action}"><b>${e.t}</b><small>${stamp(e)}${more?' · +'+(group.length-1):''}</small></button>`
+ }).join('')
+ }else{
+
+ let n=Math.max(1,Math.floor(w/204)),used=[],out=[]
+ for(let e of [...data].sort((a,b)=>Number(b.id===selected)-Number(a.id===selected)||Number(b.id===db[selected]?.record.work?.authorId)-Number(a.id===db[selected]?.record.work?.authorId)||Math.abs(a.a-year)-Math.abs(b.a-year))){
+ let p=x(e.a)
+ if(out.length>=n||used.some(q=>Math.abs(q-p)<Math.min(105,w/n*.46)))continue
+ used.push(p);out.push(e)
+ }
+ let cw=Math.min(216,w/n-10),last=-5
+ out.sort((a,b)=>a.a-b.a).forEach((e,index)=>{
+ let j=index%n,row=Math.floor(index/n),total=Math.ceil(out.length/n)
+ if(!j)last=-5
+ let y=(row+.5)*h/total
+ let p=x(e.a),l=limit(p-cw/2,last+10,w-Math.min(out.length-index,n-j)*(cw+10)+5),pin=limit(p-l,6,cw-6)
+ last=l+cw
+ body+=`<svg style="position:absolute;pointer-events:none;width:100%;height:100%"><path stroke="${ink}" opacity=".6" fill="none" d="M${p} 0 L${l+pin} ${y-Math.min(76,h*.76)*.45}"/></svg><button class="note ${kind(e)} ${selected===e.id?'selected':''}" style="top:${y}px;z-index:1;left:${l}px;width:${cw}px" onclick="detail(${e.id})"><i class="pin" style="left:${pin-4}px"></i>${chip(e)}<span><small>${stamp(e)}${e.record.work?' · '+safe(e.record.work.author):''}</small><b>${e.t}</b></span></button>`
+ })
+ }
+
+ let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
+ }).join('')+(noData?emptySection(r):'')
+}
+function emptySection(r){
+ const near=db.filter(e=>onLine(e,r)&&e.a===e.b&&(!cat||cat===e.type)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
+ return '<div class="noEvents">Chưa có mốc phù hợp trong khoảng này.'+(near?'<button class="box" onclick="jump('+near.id+')">'+near.t+' · '+stamp(near)+'</button>':'<button class="box" onclick="density(false)">Bỏ bộ lọc</button>')+'</div>'
+}
+icons.wheel='M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M12 2v7m0 6v7M2 12h7m6 0h7M5 5l5 5m4 4 5 5M5 19l5-5m4-4 5-5'
+icons.pagoda='M12 1v3M5 7q4-1 7-4 3 3 7 4H5ZM8 8v2l-5 3h18l-5-3V8M7 14v2l-5 3h20l-5-3v-2M6 19v3h12v-3M12 19v3'
+icons.flag='M5 22V3m0 1c5-4 9 4 15 0v10c-6 4-10-4-15 0'
+icons.person='M16 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a8 6 0 0 1 16 0v2H4Z'
+icons.scroll='M6 20V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3h-4M17 20V5a2 2 0 0 1 2-2M9 8h5M9 12h5M3 17h11v2a2 2 0 0 0 4 0M3 17v2a2 2 0 0 0 2 2h11'
+icons.ship='M3 15l9-3 9 3-3 5M6 20l-3-5M12 3v9M9 4l-5 8 5-2ZM15 5l5 7-5-2ZM2 21q2-2 5 0 2-2 5 0 2-2 5 0 2-2 5 0'
+icons.swords='M4 3l3 1 12 12-3 3L4 7zM14 20l6-6M18 18l3 3M3 21l3-3M4 14l6 6M5 16l4-4M13 8l4-4 4-1-1 4-4 4M8 18l3-3'
+const featured=[41,49,43,55,89,45,46,424,47,541,543,546,548,59]
+function pickEvent(id){
+ year=db[id].a
+ detail(id)
+}
+function hoContext(id){
+ if(![6,170,303,304].includes(id))return ''
+ return '<h3>Cải cách từ cuối thời Trần</h3>'+items([168,169,1624].map(i=>db[i]))+'<button class="box" onclick="gotoYears(1396,1407)">Xem cả giai đoạn 1396–1407</button>'
+}
+function bandInfo(id){
+ let e=db[id]
+ let pool=db.filter(j=>j.r===e.r&&j.a===j.b&&containsYear(e,j.a)).sort((a,b)=>a.a-b.a)
+ let ks=e.r===0?houses.find(h=>h.id===id)?.ids.map(k=>db[k]):null
+ show(e.t+' · '+stamp(e),'<div class="resources"><button onclick="gotoYears('+e.a+','+e.b+')">Phóng vào giai đoạn</button><button onclick="detail('+id+')">Tổng quan</button></div>'+hoContext(id)+(ks?.length?'<h3>Các đời vua</h3>'+items(ks):'')+(pool.length?'<h3>Các mốc cùng thời</h3>'+items(pool):''))
+}
+function soloBands(phases,x,w){
+ let groups=phases.map(e=>({l:Math.max(0,x(e.a)),right:Math.min(w,x(e.b)),es:[e]}))
+ const width=g=>g.right-g.l
+ const simple={0:'Ngô',2:'Đinh',3:'Tiền Lê',4:'Lý',5:'Trần',6:'Hồ',9:'Lê sơ',10:'Mạc',100:'Tiền sử',102:'Kim khí',163:'Nguyễn'}
+ const broad=end-start>3200
+ if(broad){
+  const sections=[]
+  for(const g of groups){
+   const y=g.es[0].a,category=y<-2000?'Tiền sử':y< -700?'Kim khí':y< -179?'Dựng nước':y<939?'Bắc thuộc và tự chủ':y<1858?'Từ Ngô đến Nguyễn':'Cận, hiện đại'
+   let previous=sections.at(-1)
+   if(previous?.category===category){previous.right=g.right;previous.es.push(...g.es)}
+   else sections.push({...g,category})
+  }
+  groups=sections
+ }
+ const threshold=w<500?26:48
+ if(broad&&w<500&&groups.length>1){
+  let first=groups[0],last=groups.at(-1)
+  if(width(first)>90&&w-width(first)>76){
+   groups=[first,{l:first.right,right:last.right,es:groups.slice(1).flatMap(g=>g.es),overview:true}]
+  }else groups=[{l:first.l,right:last.right,es:phases,overview:true}]
+ }
+ if(!broad){
+  const merged=[]
+  for(let j=0;j<groups.length;j++){
+   let g=groups[j]
+   if(width(g)<threshold)while(j+1<groups.length&&width(groups[j+1])<threshold){
+    let next=groups[++j];g.right=next.right;g.es.push(...next.es)
+   }
+   merged.push(g)
+  }
+  groups=merged
+ }
+ while(groups.length>1){
+  let i=groups.findIndex(g=>width(g)<threshold)
+  if(i<0)break
+  
+  if(i===groups.length-1||i>0&&width(groups[i-1])<width(groups[i+1]))i--
+  const a=groups[i],b=groups[i+1]
+  groups.splice(i,2,{l:a.l,right:b.right,es:a.es.concat(b.es)})
+ }
+ return groups.map(g=>{
+  const first=g.es[0],last=g.es.at(-1),size=width(g),offset=g.l,active=g.es.some(e=>containsYear(e,year))
+  const label=e=>simple[e.id]||e.record.short||e.record.title
+  const many=g.es.length>1
+  const full=g.overview?'Từ '+fmt(first.a):many?(broad&&first.a>=939&&first.a<1858?'Từ '+label(first):broad&&first.a===-179&&last.b<=939?'Bắc thuộc và tự chủ':label(first)+' – '+label(last)):first.record.short||first.record.title
+  const alt=g.overview?fmt(first.a)+'…':broad&&first.a===-179&&last.b<=939?'Bắc thuộc':broad&&first.a===939?'Từ Ngô':many?g.es.length+' kỳ':label(first)
+  const dates=many?fmt(first.a)+'–'+fmt(last.b):stamp(first)
+  const name=[full,alt,many?'+'+g.es.length:({161:'Lê TH',163:'Nguyễn',220:'1858'}[first.id]||fmt(first.a))].find(t=>textSize(t)+(w<500?4:9)<size)||'•••'
+  const action=many?'phaseClick(event,['+g.es.map(e=>e.id)+'])':'bandInfo('+first.id+')'
+  return `<button class="eraSlice ${active?'currentEra':''}" style="left:${offset}px;width:${size-2}px" onclick="${action}" title="${safe(full)} · ${dates}">${safe(name)}${size>textSize(name)+textSize(dates)+40?'<small>'+dates+'</small>':''}</button>`
+ }).join('')
+}
+let pendingPhase
+function cancelPhase(){
+ clearTimeout(pendingPhase?.timer)
+ pendingPhase=null
+}
+document.addEventListener('pointerdown',ev=>{
+ if(pendingPhase&&!pendingPhase.button.contains(ev.target))cancelPhase()
+},true)
+document.addEventListener('keydown',cancelPhase,true)
+function phaseClick(ev,ids,compare=false){
+ const button=ev.currentTarget
+ const twice=pendingPhase?.button===button
+ cancelPhase()
+ if(!ev.detail)return phaseList(ids,compare)
+ if(twice)return gotoYears(Math.min(...ids.map(i=>db[i].a)),Math.max(...ids.map(i=>db[i].b)))
+ pendingPhase={button,timer:setTimeout(()=>{
+  pendingPhase=null
+  if(button.isConnected&&!modal.open)phaseList(ids,compare)
+ },350)}
+}
+function phaseList(ids,compare=false){
+ const phases=ids.map(i=>db[i]).sort((a,b)=>a.a-b.a)
+ const a=phases[0].a,b=phases.at(-1).b
+ const zoomAll=`<button class="zoomAll" onclick="gotoYears(${a},${b})">${icon('fit')}<span>Phóng vào cả ${ids.length} kỳ</span><small>${fmt(a)}–${fmt(b)}</small></button>`
+ show('Các giai đoạn',zoomAll+(compare?items(phases):phases.map(e=>`<button class="item" onclick="bandInfo(${e.id})"><span>${e.t}</span><small>${stamp(e)}</small></button>`).join('')))
+}
+function ribbon(data,x,w,r){
+ if(r===5)return faithBand()
+ const phases=data.filter(e=>e.type==='Giai đoạn'&&e.a<end&&e.b>start).sort((a,b)=>a.a-b.a)
+ if(solo()&&r===0)return soloBands(phases,x,w)
+ let out=''
+ for(let i=0;i<phases.length;){
+ let e=phases[i],left=Math.max(0,x(e.a)),right=Math.min(w,x(e.b)),group=[e];i++
+ while(i<phases.length&&right-left<Math.min(84,w*.12)&&x(phases[i].b)-right<Math.min(65,w*.12)){
+ right=Math.min(w,x(phases[i].b));group.push(phases[i++])
+ }
+ const width=right-left,short={0:'Ngô',2:'Đinh',3:'Tiền Lê',4:'Lý',5:'Trần',6:'Hồ',9:'Lê sơ',10:'Mạc',11:'La Mã – Baghdad',12:'Các đế chế',13:'Giao lưu',14:'Giao thương',16:'Bắc Tống',17:'Nam Tống',18:'Nguyên',19:'Minh'}
+ let name=e.record.short||e.record.title,abbr=short[e.id]||name
+ let groupTitle=group.map(j=>j.t).join(' · '),many=group.length>1
+ if(many){name=group.map(j=>short[j.id]||j.record.short||j.record.title).join(' · ');abbr=group.length+' kỳ'}
+ let title=textSize(name)+18<width?name:textSize(abbr)+6<width?abbr:many&&width>=31?group.length+' kỳ':width>22?'•••':''
+ let command=many?"phaseClick(event,["+group.map(j=>j.id)+"],true)":'bandInfo('+e.id+')'
+ let counter=containsYear(e,year)||group.some(g=>containsYear(g,year))
+ out+='<button class="eraSlice '+(counter?'currentEra':'')+'" style="left:'+left+'px;width:'+Math.max(1,width-2)+'px" onclick="'+command+'" title="'+groupTitle+'" aria-label="'+groupTitle+'">'+safe(title)+(title&&!many&&width>textSize(title)+117?'<small>'+stamp(e)+'</small>':'')+'</button>'
+ }
+ return out
+}
+function comparison(){
+ const c=$('chart'),scroll=$('lanes')?.scrollTop||0
+ const stacked=c.clientWidth<780,pad=stacked?12:20,left=stacked?pad:157
+ const w=Math.max(100,c.clientWidth-left-pad),span=end-start,x=y=>(y-start)*w/span
+ const h=Math.max(stacked?194:190,Math.min(304,Math.floor((c.clientHeight-(innerWidth<=800?46:54)-8-(span<=30?118:span<=150?72:0))/rows.length)-9))
+ const step=[1,2,5,10,20,25,50,100,200,250,500,1000,2000,5000,10000].find(n=>n*w/span>(start<0?94:64))||10000
+ let ticks='',focus=x(year)
+ const minor=Math.max(1,Math.floor(step/5))
+ for(let a=Math.ceil(start/minor)*minor;a<=end;a+=minor){
+ if(!a)continue
+ let p=x(a),big=!(a%step)
+ ticks+='<i class="mark '+(big?'big':'')+'" style="left:'+p+'px">'+(big&&p>24&&p<w-23&&Math.abs(p-focus)>(start<0?80:48)?'<span>'+fmt(a)+'</span>':'')+'</i>'
+ }
+ let axis='<div class="baseline">'+ticks+(focus>=0&&focus<=w?'<b class="pointer" style="left:'+limit(focus,year<0?38:23,w-(year<0?38:23))+'px">'+fmt(year)+'</b>':'')+'</div>'
+ let laneHtml=rows.map(r=>{
+ const data=db.filter(e=>onLine(e,r)&&inView(e))
+ const kings=span<=150?data.filter(e=>e.type==='Vua'&&e.a<end&&(e.b>start||e.record.briefReign)).sort((a,b)=>a.a-b.a):[]
+ const pts=data.filter(e=>e.a===e.b&&!e.record.briefReign&&(e.id===selected||(!compact||e.type==='Sự kiện')&&(!cat?(r===5||span<=30||e.type==='Sự kiện'||span<=150&&e.type==='Nhân vật'||featured.includes(e.id)):cat===e.type)))
+ let room=Math.max(1,Math.min(5,Math.floor(w/(stacked?144:220))))
+ let candidates=pts.slice(),chosen=[]
+ function value(e){return 1000*(e.id===selected)+300*(e.a===year)+40*featured.includes(e.id)+10*(e.type==='Sự kiện')+4*!!e.record.photos-2*isBook(e)}
+ candidates.sort((a,b)=>value(b)-value(a)||Math.abs(a.a-year)-Math.abs(b.a-year))
+ for(let factor of [.78,.48,.24])for(const e of candidates)if(chosen.length<room&&!chosen.some(o=>Math.abs(x(e.a)-x(o.a))<factor*w/room))chosen.push(e)
+ chosen.sort((a,b)=>a.a-b.a)
+ const cw=Math.min(stacked?209:241,(w+8)/Math.max(1,chosen.length)-10)
+ let more=moreLines(data,pts,chosen,w,span),kingHeight=kings.length?38:0
+ let last=0,html='',barTop=stacked?1:Math.min(24,(h-163)/2)
+ let stem=stacked?15:Math.min(36,Math.max(15,(h-152)/3))
+ let top=barTop+84+stem+kingHeight
+ let lineY=barTop+76+kingHeight
+ chosen.forEach((e,i)=>{
+ let p=x(e.a),l=limit(p-cw/2,last,w-(chosen.length-i)*(cw+10)+10)
+ last=l+cw+10
+ const kindIcon=isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':/trận|chiến|thất bại|tấn công|sụp đổ/i.test(e.t)?'swords':/biển|Caribe/.test(e.t)?'ship':/chương|thư|Chiếu/.test(e.t)?'scroll':e.type==='Văn hóa'||e.type==='Nghệ thuật'?'vn':'flag')
+ const image=thumb(e),active=e.a===year,offset=limit(p-l,12,cw-12)
+ html+='<svg class="connector" style="top:'+lineY+'px;height:'+(top-lineY)+'px"><path d="M'+p+' 0 L'+(l+offset)+' '+(top-lineY)+'"/></svg><i class="pinpoint '+(active?'on':'')+'" style="left:'+p+'px;top:'+lineY+'px"></i>'
+ html+='<button onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+'" class="entry '+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px">'+(image||'<i>'+kindIcon+'</i>')+'<span><small>'+stamp(e)+'</small><b>'+e.t+'</b></span></button>'
+ })
+ let activePhase=data.find(e=>e.type==='Giai đoạn'&&containsYear(e,year))
+ const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===5||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
+ const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${names[r]}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button></div>`
+
+ return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:73))+'px">'+more.join('')+'</div>'+(!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
+ }).join('')
+ c.innerHTML='<div id="lanes" class="multi '+(stacked?'stacked':'')+'">'+laneHtml+'</div>'+overview()
+ $('lanes').scrollTop=scroll
+}
+
+function preset(n){
+ modal.close();dismiss()
+ const target=limit(year,MIN,MAX)
+ const a=limit(target-Math.floor(n/2),MIN,MAX-n)
+ set(a,a+n);$('lanes').scrollTop=0
+}
+function stepZoom(closer){
+ const n=end-start
+ const next=(closer?[600,150,30,5]:[5,30,150,600]).find(v=>closer?v<n:v>n)
+ if(next)preset(next);else if(!closer)zoom(1.5)
+}
+function levels(){
+ show('Thu phóng quanh năm '+fmt(year),[[600,'Triều đại và sự kiện tiêu biểu'],[150,'Các đời vua, nhân vật và chiến tranh'],[30,'Tác phẩm, văn hóa và quan hệ nhân vật'],[5,'Diễn biến theo ngày tháng nếu có tư liệu']].map(([n,label])=>'<button class="item" onclick="preset('+n+')"><span>'+n+' năm<br><small>'+label+'</small></span>'+(n===end-start?'✓':'')+'</button>').join(''))
+}
+function kingStrip(kings,w,x){
+ const buttons=kings.map(e=>'<button onclick="pickEvent('+e.id+')">'+e.t+' <small>'+stamp(e)+'</small></button>').join('')
+ return '<div class="stripList kingList"><strong>Vua</strong>'+buttons+'</div>'
+}
+function moreLines(data,pts,chosen,w,span){
+ const lines=[]
+ const extra=pts.filter(e=>!chosen.includes(e))
+ if(span<=150&&extra.length&&(!compact||cat)){
+ let additions=extra.sort((a,b)=>a.a-b.a)
+ if(span>30)additions=additions.filter(e=>e.type==='Nhân vật'||e.type==='Sự kiện'||cat)
+ if(additions.length)lines.push('<div class="stripList"><strong>Cùng thời</strong>'+additions.map(e=>'<button onclick="pickEvent('+e.id+')" class="'+kind(e)+'">'+(isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':e.type==='Sự kiện'?'flag':'scroll'))+e.t+' <small>'+stamp(e)+'</small></button>').join('')+'</div>')
+ }
+ if(span<=30&&!compact&&!cat){
+ const ids=new Set(data.map(e=>e.id))
+ const edges=new Set()
+ for(const e of data.filter(e=>e.type==='Nhân vật'||e.type==='Vua'))for(const edge of e.record.relations||[]){
+ if(ids.has(edge.a)&&ids.has(edge.b))edges.add(edge.a+'-'+edge.b)
+ }
+ if(edges.size)lines.push('<div class="stripList tiesList"><strong>Liên hệ</strong>'+Array.from(edges).sort((a,b)=>Number(b.split('-').every(t=>ids.has(+t)))-Number(a.split('-').every(t=>ids.has(+t)))).map(key=>{let [a,b]=key.split('-').map(Number);return '<button onclick="edgeInfo('+a+','+b+')">'+db[a].t+' · '+db[b].t+'</button>'}).join('')+'</div>')
+ }
+ if(span<=5){
+ for(const e of pts.filter(e=>e.record.campaign)){
+ const c=e.record.campaign
+ lines.unshift('<div class="stripList beats"><strong>Diễn biến</strong>'+c.steps.map((s,i)=>'<button onclick="battle('+e.id+','+i+')"><b>'+safe(s.when)+'</b>'+safe(s.place.split(',')[0])+'</button>').join('')+'</div>')
+ }
+ }
+ return lines
+}
+function edgeInfo(a,b){
+ const edge=db[a].record.relations.find(e=>e.a===a&&e.b===b)
+ show('Quan hệ nhân vật','<p>'+safe(edge.text)+'</p>'+items([db[a],db[b]])+citations(edge.sources))
+}
+
+
+function draw(){
+ $('solo').innerText=solo()?'So sánh':'Xem chi tiết'
+ $('solo').onclick=solo()?toggleSolo:chooseFocus
+ $('solo').title=solo()?'Trở lại các dòng so sánh':'Chọn dòng để xem chi tiết'
+ $('singleName').hidden=!solo()
+ $('singleName').innerText=names[rows[0]]
+ $('singleName').style.color=colors[rows[0]]
+
+
+let area=chart.clientHeight-(innerWidth<=800?90:98),lane=Math.floor(area/rows.length)-1
+let s=end-start,w=$('chart').clientWidth-parseInt(getComputedStyle(document.body).getPropertyValue('--side')),x=a=>(a-start)*w/s,step=[1,2,5,10,20,25,50,100,200,500,1000,2000,5000,10000,20000].find(n=>n*w/s>=(start<0?96:65))||20000
+$('datesBtn').innerHTML='<b>'+fmt(start)+' – '+fmt(end)+'</b>⌄'
+$('scale').innerText=s+' năm'
+$('filter').lastChild.textContent=cat||(compact?'Tinh gọn':'Bộ lọc')
+let ticks='',grid='',cursor=year>=start&&year<=end?`<div class="cursor" style="left:${x(year)}px"></div>`:''
+let minor=Math.max(1,Math.round(step/5))
+for(let a=Math.ceil(start/minor)*minor;a<=end;a+=minor){if(!a)continue;let p=x(a);if(a%step===0){grid+=`<div class="grid" style="left:${p}px"></div>`;ticks+=`<div class="tick" style="left:${p}px">${Math.abs(p-x(year))>(start<0?84:46)&&p>(start<0?38:16)&&p<w-20?'<span>'+fmt(a)+'</span>':''}</div>`}else ticks+=`<div class="tick minor" style="left:${p}px"></div>`}
+let html='<div class="row axis"><div class="label">NĂM</div><div class="plot">'+ticks+(cursor?cursor.replace('></div>', '><b>'+fmt(year)+'</b></div>').replace(x(year)+'px',limit(x(year),year<0?48:26,w-(year<0?48:26))+'px'):'')+'</div></div>'
+html+='<div id="lanes">'
+let chosen=eraList.findIndex(([name,a,b])=>start===a&&end===b)
+if(chosen<0)chosen=eraList.findIndex(([name,a,b])=>year>=a&&year<b)
+if($('eras').dataset.chosen!=chosen){
+ $('eras').dataset.chosen=chosen
+ Array.from($('eras').children).forEach((el,i)=>{el.classList.toggle('current',i===chosen);if(i===chosen)$('eras').scrollLeft=el.offsetLeft-$('eras').clientWidth/2+el.offsetWidth/2})
+}
+let scroll=$('lanes')?.scrollTop||0
+if(!solo())return comparison()
+html+=study(area,w,x,grid,cursor)
+$('chart').innerHTML=html+'</div>'+overview()
+$('lanes').scrollTop=scroll
+}
+let selected=-1,trail=[],side=$('side'),article=$('article')
+function dismiss(){$("dock").hidden=true;side.hidden=true;selected=-1;trail=[];draw()}
+function goBack(){jump(trail.pop(),true)}
+const deck=$('deck')
+function slide(sign){deck.scrollBy({left:sign*(deck.firstElementChild.offsetWidth+10),behavior:'smooth'})}
+let pull=null,slid=false
+deck.onpointerdown=e=>{
+ slid=false
+ if(e.pointerType==='mouse'&&e.button===0)pull={x:e.clientX,left:deck.scrollLeft}
+}
+window.addEventListener("pointermove",e=>{
+ if(!pull)return
+ if(Math.abs(e.clientX-pull.x)>4)slid=true
+ if(slid)deck.scrollLeft=pull.left+pull.x-e.clientX
+})
+window.addEventListener('pointerup',()=>pull=null)
+deck.onpointercancel=()=>pull=null
+deck.addEventListener('click',e=>{if(slid&&e.detail)e.stopPropagation()},true)
+deck.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();deck.scrollLeft+=e.deltaY}}
+function jump(i,back=false){
+ if(compact&&!['Giai đoạn','Vua','Sự kiện'].includes(db[i].type))density(false)
+ let e=db[i],span=e.a===e.b?limit(end-start,24,120):limit((e.b-e.a)*1.2,24,SPAN)
+ let a=(e.a+e.b-span)/2
+ if(!rows.includes(lineFor(e)))rows.push(e.r)
+ cat='';year=e.a;set(a,a+span);detail(i,back)
+ let lane=solo()?document.querySelector('[data-track="'+tracks.findIndex(t=>t[1].includes(e.type))+'"]'):$('lanes').children[rows.indexOf(lineFor(e))]
+ if(lane){let area=$('lanes'),gap=lane.getBoundingClientRect().top-area.getBoundingClientRect().top
+ if(gap<0||gap+lane.offsetHeight>area.clientHeight||innerWidth<=800)area.scrollTop+=gap}
+}
+function relatedCards(e,period,events,other){
+ let focus=period||e
+ let local=events.length?events:db.filter(j=>j.r===e.r&&j.a===j.b).sort((a,b)=>Math.abs(a.a-e.a)-Math.abs(b.a-e.a)).slice(0,4)
+ let abroad=db.filter(j=>j.r!==e.r&&rows.includes(j.r)&&j.a===j.b&&containsYear(focus,j.a))
+ let list=[...new Set([...local,...abroad].sort((a,b)=>a.a-b.a).concat(other))]
+ if(!list.length)list=db.filter(j=>j!==e&&j.r===e.r&&j.type==='Giai đoạn').sort((a,b)=>Math.abs(a.a-e.a)-Math.abs(b.a-e.a)).slice(0,4)
+ if(solo()&&rows[0]===5&&faith(e))list=teachings();else if(topic(e))list=series()
+ $('dock').hidden=false
+ $('caption').textContent=solo()&&rows[0]===5&&faith(e)?'Phật giáo · 24 mốc':topic(e)?'Theravāda · 15 mốc':'Liên quan · '+focus.t
+ deck.innerHTML=list.map(j=>`<button class="${kind(j)} ${j===e?'selected':''}" onclick="jump(${j.id})">${chip(j)||'<span class="tile">'+icon(j.r?'world':j.type==='Giai đoạn'?'vn':'time')+'</span>'}<b><small>${stamp(j)} · ${names[j.r]}</small>${j.t}</b></button>`).join('')
+ let current=deck.querySelector('.selected')
+ if(current)deck.scrollLeft=current.offsetLeft-deck.offsetLeft-(deck.clientWidth-current.offsetWidth)/2
+ else deck.scrollLeft=0
+}
+let grip=$('grip'),base
+grip.onpointerdown=e=>{if(innerWidth>800||e.target.closest('button'))return;grip.setPointerCapture(e.pointerId);base=e.clientY+side.offsetHeight}
+grip.onpointermove=e=>{if(base)side.style.height=limit(base-e.clientY,96,innerHeight*.88)+'px'}
+grip.onpointerup=e=>{if(base&&base-e.clientY<120)dismiss();base=null}
+grip.onpointercancel=()=>base=null
+let drag,modal=$('modal'),chart=$('chart')
+let fingers=new Map(),pinch,block=false
+function points(){let [a,b]=[...fingers.values()];return {gap:Math.max(5,Math.hypot(a.x-b.x,a.y-b.y)),mid:(a.x+b.x)/2}}
+chart.addEventListener('click',e=>{if(block&&e.detail){e.stopPropagation();e.preventDefault()}},true)
+chart.onpointerdown=e=>{
+if(e.pointerType==='mouse'&&e.button!==0)return
+block=false
+if(e.target.closest('.stripList')&&e.pointerType!=='mouse')return
+let p=e.target.closest('.plot,.strip')||e.target.closest('.independent,.study')?.querySelector('.plot')||e.target.closest('#lanes')?.querySelector('.plot')
+if(!p)return
+let b=p.getBoundingClientRect()
+if(e.pointerType==='touch'){
+ fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+ if(fingers.size>=2){
+ let {gap,mid}=points(),span=end-start
+ pinch={gap,span,left:b.left,w:b.width,anchor:start+span*(mid-b.left)/b.width}
+ drag=null;block=true;return
+ }}
+drag={id:e.pointerId,domain:[+p.dataset.base,+p.dataset.size],inside:!!e.target.closest(".window"),x:e.clientX,y:e.clientY,scroll:$('lanes').scrollTop,a:start,b:end,w:b.width,left:b.left,mini:p.matches('.strip'),edge:e.target.dataset.edge,btn:e.target.closest('button')}
+}
+chart.ondragstart=e=>e.preventDefault()
+function endGrab(){chart.classList.remove('panning','resizing')}
+window.onpointermove=e=>{
+if(fingers.has(e.pointerId))fingers.set(e.pointerId,{x:e.clientX,y:e.clientY})
+if(pinch&&fingers.size>=2){
+ let {gap,mid}=points(),n=limit(pinch.span*pinch.gap/gap,5,SPAN),a=pinch.anchor-n*(mid-pinch.left)/pinch.w
+ set(a,a+n);return
+}
+let d=drag;if(!d||d.id!==e.pointerId)return
+let dx=e.clientX-d.x,dy=e.clientY-d.y
+if(!d.moved&&Math.hypot(dx,dy)<5)return
+if(!d.moved){
+ d.vertical=!d.mini&&Math.abs(dy)>Math.abs(dx)
+ if(chart.isConnected)try{chart.setPointerCapture(e.pointerId)}catch{}
+ chart.classList.add(d.edge?'resizing':'panning')
+}
+block=d.moved=true
+if(d.vertical){$('lanes').scrollTop=d.scroll-dy;return}
+let n=Math.round(dx/d.w*(d.mini?d.domain[1]:d.a-d.b))
+if(d.mini){
+ const [base,size]=d.domain,high=base+size
+ const minYears=Math.max(5,Math.ceil(size*30/d.w))
+ if(d.edge==='l')set(limit(d.a+n,base,d.b-minYears),d.b)
+ else if(d.edge==='r')set(d.a,limit(d.b+n,d.a+minYears,high))
+ else{n=limit(n,base-d.a,high-d.b);set(d.a+n,d.b+n)}
+ return
+}
+set(d.a+n,d.b+n)
+}
+window.onpointerup=e=>{
+fingers.delete(e.pointerId);if(fingers.size<2)pinch=null
+endGrab()
+let d=drag;drag=null;if(!d)return
+if(d.mini&&d.moved){overviewBounds=d.domain;draw();return}
+if(d.btn||d.moved||d.inside)return
+if(d.mini){let [base,size]=d.domain;let a=base+size*(e.clientX-d.left)/d.w-(end-start)/2;set(a,a+end-start)}
+else{year=Math.round(start+(end-start)*(e.clientX-d.left)/d.w)||1;draw()}}
+window.onpointercancel=e=>{fingers.delete(e.pointerId);pinch=drag=null;endGrab()}
+window.addEventListener('blur',()=>{fingers.clear();pinch=drag=null;endGrab()})
+chart.addEventListener('keydown',e=>{
+ const edge=e.target.dataset.edge
+ if(!edge||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault()
+ const n=(e.key==='ArrowLeft'?-1:1)*Math.max(1,Math.round((end-start)/50))
+ if(edge==='l')set(limit(start+n,MIN,end-5),end)
+ else set(start,limit(end+n,start+5,MAX))
+ chart.querySelector('[data-edge="'+edge+'"]').focus()
+})
+chart.addEventListener('wheel',e=>{
+if(e.target.closest('.stripList'))return;let p=e.target.closest('.plot');if(!p||e.shiftKey)return
+e.preventDefault()
+if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){move(e.deltaX/p.clientWidth);return}
+let delta=e.deltaY*(e.deltaMode?24:1)
+zoom(Math.exp(limit(delta*.003,-.55,.55)),(e.clientX-p.getBoundingClientRect().left)/p.clientWidth)
+},{passive:false})
+function show(t,h){modal.className='';modal.innerHTML='<button class="circle" aria-label="Đóng" onclick="modal.close()">'+icon('x')+'</button><h2>'+t+'</h2>'+h;if(!modal.open)modal.showModal();modal.scrollTop=0}
+modal.onclick=e=>{if(e.target===modal&&((b)=>e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)(modal.getBoundingClientRect()))modal.close()}
+function choose(){
+ show('Chọn dòng lịch sử','<button class="defaultAction" onclick="resetAll()">Khôi phục Việt Nam và Thế giới</button>'+names.map((name,r)=>`<div class="rowChoice" style="--ink:${colors[r]}"><button aria-pressed="${rows.includes(r)}" onclick="changeLine(${r})" ${rows.length===1&&rows.includes(r)?'disabled':''}><i>${rows.includes(r)?'✓':''}</i><span>${name}${r===5?'<small>Theravāda và Đại thừa</small>':''}</span></button><button onclick="inspectLine(${r})" aria-label="Xem chi tiết ${name}">Xem chi tiết</button></div>`).join('')+`<div class="resources"><button onclick="finishLines()" aria-pressed="true">Xong · ${rows.length} dòng</button></div>`)
+}
+
+function filters(){show('Hiển thị trên trục',`<div class="resources"><button aria-pressed="${compact}" onclick="density(true)">Tinh gọn</button><button aria-pressed="${!compact}" onclick="density(false)">Đầy đủ</button></div><p>Tinh gọn giữ các thời kỳ, đời vua và sự kiện. Chọn một chủ đề để xem chi tiết.</p><button class="item" onclick="houseIndex()">Triều đại và các đời vua Việt Nam</button>`+['','Sự kiện','Nhân vật','Văn hóa','Văn học','Nghệ thuật'].map(t=>`<button class="item" onclick="density(false);cat='${t}';draw();modal.close()">${t||'Tất cả'} ${cat===t?'✓':''}</button>`).join(''))}
+function course(){
+ const chapters=[
+ ['Các nền văn minh trên đất Việt Nam',-700,938],
+ ['Độc lập và bảo vệ đất nước',938,1428],
+ ['Cải cách của Hồ Quý Ly',1396,1407],
+ ['Cải cách thời Lê Thánh Tông',1460,1497],
+ ['Phong trào Tây Sơn',1771,1802],
+ ['Cải cách của Minh Mạng',1820,1841],
+ ['Từ mất nước đến giành độc lập',1858,1945],
+ ['Cách mạng tháng Tám và kháng chiến',1945,1975],
+ ['Bảo vệ Tổ quốc sau năm 1975',1975,1989],
+ ['Đổi mới và hội nhập',1986,MAX]]
+ show('Học theo chủ đề','<button class="item" onclick="faithIndex()"><span>Phật giáo<br><small>Theravāda, Đại thừa, bài kinh và ngày lễ</small></span>24 mốc</button><p>Gợi ý ôn tập lịch sử Việt Nam. Các khoảng năm giúp tìm bài trên trục, có thể chồng lấn nhau.</p>'+chapters.map(([t,a,b])=>`<button class="item" onclick="rows=[0];gotoYears(${a},${b})"><span>${t}</span><small>${fmt(a)}–${fmt(b)}</small></button>`).join('')+'<p><a target="_blank" rel="noopener" href="https://moet.gov.vn/content/vanban/Lists/VBPQ/Attachments/1483/vbhn-chuong-trinh-mon-lich-su.pdf#page=9">Chương trình môn Lịch sử · Bộ GDĐT</a></p>')
+}
+function dates(){show('Chọn thời kỳ','<button class="box primary" onclick="course()">Học theo chủ đề</button><p></p>'+eraButtons('preset')+`<form onsubmit="event.preventDefault();if(!+this.a.value||!+this.b.value){$('yearError').textContent='Không có năm 0.';return}gotoYears(+this.a.value,+this.b.value)"><p>Nhập số âm cho năm trước Công nguyên, ví dụ −208. Chọn ít nhất 5 năm.</p>Từ năm<input name="a" type="number" required min="${MIN}" max="${MAX-5}" value="${start}" oninput="this.form.b.min=+this.value+5">Đến năm<input name="b" type="number" required min="${start+5}" max="${MAX}" value="${end}"><span id="yearError"></span><button class="primary box">Áp dụng</button></form>`)}
+const stamp=e=>e.record.dateLabel?safe(e.record.dateLabel):(e.record.approximate?'≈ ':'')+fmt(e.a)+(e.a===e.b?'':'–'+(e.record.ongoing?'nay':fmt(e.b)))
+function items(a){return a.map(e=>`<button class="item ${kind(e)}" onclick="jump(${e.id})"><span>${isBook(e)?bookMark:""}${e.t}<br><small>${names[e.r]} · ${e.type}</small></span>${stamp(e)}</button>`).join('')||'<p>Chưa có mục nào.</p>'}
+function saved(){show('Đã lưu',items(marks.map(i=>db[i]).filter(Boolean)))}
+function save(i){marks=marks.includes(i)?marks.filter(j=>j!==i):marks.concat(i);try{localStorage.suviet=JSON.stringify(marks)}catch{}$('bookmark').innerHTML=icon('save')+(marks.includes(i)?'Đã lưu':'Lưu')}
+function locate(i){let e=db[i];if(!rows.includes(lineFor(e)))rows.push(e.r);year=e.a;cat='';modal.close();e.a===e.b?set(year-20,year+20):set(e.a,e.b);if(innerWidth<=800)side.style.height='145px';$('lanes').scrollTop=0}
+function detail(i,back=false){
+modal.close()
+if(!back&&selected!==i&&selected>=0)trail.push(selected)
+if(side.hidden||side.offsetHeight<140)side.style.height=''
+let pos=selected===i?article.scrollTop:0
+side.hidden=false;selected=i;$('back').style.visibility=trail.length?'visible':'hidden'
+
+let e=db[i],range=e.a!==e.b
+let other=db.filter(j=>j.type==='Giai đoạn'&&containsYear(j,e.a)&&j!==e)
+let period=phase()
+if(period&&period!==e&&!other.includes(period))other.unshift(period)
+let same=db.filter(j=>j.a===j.b&&j.a===e.a&&j.r!==e.r&&rows.includes(j.r))
+let events=period?db.filter(j=>j.r===e.r&&j.a===j.b&&relatedYear(period,j)).sort((a,b)=>a.a-b.a):[]
+if(!range||e.a>year||year>=e.b)year=e.a
+relatedCards(e,period,events,other)
+let info=period?.record||{},kings=(e.r===0&&houses.find(h=>h.id===e.id)?.ids.map(id=>db[id]))||db.filter(j=>j.r===e.r&&j.type==='Vua'&&j.b>e.a&&j.a<e.b)
+let group=(title,content,open=false)=>!content?'':`<details ${open?'open':''}><summary>${title}</summary>${content||'<p>Chưa có nội dung trong bản mẫu.</p>'}</details>`
+let text=t=>t?'<p>'+t+'</p>':''
+let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?items(a):''}
+let reading=(e.record.sources||[]).map(({label,url})=>`<a href="${safe(url)}" target="_blank" rel="noopener">${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
+article.innerHTML=`<h2>${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button></div>`+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+
+(e.type==='Giai đoạn'?
+ group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
+ group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+
+ group('Nhân vật lịch sử',text(safe(info.people))+pick(['Nhân vật'])+(kings.length?'<h3>Các đời vua</h3>'+items(kings):''))+
+ group('Văn học và thơ ca',events.filter(j=>j.type==='Văn học'&&j.record.work).map(j=>workCard(j.record.work)).join('')+(info.undatedWorks?.length?'<p>Chưa gắn năm sáng tác</p>'+info.undatedWorks.map(workCard).join(''):'')+events.filter(j=>j.type==='Văn học'&&!j.record.work).map(j=>items([j])).join('')):
+ group('Bối cảnh lịch sử',items(same.concat(other)),!!same.length))+
+ group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+group('Video','<p>Chưa có video được duyệt cho mục này.</p>')
+article.innerHTML+=`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button>`
+article.scrollTop=pos;draw()
+}
+function find(q){q=q.trim();let qYear=/^\d+\s*tcn$/i.test(q)?-parseInt(q):Number(q);let norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');$('results').innerHTML=items(db.filter(e=>norm(e.t+' '+stamp(e)+' '+names[e.r]+' '+(e.record.work?.author||'')+' '+(e.record.undatedWorks||[]).map(w=>w.title+' '+w.author).join(' ')).includes(norm(q.trim()))||(q&&qYear!==0&&qYear>=e.a&&qYear<=e.b)))}
+function search(){show('Tìm trong dòng thời gian','<input id="q" placeholder="Nhà Trần, 1288, 208 TCN…" oninput="find(this.value)"><div id="results"></div>');find('');$('q').focus()}
+window.onkeydown=e=>{if(e.key==='Escape'&&!modal.open)dismiss();if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();search()}}
+function help(){show('Cách khám phá','<p>Chọn Chi tiết cạnh tên dòng để xem các nhóm có dữ liệu. Kéo thước chung bên dưới để đổi khoảng năm hoặc kéo hai đầu để thu phóng. Ba dòng có cùng khoảng năm. Kéo một dòng để di chuyển tất cả. Chọn Triều đại để tìm tên vua hoặc mở từng triều. Dùng Bộ lọc để chuyển giữa Tinh gọn và Đầy đủ.</p><p>Vuốt thanh thời kỳ để chọn nhanh một giai đoạn. Chạm số mục dưới mỗi dòng để xem đầy đủ các mốc.</p><p>Chọn khoảng năm ở giữa thanh công cụ. Dùng nút + và − hoặc cuộn chuột trên dòng thời gian để zoom. Cuộn trên tên quốc gia để xem các dòng bên dưới. Trên điện thoại, chụm hoặc tách hai ngón tay. Kéo mép trên bảng chi tiết để đổi chiều cao.</p><p>Chọn Chỉ Việt Nam để xem các dòng chủ đề. Bấm tên dòng để xem toàn bộ mục trong khoảng năm, kể cả những mốc quá sát nhau. Năm ở dòng nhân vật là mốc hoạt động tiêu biểu.</p><p>Chạm vùng trống để đánh dấu năm. Chọn thanh triều đại để xem các mốc, rồi phóng vào nhà Trần để xem các đời vua.</p><p>Dữ liệu mẫu chọn lọc, chưa qua hội đồng duyệt. Các giai đoạn thế giới là khung so sánh. Dấu ≈ chỉ mốc ước lệ. Ảnh có tác giả và nguồn trong phần chú thích. Tranh minh họa AI được ghi riêng. Mục đã lưu dùng bộ nhớ trình duyệt. Dữ liệu dựa trên nguồn ghi trong từng bài. Wikisource chỉ dùng để đọc tác phẩm. Các giai đoạn có thể chồng lấn trong thực tế. Trục năm ưu tiên quá trình lịch sử chính và chỉ ra mốc giao thời trong phần tóm tắt.</p>')}
+function paint(){
+let c=$('land'),g=c.getContext('2d');c.width=1600;c.height=268;let seed=11,rand=()=>((seed=seed*16807%2147483647)/2147483647)
+g.fillStyle='#c65b42';g.beginPath();g.arc(1050,103,54,0,7);g.fill()
+for(let j=0;j<5;j++){
+let h=0
+for(let i=0;i<1600;i++){h=h*.98+(rand()-.5)*6;let y=130+j*28+Math.sin(i/110+j*4)*51+Math.sin(i/45+j)*19+h-60*Math.exp(-((i-1400)**2)/34000)
+let f=g.createLinearGradient(0,y,0,270);f.addColorStop(0,'rgba(70,91,76,'+(.22+j*.07)+')');f.addColorStop(1,'rgba(248,246,239,.8)');g.fillStyle=f;g.fillRect(i,y,1,270-y)
+}}
+g.strokeStyle='#564b3b';g.lineWidth=2
+for(let i=0;i<11;i++){let x=560+rand()*340,y=36+rand()*82,r=4+rand()*10;g.beginPath();g.moveTo(x-r,y-5);g.quadraticCurveTo(x,y-3,x,y+4);g.quadraticCurveTo(x+2,y-3,x+r,y-5);g.stroke()}
+let f=g.createLinearGradient(0,0,1600,0);f.addColorStop(0,'#f8f6ef');f.addColorStop(.45,'#f8f6ef00');f.addColorStop(.88,'#f8f6ef00');f.addColorStop(1,'#f8f6ef');g.fillStyle=f;g.fillRect(0,0,1600,268)
+}
+function initialLine(){
+ const hash=location.hash
+ if(['#bai-kinh','#ngay-le','#dai-thua'].includes(hash)){rows=[5];start=-680;end=500;year=-50;return true}
+ if(hash==='#phat-giao'){rows=[5];start=-680;end=2000;year=-623;return true}
+ if(hash==='#so-sanh-phat-giao'){rows=[0,1,5];start=-680;end=2000;year=-623;return true}
+ if(hash==='#chi-tiet-the-gioi'){rows=[1];start=950;end=1550;year=1288;return true}
+ if(hash==='#chi-tiet-trung-quoc'){rows=[2];start=580;end=1500;year=1288;return true}
+ if(hash==='#viet-nam'){rows=[0];start=939;end=1945;year=1288;return true}
+}
+initialLine()
+function openLessonHash(){
+ const tab=['','#bai-kinh','#ngay-le','#dai-thua'].indexOf(location.hash)
+ if(tab>0)faithIndex(tab)
+}
+openLessonHash()
+if(location.hash==='#luoc-do'&&!location.pathname.startsWith('/admin'))atlas()
+if(location.hash==='#trung-quoc')rows=[0,2]
+if(location.hash==='#the-gioi')rows=[0,1]
+window.addEventListener('hashchange',()=>{
+ if(location.pathname.startsWith('/admin'))return
+ if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}modal.close()
+ if(initialLine()){cat='';dismiss();openLessonHash();return}
+ rows=location.hash==='#trung-quoc'?[0,2]:location.hash==='#viet-nam'?[0]:[0,1];cat='';dismiss();home()
+})
+FEEDBACK_SCRIPT
+initFeedback()
+if(location.hash==='#trieu-dai'&&!location.pathname.startsWith('/admin'))houseIndex()
+if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThera()
+if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
+</script></html>

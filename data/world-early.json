@@ -1,0 +1,456 @@
+[
+  {
+    "title": "Từ săn bắt đến trồng trọt",
+    "start": -16000,
+    "end": -3200,
+    "type": "Giai đoạn",
+    "summary": "Trục bắt đầu ở khoảng 16.000 TCN để tiện so sánh, khi thời Đá cũ đã kéo dài từ rất lâu. Khoảng 12.000 năm trước, một số cộng đồng bắt đầu làm nông nghiệp. Quá trình này diễn ra vào những thời điểm khác nhau tùy vùng.",
+    "sources": [
+      {
+        "label": "UNESCO · Nghệ thuật hang động miền bắc Tây Ban Nha",
+        "url": "https://whc.unesco.org/en/list/310"
+      },
+      {
+        "label": "Smithsonian · Nông nghiệp và đời sống con người",
+        "url": "https://humanorigins.si.edu/education/fun-facts/how-strong-are-we"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đô thị và chữ viết cổ",
+    "start": -3200,
+    "end": -500,
+    "type": "Giai đoạn",
+    "summary": "Khung so sánh lấy chữ viết sơ kỳ ở Lưỡng Hà làm mốc. Các đô thị lưu vực sông Ấn và công trình ở Ai Cập cho thấy những cách tổ chức xã hội khác nhau. Mốc 500 TCN chỉ giúp chia trục để đọc.",
+    "sources": [
+      {
+        "label": "The Met · Nguồn gốc chữ viết",
+        "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+      },
+      {
+        "label": "The Met · Ai Cập thời Cổ vương quốc",
+        "url": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
+      },
+      {
+        "label": "UNESCO · Di tích khảo cổ Mohenjo-daro",
+        "url": "https://whc.unesco.org/en/list/138"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Các nhà nước cổ đại",
+    "start": -500,
+    "end": 476,
+    "type": "Giai đoạn",
+    "summary": "Từ khoảng 500 TCN, có thể đối chiếu nền dân chủ ở Athens với các đế chế Maurya, Tần và La Mã. Năm 476 đánh dấu biến động ở Tây Âu, không phải thời điểm kết thúc chung của các nền văn minh cổ.",
+    "sources": [
+      {
+        "label": "The Met · Hy Lạp cổ đại",
+        "url": "https://www.metmuseum.org/toah/ht/04/eusb.html"
+      },
+      {
+        "label": "The Met · Nam Á thiên niên kỷ I TCN",
+        "url": "https://www.metmuseum.org/toah/ht/04/ssa.html"
+      },
+      {
+        "label": "The Met · Nhà Tần (221–206 TCN)",
+        "url": "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"
+      },
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Từ La Mã đến Baghdad",
+    "start": 476,
+    "end": 1000,
+    "type": "Giai đoạn",
+    "summary": "Năm 476 đánh dấu sự kết thúc của Tây La Mã theo cách phân kỳ quen dùng. Trong cùng khoảng thời gian, cộng đồng Hồi giáo hình thành ở bán đảo Ả Rập, Baghdad trở thành kinh đô và các đô thị Maya phát triển ở châu Mỹ.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      },
+      {
+        "label": "The Met · Bán đảo Ả Rập, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wap.html"
+      },
+      {
+        "label": "The Met · Lưỡng Hà, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wam.html"
+      },
+      {
+        "label": "The Met · Thần linh trong nghệ thuật Maya",
+        "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 11
+  },
+  {
+    "title": "Các vương quốc và đế chế",
+    "start": 1000,
+    "end": 1300,
+    "type": "Giai đoạn",
+    "summary": "Khoảng 1000–1300 là khung đối chiếu giữa các khu vực. Ở Đông Nam Á có những kinh đô Khmer tại Angkor. Phía nam châu Phi có Đại Zimbabwe. Trên thảo nguyên châu Á, các bộ lạc Mông Cổ thống nhất năm 1206.",
+    "sources": [
+      {
+        "label": "UNESCO · Angkor",
+        "url": "https://whc.unesco.org/en/list/668"
+      },
+      {
+        "label": "UNESCO · Di tích Đại Zimbabwe",
+        "url": "https://whc.unesco.org/en/list/364"
+      },
+      {
+        "label": "National Geographic Education · Các đại hãn Mông Cổ",
+        "url": "https://education.nationalgeographic.org/resource/mongol-khans/"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 12
+  },
+  {
+    "title": "Giao lưu liên vùng",
+    "start": 1300,
+    "end": 1500,
+    "type": "Giai đoạn",
+    "summary": "Các mốc 1300 và 1500 là quy ước. Có thể theo dõi giao lưu qua hành trình của vua Mali đến Mecca, sự chuyển giao quyền lực ở Constantinople và chuyến vượt Đại Tây Dương của Columbus.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật và các đế quốc vùng Sahel",
+        "url": "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/inside-the-exhibition"
+      },
+      {
+        "label": "The Met · Đế quốc Ottoman",
+        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire"
+      },
+      {
+        "label": "The Met · Trung Mỹ và Caribe, 1400–1600",
+        "url": "https://www.metmuseum.org/toah/ht/08/canc.html"
+      }
+    ],
+    "approximate": true,
+    "replaceId": 13
+  },
+  {
+    "title": "Bước đầu làm nông nghiệp",
+    "start": -10000,
+    "end": -10000,
+    "type": "Văn hóa",
+    "summary": "Khoảng 12.000 năm trước, một số cộng đồng chuyển dần từ săn bắt và hái lượm sang làm nông. Việc định cư làm thay đổi nhịp lao động và đời sống hằng ngày.",
+    "sources": [
+      {
+        "label": "Smithsonian · Nông nghiệp và đời sống con người",
+        "url": "https://humanorigins.si.edu/education/fun-facts/how-strong-are-we"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Chữ viết sơ kỳ ở Lưỡng Hà",
+    "start": -3200,
+    "end": -3200,
+    "type": "Văn hóa",
+    "summary": "Những bảng đất sét thuộc văn hóa Uruk ghi lại các dấu hiệu tiền thân của chữ hình nêm. Mốc khoảng 3200 TCN chỉ một giai đoạn phát triển, không phải năm phát minh ra chữ viết.",
+    "sources": [
+      {
+        "label": "The Met · Nguồn gốc chữ viết",
+        "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đô thị Mohenjo-daro",
+    "start": -2600,
+    "end": -2600,
+    "type": "Văn hóa",
+    "summary": "Trong thiên niên kỷ III TCN, Mohenjo-daro ở lưu vực sông Ấn có các khu phố và công trình xây bằng gạch. Mốc năm minh họa giai đoạn đô thị cổ này phát triển.",
+    "sources": [
+      {
+        "label": "UNESCO · Di tích khảo cổ Mohenjo-daro",
+        "url": "https://whc.unesco.org/en/list/138"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đại kim tự tháp Giza",
+    "start": -2550,
+    "end": -2550,
+    "type": "Nghệ thuật",
+    "summary": "Đại kim tự tháp ở Giza gắn với pharaon Khufu của Ai Cập thời Cổ vương quốc. Mốc khoảng 2550 TCN dựa trên niên đại trị vì của ông.",
+    "sources": [
+      {
+        "label": "The Met · Ai Cập thời Cổ vương quốc",
+        "url": "https://www.metmuseum.org/essays/egypt-in-the-old-kingdom-ca-2649-2150-b-c"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Cải cách ở Athens",
+    "start": -508,
+    "end": -508,
+    "type": "Sự kiện",
+    "summary": "Trong khoảng 508–507 TCN, Cleisthenes tiến hành cải cách chính trị ở Athens, tiếp nối những thay đổi từ thời Solon và đặt nền móng cho thể chế dân chủ tại thành bang này.",
+    "sources": [
+      {
+        "label": "The Met · Hy Lạp cổ đại",
+        "url": "https://www.metmuseum.org/toah/ht/04/eusb.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Ashoka và Phật giáo",
+    "start": -260,
+    "end": -260,
+    "type": "Nhân vật",
+    "summary": "Vua Ashoka của đế quốc Maurya ở Nam Á chuyển sang Phật giáo sau chiến tranh Kalinga. Mốc khoảng 260 TCN gắn với biến cố đó.",
+    "sources": [
+      {
+        "label": "The Met · Nam Á thiên niên kỷ I TCN",
+        "url": "https://www.metmuseum.org/toah/ht/04/ssa.html"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Nhà Tần thống nhất Trung Hoa",
+    "start": -221,
+    "end": -221,
+    "type": "Sự kiện",
+    "summary": "Sau khi đánh bại các nước đối địch, vua Tần lấy hiệu Tần Thủy Hoàng. Trung Hoa bước sang thời kỳ đế chế thống nhất.",
+    "sources": [
+      {
+        "label": "The Met · Nhà Tần (221–206 TCN)",
+        "url": "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"
+      }
+    ]
+  },
+  {
+    "title": "Octavian nhận tước hiệu Augustus",
+    "start": -27,
+    "end": -27,
+    "type": "Sự kiện",
+    "summary": "Viện Nguyên lão La Mã trao tước hiệu Augustus cho Octavian. Đây là mốc thường dùng để mở đầu thời đế chế La Mã.",
+    "sources": [
+      {
+        "label": "The Met · Đế quốc La Mã",
+        "url": "https://www.metmuseum.org/essays/the-roman-empire-27-b-c-393-a-d"
+      }
+    ]
+  },
+  {
+    "title": "Nghệ thuật Maya cổ điển",
+    "start": 250,
+    "end": 250,
+    "type": "Nghệ thuật",
+    "summary": "Giai đoạn cổ điển của người Maya ở Trung Mỹ thường được đặt trong khoảng 250–900. Các nghệ nhân trong những đô thị hoàng gia thể hiện thế giới thần linh qua nhiều tác phẩm.",
+    "sources": [
+      {
+        "label": "The Met · Thần linh trong nghệ thuật Maya",
+        "url": "https://www.metmuseum.org/exhibitions/gods-divinity-maya-art"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Tây La Mã sụp đổ",
+    "start": 476,
+    "end": 476,
+    "type": "Sự kiện",
+    "summary": "Odoacer phế truất Romulus Augustulus và trở thành vua ở Ý. Sự kiện này thường được chọn làm mốc kết thúc đế chế La Mã ở phương Tây.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ý, năm 1–500",
+        "url": "https://www.metmuseum.org/toah/ht/05/eust.html"
+      }
+    ]
+  },
+  {
+    "title": "Cuộc di cư đến Medina",
+    "start": 622,
+    "end": 622,
+    "type": "Sự kiện",
+    "summary": "Muhammad cùng những người đi theo ông chuyển tới Medina. Cuộc di cư này, gọi là Hijra, mở đầu niên đại Hồi giáo.",
+    "sources": [
+      {
+        "label": "The Met · Bán đảo Ả Rập, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wap.html"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập Baghdad",
+    "start": 762,
+    "end": 762,
+    "type": "Sự kiện",
+    "summary": "Triều Abbasid lập kinh đô mới ở Baghdad, thuộc vùng Lưỡng Hà. Trung tâm chính trị của đế chế chuyển từ Syria về phía đông.",
+    "sources": [
+      {
+        "label": "The Met · Lưỡng Hà, 500–1000",
+        "url": "https://www.metmuseum.org/toah/ht/06/wam.html"
+      }
+    ]
+  },
+  {
+    "title": "Các kinh đô Angkor",
+    "start": 850,
+    "end": 850,
+    "type": "Nghệ thuật",
+    "summary": "Từ thế kỷ IX đến thế kỷ XV, các vua Khmer lần lượt xây dựng kinh đô tại vùng Angkor ở Campuchia ngày nay. Mốc minh họa thế kỷ IX, không phải năm xây đền Angkor Wat.",
+    "sources": [
+      {
+        "label": "UNESCO · Angkor",
+        "url": "https://whc.unesco.org/en/list/668"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Đại Zimbabwe",
+    "start": 1050,
+    "end": 1050,
+    "type": "Văn hóa",
+    "summary": "Dấu tích cư trú trên khu đồi đá ở Đại Zimbabwe trải dài từ thế kỷ XI đến thế kỷ XV. Những bức tường đá còn lại cho thấy quy mô xây dựng của cư dân miền nam châu Phi.",
+    "sources": [
+      {
+        "label": "UNESCO · Di tích Đại Zimbabwe",
+        "url": "https://whc.unesco.org/en/list/364"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Trận Hastings",
+    "start": 1066,
+    "end": 1066,
+    "type": "Sự kiện",
+    "summary": "Ngày 14 tháng 10, quân của William xứ Normandy đánh bại vua Harold II trong trận Hastings. Thắng lợi mở đường cho cuộc chinh phục nước Anh của người Norman.",
+    "sources": [
+      {
+        "label": "English Heritage · Trận Hastings năm 1066",
+        "url": "https://www.english-heritage.org.uk/visit/places/1066-battle-of-hastings-abbey-and-battlefield/history-and-stories/history/"
+      }
+    ],
+    "replaceId": 45
+  },
+  {
+    "title": "Thành Cát Tư Hãn",
+    "start": 1206,
+    "end": 1206,
+    "type": "Nhân vật",
+    "summary": "Tại hội nghị các thủ lĩnh năm 1206, các bộ lạc trên thảo nguyên Mông Cổ thống nhất dưới quyền Temüjin và xác nhận tước hiệu Thành Cát Tư Hãn của ông.",
+    "sources": [
+      {
+        "label": "National Geographic Education · Các đại hãn Mông Cổ",
+        "url": "https://education.nationalgeographic.org/resource/mongol-khans/"
+      }
+    ],
+    "replaceId": 48
+  },
+  {
+    "title": "Đại hiến chương Magna Carta",
+    "start": 1215,
+    "end": 1215,
+    "type": "Sự kiện",
+    "summary": "Tại Anh, vua John chấp thuận các điều khoản của Magna Carta. Văn kiện nêu nguyên tắc nhà vua và chính quyền phải tuân theo pháp luật.",
+    "sources": [
+      {
+        "label": "Quốc hội Anh · Magna Carta",
+        "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/"
+      }
+    ],
+    "replaceId": 46
+  },
+  {
+    "title": "Mansa Musa hành hương",
+    "start": 1324,
+    "end": 1324,
+    "type": "Nhân vật",
+    "summary": "Vua Mansa Musa của Mali đi qua Cairo trên đường hành hương đến Mecca. Hành trình giúp mở rộng quan hệ giữa Tây Phi và các vùng khác trong thế giới Hồi giáo.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật và các đế quốc vùng Sahel",
+        "url": "https://www.metmuseum.org/exhibitions/sahel-art-empire-sahara/inside-the-exhibition"
+      }
+    ]
+  },
+  {
+    "title": "Dịch hạch ở châu Âu",
+    "start": 1348,
+    "end": 1348,
+    "type": "Sự kiện",
+    "summary": "Khoảng năm 1348, đợt dịch hạch được gọi là Cái chết Đen hoành hành ở châu Âu. Những đợt dịch khác còn tái diễn trong nhiều thập kỷ.",
+    "sources": [
+      {
+        "label": "The Met · Nghệ thuật trung đại – tài liệu cho giáo viên",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Medieval_Art_A_Resource_for_Educators.pdf#page=190"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Machu Picchu của người Inca",
+    "start": 1450,
+    "end": 1450,
+    "type": "Nghệ thuật",
+    "summary": "Người Inca xây dựng Machu Picchu ở vùng núi Andes, Peru ngày nay, trong thế kỷ XV. Mốc 1450 minh họa cho thế kỷ này, không xác định năm khởi công.",
+    "sources": [
+      {
+        "label": "UNESCO · Thánh địa Machu Picchu",
+        "url": "https://whc.unesco.org/en/list/274"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Constantinople thất thủ",
+    "start": 1453,
+    "end": 1453,
+    "type": "Sự kiện",
+    "summary": "Quân Ottoman dưới quyền Sultan Mehmed II chiếm Constantinople, kinh đô của đế chế Byzantine. Thành phố nay là Istanbul ở Thổ Nhĩ Kỳ.",
+    "sources": [
+      {
+        "label": "The Met · Đế quốc Ottoman",
+        "url": "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire"
+      }
+    ],
+    "replaceId": 47
+  },
+  {
+    "title": "Kinh Thánh Gutenberg",
+    "start": 1455,
+    "end": 1455,
+    "type": "Văn hóa",
+    "summary": "Khoảng 1454–1455, Johannes Gutenberg và Johann Fust in Kinh Thánh tại Mainz. Đây là một dấu mốc của kỹ thuật in sách bằng chữ rời ở châu Âu.",
+    "sources": [
+      {
+        "label": "Thư viện Quốc hội Hoa Kỳ · Kinh Thánh Gutenberg",
+        "url": "https://guides.loc.gov/gutenberg"
+      }
+    ],
+    "approximate": true
+  },
+  {
+    "title": "Columbus đến vùng Caribe",
+    "start": 1492,
+    "end": 1492,
+    "type": "Sự kiện",
+    "summary": "Ngày 12 tháng 10, đoàn thuyền của Christopher Columbus đến một đảo trong quần đảo Bahamas sau hành trình vượt Đại Tây Dương. Người bản địa đã sinh sống tại đây từ trước.",
+    "sources": [
+      {
+        "label": "The Met · Trung Mỹ và Caribe, 1400–1600",
+        "url": "https://www.metmuseum.org/toah/ht/08/canc.html"
+      }
+    ]
+  }
+]

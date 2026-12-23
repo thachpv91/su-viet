@@ -1,0 +1,15 @@
+#feedbackUI{color:var(--red);white-space:nowrap;font-weight:600}
+#grip .suggest{color:var(--red);font-weight:600}
+#message{width:100%;min-height:145px;border:1px solid var(--line);border-radius:8px;font:16px/1.5 Arial;padding:12px;margin-top:10px;resize:vertical}
+dialog .privacy{font-size:13px;color:#70695d}dialog a.box{display:inline-flex;align-items:center;text-decoration:none}
+#inbox{overflow:auto;padding:28px max(5%,calc((100% - 920px)/2));height:100%;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+#inbox h1{margin:24px 0 8px}#inbox .filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+#inbox input,#inbox select{font:inherit;border:1px solid var(--line);padding:9px 12px;border-radius:8px;background:#fffefa;color:inherit;max-width:100%}
+#inbox input{flex:1;min-width:220px}
+#inbox article,#inbox details{background:#fffefa;padding:18px 22px;border:1px solid var(--line);border-radius:12px;margin:14px 0}
+#inbox .meta,#notice{font-size:14px;color:#746a58}
+#inbox summary{font-weight:bold;cursor:pointer;color:var(--red)}
+#inbox .flex{flex-wrap:wrap;margin:8px 0}
+#inbox article p{white-space:pre-wrap}
+@media(max-width:700px){header{gap:9px}#feedbackUI{font-size:12px;padding:4px}header .brand{font-size:18px}header nav{gap:10px}#grip{font-size:13px}}
+@media(max-width:365px){header .brand svg{display:none}}

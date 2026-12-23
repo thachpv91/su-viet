@@ -1,0 +1,206 @@
+[
+  {
+    "id": 1610,
+    "start": -588,
+    "end": -588,
+    "title": "Đức Phật thành đạo",
+    "dateLabel": "Rằm Vesākha · truyền thống",
+    "summary": "Tại Bodhgayā, Đức Phật giác ngộ dưới cội bồ-đề. Vị trí trên trục được ước tính từ truyền thống 45 năm giáo hóa và mốc nhập Niết-bàn 543 TCN. Năm tuyệt đối còn được tranh luận.",
+    "topic": "theravada",
+    "sources": [
+      {
+        "label": "Ñāṇamoli · Ba bài pháp đầu tiên",
+        "url": "https://accesstoinsight.org/lib/authors/nanamoli/wheel017"
+      },
+      {
+        "label": "Access to Insight · Các ngày lễ và Uposatha",
+        "url": "https://accesstoinsight.org/ptf/dhamma/sila/uposatha"
+      },
+      {
+        "label": "Niên biểu Theravāda",
+        "url": "https://accesstoinsight.org/history"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1611,
+    "start": -588,
+    "end": -588,
+    "title": "Kinh Chuyển Pháp Luân · SN 56.11",
+    "dateLabel": "Rằm Āsāḷha",
+    "summary": "Rằm Āsāḷha · khoảng hai tháng sau khi thành đạo. Tại vườn Nai ở Isipatana, gần Vārāṇasī, Đức Phật giảng cho năm người từng cùng tu khổ hạnh. Bài kinh trình bày Trung đạo, Bát chánh đạo và Tứ thánh đế. Mốc năm trên trục chỉ để định vị theo niên đại truyền thống.",
+    "topic": "theravada",
+    "sources": [
+      {
+        "label": "Đọc bản dịch tiếng Anh · SN 56.11",
+        "url": "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
+      },
+      {
+        "label": "Ñāṇamoli · Ba bài pháp đầu tiên",
+        "url": "https://accesstoinsight.org/lib/authors/nanamoli/wheel017"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1612,
+    "start": -588,
+    "end": -588,
+    "title": "Kinh Vô Ngã Tướng · SN 22.59",
+    "dateLabel": "Bài pháp thứ hai",
+    "summary": "Bài giảng thứ hai · sau khi chuyển pháp luân. Vẫn tại vườn Nai, Đức Phật hướng năm vị đệ tử xem xét sắc, thọ, tưởng, hành và thức. Bài kinh hỏi liệu có thể coi những gì biến đổi và ngoài quyền kiểm soát là tự ngã hay không. Mốc năm trên trục chỉ để định vị theo niên đại truyền thống.",
+    "topic": "theravada",
+    "sources": [
+      {
+        "label": "Đọc bản dịch tiếng Anh · SN 22.59",
+        "url": "https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html"
+      },
+      {
+        "label": "Ñāṇamoli · Ba bài pháp đầu tiên",
+        "url": "https://accesstoinsight.org/lib/authors/nanamoli/wheel017"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1613,
+    "start": -588,
+    "end": -588,
+    "title": "Kinh Lửa · SN 35.28",
+    "dateLabel": "Vài tháng sau",
+    "summary": "Vài tháng sau hai bài giảng đầu. Tại Gayāsīsa, vùng Gayā, Đức Phật thuyết cho một nghìn vị tỳ-kheo. Hình ảnh lửa diễn tả cách tham, sân và si chi phối trải nghiệm qua sáu giác quan. Mốc năm trên trục chỉ để định vị theo niên đại truyền thống.",
+    "topic": "theravada",
+    "sources": [
+      {
+        "label": "Đọc bản dịch tiếng Anh · SN 35.28",
+        "url": "https://accesstoinsight.org/tipitaka/sn/sn35/sn35.028.nymo.html"
+      },
+      {
+        "label": "Ñāṇamoli · Ba bài pháp đầu tiên",
+        "url": "https://accesstoinsight.org/lib/authors/nanamoli/wheel017"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1615,
+    "start": -543,
+    "end": -543,
+    "title": "Kinh Đại Bát Niết-bàn · DN 16",
+    "dateLabel": "Cuối đời · truyền thống",
+    "summary": "Hành trình cuối đời · kết thúc tại Kusinārā. Bản kinh Pāli thuật nhiều cuộc đối thoại trên chặng đường cuối, qua Vesālī và Beluva đến Kusinārā. Kinh ghi lại những lời căn dặn trước khi Đức Phật nhập Niết-bàn. Mốc năm trên trục chỉ để định vị theo niên đại truyền thống.",
+    "topic": "theravada",
+    "sources": [
+      {
+        "label": "Đọc bản dịch tiếng Anh · DN 16",
+        "url": "https://accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html"
+      },
+      {
+        "label": "Access to Insight · Các ngày lễ và Uposatha",
+        "url": "https://accesstoinsight.org/ptf/dhamma/sila/uposatha"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1620,
+    "start": -50,
+    "end": -50,
+    "title": "Đại thừa dần hình thành",
+    "dateLabel": "Khoảng thế kỷ I TCN",
+    "summary": "Các nhà nghiên cứu thường đặt sự xuất hiện của những phong trào Đại thừa đầu tiên vào khoảng thế kỷ I TCN, nhiều thế kỷ sau thời Đức Phật. Nhiều cộng đồng cùng phát triển lý tưởng Bồ-tát và tiếp nhận các kinh Đại thừa. Thời điểm và hoàn cảnh cụ thể vẫn được nghiên cứu. Điểm giữa thế kỷ trên trục chỉ là mốc minh họa.",
+    "topic": "mahayana",
+    "sources": [
+      {
+        "label": "Oxford Bibliographies · Mahayana",
+        "url": "https://academic.oup.com/reference/62340/reference-article-abstract/554140598"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1621,
+    "start": 100,
+    "end": 100,
+    "title": "Văn bản Đại thừa ở Gandhāra",
+    "dateLabel": "Thế kỷ I–II CN",
+    "summary": "Các văn bản bằng tiếng Gāndhārī tìm thấy ở miền bắc Pakistan cho thấy kinh Đại thừa đã lưu hành trong những thế kỷ đầu Công nguyên. Niên đại bản chép cho biết văn bản đã tồn tại vào lúc ấy. Thời điểm biên soạn ban đầu có thể sớm hơn.",
+    "topic": "mahayana",
+    "sources": [
+      {
+        "label": "Oxford Bibliographies · Mahayana",
+        "url": "https://academic.oup.com/reference/62340/reference-article-abstract/554140598"
+      }
+    ],
+    "type": "Văn hóa",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1622,
+    "start": 179,
+    "end": 179,
+    "title": "Dịch Kinh Ban Châu Tam Muội",
+    "dateLabel": "Năm 179",
+    "summary": "Chi Lâu Ca Sấm (Lokakṣema) và Trúc Phật Sóc tham gia dịch Kinh Ban Châu Tam Muội tại Lạc Dương. Bản dịch là một dấu mốc của việc truyền kinh Đại thừa sang Trung Quốc. Năm 179 là năm hoàn thành bản dịch.",
+    "topic": "mahayana",
+    "sources": [
+      {
+        "label": "Institute of Buddhist Studies · Bản dịch của Lokakṣema",
+        "url": "https://www.shin-ibs.edu/documents/pwj3-3/11MC3.pdf#page=1"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  },
+  {
+    "id": 1623,
+    "start": 406,
+    "end": 406,
+    "title": "Cưu Ma La Thập dịch Kinh Pháp Hoa",
+    "dateLabel": "Năm 406",
+    "summary": "Cưu Ma La Thập (Kumārajīva) dịch Kinh Pháp Hoa sang chữ Hán. Bản dịch này có ảnh hưởng sâu rộng ở Đông Á. Kinh đã được truyền đến Trung Quốc từ thế kỷ III.",
+    "topic": "mahayana",
+    "sources": [
+      {
+        "label": "Columbia University Press · The Essential Lotus",
+        "url": "https://cup.columbia.edu/book/the-essential-lotus/9780231125079/"
+      }
+    ],
+    "type": "Sự kiện",
+    "country": 1,
+    "status": "sample",
+    "color": 1,
+    "revision": 1
+  }
+]

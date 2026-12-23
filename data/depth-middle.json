@@ -1,0 +1,600 @@
+{
+  "campaigns": [
+    {
+      "id": 42,
+      "period": 5,
+      "title": "Từ Bình Lệ Nguyên đến Đông Bộ Đầu",
+      "steps": [
+        {
+          "when": "17/1/1258",
+          "place": "Bình Lệ Nguyên, Bình Xuyên",
+          "lat": 21.31,
+          "lon": 105.65,
+          "text": "Trần Thái Tông đưa quân lên chặn quân Mông Cổ. Trước sức ép của kỵ binh đối phương, quân Trần rút khỏi cánh đồng để bảo toàn lực lượng."
+        },
+        {
+          "when": "18/1/1258",
+          "place": "Cầu Phù Lỗ",
+          "lat": 21.2,
+          "lon": 105.85,
+          "text": "Quân Trần đánh chặn ở cầu Phù Lỗ, làm chậm cuộc truy kích trên đường về kinh thành."
+        },
+        {
+          "when": "19/1/1258",
+          "place": "Thăng Long",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Triều đình rời kinh thành, đưa quân theo sông Hồng xuống phía nam. Đối phương chiếm được thành nhưng chưa đánh tan được chủ lực Đại Việt."
+        },
+        {
+          "when": "29/1/1258",
+          "place": "Đông Bộ Đầu, bến sông Hồng",
+          "lat": 21.045,
+          "lon": 105.85,
+          "text": "Sau khi củng cố lực lượng, quân Trần đánh vào nơi quân Mông Cổ đóng bên sông. Cuộc phản công buộc đối phương rút khỏi Thăng Long."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Trận quyết chiến chiến lược ngày 24 Tết năm Mậu Ngọ",
+          "url": "https://www.qdnd.vn/ho-so-su-kien/trang-bao-xuan-2016/nguyet-san-su-kien-va-nhan-chung-xuan-binh-than-2016/tran-quyet-chien-chien-luoc-ngay-24-tet-nam-mau-ngo-465412"
+        },
+        {
+          "label": "Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225-1400)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html"
+        },
+        {
+          "label": "Trần Nhật Duật danh tướng xuất sắc triều Trần",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tran-nhat-duat-danh-tuong-xuat-sac-trieu-tran-504155"
+        }
+      ],
+      "span": "1258"
+    },
+    {
+      "id": 90,
+      "period": 5,
+      "title": "Phản công trên sông Hồng năm 1285",
+      "steps": [
+        {
+          "when": "Cuối tháng 5/1285",
+          "place": "Hàm Tử, Khoái Châu",
+          "lat": 20.84,
+          "lon": 105.93,
+          "text": "Trần Nhật Duật chỉ huy đánh cứ điểm Hàm Tử. Thắng lợi mở đường cho quân Trần tiến lên phía kinh thành."
+        },
+        {
+          "when": "Sau trận Hàm Tử",
+          "place": "Chương Dương, Thường Tín",
+          "lat": 20.83,
+          "lon": 105.91,
+          "text": "Lực lượng của Trần Nhật Duật tiếp ứng quân Trần Quang Khải đánh vào Chương Dương trên bờ bên kia sông Hồng."
+        },
+        {
+          "when": "Tháng 6/1285",
+          "place": "Thăng Long",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Từ các bến sông phía nam, quân Trần tiến vào giải phóng kinh thành. Một cánh quân Nguyên vẫn còn ở hạ lưu."
+        },
+        {
+          "when": "24/6/1285",
+          "place": "Tây Kết, Khoái Châu",
+          "lat": 20.77,
+          "lon": 105.97,
+          "text": "Quân Trần quay xuống hạ lưu, đánh cánh quân của Toa Đô ở Tây Kết, góp phần kết thúc cuộc kháng chiến lần thứ hai."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Trần Nhật Duật danh tướng xuất sắc triều Trần",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tran-nhat-duat-danh-tuong-xuat-sac-trieu-tran-504155"
+        },
+        {
+          "label": "Chiêu Minh Vương Trần Quang Khải",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html"
+        }
+      ],
+      "span": "1285"
+    },
+    {
+      "id": 43,
+      "period": 5,
+      "title": "Đường thủy từ Vạn Kiếp đến Bạch Đằng",
+      "steps": [
+        {
+          "when": "30/3/1288",
+          "place": "Vạn Kiếp, vùng Lục Đầu",
+          "lat": 21.12,
+          "lon": 106.3,
+          "text": "Thủy quân Nguyên rời căn cứ Vạn Kiếp để rút ra biển. Quân Trần tổ chức đánh chặn dọc tuyến sông."
+        },
+        {
+          "when": "Đầu tháng 4/1288",
+          "place": "Kính Chủ, sông Kinh Thầy",
+          "lat": 21.02,
+          "lon": 106.56,
+          "text": "Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông đặt sở chỉ huy ở vùng Kính Chủ. Quân Trần cản bước đoàn thuyền trên sông Kinh Thầy."
+        },
+        {
+          "when": "8/4/1288",
+          "place": "Trúc Động, sông Giá",
+          "lat": 20.96,
+          "lon": 106.64,
+          "text": "Đội thuyền đi trước tìm đường qua sông Giá. Quân Trần chặn được hướng này, buộc đối phương quay lại theo đường sông Đá Bạc."
+        },
+        {
+          "when": "9/4/1288",
+          "place": "Cửa sông Chanh, Bạch Đằng",
+          "lat": 20.92,
+          "lon": 106.79,
+          "text": "Thủy quân Nguyên lọt vào trận địa phục kích. Quân Trần phối hợp tiến công khi nước triều rút, đánh tan đoàn thuyền và bắt Ô Mã Nhi."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Chiến dịch Bạch Đằng năm 1288 đã diễn ra như thế nào?",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/chien-dich-bach-dang-nam-1288-da-dien-ra-nhu-the-nao-500930"
+        },
+        {
+          "label": "Trận Bạch Đằng (1288)",
+          "url": "https://ct.qdnd.vn/clb-chien-si/tran-bach-dang-1288-529330"
+        }
+      ],
+      "span": "1288"
+    },
+    {
+      "id": 171,
+      "period": 6,
+      "title": "Từ phòng tuyến Đa Bang đến cuộc rút lui của nhà Hồ",
+      "steps": [
+        {
+          "when": "Cuối năm 1406",
+          "place": "Chi Lăng, Lạng Sơn",
+          "lat": 21.62,
+          "lon": 106.55,
+          "text": "Một cánh quân Minh do Trương Phụ chỉ huy vượt qua tuyến phòng thủ ở vùng biên giới phía bắc rồi tiến về đồng bằng."
+        },
+        {
+          "when": "Đầu năm 1407",
+          "place": "Thành Đa Bang, vùng Ba Vì",
+          "lat": 21.23,
+          "lon": 105.41,
+          "text": "Trương Phụ và Mộc Thạnh tập trung lực lượng đánh thành. Quân nhà Hồ phản kích nhưng không giữ được điểm then chốt của phòng tuyến."
+        },
+        {
+          "when": "Tháng 1/1407",
+          "place": "Đông Đô",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Quân Minh chiếm Đông Đô. Triều đình nhà Hồ rút xuống vùng hạ lưu sông Hồng và tổ chức lại lực lượng."
+        },
+        {
+          "when": "Năm 1407",
+          "place": "Hàm Tử, Khoái Châu",
+          "lat": 20.84,
+          "lon": 105.93,
+          "text": "Quân nhà Hồ tiến lên phản công, gặp phục binh của quân Minh. Sau thất bại này, lực lượng còn lại tiếp tục rút về phía nam."
+        },
+        {
+          "when": "Năm 1407",
+          "place": "Vùng Hà Tĩnh",
+          "lat": 18.35,
+          "lon": 105.9,
+          "text": "Sau cuộc truy đuổi qua Thanh Hóa và Nghệ An, quân Minh lần lượt bắt Hồ Quý Ly và Hồ Hán Thương. Triều Hồ chấm dứt."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html"
+        },
+        {
+          "label": "Triều Hồ (1400 - 1407)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+        }
+      ],
+      "span": "1406–1407"
+    },
+    {
+      "id": 55,
+      "period": 7,
+      "title": "Khởi nghĩa Lam Sơn từ căn cứ đến thắng lợi",
+      "steps": [
+        {
+          "when": "1418",
+          "place": "Lam Sơn, Thanh Hóa",
+          "lat": 19.93,
+          "lon": 105.41,
+          "text": "Lê Lợi cùng các hào kiệt dựng cờ khởi nghĩa. Căn cứ buổi đầu ở miền núi phía tây Thanh Hóa bị nhiều đồn quân Minh bao vây."
+        },
+        {
+          "when": "Từ cuối năm 1424",
+          "place": "Miền tây Nghệ An",
+          "lat": 19.05,
+          "lon": 104.89,
+          "text": "Theo đề nghị của Nguyễn Chích, nghĩa quân chuyển hướng vào Nghệ An. Những thắng lợi liên tiếp giúp họ mở rộng vùng kiểm soát và có thêm nguồn tiếp tế."
+        },
+        {
+          "when": "1426",
+          "place": "Tốt Động – Chúc Động, Chương Mỹ",
+          "lat": 20.88,
+          "lon": 105.66,
+          "text": "Khi nghĩa quân tiến ra Bắc, thắng lợi ở Tốt Động và Chúc Động làm suy yếu lực lượng quân Minh bảo vệ Đông Quan."
+        },
+        {
+          "when": "Cuối năm 1426",
+          "place": "Bến Bồ Đề, bờ bắc sông Hồng",
+          "lat": 21.046,
+          "lon": 105.874,
+          "text": "Lê Lợi và Nguyễn Trãi chuyển đại bản doanh đến bờ sông đối diện thành Đông Quan. Nghĩa quân tiếp tục vây thành trong khi chuẩn bị đối phó viện binh."
+        },
+        {
+          "when": "10/12/1427",
+          "place": "Đông Quan",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Sau khi viện binh thất bại, Vương Thông cùng Lê Lợi dự hội thề. Những điều kiện rút quân được thống nhất, chấm dứt chiến tranh."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Tài trí của vua Lê Thái Tổ trong mười năm kháng chiến chống quân Minh (1418- 1427)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html"
+        },
+        {
+          "label": "Kế sách Nguyễn Chích",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/ke-sach-nguyen-chich-504036"
+        },
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        }
+      ],
+      "span": "1418–1427"
+    },
+    {
+      "id": 88,
+      "period": 7,
+      "title": "Chi Lăng – Xương Giang, chặn đường viện binh",
+      "steps": [
+        {
+          "when": "10/10/1427",
+          "place": "Chân núi Mã Yên, Chi Lăng",
+          "lat": 21.62,
+          "lon": 106.55,
+          "text": "Nghĩa quân vừa đánh vừa lui, dẫn kỵ binh Minh vào vùng đất lầy. Liễu Thăng tử trận trong trận phục kích."
+        },
+        {
+          "when": "15/10/1427",
+          "place": "Cần Trạm, vùng Kép",
+          "lat": 21.4,
+          "lon": 106.29,
+          "text": "Đạo viện binh tiếp tục tiến về phía Đông Quan nhưng bị đánh chặn lần nữa. Lương Minh, người thay Liễu Thăng chỉ huy, cũng tử trận."
+        },
+        {
+          "when": "3/11/1427",
+          "place": "Cánh đồng Xương Giang",
+          "lat": 21.3,
+          "lon": 106.21,
+          "text": "Thành Xương Giang đã bị nghĩa quân hạ từ trước. Không có thành để cố thủ, đoàn viện binh phải đóng ngoài đồng và bị đánh bại trong cuộc tổng công kích."
+        },
+        {
+          "when": "Tháng 12/1427",
+          "place": "Đông Quan",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Không còn hy vọng được tiếp viện, Vương Thông chấp nhận rút quân. Chiến thắng ở phía bắc dẫn đến cuộc thương lượng tại Đông Quan."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Chiến thắng Chi Lăng- Xương Giang (8- 10 đến 3-11- 1427)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68077/chien-thang-chi-lang-xuong-giang-8-10-djen-3-11-1427.html"
+        },
+        {
+          "label": "Chiến dịch Chi Lăng - Xương Giang đã diễn ra như thế nào?",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/chien-dich-chi-lang-xuong-giang-da-dien-ra-nhu-the-nao-500761"
+        },
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        }
+      ],
+      "span": "1427"
+    }
+  ],
+  "relations": [
+    {
+      "a": 71,
+      "b": 28,
+      "period": 5,
+      "text": "Lý Chiêu Hoàng kết hôn với Trần Cảnh rồi nhường ngôi cho ông. Trần Cảnh trở thành vua Trần Thái Tông.",
+      "sources": [
+        {
+          "label": "Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225-1400)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html"
+        }
+      ]
+    },
+    {
+      "a": 28,
+      "b": 29,
+      "period": 5,
+      "text": "Năm 1258, Trần Thái Tông nhường ngôi cho con là Trần Thánh Tông rồi làm Thái thượng hoàng.",
+      "sources": [
+        {
+          "label": "Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225-1400)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html"
+        }
+      ]
+    },
+    {
+      "a": 28,
+      "b": 93,
+      "period": 5,
+      "text": "Trần Quang Khải là con của Trần Thái Tông. Đến năm 1285, ông chỉ huy quân Trần đánh Chương Dương.",
+      "sources": [
+        {
+          "label": "Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225-1400)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html"
+        },
+        {
+          "label": "Trần Nhật Duật danh tướng xuất sắc triều Trần",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tran-nhat-duat-danh-tuong-xuat-sac-trieu-tran-504155"
+        }
+      ]
+    },
+    {
+      "a": 29,
+      "b": 92,
+      "period": 5,
+      "text": "Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông cùng chỉ huy lực lượng đánh chặn thủy quân Nguyên ở vùng Kính Chủ năm 1288.",
+      "sources": [
+        {
+          "label": "Chiến dịch Bạch Đằng năm 1288 đã diễn ra như thế nào?",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/chien-dich-bach-dang-nam-1288-da-dien-ra-nhu-the-nao-500930"
+        }
+      ]
+    },
+    {
+      "a": 92,
+      "b": 31,
+      "period": 5,
+      "text": "Trần Anh Tông là con trưởng của Trần Nhân Tông. Khi Trần Anh Tông làm vua, cha ông vẫn tham gia việc triều chính với tư cách Thái thượng hoàng.",
+      "sources": [
+        {
+          "label": "Vua Trần Anh Tông suýt 'rước họa' vì... 'mê' rượu",
+          "url": "https://baotanglichsu.vn/vi/Articles/2001/65956/vua-tran-anh-tong-suyt-ruoc-hoa-vi-me-ruou.html"
+        }
+      ]
+    },
+    {
+      "a": 52,
+      "b": 93,
+      "period": 5,
+      "text": "Trần Hưng Đạo giữ quyền tổng chỉ huy quân đội. Trần Quang Khải là một trong các tướng chủ chốt cùng ông tổ chức kháng chiến chống Nguyên.",
+      "sources": [
+        {
+          "label": "Chiêu Minh Vương Trần Quang Khải",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html"
+        },
+        {
+          "label": "Danh nhân Việt Nam sinh năm Sửu",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/5187/danh-nhan-viet-nam-sinh-nam-suu.html"
+        }
+      ]
+    },
+    {
+      "a": 36,
+      "b": 39,
+      "period": 5,
+      "text": "Trần Thuận Tông là con út của Trần Nghệ Tông. Sau khi nhường ngôi, Trần Nghệ Tông vẫn giữ vai trò quan trọng trong triều.",
+      "sources": [
+        {
+          "label": "Hồ Quý Ly và kế sách đối phó thù trong giặc ngoài",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/13119/ho-quy-ly-va-ke-sach-djoi-pho-thu-trong-giac-ngoai.html"
+        }
+      ]
+    },
+    {
+      "a": 39,
+      "b": 170,
+      "period": 5,
+      "text": "Trần Thuận Tông kết hôn với con gái Hồ Quý Ly. Trong triều, Hồ Quý Ly nắm quyền phụ chính.",
+      "sources": [
+        {
+          "label": "Hồ Quý Ly và kế sách đối phó thù trong giặc ngoài",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/13119/ho-quy-ly-va-ke-sach-djoi-pho-thu-trong-giac-ngoai.html"
+        }
+      ]
+    },
+    {
+      "a": 40,
+      "b": 170,
+      "period": 6,
+      "text": "Hồ Quý Ly buộc Trần Thiếu Đế nhường ngôi năm 1400, chấm dứt triều Trần và lập triều Hồ.",
+      "sources": [
+        {
+          "label": "Những vị vua “có cũng như không” trong sử Việt",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14998/nhung-vi-vua-co-cung-nhu-khong-trong-su-viet.html"
+        },
+        {
+          "label": "Triều Hồ (1400 - 1407)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+        }
+      ]
+    },
+    {
+      "a": 170,
+      "b": 304,
+      "period": 6,
+      "text": "Hồ Hán Thương nối ngôi Hồ Quý Ly. Cả hai cùng tham gia cuộc kháng chiến chống quân Minh và bị bắt năm 1407.",
+      "sources": [
+        {
+          "label": "Triều Hồ (1400 - 1407)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+        },
+        {
+          "label": "Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html"
+        }
+      ]
+    },
+    {
+      "a": 173,
+      "b": 94,
+      "period": 7,
+      "text": "Lê Lợi và Nguyễn Trãi chuyển đại bản doanh nghĩa quân Lam Sơn tới bến Bồ Đề cuối năm 1426 để chỉ đạo cuộc vây thành Đông Quan.",
+      "sources": [
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        }
+      ]
+    },
+    {
+      "a": 76,
+      "b": 94,
+      "period": 9,
+      "text": "Năm 1464, Lê Thánh Tông ban chiếu giải oan cho Nguyễn Trãi, hơn hai thập kỷ sau vụ án Lệ Chi Viên.",
+      "sources": [
+        {
+          "label": "Nguyễn Trãi - anh hùng dân tộc, danh nhân văn hóa (1380 - 1442)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": 5,
+      "text": "Muốn hiểu vì sao có hai người cùng chỉ huy trong một chiến dịch, hãy xem cách nhà Trần chuyển giao ngôi vua. Năm 1258, Trần Thái Tông nhường ngôi cho con và trở thành Thái thượng hoàng. Ba mươi năm sau, tại Kính Chủ, chính Trần Thánh Tông trong vai trò Thượng hoàng lại cùng con là Trần Nhân Tông chỉ huy đánh chặn quân Nguyên.",
+      "sources": [
+        {
+          "label": "Trần Thái Tông, vị vua đầu tiên trong Triều Trần (1225-1400)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14320/tran-thai-tong-vi-vua-djau-tien-trong-trieu-tran-1225-1400.html"
+        },
+        {
+          "label": "Chiến dịch Bạch Đằng năm 1288 đã diễn ra như thế nào?",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/chien-dich-bach-dang-nam-1288-da-dien-ra-nhu-the-nao-500930"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Triều Hồ chỉ tồn tại bảy năm nhưng một số thay đổi thường gắn với triều đại này đã diễn ra từ cuối thời Trần. Hồ Quý Ly cho phát hành tiền giấy năm 1396. Thành Tây Đô được xây năm 1397, ba năm trước khi nơi đây trở thành kinh đô của nhà Hồ.",
+      "sources": [
+        {
+          "label": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+        },
+        {
+          "label": "Triều Hồ (1400 - 1407)",
+          "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Đông Đô được đổi tên thành Đông Quan dưới thời Minh. Đến cuối năm 1426, nơi đây trở thành tâm điểm của cuộc khởi nghĩa Lam Sơn. Nghĩa quân bao vây thành nhưng dành lực lượng đánh các đạo viện binh từ phía bắc. Việc cắt đứt nguồn tiếp viện khiến tình thế trong thành thay đổi.",
+      "sources": [
+        {
+          "label": "Lễ kỷ niệm 600 năm khởi nghĩa Lam Sơn và 590 năm đức vua Lê Thái Tổ đăng quang",
+          "url": "https://baotanglichsu.vn/vi/Articles/3091/55804/le-ky-niem-600-nam-khoi-nghia-lam-son-va-590-nam-djuc-vua-le-thai-to-djang-quang.html"
+        },
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        },
+        {
+          "label": "Chiến thắng Chi Lăng- Xương Giang (8- 10 đến 3-11- 1427)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68077/chien-thang-chi-lang-xuong-giang-8-10-djen-3-11-1427.html"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Hai mốc thường đứng cạnh nhau trong sách sử có ý nghĩa khác nhau. Hội thề Đông Quan tháng 12 năm 1427 đặt ra điều kiện rút quân. Việc Lê Lợi lên ngôi năm 1428 đánh dấu sự hình thành triều đại mới sau chiến tranh.",
+      "sources": [
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        },
+        {
+          "label": "Tài trí của vua Lê Thái Tổ trong mười năm kháng chiến chống quân Minh (1418- 1427)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Bia tiến sĩ cho thấy triều Lê sơ coi trọng việc học và thi cử ra sao. Năm 1484, Lê Thánh Tông cho dựng những tấm bia đầu tiên. Trong số đó có bia ghi khoa thi năm 1442. Khi đọc văn bia, cần phân biệt năm tổ chức khoa thi và năm dựng bia tưởng nhớ người đỗ.",
+      "sources": [
+        {
+          "label": "Trưng bày chuyên đề \"Hình tượng rồng trên bia Tiến sĩ\"",
+          "url": "https://baotanglichsu.vn/vi/Articles/3091/74839/trung-bay-chuyen-dje-hinh-tuong-rong-tren-bia-tien-si.html"
+        },
+        {
+          "label": "Bia Tiến sĩ Văn Miếu là Di sản tư liệu thế giới",
+          "url": "https://baotanglichsu.vn/VI/Articles/3091/6047/bia-tien-si-van-mieu-la-di-san-tu-lieu-the-gioi.html"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "text": "Sau những năm chỉ huy kháng chiến, Trần Nhân Tông chú trọng việc phục hồi đời sống. Triều đình khuyến khích khai khẩn, mở mang thủy lợi và giảm gánh nặng tô thuế cho những vùng bị chiến tranh tàn phá.",
+      "sources": [
+        {
+          "label": "Tọa đàm khoa học và trưng bày chuyên đề “Từ Hoàng cung Thăng Long đến Thánh địa Trúc Lâm, hành trình từ đấng Minh quân đến Đức Phật hoàng”",
+          "url": "https://baotanglichsu.vn/vi/Articles/3091/69155/toa-djam-khoa-hoc-va-trung-bay-chuyen-dje-tu-hoang-cung-thang-long-djen-thanh-djia-truc-lam-hanh-trinh-tu-djang-minh-quan-djen-djuc-phat-hoang.html"
+        },
+        {
+          "label": "Chiến dịch Bạch Đằng năm 1288 đã diễn ra như thế nào?",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/chien-dich-bach-dang-nam-1288-da-dien-ra-nhu-the-nao-500930"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "text": "Trần Quang Khải được phong tước Chiêu Minh Đại vương dưới triều Trần Thánh Tông. Trong cuộc phản công năm 1285, lực lượng của ông phối hợp với Trần Nhật Duật đánh Chương Dương rồi tiến về Thăng Long.",
+      "sources": [
+        {
+          "label": "Danh nhân Việt Nam sinh năm Sửu",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/5187/danh-nhan-viet-nam-sinh-nam-suu.html"
+        },
+        {
+          "label": "Trần Nhật Duật danh tướng xuất sắc triều Trần",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tran-nhat-duat-danh-tuong-xuat-sac-trieu-tran-504155"
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "text": "Quyết định chuyển hướng vào Nghệ An năm 1424 cho thấy vai trò của việc lựa chọn địa bàn. Lê Lợi tiếp thu đề nghị của Nguyễn Chích, một tướng đã đưa lực lượng riêng về gia nhập nghĩa quân. Từ đây Lam Sơn thoát dần thế bị vây quanh căn cứ ban đầu.",
+      "sources": [
+        {
+          "label": "Kế sách Nguyễn Chích",
+          "url": "https://sknc.qdnd.vn/chuyen-xua-nay/ke-sach-nguyen-chich-504036"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "text": "Cuối năm 1426, Nguyễn Trãi cùng Lê Lợi đặt đại bản doanh ở Bồ Đề. Sau chiến thắng, ông viết Bình Ngô đại cáo. Đặt đoạn kể về Chi Lăng và Xương Giang bên cạnh lược đồ các trận đánh giúp nhận ra những địa danh được nhắc đến trong tác phẩm.",
+      "sources": [
+        {
+          "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+        },
+        {
+          "label": "Chiến thắng Chi Lăng- Xương Giang (8- 10 đến 3-11- 1427)",
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68077/chien-thang-chi-lang-xuong-giang-8-10-djen-3-11-1427.html"
+        },
+        {
+          "label": "Nguyễn Trãi - anh hùng dân tộc, danh nhân văn hóa (1380 - 1442)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+        }
+      ]
+    }
+  ]
+}

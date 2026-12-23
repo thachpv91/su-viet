@@ -1,0 +1,988 @@
+[
+  {
+    "title": "Pháp xâm lược Việt Nam",
+    "start": 1858,
+    "end": 1884,
+    "type": "Giai đoạn",
+    "summary": "Từ Đà Nẵng, chiến sự lan vào Nam Kỳ rồi ra Bắc Kỳ. Trong khi quân dân nhiều nơi tiếp tục chiến đấu, triều Nguyễn lần lượt ký các hòa ước, cuối cùng thừa nhận chế độ bảo hộ của Pháp.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng vào thành Đà Nẵng",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Hòa ước Nhâm Tuất (1862), hòa ước bất bình đẳng “ đầu tiên” giữa Việt Nam và Pháp",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68017/hoa-uoc-nham-tuat-1862-hoa-uoc-bat-binh-djang-djau-tien-giua-viet-nam-va-phap.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 129 năm (6/6/1884-6/6/2013)-Triều đình Nguyễn ký Hòa ước Giáp Thân 1884 (còn có tên khác là Hòa ước Patenotre ) với thực dân Pháp.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/14428/cach-djay-129-nam-6-6-1884-6-6-2013-trieu-djinh-nguyen-ky-hoa-uoc-giap-than-1884-con-co-ten-khac-la-hoa-uoc-patenotre-voi-thuc-dan-phap.html"
+      }
+    ]
+  },
+  {
+    "title": "Phong trào yêu nước thời thuộc địa",
+    "start": 1884,
+    "end": 1919,
+    "type": "Giai đoạn",
+    "summary": "Sau Hòa ước Giáp Thân, các cuộc khởi nghĩa vẫn tiếp diễn. Pháp đẩy mạnh khai thác thuộc địa. Đầu thế kỷ XX, nhiều sĩ phu tìm đường giành độc lập qua du học, mở trường và cải cách xã hội.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 129 năm (6/6/1884-6/6/2013)-Triều đình Nguyễn ký Hòa ước Giáp Thân 1884 (còn có tên khác là Hòa ước Patenotre ) với thực dân Pháp.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/14428/cach-djay-129-nam-6-6-1884-6-6-2013-trieu-djinh-nguyen-ky-hoa-uoc-giap-than-1884-con-co-ten-khac-la-hoa-uoc-patenotre-voi-thuc-dan-phap.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Dụ Cần Vương: Đỉnh cao của truyền thống yêu nước",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Quá trình hình thành và vai trò của hệ thống đường thuộc địa Đông Dương thời Pháp thuộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/69513/qua-trinh-hinh-thanh-va-vai-tro-cua-he-thong-duong-thuoc-dia-dong-duong-thoi-phap-thuoc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Phong trào Đông Du (1905 – 1908)- Một hình thức xây dựng lực lượng cách mạng những năm đầu thế kỷ XX.",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/14624/phong-trao-djong-du-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-nam-djau-the-ky-xx.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Phan Châu Trinh – đại diện tri thức Việt Nam đầu thế kỷ XX",
+        "url": "https://baotanglichsu.vn/vi/Articles/2001/66932/phan-chau-trinh-djai-dien-tri-thuc-viet-nam-djau-the-ky-xx.html"
+      }
+    ]
+  },
+  {
+    "title": "Những con đường giành độc lập",
+    "start": 1919,
+    "end": 1930,
+    "type": "Giai đoạn",
+    "summary": "Sau Chiến tranh thế giới thứ nhất, phong trào yêu nước phát triển theo nhiều khuynh hướng. Từ việc đòi quyền dân sự tại Hội nghị Versailles, Nguyễn Ái Quốc chuyển sang vận động, đào tạo cán bộ và chuẩn bị thành lập Đảng Cộng sản Việt Nam.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 94 năm (18/6/1919-18/6/2013)- Nguyễn Ái Quốc gửi tới Hội nghị Vecxay (Versailles) bản yêu sách của nhân dân Việt Nam.",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 123 năm ngày sinh Chủ tịch Hồ Chí Minh (19/5/1890-19/5/2013)- Hành trình theo chân Bác (1911-1941).",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68015/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời - Bước ngoặt lịch sử của cách mạng Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Đấu tranh giành chính quyền",
+    "start": 1930,
+    "end": 1945,
+    "type": "Giai đoạn",
+    "summary": "Từ phong trào 1930–1931 đến vận động dân chủ 1936–1939, hình thức đấu tranh thay đổi theo tình thế. Việt Minh tập hợp lực lượng giành độc lập, tiến tới Tổng khởi nghĩa tháng Tám năm 1945.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Trưng bày chuyên đề \"Nghệ Tĩnh đỏ trong trái tim Người”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/74161/trung-bay-chuyen-dje-nghe-tinh-djo-trong-trai-tim-nguoi.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám – Đỉnh cao hội tụ sức mạnh “ý Đảng, lòng Dân”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/72435/cach-mang-thang-tam-djinh-cao-hoi-tu-suc-manh-y-djang-long-dan.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 19/5/1941: Thành lập Mặt trận Việt Minh",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68162/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám: Bản hùng ca bất diệt trong đấu tranh giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/74881/cach-mang-thang-tam-ban-hung-ca-bat-diet-trong-djau-tranh-giai-phong-dan-toc.html"
+      }
+    ]
+  },
+  {
+    "title": "Kiến quốc và kháng chiến chống Pháp",
+    "start": 1945,
+    "end": 1954,
+    "type": "Giai đoạn",
+    "summary": "Nước Việt Nam Dân chủ Cộng hòa vừa xây dựng bộ máy nhà nước vừa tổ chức kháng chiến. Từ Nam Bộ, cuộc chiến lan rộng toàn quốc. Thắng lợi ở Điện Biên Phủ tạo thuận lợi cho đàm phán tại Genève.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc tổng tuyển cử (6-1-1946) và Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/18900/cuoc-tong-tuyen-cu-6-1-1946-va-hien-phap-djau-tien-cua-nuoc-viet-nam-dan-chu-cong-hoa.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày Nam bộ kháng chiến 23-9-1945",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/61816/ngay-nam-bo-khang-chien-23-9-1945.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc kháng chiến chống thực dân Pháp (1946-1954)",
+        "url": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 70 năm ký kết Hiệp định Geneva (1954-2024) - Mốc son lịch sử của ngoại giao cách mạng Việt Nam: Bài 2: Trí tuệ và bản lĩnh Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/74817/ky-niem-70-nam-ky-ket-hiep-djinh-geneva-1954-2024-moc-son-lich-su-cua-ngoai-giao-cach-mang-viet-nam-bai-2-tri-tue-va-ban-linh-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Hai miền và kháng chiến chống Mỹ",
+    "start": 1954,
+    "end": 1975,
+    "type": "Giai đoạn",
+    "summary": "Sau Hiệp định Genève, đất nước tạm thời bị chia cắt. Miền Bắc xây dựng chủ nghĩa xã hội, chi viện cho miền Nam. Cuộc đấu tranh quân sự, chính trị và ngoại giao dẫn tới thắng lợi mùa Xuân 1975.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đề cương tuyên truyền kỷ niệm 70 năm CM Tháng Tám và Quốc khánh nước CHXHCN Việt Nam (2/9/1945-2/9/2015)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/18323/dje-cuong-tuyen-truyen-ky-niem-70-nam-cm-thang-tam-va-quoc-khanh-nuoc-chxhcn-viet-nam-2-9-1945-2-9-2015.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Chiến thắng 30/4 - Đỉnh cao chói lọi của sự nghiệp giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73875/chien-thang-30-4-djinh-cao-choi-loi-cua-su-nghiep-giai-phong-dan-toc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đường Trường Sơn - con đường nối hậu phương và tiền tuyến",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/18043/djuong-truong-son-con-djuong-noi-hau-phuong-va-tien-tuyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Thống nhất, xây dựng và bảo vệ đất nước",
+    "start": 1975,
+    "end": 1986,
+    "type": "Giai đoạn",
+    "summary": "Sau ngày 30/4/1975, hai miền hoàn thành thống nhất về mặt nhà nước năm 1976. Việt Nam khắc phục hậu quả chiến tranh, khôi phục kinh tế và chiến đấu bảo vệ biên giới Tây Nam, phía Bắc.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 38 năm (25/4/1976-25/4/2014)- Tổng tuyển cử bầu Quốc hội chung lần thứ 2",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/16239/ky-niem-38-nam-25-4-1976-25-4-2014-tong-tuyen-cu-bau-quoc-hoi-chung-lan-thu-2.html"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Giai đoạn 1976-1985: Đất nước thống nhất, Xây dựng và bảo vệ Tổ quốc XHCN - Cổng Thông tin điện tử Chính phủ",
+        "url": "https://chinhphu.vn/giai-doan-1976-1985-dat-nuoc-thong-nhat-xay-dung-va-bao-ve-to-quoc-xhcn/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-vi-1976-1981-2892"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Kinh tế - Xã hội - Cổng Thông tin điện tử Chính phủ",
+        "url": "https://vanban.chinhphu.vn/kinh-te-xa-hoi-68390"
+      },
+      {
+        "label": "Báo Nhân Dân · Tây Ninh những ngày chiến đấu bảo vệ biên giới Tây Nam",
+        "url": "https://nhandan.vn/tay-ninh-nhung-ngay-chien-dau-bao-ve-bien-gioi-tay-nam-post345919.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 40 năm Cuộc chiến đấu bảo vệ biên giới phía Bắc: Những ký ức không quên",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/69623/40-nam-cuoc-chien-djau-bao-ve-bien-gioi-phia-bac-nhung-ky-uc-khong-quen.html"
+      }
+    ]
+  },
+  {
+    "title": "Đổi mới và hội nhập",
+    "start": 1986,
+    "end": 2026,
+    "type": "Giai đoạn",
+    "summary": "Đại hội VI khởi đầu công cuộc Đổi mới. Cùng với chuyển biến trong nước, Việt Nam mở rộng quan hệ quốc tế qua ASEAN, APEC, WTO và các hiệp định thương mại. Quá trình này vẫn tiếp diễn.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Lịch sử - Cổng Thông tin điện tử Chính phủ",
+        "url": "https://vanban.chinhphu.vn/lich-su-68386"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Kỷ niệm 15 năm ngày Việt Nam gia nhập ASEAN",
+        "url": "https://vpcp.chinhphu.vn/ky-niem-15-nam-ngay-viet-nam-gia-nhap-asean-1154787.htm"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Hiệp định EVFTA có hiệu lực từ 1/8",
+        "url": "https://baochinhphu.vn/hiep-dinh-evfta-co-hieu-luc-tu-1-8-102274872.htm"
+      }
+    ],
+    "ongoing": true
+  },
+  {
+    "title": "Liên quân Pháp – Tây Ban Nha đánh Đà Nẵng",
+    "start": 1858,
+    "end": 1858,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/9, liên quân nổ súng vào Đà Nẵng. Cuộc kháng cự tại đây khiến Pháp không thể nhanh chóng tiến ra kinh đô Huế như dự tính.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng vào thành Đà Nẵng",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+      }
+    ]
+  },
+  {
+    "title": "Văn tế nghĩa sĩ Cần Giuộc",
+    "start": 1861,
+    "end": 1861,
+    "type": "Văn học",
+    "summary": "Nguyễn Đình Chiểu viết bài văn tế tưởng nhớ những nghĩa sĩ đã hy sinh trong trận đánh đồn Cần Giuộc. Người nông dân cầm vũ khí trở thành hình tượng trung tâm của tác phẩm.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đi tìm nghĩa sĩ Cần Giuộc",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/12153/dji-tim-nghia-si-can-giuoc.html"
+      }
+    ]
+  },
+  {
+    "title": "Hòa ước Nhâm Tuất",
+    "start": 1862,
+    "end": 1862,
+    "type": "Sự kiện",
+    "summary": "Ngày 5/6, triều Nguyễn ký hòa ước, nhượng cho Pháp ba tỉnh miền Đông Nam Kỳ là Gia Định, Định Tường, Biên Hòa cùng đảo Côn Lôn. Phong trào chống Pháp ở Nam Kỳ vẫn tiếp diễn.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Hòa ước Nhâm Tuất (1862), hòa ước bất bình đẳng “ đầu tiên” giữa Việt Nam và Pháp",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68017/hoa-uoc-nham-tuat-1862-hoa-uoc-bat-binh-djang-djau-tien-giua-viet-nam-va-phap.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tháng 9/1861. Trương Định (Trương Công Định) khởi nghĩa chống Pháp ở Gia Định.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+      }
+    ]
+  },
+  {
+    "title": "Trương Định",
+    "start": 1862,
+    "end": 1862,
+    "type": "Nhân vật",
+    "summary": "Sau Hòa ước Nhâm Tuất, Trương Định ở lại cùng nghĩa quân kháng chiến tại Gò Công. Ông được nhân dân suy tôn là Bình Tây Đại nguyên soái.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tháng 9/1861. Trương Định (Trương Công Định) khởi nghĩa chống Pháp ở Gia Định.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+      }
+    ]
+  },
+  {
+    "title": "Nguyễn Tri Phương",
+    "start": 1873,
+    "end": 1873,
+    "type": "Nhân vật",
+    "summary": "Từng chỉ huy phòng thủ Đà Nẵng, Nguyễn Tri Phương tiếp tục giữ thành Hà Nội khi Pháp đánh Bắc Kỳ lần thứ nhất. Ông bị thương, bị bắt và mất trong năm 1873.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+      }
+    ]
+  },
+  {
+    "title": "Hòa ước Giáp Thân",
+    "start": 1884,
+    "end": 1884,
+    "type": "Sự kiện",
+    "summary": "Ngày 6/6, triều Nguyễn ký Hòa ước Patenôtre tại Huế, thừa nhận quyền bảo hộ của Pháp ở Bắc Kỳ và Trung Kỳ. Nam Kỳ khi đó đã là thuộc địa của Pháp.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 129 năm (6/6/1884-6/6/2013)-Triều đình Nguyễn ký Hòa ước Giáp Thân 1884 (còn có tên khác là Hòa ước Patenotre ) với thực dân Pháp.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/14428/cach-djay-129-nam-6-6-1884-6-6-2013-trieu-djinh-nguyen-ky-hoa-uoc-giap-than-1884-con-co-ten-khac-la-hoa-uoc-patenotre-voi-thuc-dan-phap.html"
+      }
+    ]
+  },
+  {
+    "title": "Phong trào Cần Vương",
+    "start": 1885,
+    "end": 1885,
+    "type": "Sự kiện",
+    "summary": "Sau cuộc phản công ở kinh thành Huế, vua Hàm Nghi ra lời kêu gọi giúp vua chống Pháp tại Tân Sở. Nhiều cuộc khởi nghĩa hưởng ứng, trong đó có Bãi Sậy ở vùng đồng bằng Bắc Bộ.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Dụ Cần Vương: Đỉnh cao của truyền thống yêu nước",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 9/1885 – Bùng nổ cuộc khởi nghĩa Bãi Sậy",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/15111/9-1885-bung-no-cuoc-khoi-nghia-bai-say.html"
+      }
+    ]
+  },
+  {
+    "title": "Khai thác thuộc địa lần thứ nhất",
+    "start": 1897,
+    "end": 1897,
+    "type": "Sự kiện",
+    "summary": "Chính quyền Pháp mở rộng mạng lưới giao thông để khai thác tài nguyên và vận chuyển hàng hóa. Hệ thống đường bộ, đường sắt và cảng gắn với biến đổi kinh tế, xã hội Việt Nam.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Quá trình hình thành và vai trò của hệ thống đường thuộc địa Đông Dương thời Pháp thuộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/69513/qua-trinh-hinh-thanh-va-vai-tro-cua-he-thong-duong-thuoc-dia-dong-duong-thoi-phap-thuoc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời - Bước ngoặt lịch sử của cách mạng Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Phan Bội Châu và phong trào Đông Du",
+    "start": 1905,
+    "end": 1905,
+    "type": "Nhân vật",
+    "summary": "Phan Bội Châu vận động thanh niên sang Nhật Bản học tập. Ông muốn đào tạo những người có thể tham gia đấu tranh giành độc lập và xây dựng đất nước.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Phong trào Đông Du (1905 – 1908)- Một hình thức xây dựng lực lượng cách mạng những năm đầu thế kỷ XX.",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/14624/phong-trao-djong-du-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-nam-djau-the-ky-xx.html"
+      }
+    ]
+  },
+  {
+    "title": "Phan Châu Trinh",
+    "start": 1907,
+    "end": 1907,
+    "type": "Nhân vật",
+    "summary": "Phan Châu Trinh chủ trương nâng cao dân trí và cải cách đời sống xã hội. Ông tham gia diễn thuyết, cổ vũ lối học mới trong bối cảnh Đông Kinh Nghĩa Thục ra đời ở Hà Nội.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Phan Châu Trinh – đại diện tri thức Việt Nam đầu thế kỷ XX",
+        "url": "https://baotanglichsu.vn/vi/Articles/2001/66932/phan-chau-trinh-djai-dien-tri-thuc-viet-nam-djau-the-ky-xx.html"
+      }
+    ]
+  },
+  {
+    "title": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+    "start": 1911,
+    "end": 1911,
+    "type": "Nhân vật",
+    "summary": "Ngày 5/6, Nguyễn Tất Thành rời cảng Sài Gòn trên một tàu buôn Pháp. Hành trình qua nhiều nước giúp ông tìm hiểu các xã hội thuộc địa và các phong trào đấu tranh.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng tháng Mười Nga và V.I. Lênin trong tâm tưởng Hồ Chí Minh (Phần 1)",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/61981/cach-mang-thang-muoi-nga-va-v-i-lenin-trong-tam-tuong-ho-chi-minh-phan-1.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 123 năm ngày sinh Chủ tịch Hồ Chí Minh (19/5/1890-19/5/2013)- Hành trình theo chân Bác (1911-1941).",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68015/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941.html"
+      }
+    ]
+  },
+  {
+    "title": "Hoàng Hoa Thám và khởi nghĩa Yên Thế",
+    "start": 1913,
+    "end": 1913,
+    "type": "Nhân vật",
+    "summary": "Nghĩa quân dựa vào địa hình vùng Yên Thế, Bắc Giang, để chống Pháp trong nhiều năm. Hoàng Hoa Thám, còn gọi là Đề Thám, hy sinh năm 1913. Cuộc khởi nghĩa đi đến hồi kết.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tướng quân Hoàng Hoa Thám- linh hồn của cuộc khởi nghĩa Yên Thế",
+        "url": "https://baotanglichsu.vn/vi/Articles/3098/15307/tuong-quan-hoang-hoa-tham-linh-hon-cua-cuoc-khoi-nghia-yen-the.html"
+      }
+    ]
+  },
+  {
+    "title": "Yêu sách của nhân dân An Nam",
+    "start": 1919,
+    "end": 1919,
+    "type": "Sự kiện",
+    "summary": "Ngày 18/6, Nguyễn Ái Quốc gửi bản yêu sách tới Hội nghị Versailles. Văn bản đòi các quyền tự do, dân chủ và bình đẳng về pháp lý cho người Việt Nam.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 94 năm (18/6/1919-18/6/2013)- Nguyễn Ái Quốc gửi tới Hội nghị Vecxay (Versailles) bản yêu sách của nhân dân Việt Nam.",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Nguyễn Ái Quốc tại Đại hội Tours",
+    "start": 1920,
+    "end": 1920,
+    "type": "Sự kiện",
+    "summary": "Tháng 12, Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập Quốc tế Cộng sản tại Đại hội Đảng Xã hội Pháp và tham gia thành lập Đảng Cộng sản Pháp.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 25/12/1920-Nguyễn Ái Quốc tham dự Đại hội lần thứ XVIII Đảng Xã hội Pháp",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/15553/25-12-1920-nguyen-ai-quoc-tham-du-djai-hoi-lan-thu-xviii-djang-xa-hoi-phap.html"
+      }
+    ]
+  },
+  {
+    "title": "Báo Thanh Niên",
+    "start": 1925,
+    "end": 1925,
+    "type": "Văn hóa",
+    "summary": "Ngày 21/6, báo Thanh Niên do Nguyễn Ái Quốc sáng lập ra số đầu tiên tại Quảng Châu. Tờ báo truyền bá tư tưởng cách mạng và gắn với hoạt động của Hội Việt Nam Cách mạng Thanh niên.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Báo chí cách mạng Việt Nam - Cội nguồn, đặc trưng, trọng trách",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/48996/bao-chi-cach-mang-viet-nam-coi-nguon-djac-trung-trong-trach.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 123 năm ngày sinh Chủ tịch Hồ Chí Minh (19/5/1890-19/5/2013)- Hành trình theo chân Bác (1911-1941).",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68015/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941.html"
+      }
+    ]
+  },
+  {
+    "title": "Đường Kách mệnh",
+    "start": 1927,
+    "end": 1927,
+    "type": "Văn học",
+    "summary": "Các bài giảng của Nguyễn Ái Quốc dành cho cán bộ cách mạng tại Quảng Châu được tập hợp và xuất bản thành sách. Tác phẩm bàn về mục tiêu, lực lượng và tổ chức cách mạng.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ba Bảo vật Quốc gia - Di sản vô giá của Chủ tịch Hồ Chí Minh tại Bảo tàng Lịch sử quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập Đảng Cộng sản Việt Nam",
+    "start": 1930,
+    "end": 1930,
+    "type": "Sự kiện",
+    "summary": "Nguyễn Ái Quốc chủ trì hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng. Hội nghị thông qua những văn kiện đầu tiên của Đảng. Ngày 3/2 được lấy làm ngày thành lập.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời - Bước ngoặt lịch sử của cách mạng Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 123 năm ngày sinh Chủ tịch Hồ Chí Minh (19/5/1890-19/5/2013)- Hành trình theo chân Bác (1911-1941).",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/14396/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941.html"
+      }
+    ]
+  },
+  {
+    "title": "Xô viết Nghệ – Tĩnh",
+    "start": 1930,
+    "end": 1930,
+    "type": "Sự kiện",
+    "summary": "Trong phong trào 1930–1931, nhiều cuộc đấu tranh của công nhân và nông dân diễn ra ở Nghệ An, Hà Tĩnh. Tại một số địa phương, quần chúng lập chính quyền theo hình thức Xô viết.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Trưng bày chuyên đề \"Nghệ Tĩnh đỏ trong trái tim Người”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3091/74161/trung-bay-chuyen-dje-nghe-tinh-djo-trong-trai-tim-nguoi.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám – Đỉnh cao hội tụ sức mạnh “ý Đảng, lòng Dân”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/72435/cach-mang-thang-tam-djinh-cao-hoi-tu-suc-manh-y-djang-long-dan.html"
+      }
+    ]
+  },
+  {
+    "title": "Phong trào dân chủ 1936–1939",
+    "start": 1936,
+    "end": 1936,
+    "type": "Sự kiện",
+    "summary": "Các cuộc vận động đòi quyền tự do, dân chủ và cải thiện đời sống thu hút nhiều tầng lớp. Phong trào tận dụng cả những hình thức đấu tranh công khai.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám – Đỉnh cao hội tụ sức mạnh “ý Đảng, lòng Dân”",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/72435/cach-mang-thang-tam-djinh-cao-hoi-tu-suc-manh-y-djang-long-dan.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày 1 - 5 trong quá trình đấu tranh cách mạng Việt Nam.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/14191/ngay-1-5-trong-qua-trinh-djau-tranh-cach-mang-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Thành lập Mặt trận Việt Minh",
+    "start": 1941,
+    "end": 1941,
+    "type": "Sự kiện",
+    "summary": "Ngày 19/5, Việt Nam Độc lập Đồng minh, gọi tắt là Việt Minh, ra đời. Mặt trận tập hợp những người yêu nước thuộc nhiều thành phần để đấu tranh giành độc lập.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 19/5/1941: Thành lập Mặt trận Việt Minh",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68162/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám: Bản hùng ca bất diệt trong đấu tranh giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/74881/cach-mang-thang-tam-ban-hung-ca-bat-diet-trong-djau-tranh-giai-phong-dan-toc.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhật ký trong tù",
+    "start": 1942,
+    "end": 1942,
+    "type": "Văn học",
+    "summary": "Trong thời gian bị giam giữ ở Quảng Tây từ năm 1942 đến 1943, Hồ Chí Minh sáng tác tập thơ chữ Hán Ngục trung nhật ký. Tác phẩm ghi lại cảnh tù đày và đời sống trên đường chuyển lao.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Tác phẩm “Ngục trung nhật ký”",
+        "url": "https://baotanglichsu.vn/vi/Articles/1001/28518/tac-pham-nguc-trung-nhat-ky.html"
+      }
+    ]
+  },
+  {
+    "title": "Đề cương về văn hóa Việt Nam",
+    "start": 1943,
+    "end": 1943,
+    "type": "Văn hóa",
+    "summary": "Đề cương xác định ba nguyên tắc vận động văn hóa là dân tộc hóa, đại chúng hóa và khoa học hóa, gắn hoạt động văn hóa với cuộc đấu tranh giành độc lập.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Bản ĐỀ CƯƠNG VỀ VĂN HÓA VIỆT NAM NĂM 1943",
+        "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/003.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "title": "Tiến quân ca",
+    "start": 1944,
+    "end": 1944,
+    "type": "Nghệ thuật",
+    "summary": "Nhạc sĩ Văn Cao sáng tác Tiến quân ca. Hai năm sau, Hiến pháp 1946 xác định bài hát là Quốc ca của nước Việt Nam Dân chủ Cộng hòa.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Bản nhạc “Tiến quân ca”",
+        "url": "https://baotanglichsu.vn/vi/Articles/1002/28351/ban-nhac-tien-quan-ca.html"
+      }
+    ]
+  },
+  {
+    "title": "Võ Nguyên Giáp",
+    "start": 1944,
+    "end": 1944,
+    "type": "Nhân vật",
+    "summary": "Ngày 22/12, Võ Nguyên Giáp tổ chức thành lập Đội Việt Nam Tuyên truyền Giải phóng quân tại Cao Bằng. Đội gồm 34 chiến sĩ, là tiền thân của Quân đội nhân dân Việt Nam.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Sự kiện thành lập Đội Việt Nam Tuyên truyền Giải phóng quân qua sưu tập hiện vật, tài liệu tại Bảo tàng Lịch sử quốc gia",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/75108/su-kien-thanh-lap-djoi-viet-nam-tuyen-truyen-giai-phong-quan-qua-suu-tap-hien-vat-tai-lieu-tai-bao-tang-lich-su-quoc-gia.html"
+      }
+    ]
+  },
+  {
+    "title": "Nhật đảo chính Pháp",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Đêm 9/3, quân Nhật lật đổ chính quyền thuộc địa Pháp tại Đông Dương. Trong tình thế mới, cao trào kháng Nhật phát triển, tiêu biểu là khởi nghĩa Ba Tơ ở Quảng Ngãi.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 74 năm Nhật vào Đông Dương, chấm dứt ách thống trị của Pháp tại Việt Nam",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/17061/74-nam-nhat-vaodjong-duong-cham-dut-ach-thong-tri-cua-phap-tai-viet-nam.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 68 năm khởi nghĩa Ba Tơ (11/3/1945 - 11/3/2013)",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/13813/ky-niem-68-nam-khoi-nghia-ba-to-11-3-1945-11-3-2013.html"
+      }
+    ]
+  },
+  {
+    "title": "Cách mạng tháng Tám",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Sau khi Nhật đầu hàng Đồng minh, cuộc tổng khởi nghĩa giành chính quyền lan rộng. Hà Nội giành chính quyền ngày 19/8, Huế ngày 23/8 và Sài Gòn ngày 25/8.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cách mạng Tháng Tám: Bản hùng ca bất diệt trong đấu tranh giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/74881/cach-mang-thang-tam-ban-hung-ca-bat-diet-trong-djau-tranh-giai-phong-dan-toc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+      }
+    ]
+  },
+  {
+    "title": "Tuyên ngôn Độc lập",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 2/9, tại Quảng trường Ba Đình, Hà Nội, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Những kỷ vật thiêng liêng - Kỳ cuối: Chiếc micro lễ đài 2-9 và tờ báo ngày Độc lập",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/71327/nhung-ky-vat-thieng-lieng-ky-cuoi-chiec-micro-le-djai-2-9-va-to-bao-ngay-djoc-lap.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+      }
+    ]
+  },
+  {
+    "title": "Nam Bộ kháng chiến",
+    "start": 1945,
+    "end": 1945,
+    "type": "Sự kiện",
+    "summary": "Ngày 23/9, quân Pháp đánh chiếm các cơ quan chính quyền ở Sài Gòn. Quân dân Nam Bộ đứng lên kháng chiến bảo vệ nền độc lập vừa giành được.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ngày Nam bộ kháng chiến 23-9-1945",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/61816/ngay-nam-bo-khang-chien-23-9-1945.html"
+      }
+    ]
+  },
+  {
+    "title": "Tổng tuyển cử và Hiến pháp đầu tiên",
+    "start": 1946,
+    "end": 1946,
+    "type": "Sự kiện",
+    "summary": "Ngày 6/1, cử tri bầu Quốc hội khóa I. Ngày 9/11, Quốc hội thông qua bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc tổng tuyển cử (6-1-1946) và Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa.",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/18900/cuoc-tong-tuyen-cu-6-1-1946-va-hien-phap-djau-tien-cua-nuoc-viet-nam-dan-chu-cong-hoa.html"
+      }
+    ]
+  },
+  {
+    "title": "Toàn quốc kháng chiến",
+    "start": 1946,
+    "end": 1946,
+    "type": "Sự kiện",
+    "summary": "Tháng 12, cuộc kháng chiến chống Pháp mở rộng ra cả nước. Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến, vận động toàn dân tham gia bảo vệ độc lập.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc kháng chiến chống thực dân Pháp (1946-1954)",
+        "url": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Ba Bảo vật Quốc gia - Di sản vô giá của Chủ tịch Hồ Chí Minh tại Bảo tàng Lịch sử quốc gia",
+        "url": "https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html"
+      }
+    ]
+  },
+  {
+    "title": "Chiến dịch Việt Bắc thu – đông",
+    "start": 1947,
+    "end": 1947,
+    "type": "Sự kiện",
+    "summary": "Quân dân Việt Nam đánh bại cuộc tiến công của Pháp lên căn cứ Việt Bắc, bảo vệ cơ quan đầu não kháng chiến. Pháp không đạt được mục tiêu kết thúc nhanh cuộc chiến.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc kháng chiến chống thực dân Pháp (1946-1954)",
+        "url": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html"
+      }
+    ]
+  },
+  {
+    "title": "Chiến dịch Biên giới",
+    "start": 1950,
+    "end": 1950,
+    "type": "Sự kiện",
+    "summary": "Quân đội Việt Nam mở chiến dịch trên tuyến biên giới phía Bắc. Thắng lợi giúp khai thông đường liên lạc quốc tế và tạo thế chủ động trên chiến trường chính Bắc Bộ.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc kháng chiến chống thực dân Pháp (1946-1954)",
+        "url": "https://baotanglichsu.vn/vi/Articles/4055/cuoc-khang-chien-chong-thuc-dan-phap-1946-1954"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại",
+        "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html"
+      }
+    ]
+  },
+  {
+    "title": "Chiến thắng Điện Biên Phủ",
+    "start": 1954,
+    "end": 1954,
+    "type": "Sự kiện",
+    "summary": "Sau 56 ngày đêm chiến đấu, ngày 7/5 quân đội Việt Nam đánh chiếm sở chỉ huy của Pháp tại Điện Biên Phủ. Chiến thắng tác động trực tiếp tới cuộc đàm phán ở Genève.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Chiến dịch Điện Biên Phủ: Sự kiện – Con số",
+        "url": "https://baotanglichsu.vn/vi/Articles/2006/67046/chien-dich-djien-bien-phu-su-kien-con-so.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 70 năm ký kết Hiệp định Geneva (1954-2024) - Mốc son lịch sử của ngoại giao cách mạng Việt Nam: Bài 2: Trí tuệ và bản lĩnh Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/74817/ky-niem-70-nam-ky-ket-hiep-djinh-geneva-1954-2024-moc-son-lich-su-cua-ngoai-giao-cach-mang-viet-nam-bai-2-tri-tue-va-ban-linh-viet-nam.html"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp định Genève về Đông Dương",
+    "start": 1954,
+    "end": 1954,
+    "type": "Sự kiện",
+    "summary": "Tháng 7, các bên đạt thỏa thuận đình chỉ chiến sự. Quân đội hai bên tập kết ở hai miền, lấy khu vực vĩ tuyến 17 làm giới tuyến quân sự tạm thời, không phải biên giới quốc gia.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 70 năm ký kết Hiệp định Geneva (1954-2024) - Mốc son lịch sử của ngoại giao cách mạng Việt Nam: Bài 2: Trí tuệ và bản lĩnh Việt Nam",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/74817/ky-niem-70-nam-ky-ket-hiep-djinh-geneva-1954-2024-moc-son-lich-su-cua-ngoai-giao-cach-mang-viet-nam-bai-2-tri-tue-va-ban-linh-viet-nam.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Từ ngày 8-5 đến 21-7-1954: Hội nghị Giơnevơ",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68272/tu-ngay-8-5-djen-21-7-1954-hoi-nghi-gionevo.html"
+      }
+    ]
+  },
+  {
+    "title": "Mở đường Trường Sơn",
+    "start": 1959,
+    "end": 1959,
+    "type": "Sự kiện",
+    "summary": "Đoàn 559 được thành lập để tổ chức tuyến chi viện từ miền Bắc vào miền Nam. Từ những đường giao liên, tuyến vận tải phát triển thành hệ thống đường Hồ Chí Minh.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Đường Trường Sơn - con đường nối hậu phương và tiền tuyến",
+        "url": "https://baotanglichsu.vn/vi/Articles/3096/18043/djuong-truong-son-con-djuong-noi-hau-phuong-va-tien-tuyen.html"
+      }
+    ]
+  },
+  {
+    "title": "Nguyễn Thị Định và Đồng khởi Bến Tre",
+    "start": 1960,
+    "end": 1960,
+    "type": "Nhân vật",
+    "summary": "Ngày 17/1, phong trào Đồng khởi bùng lên tại Mỏ Cày, Bến Tre. Nguyễn Thị Định tham gia lãnh đạo phong trào, trong đó phụ nữ có vai trò nổi bật trong đấu tranh chính trị.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 54 năm Đồng khởi Bến Tre (17/1/1960- 17/1/2014)",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/15652/ky-niem-54-nam-djong-khoi-ben-tre-17-1-1960-17-1-2014.html"
+      }
+    ]
+  },
+  {
+    "title": "Tổng tiến công và nổi dậy Tết Mậu Thân",
+    "start": 1968,
+    "end": 1968,
+    "type": "Sự kiện",
+    "summary": "Quân giải phóng tiến công nhiều đô thị miền Nam, trong đó có Sài Gòn và Huế. Cuộc tiến công tạo sức ép khiến Mỹ thay đổi chiến lược và chấp nhận đàm phán tại Paris.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Cuộc tổng tiến công và nổi dậy Tết Mậu Thân 1968-Tầm vóc và ý nghĩa lịch sử",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73672/cuoc-tong-tien-cong-va-noi-day-tet-mau-than-1968-tam-voc-va-y-nghia-lich-su.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Hiệp định Paris: Bài học về độc lập tự chủ và đoàn kết quốc tế",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73647/hiep-djinh-paris-bai-hoc-ve-djoc-lap-tu-chu-va-djoan-ket-quoc-te.html"
+      }
+    ]
+  },
+  {
+    "title": "Hà Nội – Điện Biên Phủ trên không",
+    "start": 1972,
+    "end": 1972,
+    "type": "Sự kiện",
+    "summary": "Từ ngày 18 đến 29/12, quân dân miền Bắc chống cuộc tập kích đường không của Mỹ vào Hà Nội, Hải Phòng và nhiều địa phương. Sau đó, đàm phán Paris đi đến ký kết hiệp định.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 18-29/12/1972: Quân và dân miền Bắc đánh thắng cuộc chiến tranh phá hoại lần thứ hai bằng không quân của đế quốc Mỹ.",
+        "url": "https://baotanglichsu.vn/vi/Articles/2002/68098/18-29-12-1972-quan-va-dan-mien-bac-djanh-thang-cuoc-chien-tranh-pha-hoai-lan-thu-hai-bang-khong-quan-cua-dje-quoc-my.html"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp định Paris",
+    "start": 1973,
+    "end": 1973,
+    "type": "Sự kiện",
+    "summary": "Ngày 27/1, bốn bên ký Hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam. Mỹ cam kết rút quân. Chiến sự ở miền Nam vẫn tiếp diễn đến năm 1975.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Hiệp định Paris: Bài học về độc lập tự chủ và đoàn kết quốc tế",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73647/hiep-djinh-paris-bai-hoc-ve-djoc-lap-tu-chu-va-djoan-ket-quoc-te.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Chiến thắng 30/4 - Đỉnh cao chói lọi của sự nghiệp giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73875/chien-thang-30-4-djinh-cao-choi-loi-cua-su-nghiep-giai-phong-dan-toc.html"
+      }
+    ]
+  },
+  {
+    "title": "Đại thắng mùa Xuân",
+    "start": 1975,
+    "end": 1975,
+    "type": "Sự kiện",
+    "summary": "Sau các chiến dịch Tây Nguyên và Huế – Đà Nẵng, Chiến dịch Hồ Chí Minh kết thúc thắng lợi ngày 30/4 tại Sài Gòn. Miền Nam được giải phóng, mở đường cho thống nhất về mặt nhà nước.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Chiến thắng 30/4 - Đỉnh cao chói lọi của sự nghiệp giải phóng dân tộc",
+        "url": "https://baotanglichsu.vn/vi/Articles/3097/73875/chien-thang-30-4-djinh-cao-choi-loi-cua-su-nghiep-giai-phong-dan-toc.html"
+      },
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Nội dung tuyên truyền kỷ niệm 40 năm ngày giải phóng miền Nam, thống nhất đất nước (30/4/1975- 30/4/2015)",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/17910/noi-dung-tuyen-truyen-ky-niem-40-nam-ngay-giai-phong-mien-nam-thong-nhat-djat-nuoc-30-4-1975-30-4-2015.html"
+      }
+    ]
+  },
+  {
+    "title": "Thống nhất về mặt nhà nước",
+    "start": 1976,
+    "end": 1976,
+    "type": "Sự kiện",
+    "summary": "Ngày 25/4, cử tri cả nước bầu Quốc hội chung. Tại kỳ họp đầu tiên, Quốc hội khóa VI quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam, thủ đô là Hà Nội.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 38 năm (25/4/1976-25/4/2014)- Tổng tuyển cử bầu Quốc hội chung lần thứ 2",
+        "url": "https://baotanglichsu.vn/VI/Articles/3097/16239/ky-niem-38-nam-25-4-1976-25-4-2014-tong-tuyen-cu-bau-quoc-hoi-chung-lan-thu-2.html"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Giai đoạn 1976-1985: Đất nước thống nhất, Xây dựng và bảo vệ Tổ quốc XHCN - Cổng Thông tin điện tử Chính phủ",
+        "url": "https://chinhphu.vn/giai-doan-1976-1985-dat-nuoc-thong-nhat-xay-dung-va-bao-ve-to-quoc-xhcn/i-chinh-phu-nhiem-ky-quoc-hoi-khoa-vi-1976-1981-2892"
+      }
+    ]
+  },
+  {
+    "title": "Việt Nam gia nhập Liên Hợp Quốc",
+    "start": 1977,
+    "end": 1977,
+    "type": "Sự kiện",
+    "summary": "Ngày 20/9, Việt Nam trở thành thành viên Liên Hợp Quốc. Đây là một bước mở rộng quan hệ ngoại giao đa phương sau khi đất nước thống nhất.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Quan hệ Việt Nam-Liên Hợp Quốc: Nhìn lại một chặng đường",
+        "url": "https://baochinhphu.vn/quan-he-viet-nam-lien-hop-quoc-nhin-lai-mot-chang-duong-102149582.htm"
+      }
+    ]
+  },
+  {
+    "title": "Bảo vệ biên giới Tây Nam",
+    "start": 1978,
+    "end": 1978,
+    "type": "Sự kiện",
+    "summary": "Tại Tây Ninh và các tỉnh giáp Campuchia, quân dân Việt Nam chiến đấu chống các cuộc tiến công của quân Khmer Đỏ. Năm 1978 là một mốc trong cuộc chiến đã diễn ra từ trước đó.",
+    "sources": [
+      {
+        "label": "Báo Nhân Dân · Tây Ninh những ngày chiến đấu bảo vệ biên giới Tây Nam",
+        "url": "https://nhandan.vn/tay-ninh-nhung-ngay-chien-dau-bao-ve-bien-gioi-tay-nam-post345919.html"
+      }
+    ]
+  },
+  {
+    "title": "Bảo vệ biên giới phía Bắc",
+    "start": 1979,
+    "end": 1979,
+    "type": "Sự kiện",
+    "summary": "Ngày 17/2, quân Trung Quốc tiến công dọc biên giới phía Bắc. Quân dân Việt Nam tổ chức chiến đấu bảo vệ lãnh thổ. Xung đột tại một số khu vực kéo dài sang thập niên 1980.",
+    "sources": [
+      {
+        "label": "Bảo tàng Lịch sử Quốc gia · 40 năm Cuộc chiến đấu bảo vệ biên giới phía Bắc: Những ký ức không quên",
+        "url": "https://baotanglichsu.vn/VI/Articles/3091/69623/40-nam-cuoc-chien-djau-bao-ve-bien-gioi-phia-bac-nhung-ky-uc-khong-quen.html"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Thủ tướng dâng hương tưởng niệm các Anh hùng, liệt sĩ đã hy sinh trong cuộc chiến tranh bảo vệ biên giới",
+        "url": "https://baochinhphu.vn/thu-tuong-dang-huong-tuong-niem-cac-anh-hung-liet-si-da-hy-sinh-trong-cuoc-chien-tranh-bao-ve-bien-gioi-102220126190222862.htm"
+      }
+    ]
+  },
+  {
+    "title": "Đại hội VI và đường lối Đổi mới",
+    "start": 1986,
+    "end": 1986,
+    "type": "Sự kiện",
+    "summary": "Tháng 12, Đại hội VI của Đảng Cộng sản Việt Nam đề ra đường lối Đổi mới. Cải cách cơ chế quản lý kinh tế gắn với việc phát huy các thành phần kinh tế và mở rộng quan hệ đối ngoại.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Lịch sử - Cổng Thông tin điện tử Chính phủ",
+        "url": "https://vanban.chinhphu.vn/lich-su-68386"
+      },
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      }
+    ]
+  },
+  {
+    "title": "Quần thể di tích Cố đô Huế",
+    "start": 1993,
+    "end": 1993,
+    "type": "Văn hóa",
+    "summary": "UNESCO ghi danh Quần thể di tích Cố đô Huế vào Danh mục Di sản thế giới. Những công trình gắn với kinh đô triều Nguyễn trở thành đối tượng bảo tồn và hợp tác quốc tế.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Kỷ niệm 30 năm Quần thể Di tích Cố đô Huế được vinh danh di sản thế giới",
+        "url": "https://cms.baochinhphu.vn/ky-niem-30-nam-quan-the-di-tich-co-do-hue-duoc-vinh-danh-di-san-the-gioi-102230615170149401.htm"
+      }
+    ]
+  },
+  {
+    "title": "Việt Nam gia nhập ASEAN",
+    "start": 1995,
+    "end": 1995,
+    "type": "Sự kiện",
+    "summary": "Ngày 28/7, Việt Nam trở thành thành viên thứ bảy của Hiệp hội các quốc gia Đông Nam Á, mở rộng hợp tác với các nước trong khu vực.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Kỷ niệm 15 năm ngày Việt Nam gia nhập ASEAN",
+        "url": "https://vpcp.chinhphu.vn/ky-niem-15-nam-ngay-viet-nam-gia-nhap-asean-1154787.htm"
+      }
+    ]
+  },
+  {
+    "title": "Việt Nam tham gia APEC",
+    "start": 1998,
+    "end": 1998,
+    "type": "Sự kiện",
+    "summary": "Việt Nam gia nhập Diễn đàn Hợp tác kinh tế châu Á – Thái Bình Dương, mở rộng hợp tác kinh tế từ phạm vi Đông Nam Á sang khu vực Thái Bình Dương.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      }
+    ]
+  },
+  {
+    "title": "Nhã nhạc cung đình Huế",
+    "start": 2003,
+    "end": 2003,
+    "type": "Nghệ thuật",
+    "summary": "UNESCO vinh danh Nhã nhạc, âm nhạc cung đình Việt Nam. Cùng với quần thể kiến trúc được ghi danh năm 1993, Nhã nhạc giúp người học hình dung đời sống nghi lễ tại kinh đô Huế.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Kỷ niệm 30 năm Quần thể Di tích Cố đô Huế được vinh danh di sản thế giới",
+        "url": "https://cms.baochinhphu.vn/ky-niem-30-nam-quan-the-di-tich-co-do-hue-duoc-vinh-danh-di-san-the-gioi-102230615170149401.htm"
+      }
+    ]
+  },
+  {
+    "title": "Việt Nam gia nhập WTO",
+    "start": 2007,
+    "end": 2007,
+    "type": "Sự kiện",
+    "summary": "Việt Nam trở thành thành viên Tổ chức Thương mại Thế giới. Bước hội nhập này gắn việc tiếp cận thị trường quốc tế với thực hiện các cam kết thương mại đa phương.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · 80 năm phát triển kinh tế Việt Nam: HÀNH TRÌNH KIẾN TẠO, KHÁT VỌNG VƯƠN XA",
+        "url": "https://xaydungchinhsach.chinhphu.vn/80-nam-phat-trien-kinh-te-viet-nam-hanh-trinh-kien-tao-khat-vong-vuon-xa-119250803154342245.htm"
+      }
+    ]
+  },
+  {
+    "title": "Hiệp định EVFTA có hiệu lực",
+    "start": 2020,
+    "end": 2020,
+    "type": "Sự kiện",
+    "summary": "Ngày 1/8, Hiệp định Thương mại tự do giữa Việt Nam và Liên minh châu Âu có hiệu lực, mở ra lộ trình cắt giảm thuế quan giữa hai bên.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Hiệp định EVFTA có hiệu lực từ 1/8",
+        "url": "https://baochinhphu.vn/hiep-dinh-evfta-co-hieu-luc-tu-1-8-102274872.htm"
+      }
+    ]
+  },
+  {
+    "title": "Sắp xếp lại đơn vị hành chính",
+    "start": 2025,
+    "end": 2025,
+    "type": "Sự kiện",
+    "summary": "Sau đợt sắp xếp năm 2025, cả nước có 34 đơn vị hành chính cấp tỉnh và 3.321 đơn vị cấp xã. Đây là mốc cần lưu ý khi đối chiếu địa danh trong sử liệu với bản đồ hiện nay.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Bảng danh mục và mã số của 34 tỉnh thành mới, 3321 đơn vị hành chính cấp xã mới",
+        "url": "https://baochinhphu.vn/bang-danh-muc-va-ma-so-cua-34-tinh-thanh-moi-3321-don-vi-hanh-chinh-cap-xa-moi-102250704153652947.htm"
+      }
+    ]
+  },
+  {
+    "title": "Đại hội XIV của Đảng",
+    "start": 2026,
+    "end": 2026,
+    "type": "Sự kiện",
+    "summary": "Đại hội đại biểu toàn quốc lần thứ XIV của Đảng Cộng sản Việt Nam diễn ra từ ngày 19 đến 23/1, xác định phương hướng phát triển cho nhiệm kỳ 2026–2030.",
+    "sources": [
+      {
+        "label": "Cổng Thông tin điện tử Chính phủ · Đại hội đại biểu toàn quốc lần thứ XIV của Đảng họp phiên bế mạc",
+        "url": "https://baochinhphu.vn/truc-tiep-phien-be-mac-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-102260123120755096.htm"
+      }
+    ]
+  }
+]

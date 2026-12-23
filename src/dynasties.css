@@ -1,0 +1,33 @@
+.plot .bar.houseBar{transform:none;height:54px;min-height:0;padding:0;white-space:nowrap;font-family:Arial,sans-serif}
+.plot .houseBar span{font-size:inherit;white-space:nowrap;display:block}
+.leader{position:absolute;top:0;left:0;pointer-events:none;z-index:2;color:#83674d;fill:currentColor}
+.leader path{stroke:currentColor;stroke-width:1.1;fill:none}
+.houseTag{position:absolute;z-index:4;white-space:nowrap;padding:0;background:#fffcf5;border:1px solid #d7c9b5;border-radius:7px;font:bold 13px Arial;height:33px;color:#563b29}
+.houseTag:hover,.houseTag:focus-visible{background:#f8e8d5}
+.label button.countryTree{position:static;display:flex;flex-direction:column;color:var(--ink);gap:5px;padding:0;min-height:44px}
+.countryTree small{font:12px Arial;text-decoration:underline;text-underline-offset:3px}
+.houseIndex{width:min(510px,96vw);padding:18px}
+.houseIndex h2{font-size:21px;line-height:1.3}
+#tree{position:relative;overflow:auto;max-height:min(60dvh,590px);overscroll-behavior:contain}
+#tree details,#tree .interlude{border:0;border-bottom:1px solid var(--line);background:none;border-radius:0;margin:0;padding:0}
+#tree summary,#tree .interlude,#tree .kingLink{display:flex;width:100%;justify-content:space-between;gap:7px;align-items:center;min-height:48px;text-align:left;padding:7px;font-size:15px;cursor:pointer}
+#tree summary::-webkit-details-marker{display:none}
+#tree summary:before{content:'+';color:#206352;font-size:19px}
+#tree details[open] summary:before{content:'−'}
+#tree strong{margin-right:auto}
+#tree small{font-size:13px;color:#745b47;white-space:nowrap}
+#tree .interlude{padding-left:24px;color:#735e46}
+#tree details[open]{background:#f2f6f1}
+#tree .kingLink{padding-left:24px;border-top:1px solid #e0e7df}
+#tree .focusHouse{color:#245c4c;font-size:14px;min-height:42px;text-decoration:underline;padding:0 8px 0 24px}
+#tree button:hover,#tree summary:hover{background:#ede7da}
+@media(max-width:500px){.houseIndex{padding:14px}.countryTree small{font-size:11px}.houseIndex h2{font-size:18px}#tree .kingLink{padding-left:14px;font-size:14px}}
+svg.leader{width:100%;height:100%}
+.reignStrip{position:absolute;inset:0 0 auto;height:48px}
+.reignStrip .bar span,.reignStrip .bar small{display:none!important}
+.reignStrip .bar{height:30px;min-height:0}
+.openKings{position:absolute;bottom:3px;left:0;width:100%;height:37px;font-size:13px;color:#765520;text-decoration:underline;text-underline-offset:3px}
+#tree summary::after{display:none}
+#houseFind{border-radius:8px;border:1px solid #bfb7aa;background:#fffefa}
+#tree .kingLink:hover{color:#185545}
+#tree details summary{color:#28564b}

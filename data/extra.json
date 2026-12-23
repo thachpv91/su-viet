@@ -1,0 +1,89 @@
+{
+  "extra": [
+    {
+      "start": 1945,
+      "end": 1945,
+      "title": "Hồ Chí Minh",
+      "type": "Nhân vật",
+      "summary": "Ngày 2/9 tại Ba Đình, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+      "sources": [
+        {
+          "label": "Bản Tuyên ngôn độc lập Thời đại Hồ Chí Minh",
+          "url": "https://baotanglichsu.vn/vi/Articles/3129/75753/ban-tuyen-ngon-djoc-lap-thoi-djai-ho-chi-minh.html"
+        },
+        {
+          "label": "Định hướng tuyên truyền Kỷ niệm 125 năm Ngày sinh Chủ tịch Hồ Chí Minh (19/5/1890 - 19/5/2015)",
+          "url": "https://baotanglichsu.vn/vi/Articles/1508/52361/djinh-huong-tuyen-truyen-ky-niem-125-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2015.html"
+        }
+      ]
+    },
+    {
+      "start": 1974,
+      "end": 1974,
+      "title": "Hải chiến Hoàng Sa",
+      "type": "Sự kiện",
+      "summary": "Tháng 1/1974, Trung Quốc dùng vũ lực chiếm phần còn lại của quần đảo Hoàng Sa do chính quyền Việt Nam Cộng hòa quản lý. Việt Nam khẳng định chủ quyền đối với quần đảo này.",
+      "sources": [
+        {
+          "label": "Quyền kế thừa của Nhà nước và chủ quyền Hoàng Sa, Trường Sa",
+          "url": "https://btllang.mod.gov.vn/tin-tuc/tin-tong-hop/2517-quyen-ke-thua-cua-nha-nuoc-va-chu-quyen-hoang-sa-truong-sa.html"
+        },
+        {
+          "label": "Lập trường chính thức của Việt Nam về chủ quyền của Việt Nam đối với quần đảo Hoàng Sa - Sở Ngoại vụ Thành phố Hồ Chí Minh",
+          "url": "https://mofahcm.gov.vn/tin-tuc/hoat-dong-doi-ngoai-cua-viet-nam/lap-truong-chinh-thuc-cua-viet-nam-ve-chu-quyen-cua-viet-nam-doi-voi-quan-dao-hoang-sa"
+        }
+      ]
+    },
+    {
+      "start": 1988,
+      "end": 1988,
+      "title": "Sự kiện Gạc Ma",
+      "type": "Sự kiện",
+      "summary": "Ngày 14/3/1988, 64 chiến sĩ Hải quân nhân dân Việt Nam hy sinh khi bảo vệ chủ quyền tại khu vực Gạc Ma thuộc quần đảo Trường Sa.",
+      "sources": [
+        {
+          "label": "36 năm sự kiện Gạc Ma: Tinh thần quyết tử để bảo vệ chủ quyền Tổ quốc",
+          "url": "https://hatinh.gov.vn/vi/page/du-lich/bai-viet/36-nam-su-kien-gac-ma-tinh-than-quyet-tu-de-bao-ve-chu-quyen-to-quoc"
+        }
+      ]
+    }
+  ],
+  "jp": [
+    {
+      "label": "Timelines: JAPAN | Asia for Educators | Columbia University",
+      "url": "https://www-1.gsb.columbia.edu/timelines/japan_timeline.htm"
+    },
+    {
+      "label": "Japan Timeline | Asian Art at the Princeton University Art Museum",
+      "url": "https://static.artmuseum.princeton.edu/asian-art/japan/timeline"
+    }
+  ],
+  "meiji": {
+    "label": "Japan, 1800–1900 A.D. | Chronology | Heilbrunn Timeline of Art History | The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/toah/ht/10/eaj.html"
+  },
+  "edo": {
+    "label": "Japan, 1600–1800 A.D. | Chronology | Heilbrunn Timeline of Art History | The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/toah/ht/09/eaj.html"
+  },
+  "invasion": {
+    "label": "China, 1000–1400 A.D. | Chronology | Heilbrunn Timeline of Art History | The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/zh/toah/ht/07/eac"
+  },
+  "uk": {
+    "label": "English Monarchs (AD 400-1603) | The Royal Family",
+    "url": "https://www.royal.uk/english-monarchs-ad-400-1603"
+  },
+  "uk2": {
+    "label": "# Jubilee Timeline",
+    "url": "https://assets-learning.parliament.uk/uploads/2022/05/HOP_JubileeTimeline.pdf#page=1"
+  },
+  "union": {
+    "label": "Act of Union 1707 - UK Parliament",
+    "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/act-of-union-1707/index/"
+  },
+  "curriculum": {
+    "label": "CHƯƠNG TRÌNH GIÁO DỤC PHỔ THÔNG",
+    "url": "https://moet.gov.vn/content/vanban/Lists/VBPQ/Attachments/1483/vbhn-chuong-trinh-mon-lich-su.pdf#page=9"
+  }
+}

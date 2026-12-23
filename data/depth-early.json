@@ -1,0 +1,507 @@
+{
+  "campaigns": [
+    {
+      "id": 131,
+      "period": 0,
+      "title": "Bạch Đằng năm 938",
+      "steps": [
+        {
+          "when": "Năm 938",
+          "place": "Châu Ái (vùng Thanh Hóa)",
+          "lat": 19.82,
+          "lon": 105.77,
+          "text": "Từ châu Ái, Ngô Quyền đưa quân ra Bắc sau khi Kiều Công Tiễn sát hại Dương Đình Nghệ và cầu viện Nam Hán."
+        },
+        {
+          "when": "Trước khi thủy quân Nam Hán đến",
+          "place": "Đại La (Hà Nội)",
+          "lat": 21.036,
+          "lon": 105.84,
+          "text": "Ngô Quyền diệt Kiều Công Tiễn. Quân Nam Hán mất chỗ dựa bên trong, còn Ngô Quyền có thể tập trung lực lượng chặn đường sông."
+        },
+        {
+          "when": "Cuối năm 938, lúc triều lên",
+          "place": "Vùng cửa sông Bạch Đằng",
+          "lat": 20.81,
+          "lon": 106.81,
+          "text": "Quân của Ngô Quyền đóng cọc ở cửa sông. Khi nước dâng che lấp bãi cọc, thuyền nhẹ ra giao chiến rồi nhử đoàn chiến thuyền Nam Hán tiến sâu."
+        },
+        {
+          "when": "Khi triều xuống",
+          "place": "Hạ lưu sông Bạch Đằng",
+          "lat": 20.9,
+          "lon": 106.78,
+          "text": "Quân mai phục đánh vào đội thuyền của Hoằng Tháo. Nước rút làm bãi cọc trở thành vật cản trên đường lui. Tọa độ minh họa vùng sông, chưa xác định vị trí từng bãi cọc năm 938."
+        },
+        {
+          "when": "Mùa xuân 939",
+          "place": "Cổ Loa (Hà Nội)",
+          "lat": 21.114,
+          "lon": 105.873,
+          "text": "Sau chiến thắng, Ngô Quyền xưng vương và chọn Cổ Loa làm kinh đô, nối lại vai trò trung tâm của vùng đất từng là kinh đô Âu Lạc."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html",
+          "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938"
+        },
+        {
+          "label": "Bài học lịch sử từ truyền thống Bạch Đằng",
+          "url": "https://sknc.qdnd.vn/ho-so-tu-lieu/bai-hoc-lich-su-tu-truyen-thong-bach-dang-499970"
+        }
+      ],
+      "span": "938–939"
+    },
+    {
+      "id": 165,
+      "period": 2,
+      "title": "Đinh Bộ Lĩnh thống nhất đất nước",
+      "steps": [
+        {
+          "when": "Giữa thế kỷ X",
+          "place": "Động Hoa Lư (Gia Viễn, Ninh Bình)",
+          "lat": 20.36,
+          "lon": 105.84,
+          "text": "Đinh Bộ Lĩnh dựa vào địa hình thung lũng để xây dựng căn cứ và tập hợp người tài, trong đó có Lê Hoàn. Động Hoa Lư là nơi khởi nghiệp, khác với kinh đô Hoa Lư về sau."
+        },
+        {
+          "when": "Thời kỳ tập hợp lực lượng",
+          "place": "Bố Hải Khẩu (vùng Thái Bình)",
+          "lat": 20.45,
+          "lon": 106.34,
+          "text": "Đinh Bộ Lĩnh liên kết với Trần Lãm ở Bố Hải Khẩu. Việc kết minh giúp ông mở rộng lực lượng mà không phải giao chiến với mọi sứ quân."
+        },
+        {
+          "when": "Trong các năm 965–967",
+          "place": "Đỗ Động Giang (Thanh Oai, Hà Nội)",
+          "lat": 20.86,
+          "lon": 105.77,
+          "text": "Đinh Bộ Lĩnh đánh lực lượng Đỗ Cảnh Thạc. Đây là một trong nhiều nơi ông phải dùng quân sự để chấm dứt tình trạng cát cứ."
+        },
+        {
+          "when": "Trong các năm 965–967",
+          "place": "Tây Phù Liệt (Thanh Trì, Hà Nội)",
+          "lat": 20.95,
+          "lon": 105.83,
+          "text": "Đinh Bộ Lĩnh đánh sứ quân Nguyễn Siêu. Những địa điểm nêu cho giai đoạn này minh họa các mặt trận, chưa xác định thứ tự từng trận."
+        },
+        {
+          "when": "Năm 968",
+          "place": "Kinh đô Hoa Lư (Ninh Bình)",
+          "lat": 20.284,
+          "lon": 105.907,
+          "text": "Sau khi thống nhất đất nước, Đinh Bộ Lĩnh xưng hoàng đế, đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/14529/tam-nhin-chien-luoc-cua-djinh-bo-linh.html",
+          "label": "Tầm nhìn chiến lược của Đinh Bộ Lĩnh."
+        },
+        {
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html",
+          "label": "NHÀ ĐINH VỚI SỰ NGHIỆP THỐNG NHẤT ĐẤT NƯỚC"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html",
+          "label": "Mùa Xuân năm 981-Kháng chiến chống quân Tống lần thứ nhất thắng lợi"
+        }
+      ],
+      "span": "Thế kỷ X"
+    },
+    {
+      "id": 167,
+      "period": 3,
+      "title": "Lê Hoàn chống quân Tống năm 981",
+      "steps": [
+        {
+          "when": "Năm 980",
+          "place": "Hoa Lư (Ninh Bình)",
+          "lat": 20.284,
+          "lon": 105.907,
+          "text": "Khi quân Tống chuẩn bị tiến đánh, triều đình tôn Lê Hoàn lên ngôi. Ông tổ chức lực lượng để đối phó cả hai hướng đường bộ và đường thủy."
+        },
+        {
+          "when": "Mùa xuân 981",
+          "place": "Vùng Lạng Sơn",
+          "lat": 21.85,
+          "lon": 106.76,
+          "text": "Các cánh quân bộ của nhà Tống tiến vào vùng Lạng Sơn. Cùng lúc, thủy quân của Lưu Trừng hướng về cửa Bạch Đằng."
+        },
+        {
+          "when": "Mùa xuân 981",
+          "place": "Sông Bạch Đằng",
+          "lat": 20.9,
+          "lon": 106.78,
+          "text": "Dù chịu tổn thất ban đầu, quân Đại Cồ Việt vẫn giữ chân được thủy quân Tống trên sông. Việc chậm hội quân làm hai hướng tiến công khó phối hợp."
+        },
+        {
+          "when": "Trong cuộc phản công năm 981",
+          "place": "Bình Lỗ (vùng Phù Lỗ, Hà Nội)",
+          "lat": 21.195,
+          "lon": 105.853,
+          "text": "Theo cách phục dựng của Bảo tàng Lịch sử quốc gia, Lê Hoàn bố trí mai phục ở vùng Bình Lỗ, đánh bại cánh quân Hầu Nhân Bảo. Điểm trên bản đồ chỉ vùng địa danh ước định."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html",
+          "label": "Mùa Xuân năm 981-Kháng chiến chống quân Tống lần thứ nhất thắng lợi"
+        },
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ],
+      "span": "980–981"
+    },
+    {
+      "id": 89,
+      "period": 4,
+      "title": "Chống Tống từ Khâm Châu đến Như Nguyệt",
+      "steps": [
+        {
+          "when": "Cuối năm 1075",
+          "place": "Khâm Châu (Quảng Tây)",
+          "lat": 21.96,
+          "lon": 108.65,
+          "text": "Trước việc nhà Tống tập trung quân và lương thảo, quân Đại Việt chủ động đánh các căn cứ chuẩn bị chiến tranh. Đạo quân đường biển đánh các cảng Khâm Châu và Liêm Châu."
+        },
+        {
+          "when": "Cuối năm 1075 – đầu 1076",
+          "place": "Ung Châu (Nam Ninh, Quảng Tây)",
+          "lat": 22.817,
+          "lon": 108.32,
+          "text": "Quân từ đường biển tiến về Ung Châu, hợp với quân đi đường bộ. Sau khi hạ thành, Lý Thường Kiệt rút quân về Đại Việt tổ chức phòng thủ."
+        },
+        {
+          "when": "Năm 1076",
+          "place": "Bờ nam sông Như Nguyệt (Bắc Ninh)",
+          "lat": 21.194,
+          "lon": 105.97,
+          "text": "Quân dân Đại Việt đắp lũy và lập chướng ngại bên bờ nam sông Cầu. Vị trí này buộc quân bộ nhà Tống phải vượt sông mới có thể tiến về Thăng Long."
+        },
+        {
+          "when": "Cuối năm 1076 – đầu 1077",
+          "place": "Vĩnh An (vùng Móng Cái)",
+          "lat": 21.51,
+          "lon": 107.97,
+          "text": "Trên hướng biển, thủy quân Đại Việt chặn các chiến thuyền từ Khâm Châu. Đạo quân bộ Tống ở sông Cầu không nhận được sự yểm trợ như dự kiến."
+        },
+        {
+          "when": "Đầu năm 1077",
+          "place": "Phòng tuyến Như Nguyệt",
+          "lat": 21.2,
+          "lon": 105.98,
+          "text": "Quân Đại Việt đẩy lui các đợt vượt sông, sau đó phản công và chủ động giảng hòa. Quân Tống rút về nước."
+        }
+      ],
+      "sources": [
+        {
+          "label": "“Tiên phát chế nhân”",
+          "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/tien-phat-che-nhan-438393"
+        },
+        {
+          "label": "Những năm Thìn - đất nước rồng bay",
+          "url": "https://ct.qdnd.vn/ho-so-tu-lieu/nhung-nam-thin-dat-nuoc-rong-bay-530711"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html",
+          "label": "Như Nguyệt - nơi gắn liền những chiến công hiển hách"
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        },
+        {
+          "label": "Trận Như Nguyệt",
+          "url": "https://ct.qdnd.vn/clb-chien-si/tran-nhu-nguyet-529197"
+        }
+      ],
+      "span": "1075–1077"
+    }
+  ],
+  "relations": [
+    {
+      "a": 130,
+      "b": 300,
+      "text": "Ngô Quyền vừa là bộ tướng vừa là con rể của Dương Đình Nghệ. Sau khi ông bị sát hại, Ngô Quyền đưa quân ra Bắc đánh Kiều Công Tiễn.",
+      "period": 0,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html",
+          "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938"
+        }
+      ]
+    },
+    {
+      "a": 300,
+      "b": 301,
+      "text": "Dương Tam Kha là người bên họ vợ của Ngô Quyền. Sau khi Ngô Quyền mất năm 944, Dương Tam Kha nắm ngôi vua.",
+      "period": 0,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/x.-nha-ngo-26-nam-939-965-kinh-do-co-loa-dong-anh-ha-noi-.html",
+          "label": "X. Nhà Ngô 26 năm (939-965), kinh đô Cổ Loa (Đông Anh, Hà Nội)"
+        }
+      ]
+    },
+    {
+      "a": 300,
+      "b": 302,
+      "text": "Ngô Xương Văn là con của Ngô Quyền. Ông cùng anh là Ngô Xương Ngập cai trị trong một phần thời Hậu Ngô.",
+      "period": 0,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ]
+    },
+    {
+      "a": 301,
+      "b": 302,
+      "text": "Ngô Xương Văn giành lại quyền cai trị cho họ Ngô từ tay Dương Tam Kha.",
+      "period": 0,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/x.-nha-ngo-26-nam-939-965-kinh-do-co-loa-dong-anh-ha-noi-.html",
+          "label": "X. Nhà Ngô 26 năm (939-965), kinh đô Cổ Loa (Đông Anh, Hà Nội)"
+        }
+      ]
+    },
+    {
+      "a": 83,
+      "b": 85,
+      "text": "Lê Hoàn, về sau là Lê Đại Hành, từng giúp Đinh Tiên Hoàng dẹp các sứ quân rồi giữ chức Thập đạo tướng quân.",
+      "period": 2,
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html",
+          "label": "Mùa Xuân năm 981-Kháng chiến chống quân Tống lần thứ nhất thắng lợi"
+        }
+      ]
+    },
+    {
+      "a": 83,
+      "b": 84,
+      "text": "Đinh Phế Đế là Đinh Toàn, con của Đinh Tiên Hoàng. Ông lên ngôi khi còn nhỏ sau biến cố cung đình năm 979.",
+      "period": 2,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ]
+    },
+    {
+      "a": 84,
+      "b": 85,
+      "text": "Khi Đinh Phế Đế còn nhỏ và nhà Tống chuẩn bị tiến quân, triều đình tôn Lê Hoàn, tức Lê Đại Hành, lên ngôi năm 980.",
+      "period": 3,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html",
+          "label": "Mùa Xuân năm 981-Kháng chiến chống quân Tống lần thứ nhất thắng lợi"
+        }
+      ]
+    },
+    {
+      "a": 85,
+      "b": 86,
+      "text": "Lê Trung Tông, tên thật là Lê Long Việt, là con thứ ba của Lê Đại Hành. Ông được lập làm thái tử năm 1004.",
+      "period": 3,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ]
+    },
+    {
+      "a": 86,
+      "b": 87,
+      "text": "Lê Long Đĩnh là em cùng cha mẹ với Lê Trung Tông. Hai anh em lần lượt ở ngôi trong năm 1005.",
+      "period": 3,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ]
+    },
+    {
+      "a": 63,
+      "b": 64,
+      "text": "Sau khi Lý Thái Tổ mất năm 1028, thái tử Phật Mã lên ngôi, tức Lý Thái Tông. Lê Phụng Hiểu giúp bảo vệ ngôi vua trong biến loạn.",
+      "period": 4,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie.html",
+          "label": "Nhà Lý · Ỷ Lan và Lý Thường Kiệt"
+        }
+      ]
+    },
+    {
+      "a": 64,
+      "b": 65,
+      "text": "Lý Thánh Tông, tên là Lý Nhật Tôn, từng chỉ huy quân đội khi vua cha Lý Thái Tông còn trị vì.",
+      "period": 4,
+      "sources": [
+        {
+          "label": "Những vua chúa đánh trận siêu đẳng trong sử Việt (2)",
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/14210/nhung-vua-chua-djanh-tran-sieu-djang-trong-su-viet-2.html"
+        }
+      ]
+    },
+    {
+      "a": 65,
+      "b": 66,
+      "text": "Lý Nhân Tông là con trưởng của Lý Thánh Tông và Nguyên phi Ỷ Lan. Ông lên ngôi khi còn nhỏ năm 1072.",
+      "period": 4,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie.html",
+          "label": "Nhà Lý · Ỷ Lan và Lý Thường Kiệt"
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        }
+      ]
+    },
+    {
+      "a": 66,
+      "b": 91,
+      "text": "Dưới triều Lý Nhân Tông, Lý Thường Kiệt chỉ huy cuộc tiến công các căn cứ của nhà Tống rồi tổ chức phòng thủ ở Như Nguyệt.",
+      "period": 4,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html",
+          "label": "Như Nguyệt - nơi gắn liền những chiến công hiển hách"
+        }
+      ]
+    },
+    {
+      "a": 66,
+      "b": 67,
+      "text": "Lý Nhân Tông lập Dương Hoán, con người em trai của mình, làm thái tử. Dương Hoán kế vị với đế hiệu Lý Thần Tông.",
+      "period": 4,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        }
+      ]
+    },
+    {
+      "a": 70,
+      "b": 71,
+      "text": "Lý Huệ Tông nhường ngôi cho con gái là công chúa Chiêu Thánh, tức Lý Chiêu Hoàng, năm 1224.",
+      "period": 4,
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        }
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "id": 0,
+      "text": "Trước năm 939, các thủ lĩnh họ Khúc và Dương Đình Nghệ nắm quyền với chức Tiết độ sứ. Sau chiến thắng Bạch Đằng, Ngô Quyền bỏ chức này, xưng vương và đặt triều đình ở Cổ Loa. Đó là bước chuyển từ việc tự điều hành địa phương sang tổ chức một vương triều độc lập.",
+      "sources": [
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3098/13934/ngo-quyen-va-chien-thang-bach-djang-nam-938.html",
+          "label": "Ngô Quyền và chiến thắng Bạch Đằng năm 938"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "text": "Quyền lực ở Cổ Loa suy giảm sau các cuộc tranh giành ngôi vua. Năm 965, Ngô Xương Văn tử trận. Những tên đất như Đỗ Động Giang, Đằng Châu và Bố Hải Khẩu gắn với các thủ lĩnh tự nắm quân và kiểm soát từng vùng.",
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/14529/tam-nhin-chien-luoc-cua-djinh-bo-linh.html",
+          "label": "Tầm nhìn chiến lược của Đinh Bộ Lĩnh."
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/x.-nha-ngo-26-nam-939-965-kinh-do-co-loa-dong-anh-ha-noi-.html",
+          "label": "X. Nhà Ngô 26 năm (939-965), kinh đô Cổ Loa (Đông Anh, Hà Nội)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Đinh Bộ Lĩnh chuyển từ thủ lĩnh một căn cứ ở Gia Viễn thành hoàng đế của Đại Cồ Việt. Kinh đô Hoa Lư vừa có núi bao bọc để phòng thủ, vừa gần đường giao thông thủy bộ bắc – nam. Việc chọn đất dựng đô phản ánh yêu cầu giữ vững nền thống nhất vừa giành được.",
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/14529/tam-nhin-chien-luoc-cua-djinh-bo-linh.html",
+          "label": "Tầm nhìn chiến lược của Đinh Bộ Lĩnh."
+        },
+        {
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html",
+          "label": "NHÀ ĐINH VỚI SỰ NGHIỆP THỐNG NHẤT ĐẤT NƯỚC"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Năm 980, người đứng đầu quân đội dưới triều Đinh trở thành hoàng đế. Lê Hoàn giữ kinh đô ở Hoa Lư và tiếp tục củng cố bộ máy triều đình. Năm 981, khả năng điều quân trên cả đường bộ lẫn đường thủy giúp Đại Cồ Việt vượt qua cuộc tiến công của quân Tống.",
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html",
+          "label": "Mùa Xuân năm 981-Kháng chiến chống quân Tống lần thứ nhất thắng lợi"
+        },
+        {
+          "url": "https://scov.gov.vn/ban-sac-van-hoa/viet-su-giai-thoai/the-thu-cac-trieu-dai-trong-buoi-dau-cua-ky-nguyen-doc-lap-tu-chu-va-thong-nhat.html",
+          "label": "Thế thứ các triều đại buổi đầu tự chủ"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Trong vòng chưa đầy một năm sau khi lên ngôi, Lý Công Uẩn chuyển kinh đô từ Hoa Lư đến Đại La, đổi tên là Thăng Long. Đến thời Lý Nhân Tông, con đường từ phía bắc về kinh thành được bảo vệ bằng phòng tuyến sông Như Nguyệt. Hai địa điểm giúp hình dung mối liên hệ giữa chọn đất dựng đô và tổ chức phòng thủ.",
+      "sources": [
+        {
+          "url": "https://baotanglichsu.vn/VI/Articles/3129/10148/vuong-trieu-ly-1009-1226.html",
+          "label": "Vương triều Lý (1009-1226)"
+        },
+        {
+          "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiii.-nha-ly-1010-1225-215-nam-quoc-hieu-dai-co-viet-kinh-do-hoa-lu.-nam-1010-doi-do-ve-thang-long.-tu-1054-doi-quoc-hie2.html",
+          "label": "Nhà Lý · Các đời vua"
+        },
+        {
+          "url": "https://baotanglichsu.vn/vi/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html",
+          "label": "Như Nguyệt - nơi gắn liền những chiến công hiển hách"
+        }
+      ]
+    }
+  ]
+}
