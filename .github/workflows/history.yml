@@ -1,0 +1,34 @@
+name: Sử Việt CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: verify-history
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kiểm tra dữ liệu, nguồn, niên đại, bản đồ và ảnh
+        run: |
+          node build.mjs
+          node verify.mjs
+      - name: Kiểm tra bản nháp đóng góp
+        run: |
+          for file in proposals/*.json; do
+            if [ -f "$file" ]; then node build.mjs "$file"; fi
+          done
+      - name: Đối chiếu trang công khai với dữ liệu đã kiểm tra
+        run: |
+          mv docs "$RUNNER_TEMP/published"
+          node build.mjs --pages
+          diff -qr "$RUNNER_TEMP/published" docs
