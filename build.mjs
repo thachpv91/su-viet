@@ -38,10 +38,21 @@ for(const r of records){
 }
 data.records=records.filter(r=>r.status!=='draft'||preview&&JSON.parse(readFileSync(preview,'utf8')).records.some(p=>p.id===r.id))
 enhance(data)
+data.hcmLibrary=JSON.parse(readFileSync('data/hcm-library.json','utf8'))
+data.hcmLibrary.license=readFileSync('LICENSE','utf8')
+data.hcmLibrary.land=readFileSync('src/hcm-land.svgpath','utf8')
+assert(/^[MZ0-9 .,-]+$/.test(data.hcmLibrary.land))
+for(const link of Object.values(data.hcmLibrary.sources))url(link)
+for(const [id,,key,img] of data.hcmLibrary.images){
+ assert(ids.has(id)&&data.hcmLibrary.sources[key]);url(img)
+}
+for(const [id,,,,,link] of data.hcmLibrary.works){assert(!id||ids.has(id));url(link)}
+for(const route of data.hcmLibrary.routes)for(const [,,x,y,id] of route)assert(ids.has(id)&&Number.isFinite(x)&&Number.isFinite(y))
 const html=readFileSync('src/template.html','utf8')
  .replace('DYNASTY_CSS',()=>readFileSync('src/dynasties.css','utf8'))
  .replace('DYNASTY_JS',()=>readFileSync('src/dynasties.js','utf8'))
  .replace('DEPTH_CSS',()=>readFileSync('src/depth.css','utf8'))
+ .replace('HCM_JS',()=>readFileSync('src/hcm.js','utf8'))
  .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8'))
  .replace('FEEDBACK_STYLE',()=>readFileSync('feedback/ui.css','utf8'))
  .replace('FEEDBACK_SCRIPT',()=>readFileSync(pages?'feedback/pages.js':'feedback/ui.js','utf8'))

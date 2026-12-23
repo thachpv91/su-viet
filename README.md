@@ -1,5 +1,7 @@
 # Sử Việt
 
+**Chỉ sử dụng phi thương mại.** Xem [giấy phép Sử Việt](LICENSE) và [quyền đối với tư liệu](CREDITS.md). Muốn đưa mã hoặc nội dung được bảo hộ vào sản phẩm thương mại, cần xin phép trước bằng văn bản.
+
 Sử Việt là dự án cộng đồng giúp người học khám phá lịch sử Việt Nam trên dòng thời gian tương tác, kết nối các triều đại, nhân vật, sự kiện và văn hóa Việt Nam với lịch sử thế giới.
 
 [Mở Sử Việt](https://thachpv91.github.io/su-viet/) · [Checklist kiểm chứng dành cho AI Agent](AGENTS.md)

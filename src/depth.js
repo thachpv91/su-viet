@@ -9,7 +9,7 @@ const eras=['Tất cả','Trước 938','938–1857','1858–1944','Từ 1945']
 function atlas(group=0,pictures=false){
  shelf=group;photoMode=pictures
  const match=id=>{let year=db[id].a;return !group||group===(year<938?1:year<1858?2:year<1945?3:4)}
- const controls='<div class="resources">'+['Lược đồ','Ảnh tư liệu'].map((label,i)=>`<button aria-pressed="${pictures===!!i}" onclick="atlas(shelf,${!!i})">${label}</button>`).join('')+'</div><div class="eraChoice">'+eras.map((a,i)=>`<button aria-pressed="${group===i}" onclick="atlas(${i},photoMode)">${a}</button>`).join('')+'</div>'
+ const controls='<button class="box" onclick="'+(pictures?'archivePhotos()':'journey()')+'">Hồ Chí Minh · '+(pictures?'Ảnh tư liệu':'Hành trình 1911–1941')+'</button><div class="resources">'+['Lược đồ','Ảnh tư liệu'].map((label,i)=>`<button aria-pressed="${pictures===!!i}" onclick="atlas(shelf,${!!i})">${label}</button>`).join('')+'</div><div class="eraChoice">'+eras.map((a,i)=>`<button aria-pressed="${group===i}" onclick="atlas(${i},photoMode)">${a}</button>`).join('')+'</div>'
  if(pictures){
   const items=pack.photos.filter(p=>match(p.ids[0])).sort((a,b)=>db[a.ids[0]].a-db[b.ids[0]].a)
   show('Ảnh tư liệu',controls+`<p class="muted">${items.length} ảnh · Chọn ảnh để xem nguồn và bài liên quan.</p><div class="photoShelf">${items.map(p=>`<button onclick="imageViewer(${p.ids[0]},${db[p.ids[0]].record.photos.indexOf(p.id)},true)"><img src="${photoURL(p.id,true)}" loading="lazy" alt="">${safe(p.caption)}</button>`).join('')}</div>`)

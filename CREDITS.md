@@ -156,3 +156,11 @@ Nguồn dưới đây được ghi trong dữ liệu dự án. Mỗi dòng tươ
 - [Sơ đồ lòng chảo Điện Biên Phủ năm 1954, chú thích tiếng Pháp](https://commons.wikimedia.org/wiki/File:Bataille_de_Dien_Bien_Phu.jpg) — BrunoLC · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - [Hình trích từ bản tin điện ảnh về trận Điện Biên Phủ năm 1954](https://commons.wikimedia.org/wiki/File:Dien_bien_phu_castor_or_siege_deinterlaced.png) — Warner Pathé News · Public domain
 - [Christian de Castries, chỉ huy tập đoàn cứ điểm Điện Biên Phủ](https://commons.wikimedia.org/wiki/File:Dien_Bien_Phu001.jpg) — Unknown author · Public domain
+
+## Thư viện Hồ Chí Minh
+
+- [Bảo tàng Hồ Chí Minh · Hồ sơ hải trình năm 1911](https://baotanghochiminh.vn/hanh-trinh-cua-con-tau-amiral-latouche-treville-dua-nguyen-tat-thanh-ra-di-tim-duong-cuu-nuoc.htm) — hình con tàu và sổ nhập cảng Dunkerque.
+- [Bảo tàng Lịch sử Quốc gia · Hành trình theo chân Bác](https://baotanglichsu.vn/vi/Articles/2002/68014/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941-phan-2-tu-mot-nguoi-yeu-nuoc-tro-thanh-nguoi-cong-san.html) — yêu sách năm 1919, Đại hội Tours, nơi ở tại Paris và đại hội tại Moskva.
+- [Bảo tàng Lịch sử Quốc gia · Ba bảo vật quốc gia](https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html) — bìa và trang đầu Đường Kách mệnh, bìa Nhật ký trong tù và bản thảo Lời kêu gọi toàn quốc kháng chiến.
+- Các ảnh trên được tải từ trang của bảo tàng khi xem. Chưa xác nhận quyền phân phối lại. Không áp dụng giấy phép Sử Việt cho những ảnh này.
+- Nền địa lý từ [Natural Earth 1:110m Land](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/), phạm vi công cộng. Vị trí khái quát và đường nối minh họa do Sử Việt biên soạn. Nguồn từng tác phẩm được ghi trong data/hcm-library.json.
