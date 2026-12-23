@@ -1,0 +1,301 @@
+{
+  "sources": {
+    "ship": "https://baotanghochiminh.vn/hanh-trinh-cua-con-tau-amiral-latouche-treville-dua-nguyen-tat-thanh-ra-di-tim-duong-cuu-nuoc.htm",
+    "life": "https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh/tieu-su-chu-tich-ho-chi-minh-1890-1969-9?categoryId=102001152",
+    "museum": "https://baotanghochiminh.vn/de-cuong-tuyen-truyen-ky-niem-130-nam-ngay-sinh-chu-tich-ho-chi-minh.htm",
+    "photos": "https://baotanglichsu.vn/vi/Articles/2002/68014/ky-niem-123-nam-ngay-sinh-chu-tich-ho-chi-minh-19-5-1890-19-5-2013-hanh-trinh-theo-chan-bac-1911-1941-phan-2-tu-mot-nguoi-yeu-nuoc-tro-thanh-nguoi-cong-san.html",
+    "books": "https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html"
+  },
+  "images": [
+    [
+      238,
+      "Tàu Amiral Latouche Tréville",
+      "ship",
+      "https://baotanghochiminh.vn/pic/Customer/images/N%C4%83m%202021/Th%C3%A1ng%206/image001.jpg"
+    ],
+    [
+      238,
+      "Sổ nhập cảng Dunkerque · 26/7/1911",
+      "ship",
+      "https://baotanghochiminh.vn/pic/Customer/images/N%C4%83m%202021/Th%C3%A1ng%206/%E1%BA%A2nh%20ch%E1%BB%A5p%20M%C3%A0n%20h%C3%ACnh%202021-06-05%20l%C3%BAc%2023_26_13.png"
+    ],
+    [
+      240,
+      "Bản yêu sách tám điểm · 1919",
+      "photos",
+      "https://baotanglichsu.vn/DataFiles/Uploaded/image/123ngaysinh1.jpg"
+    ],
+    [
+      241,
+      "Nguyễn Ái Quốc phát biểu tại Tours · 1920",
+      "photos",
+      "https://baotanglichsu.vn/DataFiles/Uploaded/image/123ngaysinh2.jpg"
+    ],
+    [
+      1708,
+      "Nơi ở tại ngõ Compoint, Paris · 1921–1923",
+      "photos",
+      "https://baotanglichsu.vn/DataFiles/Uploaded/image/123ngaysinh3.jpg"
+    ],
+    [
+      1710,
+      "Đại hội V Quốc tế Cộng sản, Moskva · 1924",
+      "photos",
+      "https://baotanglichsu.vn/DataFiles/Uploaded/image/123ngaysinh4.jpg"
+    ],
+    [
+      243,
+      "Bìa Đường Kách mệnh",
+      "books",
+      "https://baotanglichsu.vn/DataFiles/2020/05/News/Thang%205%20nam%202020/ba%20bao%20vat%20quoc%20gia/01.jpg"
+    ],
+    [
+      243,
+      "Trang đầu Đường Kách mệnh",
+      "books",
+      "https://baotanglichsu.vn/DataFiles/2020/05/News/Thang%205%20nam%202020/ba%20bao%20vat%20quoc%20gia/02.jpg"
+    ],
+    [
+      248,
+      "Bìa Nhật ký trong tù",
+      "books",
+      "https://baotanglichsu.vn/DataFiles/2020/05/News/Thang%205%20nam%202020/ba%20bao%20vat%20quoc%20gia/03.jpg"
+    ],
+    [
+      257,
+      "Bản thảo Lời kêu gọi toàn quốc kháng chiến",
+      "books",
+      "https://baotanglichsu.vn/DataFiles/2020/05/News/Thang%205%20nam%202020/ba%20bao%20vat%20quoc%20gia/04.jpg"
+    ]
+  ],
+  "works": [
+    [
+      1713,
+      "1925",
+      "Bản án chế độ thực dân Pháp",
+      "Nguyễn Ái Quốc · Chính luận",
+      "Xem cấu trúc 12 chương",
+      "https://baotanghochiminh.vn/tac-pham-ban-an-che-do-thuc-dan-phap-cua-nguyen-ai-quoc-duoc-duoc-xuat-ban.htm"
+    ],
+    [
+      243,
+      "1927",
+      "Đường Kách mệnh",
+      "Nguyễn Ái Quốc · Bài giảng",
+      "Đọc sách PDF",
+      "https://hochiminh.vn/upload/3000001/20251024/fadb646e36dc933e0d484417dd3c6ce6DUONG_CACH_MENH__XB_lan_5_13-4-2022.pdf"
+    ],
+    [
+      1718,
+      "1941",
+      "Tức cảnh Pác Bó",
+      "Hồ Chí Minh · Thơ",
+      "Đọc bài thơ và bối cảnh",
+      "https://www.qdnd.vn/van-hoa/doi-song/ve-pac-bo-nho-buoc-chan-nguoi-685761"
+    ],
+    [
+      248,
+      "1942–1943",
+      "Nhật ký trong tù",
+      "Hồ Chí Minh · Thơ chữ Hán",
+      "Xem bản gốc và tư liệu",
+      "https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html"
+    ],
+    [
+      254,
+      "1945",
+      "Tuyên ngôn Độc lập",
+      "Hồ Chí Minh · Văn kiện",
+      "Nghe bản đọc",
+      "https://hochiminh.vn/audio/ho-chi-minh-chu-tich-lam-thoi-nuoc-viet-nam-dan-chu-cong-hoa-doc-ban-tuyen-ngon-doc-lap-ngay-2-9-1945-tai-quang-truong-1"
+    ],
+    [
+      257,
+      "1946",
+      "Lời kêu gọi toàn quốc kháng chiến",
+      "Hồ Chí Minh · Lời kêu gọi",
+      "Nghe bản đọc",
+      "https://hochiminh.vn/audio/chu-tich-ho-chi-minh-doc-loi-keu-goi-toan-quoc-khang-chien-ngay-19-12-1946-2"
+    ],
+    [
+      0,
+      "1947",
+      "Cảnh rừng Việt Bắc",
+      "Hồ Chí Minh · Thơ",
+      "Tra ấn bản và số trang",
+      "https://baotanghochiminh.vn/chu-tich-ho-chi-minh-viet-bai-tho-canh-rung-viet-bac-va-bai-canh-khuya.htm"
+    ],
+    [
+      0,
+      "1947",
+      "Cảnh khuya",
+      "Hồ Chí Minh · Thơ",
+      "Đọc thơ và bình giảng",
+      "https://ct.qdnd.vn/chuyen-de/thi-si-ho-chi-minh-534118"
+    ],
+    [
+      0,
+      "1947",
+      "Sửa đổi lối làm việc",
+      "X.Y.Z. · Hoàn thành tháng 10, in lần đầu năm 1948",
+      "Tìm hiểu tác phẩm",
+      "https://hochiminh.vn/tin-tuc/70-nam-tac-pham-sua-doi-loi-lam-viec-tam-nhin-cua-bac-va-nhung-van-de-luon-nong-hoi-tinh-thoi-su-589"
+    ],
+    [
+      0,
+      "1948",
+      "Nguyên tiêu (Rằm tháng giêng)",
+      "Hồ Chí Minh · Thơ chữ Hán",
+      "Đọc thơ và bản dịch",
+      "https://sknc.qdnd.vn/van-hoc-su-kien/ngay-tho-va-la-co-tho-500921"
+    ],
+    [
+      1725,
+      "1948",
+      "Lời kêu gọi thi đua ái quốc",
+      "Hồ Chí Minh · Lời kêu gọi",
+      "Đọc trích đoạn",
+      "https://baotanghochiminh.vn/chu-tich-ho-chi-minh-nguoi-dat-nen-mong-cho-phong-trao-thi-dua-yeu-nuoc.htm"
+    ],
+    [
+      1733,
+      "1965–1969",
+      "Di chúc",
+      "Hồ Chí Minh · Bản công bố năm 1969",
+      "Đọc toàn văn",
+      "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/toan-van-di-chuc-cua-chu-tich-ho-chi-minh-cong-bo-nam-1969-109"
+    ]
+  ],
+  "routes": [
+    [
+      [
+        "5/6/1911",
+        "Bến Nhà Rồng",
+        106.71,
+        10.77,
+        238
+      ],
+      [
+        "8/6/1911",
+        "Cảng Keppel, Singapore",
+        103.84,
+        1.26,
+        238
+      ],
+      [
+        "6/1911",
+        "Sri Lanka",
+        80,
+        7,
+        238
+      ],
+      [
+        "Trên đường sang Pháp",
+        "Port Said, Ai Cập",
+        32.3,
+        31.26,
+        238
+      ],
+      [
+        "6/7/1911",
+        "Marseille",
+        5.37,
+        43.3,
+        238
+      ],
+      [
+        "15/7/1911",
+        "Le Havre",
+        0.11,
+        49.49,
+        238
+      ],
+      [
+        "26/7/1911",
+        "Dunkerque",
+        2.38,
+        51.03,
+        238
+      ]
+    ],
+    [
+      [
+        "1911",
+        "Sài Gòn",
+        106.71,
+        10.77,
+        238
+      ],
+      [
+        "1911",
+        "Marseille",
+        5.37,
+        43.3,
+        238
+      ],
+      [
+        "1913",
+        "Anh",
+        -0.12,
+        51.5,
+        1706
+      ],
+      [
+        "1917",
+        "Paris",
+        2.35,
+        48.86,
+        1707
+      ],
+      [
+        "1920",
+        "Tours",
+        0.69,
+        47.4,
+        241
+      ],
+      [
+        "1923",
+        "Petrograd",
+        30.3,
+        59.93,
+        1710
+      ],
+      [
+        "1924",
+        "Quảng Châu",
+        113.26,
+        23.13,
+        1711
+      ],
+      [
+        "1928–1929",
+        "Xiêm",
+        101,
+        16,
+        1714
+      ],
+      [
+        "1930",
+        "Hồng Kông",
+        114.17,
+        22.3,
+        244
+      ],
+      [
+        "1934–1938",
+        "Moskva",
+        37.62,
+        55.75,
+        1716
+      ],
+      [
+        "28/1/1941",
+        "Pác Bó, Cao Bằng",
+        106.05,
+        22.98,
+        1718
+      ]
+    ]
+  ]
+}

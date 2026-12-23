@@ -57,3 +57,29 @@ dialog .byline,.muted{color:#736856;font-size:14px}.atlasGrid{display:grid;grid-
 .theraList .item span{text-align:left;min-width:48%}
 .card.dhamma small,.note.dhamma small{font-size:12px;white-space:normal}
 @media(max-width:650px){.card.bookCard,.note.bookCard{padding:5px;gap:5px}.card.bookCard{height:70px}}
+
+#signature{flex:none;align-self:flex-end;font:12px/1.35 Arial,sans-serif;color:#696966;padding:0 13px max(1px,env(safe-area-inset-bottom));white-space:nowrap}
+#signature a,#signature button{display:inline-block;padding:5px 0;font:inherit;color:inherit;text-decoration:none}
+#signature :is(a,button):hover{text-decoration:underline}
+.hmap svg{display:block;width:100%;height:auto;aspect-ratio:840/430;max-height:41dvh;overflow:hidden;border-radius:12px}
+.hmap circle{cursor:pointer}.hstep{display:flex;align-items:center;justify-content:space-between;text-align:center;gap:6px;margin:9px 0}
+.hstep button{font-size:24px;min-width:42px}.hstep button:disabled{opacity:.3}
+.hstops,.hnav{display:flex;gap:5px;flex-wrap:wrap;margin:10px 0}
+.archives,.booklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.archives.expanded{grid-template-columns:1fr}
+.archives figure,.booklist section{margin:0;background:#faf6ee;border-radius:11px;overflow:hidden}
+.archives figure>button{width:100%;background:#ebe5da;padding:0;min-height:110px}
+.archives img{display:block;width:100%;height:185px;object-fit:contain}
+.expanded img{height:auto;max-height:54dvh}
+.archives figcaption,.booklist section{padding:14px;font-size:15px;line-height:1.45}
+.archives a,.booklist a{display:block;color:#256459;margin:6px 0;font-size:14px}
+.booklist small{color:var(--red);font-weight:bold}.booklist h3{margin:4px 0}
+@media(max-width:600px){.archives,.booklist{grid-template-columns:1fr}#signature{font-size:11px;padding-right:9px}.hnav button,.hstops button{font-size:12px;padding:6px}.hmap text{font-size:30px}}
+
+#modal .hstops button{flex:0 0 auto;white-space:nowrap;min-height:34px}
+#modal .hmap{background:#deedf0;border-radius:12px}
+#modal .hmap svg{margin:auto}
+#modal .licenseText{font:14px/1.55 Arial,sans-serif;white-space:pre-line;text-align:left}
+.hpreview{display:flex;width:100%;flex-direction:column;align-items:center;background:#eee9df;border-radius:8px;margin:10px 0;overflow:hidden;padding:0}
+.hpreview img{width:100%;height:172px;object-fit:contain}
+.hpreview span{font-size:13px;line-height:1.4;padding:7px;color:#28594d}
