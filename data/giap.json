@@ -1,0 +1,147 @@
+{
+  "start": 1911,
+  "end": 2013,
+  "bio": {
+    "label": "Báo Điện tử Chính phủ · Tóm tắt tiểu sử Đại tướng Võ Nguyên Giáp (2013)",
+    "url": "https://baochinhphu.vn/tom-tat-tieu-su-dai-tuong-vo-nguyen-giap-102150438.htm",
+    "section": "Niên biểu tiểu sử",
+    "accessed": "2026-12-23"
+  },
+  "death": {
+    "label": "Báo Điện tử Chính phủ · Tin buồn và thông báo Quốc tang (2013)",
+    "url": "https://baochinhphu.vn/dai-tuong-vo-nguyen-giap-tu-tran-102150437.htm",
+    "section": "Thông cáo và thông báo lễ tang",
+    "accessed": "2026-12-23"
+  },
+  "linkedIds": [
+    251,
+    258,
+    259,
+    260,
+    265,
+    267
+  ],
+  "chapters": [
+    [
+      1911,
+      1939,
+      "Quê hương, báo chí và nghề dạy học"
+    ],
+    [
+      1940,
+      1945,
+      "Xây dựng lực lượng và Chính phủ lâm thời"
+    ],
+    [
+      1946,
+      1954,
+      "Kháng chiến chống Pháp"
+    ],
+    [
+      1955,
+      1975,
+      "Bộ Quốc phòng và chỉ đạo chiến lược"
+    ],
+    [
+      1976,
+      2013,
+      "Công tác Chính phủ và những năm cuối đời"
+    ]
+  ],
+  "campaigns": [
+    {
+      "id": 258,
+      "text": "Võ Nguyên Giáp chỉ huy chiến dịch với cương vị Tổng chỉ huy quân đội.",
+      "sources": [
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html",
+          "section": "Các đoạn về vai trò trong hai cuộc kháng chiến",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 259,
+      "text": "Võ Nguyên Giáp làm Chỉ huy trưởng kiêm Bí thư Đảng ủy chiến dịch.",
+      "sources": [
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html",
+          "section": "Các đoạn về vai trò trong hai cuộc kháng chiến",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "text": "Võ Nguyên Giáp làm Chỉ huy trưởng kiêm Bí thư Đảng ủy Mặt trận. Ngày 26/1/1954, ông cùng Đảng ủy thống nhất chuyển phương châm chuẩn bị chiến dịch.",
+      "sources": [
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Võ Nguyên Giáp – Vị tướng huyền thoại (2021)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3098/72433/vo-nguyen-giap-vi-tuong-huyen-thoai.html",
+          "section": "Các đoạn về vai trò trong hai cuộc kháng chiến",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Một quyết định mang tính lịch sử (2014)",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/15973/mot-quyet-djinh-mang-tinh-lich-su-cua-djai-tuong-vo-nguyen-giap.html",
+          "section": "Đoạn về cuộc họp Đảng ủy Mặt trận",
+          "accessed": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": 265,
+      "text": "Trên cương vị Bộ trưởng Quốc phòng, Võ Nguyên Giáp cùng Quân ủy Trung ương và Bộ Quốc phòng tham mưu chỉ đạo chiến dịch phòng không Hà Nội – Hải Phòng.",
+      "sources": [
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Bảo tàng Lịch sử Quốc gia · Chiến thắng năm 1972",
+          "url": "https://baotanglichsu.vn/VI/Articles/3096/15555/djai-tuong-vo-nguyen-giap-voi-chien-thang-djien-bien-phu-tren-khong-nam-1972.html"
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "text": "Võ Nguyên Giáp tham gia chỉ đạo ở cấp chiến lược. Đại tướng Văn Tiến Dũng là Tư lệnh Chiến dịch Hồ Chí Minh, Phạm Hùng là Chính ủy.",
+      "sources": [
+        {
+          "label": "Báo Điện tử Chính phủ · Đại tướng Võ Nguyên Giáp chỉ đạo cuộc tổng tiến công và nổi dậy mùa xuân 1975 (2011)",
+          "url": "https://baochinhphu.vn/dai-tuong-vo-nguyen-giap-chi-dao-cuoc-tong-tien-cong-va-noi-day-mua-xuan-1975-10274296.htm",
+          "section": "Các đoạn kết về chỉ đạo chiến lược và Bộ chỉ huy Chiến dịch Hồ Chí Minh",
+          "accessed": "2026-12-23"
+        },
+        {
+          "label": "Báo Quân đội nhân dân · Đại tướng lừng danh, người Anh Cả của Quân đội ta (2024)",
+          "url": "https://www.qdnd.vn/tuong-linh-viet-nam/dai-tuong-lung-danh-nguoi-anh-ca-cua-quan-doi-ta-808211",
+          "section": "Đoạn về Quân ủy Trung ương, Bộ Quốc phòng và các chiến dịch",
+          "accessed": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

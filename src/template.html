@@ -285,6 +285,12 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 #modal .zoomAll:hover{background:#802d1b}
 @media(max-width:440px){#modal .zoomAll{grid-template-columns:auto 1fr}#modal .zoomAll small{grid-column:2}#feedbackUI{padding:0 6px}header{gap:5px}}
 .faithBand.biography{background:#f7eae4;color:#953927;gap:8px}
+.lineTags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px}
+.lineTags button{padding:7px 12px;border-radius:30px;background:#f4efe6;color:#574e42;font:600 14px Arial;min-height:36px}
+.lineTags button[aria-pressed=true]{background:#236353;color:white}
+.linePicker .rowChoice[hidden]{display:none}
+.linePicker .resources{position:sticky;bottom:0;background:#fffdf7;padding:8px 0;margin-bottom:0}
+@media(max-width:480px){#modal.linePicker{padding:14px}.lineTags button{font-size:12px;padding:7px 8px}.lineTags{gap:4px}}
 </style>
 <header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
 <nav><button class="active" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
@@ -327,6 +333,8 @@ const holyDays=[
 for(const r of pack.records)db[r.id]={id:r.id,t:safe(r.title),a:r.start,b:r.end,r:r.country,type:r.type,c:r.color,img:r.image,d:safe(r.summary),record:r}
 DEPTH_JS
 HCM_JS
+GIAP_JS
+if(giap){names.push('Đại tướng Võ Nguyên Giáp');colors.push('#375746')}
 DYNASTY_JS
 
 const isBook=e=>e.type==='Văn học'
@@ -344,8 +352,8 @@ function hcmIndex(){
  }).join('')
  show(names[6],libraryNav(0)+'<p>Nguyễn Sinh Cung · Nguyễn Tất Thành · Nguyễn Ái Quốc</p><p>19/5/1890 – 2/9/1969 · <a href="https://hochiminh.vn/cuoc-doi-su-nghiep/tieu-su-ho-chi-minh" target="_blank" rel="noopener">Tiểu sử ↗</a></p><button class="box" onclick="gotoYears(1890,1969)">Xem trọn giai đoạn 1890–1969</button><p>'+entries.length+' mục · '+entries[0].a+'–'+entries.at(-1).a+'</p>'+chapters)
 }
-const onLine=(e,r)=>r===6?(e.record.topic==="ho-chi-minh"||hcmIds.includes(e.id)):r===5?faith(e):e.r===r
-const lineFor=e=>rows.includes(6)&&onLine(e,6)&&!rows.includes(e.r)?6:rows.includes(5)&&faith(e)&&!rows.includes(e.r)?5:e.r
+const onLine=(e,r)=>r===giapLine?isGiap(e):r===6?(e.record.topic==="ho-chi-minh"||hcmIds.includes(e.id)):r===5?faith(e):e.r===r
+const lineFor=e=>rows.includes(giapLine)&&isGiap(e)&&!rows.includes(e.r)?giapLine:rows.includes(6)&&onLine(e,6)&&!rows.includes(e.r)?6:rows.includes(5)&&faith(e)&&!rows.includes(e.r)?5:e.r
 const inView=e=>e.b>=start&&e.a<=end&&(e.a===e.b||e.a<end&&e.b>start)
 const teachings=()=>db.filter(faith).sort((a,b)=>a.a-b.a)
 const series=()=>db.filter(topic).sort((a,b)=>a.a-b.a)
@@ -376,7 +384,7 @@ $('eras').innerHTML=eraButtons()
 $('eras').insertAdjacentHTML('beforebegin','<div class="eraWrap" id="eraWrap"></div>')
 $('eraWrap').append($('eras'))
 $('eraWrap').insertAdjacentHTML('afterbegin','<button id="course" title="Học theo chủ đề" onclick="course()">Ôn tập</button><button id="mapLibrary" onclick="atlas()">Lược đồ</button>')
-function countryList(r){if(r===6)return hcmIndex();if(r===5)return faithIndex();show(names[r]+' · '+fmt(start)+' – '+fmt(end),items(db.filter(e=>e.r===r&&e.a<=end&&e.b>=start&&(!cat||cat===e.type||e.type==='Giai đoạn')).sort((a,b)=>a.a-b.a)))}
+function countryList(r){if(r===giapLine)return giapIndex();if(r===6)return hcmIndex();if(r===5)return faithIndex();show(names[r]+' · '+fmt(start)+' – '+fmt(end),items(db.filter(e=>e.r===r&&e.a<=end&&e.b>=start&&(!cat||cat===e.type||e.type==='Giai đoạn')).sort((a,b)=>a.a-b.a)))}
 let overviewBounds=null
 function miniRange(a,b){
  const size=Math.min(SPAN,(b-a)*3)
@@ -411,7 +419,8 @@ const solo=()=>rows.length===1
 function inspectLine(r,overview=false){
  if(!solo())previousRows=rows.slice()
  rows=[r];cat='';modal.close();dismiss()
- if(r===6)gotoYears(1890,1969)
+ if(r===giapLine)gotoYears(giap.start,giap.end)
+ else if(r===6)gotoYears(1890,1969)
  else if(overview)gotoYears(-680,2000)
  $('lanes').scrollTop=0
 }
@@ -446,13 +455,14 @@ function changeLine(r){
  if(rows.includes(r)){if(rows.length>1){previousRows=rows.slice();rows=rows.filter(i=>i!==r)}}else {
   rows.push(r)
   if(r===6&&!hcmEvents().some(inView)){year=1945;set(1890,1969)}
+  if(r===giapLine&&!giapEvents().some(inView)){year=1954;set(giap.start,giap.end)}
  }
- cat='';dismiss();choose()
+ cat='';dismiss();choose(true)
 }
 function finishLines(){
  modal.close()
  const lanes=$('lanes')
- if((rows.includes(5)||rows.includes(6))&&!solo())lanes.scrollTop=lanes.scrollHeight
+ if(rows.some(r=>r===5||r===6||r===giapLine)&&!solo())lanes.scrollTop=lanes.scrollHeight
  else lanes.scrollTop=0
 }
 const tracks=[
@@ -465,6 +475,7 @@ const tracks=[
 ]
 function trackData(i){return db.filter(e=>onLine(e,rows[0])&&tracks[i][1].includes(e.type)&&inView(e)).sort((a,b)=>a.a-b.a)}
 function showTrack(i){
+ if(rows[0]===giapLine&&i===0)return giapIndex()
  if(rows[0]===6&&i===0)return hcmIndex()
  if(rows[0]===5&&i===0)return faithIndex()
  if(rows[0]===0&&i===0)return houseIndex()
@@ -551,7 +562,7 @@ function study(area,w,x,grid,cursor){
  })
  }
 
- let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
+ let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6||r===giapLine?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
  }).join('')+(noData?emptySection(r):'')
 }
 function emptySection(r){
@@ -660,6 +671,7 @@ function phaseList(ids,compare=false){
  show('Các giai đoạn',zoomAll+(compare?items(phases):phases.map(e=>`<button class="item" onclick="bandInfo(${e.id})"><span>${e.t}</span><small>${stamp(e)}</small></button>`).join('')))
 }
 function ribbon(data,x,w,r){
+ if(r===giapLine)return '<button class="faithBand" style="background:#e3ece4;color:#375746" onclick="giapIndex()"><b>'+giap.start+'–'+giap.end+'</b><span>Niên biểu · '+giapEvents().length+' mốc</span>'+icon('right')+'</button>'
  if(r===6)return '<button class="faithBand biography" onclick="hcmIndex()"><b>1890–1969</b><span>Niên biểu · '+hcmEvents().length+' mốc</span>'+icon('right')+'</button>'
  if(r===5)return faithBand()
  const phases=data.filter(e=>e.type==='Giai đoạn'&&e.a<end&&e.b>start).sort((a,b)=>a.a-b.a)
@@ -698,7 +710,7 @@ function comparison(){
  let laneHtml=rows.map(r=>{
  const data=db.filter(e=>onLine(e,r)&&inView(e))
  const kings=span<=150?data.filter(e=>e.type==='Vua'&&e.a<end&&(e.b>start||e.record.briefReign)).sort((a,b)=>a.a-b.a):[]
- const pts=data.filter(e=>e.a===e.b&&!e.record.briefReign&&(e.id===selected||(!compact||e.type==='Sự kiện')&&(!cat?(r===6||r===5||span<=30||e.type==='Sự kiện'||span<=150&&e.type==='Nhân vật'||featured.includes(e.id)):cat===e.type)))
+ const pts=data.filter(e=>e.a===e.b&&!e.record.briefReign&&(e.id===selected||(!compact||e.type==='Sự kiện')&&(!cat?(r===6||r===5||r===giapLine||span<=30||e.type==='Sự kiện'||span<=150&&e.type==='Nhân vật'||featured.includes(e.id)):cat===e.type)))
  let room=Math.max(1,Math.min(5,Math.floor(w/(stacked?144:220))))
  let candidates=pts.slice(),chosen=[]
  function value(e){return 1000*(e.id===selected)+300*(e.a===year)+40*featured.includes(e.id)+10*(e.type==='Sự kiện')+4*!!e.record.photos-2*isBook(e)}
@@ -720,8 +732,8 @@ function comparison(){
  html+='<button onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+'" class="entry '+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px">'+(image||'<i>'+kindIcon+'</i>')+'<span><small>'+stamp(e)+'</small><b>'+e.t+'</b></span></button>'
  })
  let activePhase=data.find(e=>e.type==='Giai đoạn'&&containsYear(e,year))
- const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
- const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===6?'time':r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${r===6?"Hồ Chí Minh":names[r]}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===6?'Niên biểu':r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button></div>`
+ const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||r===giapLine||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
+ const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===6||r===giapLine?'time':r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${r===6?"Hồ Chí Minh":r===giapLine?"Võ Nguyên Giáp":names[r]}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===6||r===giapLine?'Niên biểu':r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button></div>`
 
  return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:73))+'px">'+more.join('')+'</div>'+(!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
  }).join('')
@@ -843,9 +855,9 @@ function relatedCards(e,period,events,other){
  let abroad=db.filter(j=>j.r!==e.r&&rows.includes(j.r)&&j.a===j.b&&containsYear(focus,j.a))
  let list=[...new Set([...local,...abroad].sort((a,b)=>a.a-b.a).concat(other))]
  if(!list.length)list=db.filter(j=>j!==e&&j.r===e.r&&j.type==='Giai đoạn').sort((a,b)=>Math.abs(a.a-e.a)-Math.abs(b.a-e.a)).slice(0,4)
- if(solo()&&rows[0]===6&&onLine(e,6))list=hcmEvents();else if(solo()&&rows[0]===5&&faith(e))list=teachings();else if(topic(e))list=series()
+ if(solo()&&rows[0]===giapLine&&isGiap(e))list=giapEvents();else if(solo()&&rows[0]===6&&onLine(e,6))list=hcmEvents();else if(solo()&&rows[0]===5&&faith(e))list=teachings();else if(topic(e))list=series()
  $('dock').hidden=false
- $('caption').textContent=solo()&&rows[0]===6&&onLine(e,6)?names[6]:solo()&&rows[0]===5&&faith(e)?'Phật giáo · 24 mốc':topic(e)?'Theravāda · 15 mốc':'Liên quan · '+focus.t
+ $('caption').textContent=solo()&&rows[0]===giapLine&&isGiap(e)?names[giapLine]:solo()&&rows[0]===6&&onLine(e,6)?names[6]:solo()&&rows[0]===5&&faith(e)?'Phật giáo · 24 mốc':topic(e)?'Theravāda · 15 mốc':'Liên quan · '+focus.t
  deck.innerHTML=list.map(j=>`<button class="${kind(j)} ${j===e?'selected':''}" onclick="jump(${j.id})">${chip(j)||'<span class="tile">'+icon(j.r?'world':j.type==='Giai đoạn'?'vn':'time')+'</span>'}<b><small>${stamp(j)} · ${names[j.r]}</small>${j.t}</b></button>`).join('')
  let current=deck.querySelector('.selected')
  if(current)deck.scrollLeft=current.offsetLeft-deck.offsetLeft-(deck.clientWidth-current.offsetWidth)/2
@@ -933,8 +945,24 @@ zoom(Math.exp(limit(delta*.003,-.55,.55)),(e.clientX-p.getBoundingClientRect().l
 },{passive:false})
 function show(t,h){modal.className='';modal.innerHTML='<button class="circle" aria-label="Đóng" onclick="modal.close()">'+icon('x')+'</button><h2>'+t+'</h2>'+h;if(!modal.open)modal.showModal();modal.scrollTop=0}
 modal.onclick=e=>{if(e.target===modal&&((b)=>e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)(modal.getBoundingClientRect()))modal.close()}
-function choose(){
- show('Chọn dòng lịch sử','<button class="defaultAction" onclick="resetAll()">Khôi phục mặc định</button>'+names.map((name,r)=>`<div class="rowChoice" style="--ink:${colors[r]}"><button aria-pressed="${rows.includes(r)}" onclick="changeLine(${r})" ${rows.length===1&&rows.includes(r)?'disabled':''}><i>${rows.includes(r)?'✓':''}</i><span>${name}${r===6?'<small>1890–1969 · Cuộc đời và tác phẩm</small>':r===5?'<small>Theravāda và Đại thừa</small>':''}</span></button><button onclick="inspectLine(${r})" aria-label="Xem chi tiết ${name}">Xem chi tiết</button></div>`).join('')+`<div class="resources"><button onclick="finishLines()" aria-pressed="true">Xong · ${rows.length} dòng</button></div>`)
+const lineTags=['Tất cả','Quốc gia','Nhân vật','Chủ đề']
+const lineKinds=[1,1,1,1,1,3,2,2]
+const activeTags=new Set()
+function filterLines(k){
+ if(k===0)activeTags.clear()
+ else if(activeTags.has(k))activeTags.delete(k)
+ else if(k)activeTags.add(k)
+ if(activeTags.size===lineTags.length-1)activeTags.clear()
+ modal.querySelectorAll('.lineTags button').forEach((el,i)=>el.setAttribute('aria-pressed',i?activeTags.has(i):!activeTags.size))
+ modal.querySelectorAll('.rowChoice').forEach((el,i)=>el.hidden=!!activeTags.size&&!activeTags.has(lineKinds[i]||3))
+}
+function choose(keep=false){
+ if(!keep)activeTags.clear()
+ const chips='<div class="lineTags" role="group" aria-label="Lọc dòng lịch sử">'+lineTags.map((t,i)=>'<button onclick="filterLines('+i+')">'+t+'</button>').join('')+'</div>'
+ show('Chọn dòng lịch sử','<button class="defaultAction" onclick="resetAll()">Khôi phục mặc định</button>'+chips+names.map((name,r)=>`<div class="rowChoice" style="--ink:${colors[r]}"><button aria-pressed="${rows.includes(r)}" onclick="changeLine(${r})" ${rows.length===1&&rows.includes(r)?'disabled':''}><i>${rows.includes(r)?'✓':''}</i><span>${name}${r===giapLine?'<small>1911–2013 · Cuộc đời và chiến dịch</small>':r===6?'<small>1890–1969 · Cuộc đời và tác phẩm</small>':r===5?'<small>Theravāda và Đại thừa</small>':''}</span></button><button onclick="inspectLine(${r})" aria-label="Xem chi tiết ${name}">Xem chi tiết</button></div>`).join('')+`<div class="resources"><button onclick="finishLines()" aria-pressed="true">Xong · ${rows.length} dòng</button></div>`)
+ modal.classList.add('linePicker')
+ filterLines()
+
 }
 
 function filters(){show('Hiển thị trên trục',`<div class="resources"><button aria-pressed="${compact}" onclick="density(true)">Tinh gọn</button><button aria-pressed="${!compact}" onclick="density(false)">Đầy đủ</button></div><p>Tinh gọn giữ các thời kỳ, đời vua và sự kiện. Chọn một chủ đề để xem chi tiết.</p><button class="item" onclick="houseIndex()">Triều đại và các đời vua Việt Nam</button>`+['','Sự kiện','Nhân vật','Văn hóa','Văn học','Nghệ thuật'].map(t=>`<button class="item" onclick="density(false);cat='${t}';draw();modal.close()">${t||'Tất cả'} ${cat===t?'✓':''}</button>`).join(''))}
@@ -979,7 +1007,7 @@ let text=t=>t?'<p>'+t+'</p>':''
 let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?items(a):''}
 let reading=(e.record.sources||[]).map(({label,url})=>`<a href="${safe(url)}" target="_blank" rel="noopener">${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
 article.innerHTML=`<h2>${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button></div>`+
-(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+hcmLinks(i)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+
 (e.type==='Giai đoạn'?
  group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
  group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+
@@ -1009,6 +1037,7 @@ let f=g.createLinearGradient(0,0,1600,0);f.addColorStop(0,'#f8f6ef');f.addColorS
 function initialLine(){
  const hash=location.hash
  if(hash==='#ho-chi-minh'){rows=[6];start=1890;end=1969;year=1945;return true}
+ if(giap&&hash==='#vo-nguyen-giap'){rows=[giapLine];start=giap.start;end=giap.end;year=1954;return true}
  if(['#bai-kinh','#ngay-le','#dai-thua'].includes(hash)){rows=[5];start=-680;end=500;year=-50;return true}
  if(hash==='#phat-giao'){rows=[5];start=-680;end=2000;year=-623;return true}
  if(hash==='#so-sanh-phat-giao'){rows=[0,1,5];start=-680;end=2000;year=-623;return true}

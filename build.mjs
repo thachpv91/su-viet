@@ -6,8 +6,8 @@ assert.equal(data.schemaVersion,1)
 data.records.push(...JSON.parse(readFileSync('data/buddhism-v13.json','utf8')))
 const pages=process.argv[2]==='--pages'
 const preview=pages?null:process.argv[2]
-if(preview){
- const patch=JSON.parse(readFileSync(preview,'utf8'))
+const patch=preview?JSON.parse(readFileSync(preview,'utf8')):null
+if(patch){
  assert.equal(patch.schemaVersion,1)
  for(const r of patch.records){
   let i=data.records.findIndex(j=>j.id===r.id)
@@ -36,7 +36,7 @@ for(const r of records){
   if(w.authorId!=null)assert(records.some(a=>a.id===w.authorId&&a.type==='Nhân vật'&&(preview||r.status==='draft'||a.status!=='draft')))
  }
 }
-data.records=records.filter(r=>r.status!=='draft'||preview&&JSON.parse(readFileSync(preview,'utf8')).records.some(p=>p.id===r.id))
+data.records=records.filter(r=>r.status!=='draft'||patch?.records.some(p=>p.id===r.id))
 enhance(data)
 data.hcmLibrary=JSON.parse(readFileSync('data/hcm-library.json','utf8'))
 data.hcmLibrary.license=readFileSync('LICENSE','utf8')
@@ -48,11 +48,29 @@ for(const [id,,key,img] of data.hcmLibrary.images){
 }
 for(const [id,,,,,link] of data.hcmLibrary.works){assert(!id||ids.has(id));url(link)}
 for(const route of data.hcmLibrary.routes)for(const [,,x,y,id] of route)assert(ids.has(id)&&Number.isFinite(x)&&Number.isFinite(y))
+{
+ const giap=JSON.parse(readFileSync('data/giap.json','utf8'))
+ const recordsById=new Map(data.records.map(r=>[r.id,r]))
+ const photos=JSON.parse(readFileSync('data/giap-photos.json','utf8'))
+ for(const photo of photos){
+  assert(photo.caption&&photo.credit&&Number.isInteger(photo.year)&&photo.year>=giap.start&&photo.year<=giap.end)
+  assert(!photo.url);url(photo.source)
+ }
+ for(const id of giap.linkedIds)assert(recordsById.has(id))
+ for(const campaign of giap.campaigns){
+  assert(recordsById.get(campaign.id)?.campaign&&giap.linkedIds.includes(campaign.id)&&campaign.text&&campaign.sources.length)
+  for(const source of campaign.sources)url(source.url)
+ }
+ for(const source of [giap.bio,giap.death])url(source.url)
+ data.giap={...giap,photos}
+}
 const html=readFileSync('src/template.html','utf8')
+ .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
  .replace('DYNASTY_CSS',()=>readFileSync('src/dynasties.css','utf8'))
  .replace('DYNASTY_JS',()=>readFileSync('src/dynasties.js','utf8'))
  .replace('DEPTH_CSS',()=>readFileSync('src/depth.css','utf8'))
  .replace('HCM_JS',()=>readFileSync('src/hcm.js','utf8'))
+ .replace('GIAP_JS',()=>readFileSync('src/giap.js','utf8'))
  .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8'))
  .replace('FEEDBACK_STYLE',()=>readFileSync('feedback/ui.css','utf8'))
  .replace('FEEDBACK_SCRIPT',()=>readFileSync(pages?'feedback/pages.js':'feedback/ui.js','utf8'))
