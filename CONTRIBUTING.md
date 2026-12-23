@@ -30,3 +30,12 @@ Trong Issues chọn **Đề xuất tư liệu**. Điền nội dung hiện tại
 Ưu tiên sử liệu, bảo tàng, cơ quan nghiên cứu, tài liệu giáo dục và ấn bản có chú giải. Đối chiếu nguồn độc lập khi có tranh luận. Wikipedia dùng để tìm đầu mối. Với ảnh, bản đồ và video cần ghi tác giả, nguồn và quyền sử dụng. Không sao chép nguyên bài.
 
 Người duyệt kiểm tra nguồn, ngày, trùng lặp, quyền sử dụng và ghi nhận quyết định trên Issue hoặc Pull Request. Khi được duyệt, người quản lý kiểm tra lại id và revision, cập nhật đúng tệp dữ liệu, đặt published, chạy `node build.mjs && node verify.mjs` và xem lại trang trước khi phát hành. Việc gửi bản nháp không tự thay đổi trang công khai.
+
+## Quyền đối với đóng góp mới
+
+Khi gửi mã hoặc nội dung nguyên gốc để tích hợp, hãy xác nhận bạn có quyền
+cấp phép phần đó theo [giấy phép phi thương mại của Sử Việt](LICENSE).
+Bạn vẫn giữ quyền với phần mình sáng tạo. Nêu riêng thành phần của bên thứ
+ba cùng tác giả, nguồn, giấy phép và điều kiện sử dụng. Người duyệt cần
+kiểm tra tính tương thích trước khi nhận. Việc gửi góp ý không chuyển giao
+quyền sở hữu hay mặc nhiên cho phép dùng thương mại.
