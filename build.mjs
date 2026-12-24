@@ -38,16 +38,15 @@ for(const r of records){
 }
 data.records=records.filter(r=>r.status!=='draft'||patch?.records.some(p=>p.id===r.id))
 enhance(data)
-// A draft is included only when explicitly selected for review.
+// Draft visibility is independent of editorial approval. Default to private.
 const articleAssets=new Set()
 const reviewIds=new Set(patch?.reviewArticles||[])
 if(existsSync('data/articles')){
  for(const file of readdirSync('data/articles',{recursive:true}).filter(f=>f.endsWith('.json'))){
   const a=JSON.parse(readFileSync('data/articles/'+file,'utf8'))
   const record=data.records.find(r=>r.id===a.recordId)
-  // Normal builds show only draft availability until editorial approval.
   if(a.status==='draft'&&record)record.hasArticleDraft=true
-  if(a.status!=='published'&&!(a.status==='draft'&&reviewIds.has(a.recordId)))continue
+  if(a.status!=='published'&&!(a.status==='draft'&&(a.visibility==='public'||reviewIds.has(a.recordId))))continue
   assert(record&&!record.article&&a.schemaVersion===1&&a.sections?.length&&a.sources?.length,file)
   if(a.period)assert(Number.isInteger(a.period.start)&&Number.isInteger(a.period.end)&&a.period.start<=a.period.end,file)
   const sourceIds=new Set()
