@@ -38,22 +38,43 @@ for(const r of records){
 }
 data.records=records.filter(r=>r.status!=='draft'||patch?.records.some(p=>p.id===r.id))
 enhance(data)
-// Only include reviewed articles from the production collection.
+// A draft is included only when explicitly selected for review.
+const articleAssets=new Set()
+const reviewIds=new Set(patch?.reviewArticles||[])
 if(existsSync('data/articles')){
  for(const file of readdirSync('data/articles',{recursive:true}).filter(f=>f.endsWith('.json'))){
   const a=JSON.parse(readFileSync('data/articles/'+file,'utf8'))
   const record=data.records.find(r=>r.id===a.recordId)
-  // Expose draft availability only, never draft text or references.
+  // Normal builds show only draft availability until editorial approval.
   if(a.status==='draft'&&record)record.hasArticleDraft=true
-  if(a.status!=='published')continue
+  if(a.status!=='published'&&!(a.status==='draft'&&reviewIds.has(a.recordId)))continue
   assert(record&&!record.article&&a.schemaVersion===1&&a.sections?.length&&a.sources?.length,file)
   if(a.period)assert(Number.isInteger(a.period.start)&&Number.isInteger(a.period.end)&&a.period.start<=a.period.end,file)
-  for(const s of a.sources){assert(s.label);url(s.url)}
+  const sourceIds=new Set()
+  for(const s of a.sources){
+   assert(s.label);url(s.url)
+   if(s.id){assert(!sourceIds.has(s.id),file);sourceIds.add(s.id)}
+  }
+  for(const photo of a.photos||[]){
+   if(!photo.file){assert(data.photos.some(p=>p.id===photo.id),file);continue}
+   assert(/^[a-z0-9-]+$/.test(photo.file)&&photo.caption&&photo.license&&photo.author,file)
+   url(photo.source)
+   if(photo.terms)url(photo.terms)
+   for(const size of [480,1600]){
+    const path='assets/articles/'+photo.file+'-'+size+'.webp'
+    assert(existsSync(path),path)
+    articleAssets.add(path)
+   }
+  }
   for(const section of a.sections){
    assert(section.title&&section.blocks?.length,file)
-   for(const b of section.blocks)assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length,file)
+   if(section.mapId!=null)assert(Number.isInteger(section.mapId)&&data.records.some(r=>r.id===section.mapId&&r.campaign),file)
+   for(const b of section.blocks){
+    assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length,file)
+    for(const key of b.refs||[])assert(sourceIds.has(key),file+' '+key)
+   }
   }
-  record.article={status:a.status,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
+  record.article={status:a.status,title:a.title,photos:a.photos,photoNote:a.photoNote,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
  }
 }
 data.hcmLibrary=JSON.parse(readFileSync('data/hcm-library.json','utf8'))
@@ -95,6 +116,7 @@ const html=readFileSync('src/template.html','utf8')
  .replace('HCM_JS',()=>readFileSync('src/hcm.js','utf8'))
  .replace('GIAP_JS',()=>readFileSync('src/giap.js','utf8'))
  .replace('READER_JS',()=>readFileSync('src/reader.js','utf8')
+   .replace('READER_GALLERY',()=>readFileSync('src/reader-gallery.js','utf8'))
    .replace('READER_STYLE',()=>JSON.stringify(readFileSync('src/reader.css','utf8')))
    .replace('READER_RULER',()=>readFileSync('src/reader-ruler.js','utf8')))
  .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8'))
@@ -105,6 +127,8 @@ const html=readFileSync('src/template.html','utf8')
 if(pages){
  const fs=await import('node:fs')
  fs.mkdirSync('docs/assets',{recursive:true})
+ if(articleAssets.size)fs.mkdirSync('docs/assets/articles',{recursive:true})
+ for(const path of articleAssets)fs.copyFileSync(path,'docs/'+path)
  for(const name of fs.readdirSync('assets'))if(/^[pt]\d+\.webp$/.test(name))fs.copyFileSync('assets/'+name,'docs/assets/'+name)
  writeFileSync('docs/.nojekyll','')
 }

@@ -129,11 +129,11 @@ function createContributionDialog(input,labels){
    for(const r of items){
     const label=r===period?'Tổng quan · '+r.title:r.title
     const title=el('button',label)
-    if(approved(r))title.onclick=()=>{dialog.leave();openReader(r.id)}
+    if(r.article)title.onclick=()=>{dialog.leave();openReader(r.id)}
     const entry=line('div',title,'#'+r.id+' · '+(r===period?r.type:year(r.start)+' · '+r.type),[r])
     entry.id='moc-'+r.id
     box.append(entry)
-    if(!approved(r)){
+    if(!r.article){
      const text=el('p',r.summary,'summaryText')
      text.hidden=true
      title.setAttribute('aria-expanded','false')

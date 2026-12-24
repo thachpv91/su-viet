@@ -29,6 +29,7 @@ timelineHeader.addEventListener('click',event=>{
  }
 },true)
 READER_RULER
+READER_GALLERY
 
 function openReader(id,story=false){
  readerDialog.dataset.record=String(id)
@@ -46,7 +47,7 @@ function openReader(id,story=false){
  function jumpList(list){
   return list.map(x=>`<button class="jump" data-record="${x.id}"><small>${stamp(x)} · ${x.type}</small>${x.t}</button>`).join('')
  }
- addRefs(r.sources)
+ if(!article)addRefs(r.sources)
  const eraItems=story?db.filter(x=>x.r===e.r&&x.type!=='Giai đoạn'&&
   (x.record.closesPeriod?x.a===e.b:containsYear(e,x.a))).sort((a,b)=>a.a-b.a):[]
  function weave(text){
@@ -74,14 +75,21 @@ function openReader(id,story=false){
   const paragraphs=(r.notes||[]).map(n=>{addRefs(n.sources);return weave(n.text)})
   add('Nhìn lại thời kỳ',paragraphs.concat([r.politics,r.people,r.events].filter(Boolean).map(weave)).join(''))
  }else if(article){
-  addRefs(article.sources)
+  addRefs(article.sources.map((s,i)=>({...s,label:'['+(i+1)+'] '+s.label})))
+  const numbers=new Map(article.sources.map((s,i)=>[s.id,i+1]))
   for(const section of article.sections){
-   add(safe(section.title),section.blocks.map(b=>{
+   const body=section.blocks.map(b=>{
     if(b.type==='step')return `<div class="step"><small>${safe(b.when)}</small><h3>${safe(b.title)}</h3>${b.paragraphs.map(p=>para(p.text)).join('')}</div>`
-    return para(b.text)
-   }).join(''))
+    const links=(b.refs||[]).map(key=>{
+     const n=numbers.get(key),src=article.sources[n-1]
+     return '<a href="'+safe(src.url)+'" target="_blank" rel="noopener" title="'+safe(src.label)+'" aria-label="'+safe(src.label)+'">['+n+']</a>'
+    }).join(' ')
+    return '<p>'+safe(b.text)+(links?' <sup>'+links+'</sup>':'')+'</p>'
+   }).join('')
+   const campaign=db[section.mapId]?.record.campaign
+   add(safe(section.title),body+(campaign?'<button class="map" data-map="'+section.mapId+'">Lược đồ '+safe(campaign.span)+' · '+safe(campaign.title)+' ↗</button>':''))
   }
-  if(c)add('Lược đồ','<button class="map">Xem lược đồ</button>')
+  if(c&&!article.sections.some(s=>s.mapId===id))add('Lược đồ','<button class="map" data-map="'+id+'">Xem lược đồ</button>')
  }else{
   if(context&&context!==e){
    add('Bối cảnh · '+context.t,para(context.record.summary)+jumpList([context]))
@@ -116,19 +124,22 @@ function openReader(id,story=false){
  }
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
  const range=c?.span.match(/^(\d+)–(\d+)$/)
- const timeline={title:r.title,start:range?Number(range[1]):e.a,end:range?Number(range[2]):e.b,...article?.period}
+ const timeline={title:article?.title||r.title,start:range?Number(range[1]):e.a,end:range?Number(range[2]):e.b,...article?.period}
  if(!range&&!article?.period)timeline.label=r.dateLabel||((r.approximate?'≈ ':'')+fmt(e.a)+(e.a===e.b?'':' – '+(r.ongoing?'nay':fmt(e.b))))
  readerDialog.innerHTML=`<header><button autofocus class="back">‹ Quay lại</button><a target="_blank" rel="noopener" href="https://github.com/thachpv91/su-viet/blob/HEAD/CONTRIBUTING.md">Hướng dẫn góp bài qua PR ↗</a></header>
  <main><button class="ruler"></button>
- <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
- <h1 id="readerTitle">${e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
+ <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${article?(article.status==='draft'?' · Bản nháp · Chờ thẩm định':''):r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
+ <h1 id="readerTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
+ ${article?periodPhotos(e):''}
  <div class="layout"><article>${content.map(({title,body})=>`<section tabindex="-1"><h2>${title}</h2>${body}</section>`).join('')}</article>
  <details open class="toc"><summary>Mục lục</summary>${content.map(({title},i)=>`<button><small>${String(i+1).padStart(2,'0')}</small>${title}</button>`).join('')}</details></div></main>`
  const get=s=>readerDialog.querySelector(s)
  get('.back').onclick=get('.ruler').onclick=closeReader
- if(c)get('.map').onclick=()=>battle(id)
+ if(c&&!article)get('.map').onclick=()=>battle(id)
  readerDialog.onclick=ev=>{
-  const link=ev.target.closest('[data-record]')
+  const map=ev.target.closest('button[data-map]')
+  if(map)return battle(Number(map.dataset.map))
+  const link=ev.target.closest('button[data-record]')
   if(link){
    closeReader()
    jump(Number(link.dataset.record))

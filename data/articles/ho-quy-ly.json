@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 170,
+  "title": "Hồ Quý Ly và những cải cách",
+  "kind": "Nhân vật",
+  "period": {
+    "start": 1396,
+    "end": 1407
+  },
+  "intro": "Năm 1396, triều Trần ra lệnh đổi tiền đồng lấy tiền giấy. Người thúc đẩy việc ấy là Hồ Quý Ly, một đại thần bấy giờ đang nắm quyền điều hành triều chính. Chỉ vài năm sau, ông lập ra nhà Hồ và tiếp tục thay đổi cách triều đình quản ruộng đất, thu thuế và tuyển người làm quan.",
+  "summary": "Hồ Quý Ly khởi xướng cải cách khi còn làm quan dưới triều Trần. Sau khi ông lập nhà Hồ năm 1400, những chính sách mới tiếp tục được ban hành dưới thời Hồ Hán Thương. Các biện pháp tập trung thêm quyền lực về triều đình, song có tác động khác nhau đến chủ ruộng, gia nô, người buôn bán và người đi học.",
+  "sections": [
+    {
+      "title": "Cải cách bắt đầu dưới triều Trần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vào cuối thế kỉ XIV, Đại Việt trải qua nhiều năm mất mùa, đói kém và bất ổn. Trong lúc triều Trần suy yếu, Hồ Quý Ly, khi ấy còn được gọi là Lê Quý Ly, dần nắm quyền điều hành triều chính. Các biện pháp do ông thúc đẩy hướng tới việc chấn chỉnh bộ máy và củng cố quyền lực của triều đình. Năm 1397, triều đình quy định việc hộ tịch, tiền thóc và án kiện được ghi chung vào sổ của từng lộ để báo lên triều đình vào cuối năm.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tiền giấy Thông bảo hội sao ra đời năm 1396. Triều đình ấn định tỉ lệ đổi tiền rồi cấm dùng tiền đồng. Theo Đại Việt sử ký toàn thư, tờ một quan có hình rồng, còn tờ hai tiền có hình rùa. Một tờ giấy giờ đây có thể dùng để trả tiền theo giá trị do triều đình quy định. Để cách thanh toán ấy vận hành, người mua và người bán đều phải chấp nhận nó.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1397, phép hạn điền giới hạn số ruộng tư, với mức 10 mẫu được ghi cho thường dân. Đại vương và trưởng công chúa được miễn hạn mức. Phần ruộng vượt hạn phải nộp cho nhà nước hoặc có thể dùng để chuộc tội trong những trường hợp được phép. Sau đó, triều đình cho kê khai và đo đạc ruộng. Chủ ruộng phải ghi tên mình trên thẻ cắm ở thửa ruộng để quan lại kiểm tra. Việc này giúp triều đình xác định ruộng thuộc về ai và phần nào phải sung công. Sử cũ ghi việc thu ruộng vượt hạn, còn chuyện đem phần ruộng ấy chia cho người nghèo thì chưa có căn cứ trong sắc lệnh được chép lại.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ chuyển ngôi đến sửa thuế",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1397, thành Tây Đô được xây ở Thanh Hóa và triều đình nhà Trần dời về đó. Năm 1400, Hồ Quý Ly lập nhà Hồ, đặt quốc hiệu Đại Ngu. Ông sớm nhường ngôi cho con là Hồ Hán Thương và tiếp tục coi việc nước với danh vị Thái thượng hoàng. Các chính sách những năm sau do triều Hồ tiếp tục thực hiện, nhiều quy định được sử cũ ghi dưới tên Hồ Hán Thương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4",
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1401, phép hạn nô quy định số gia nô mà một người được giữ theo phẩm cấp. Chủ có gia nô vượt mức phải giao số vượt cho nhà nước theo quy định và được trả tiền. Với những người bị chuyển sang làm quan nô, nơi họ phải phục dịch thay đổi, còn thân phận lệ thuộc vẫn tiếp tục. Cùng với hạn điền, biện pháp này thu hẹp số ruộng đất và người phục dịch mà các nhà quyền thế có thể nắm giữ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1402, nhà Hồ định lại thuế. Tiền nộp hằng năm của đinh nam, tức nam giới thuộc diện chịu khoản thu này, được tính theo số ruộng. Đinh nam không có ruộng, người góa chồng và trẻ mồ côi được miễn khoản thu đó. Trong khi ấy, mức tô thóc trên mỗi mẫu ruộng tư lại tăng. Vì vậy, để hiểu một gia đình làm ruộng phải đóng góp bao nhiêu, cần tính cả tiền đinh lẫn số thóc phải nộp.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1403, triều đình đặt quan trông coi chợ, ban hành dụng cụ đo lường và định giá tiền giấy trong mua bán. Sử cũ ghi nhiều người buôn bán chê tiền giấy. Triều đình còn đặt lệ xử phạt việc từ chối dùng. Sau nhiều năm từ khi tiền giấy ra đời, sự chấp nhận của người buôn bán vẫn là một khó khăn.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mở đường tuyển người làm quan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1397, triều Trần ban chiếu đặt quan coi việc học và cấp ruộng để lo chi phí học hành ở một số địa phương. Sử thần Ngô Sĩ Liên ghi rằng ông không thấy chiếu này được thi hành. Khoa thi năm 1400 thì có người đỗ được nêu tên, trong đó có Nguyễn Trãi. Năm 1404, dưới thời Hồ Hán Thương, quy chế thi tuyển quy định thêm phần viết chữ và làm toán. Các quy định ấy cho thấy triều đình muốn tổ chức việc học ở địa phương và dùng thi cử để tìm người có khả năng làm việc cho bộ máy nhà nước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1407, nhà Hồ sụp đổ sau cuộc chiến với nhà Minh. Đến lúc ấy, có biện pháp đã đi vào đời sống, như đổi tiền và sửa thuế, cũng có chủ trương mà mức độ thực hiện còn chưa rõ. Câu chuyện cải cách của Hồ Quý Ly vì thế hiện lên qua cả những điều triều đình muốn thay đổi và những gì sử liệu cho biết về cách mỗi nhóm người chịu tác động.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s6"
+          ]
+        }
+      ],
+      "mapId": 171
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Lê Khiêm (tổng hợp) · Bảo tàng Lịch sử Quốc gia · Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV (2013), các đoạn về chính trị, tài chính, ruộng đất, xã hội và giáo dục · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Nội các quan bản (1697), bản dịch Hoàng Văn Lâu, Hà Văn Tấn hiệu đính, NXB Khoa học Xã hội, tập II, Bản kỷ quyển VIII, các mục năm 1396–1407 · Bản số trong thư viện điện tử qlgd.edu.vn · Tra ngày 24/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf"
+    },
+    {
+      "id": "s3",
+      "label": "Trần Thuận · Vài nét về chính sách cải cách kinh tế – xã hội của Hồ Quý Ly, Tạp chí Phát triển Khoa học và Công nghệ – Khoa học Xã hội và Nhân văn, ĐHQG-HCM, 4(4), 2020, tr. 574–584, các mục về khủng hoảng cuối Trần, hạn điền, tiền giấy, thuế, hạn nô và đánh giá cải cách · Tra ngày 24/12/2026",
+      "url": "https://ssh.vnuhcmjournal.com.vn/index.php/ssh/article/download/614/996/"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Hồ (1400–1407), giới thiệu trưng bày, hai đoạn đầu, trang không ghi năm xuất bản · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+    },
+    {
+      "id": "s5",
+      "label": "Lê Đình Phụng · Lần đầu tiên có luật bảo vệ tiền tệ (2010), đoạn về quy định năm 1403 · Bảo tàng Lịch sử Quốc gia đăng lại từ bee.net.vn · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65355/lan-djau-tien-co-luat-bao-ve-tien-te.html"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I, NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025, chương IV, phần I–II · Tư liệu Văn kiện Đảng · Tra ngày 24/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s7",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Trãi – anh hùng dân tộc, danh nhân văn hóa (1380–1442), 2015, đoạn tiểu sử đầu bài · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+    },
+    {
+      "id": "s8",
+      "label": "Hà Minh Hồng (Chủ biên) và cộng sự · Lịch sử 11, Chân trời sáng tạo, NXB Giáo dục Việt Nam (bản mẫu ghi bản quyền 2023), bài 9, tr. 64–67 · Bản số trên Sức khỏe và Xã hội · Tra ngày 24/12/2026",
+      "url": "https://sqhx-hanoi.mediacdn.vn/91579363132710912/2025/11/18/27-sgk-lich-su-11-ctst-17634527304242074760965.pdf#page=66"
+    }
+  ],
+  "note": "AI soạn bài và đối chiếu nguồn. Khoảng 1396–1407 là phạm vi kể về các cải cách, không phải năm sinh, năm mất hay niên đại trị vì. Xem ho-quy-ly.md để duyệt các nhận định và chênh lệch nguồn về giáo dục.",
+  "photos": [
+    {
+      "file": "p1-2",
+      "caption": "Cổng Đông thành Tây Đô, Thanh Hóa",
+      "source": "https://commons.wikimedia.org/wiki/File:Tay_Do_castle_East_gate.JPG",
+      "author": "vi:user:Silviculture",
+      "license": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0/",
+      "place": "Cổng Đông Thành Nhà Hồ, Thanh Hóa",
+      "artifact": false,
+      "date": "30 June 2008"
+    },
+    {
+      "file": "p1-3",
+      "caption": "Đạn đá được tìm thấy ở thành Tây Đô",
+      "source": "https://commons.wikimedia.org/wiki/File:Dan_da_thanh_Tay_Do.png",
+      "author": "Binh Giang",
+      "license": "Phạm vi công cộng",
+      "terms": "",
+      "place": "",
+      "artifact": true,
+      "date": "8 October 2007"
+    }
+  ]
+}

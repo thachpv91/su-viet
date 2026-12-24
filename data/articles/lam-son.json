@@ -8,188 +8,179 @@
     "start": 1418,
     "end": 1427
   },
-  "intro": "Từ một căn cứ bị bao vây ở miền núi Thanh Hóa, nghĩa quân của Lê Lợi đã làm thế nào để tiến ra Bắc và buộc quân Minh rút về nước?",
-  "summary": "Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, Thanh Hóa.",
+  "intro": "Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, Thanh Hóa. Những năm đầu, nghĩa quân nhiều lần phải rút lên núi để tránh vòng vây. Bước ngoặt đến khi họ chuyển hướng vào Nghệ An, mở rộng căn cứ rồi tiến ra Bắc.",
+  "summary": "Từ Lam Sơn, nghĩa quân chuyển vào Nghệ An để xây dựng căn cứ, rồi tiến ra Bắc, thắng ở Tốt Động – Chúc Động và Chi Lăng – Xương Giang. Hội thề Đông Quan cuối năm 1427 mở đường cho quân Minh rút về nước. Việc rút quân tiếp diễn sang đầu năm 1428.",
   "sections": [
     {
-      "title": "Trước khi Lê Lợi dựng cờ",
+      "title": "Giữ lực lượng ở miền núi Thanh Hóa",
       "blocks": [
         {
           "type": "text",
-          "text": "Cuối năm 1406, quân Minh tiến đánh Đại Ngu. Năm sau, nhà Hồ thất bại. Nhà Minh đặt bộ máy cai trị và đổi tên Đông Đô thành Đông Quan."
-        },
-        {
-          "type": "text",
-          "text": "Trong hoàn cảnh ấy, Lê Lợi tập hợp lực lượng ở Lam Sơn, miền tây Thanh Hóa, để chống lại sự cai trị của nhà Minh."
+          "text": "Những năm đầu, Lê Lợi chỉ huy nghĩa quân chống lại các đợt vây đánh của quân Minh. Có lúc nghĩa quân phải rút lên núi Chí Linh và thiếu lương thực. Miền núi giúp họ có nơi tránh vòng vây, nhưng để chiến đấu lâu dài, họ còn cần thêm người và lương thực.",
+          "refs": [
+            "s1",
+            "s2",
+            "s8"
+          ]
         }
       ]
     },
     {
-      "title": "Từ thế bị vây đến thế chủ động",
+      "title": "Vào Nghệ An để mở rộng căn cứ",
       "blocks": [
         {
-          "type": "step",
-          "when": "1418",
-          "title": "Những năm đầu ở Lam Sơn",
-          "paragraphs": [
-            {
-              "text": "Lê Lợi cùng các hào kiệt dựng cờ khởi nghĩa. Căn cứ buổi đầu ở miền núi phía tây Thanh Hóa bị nhiều đồn quân Minh bao vây. Có lúc nghĩa quân phải rút lên núi Chí Linh và chịu cảnh thiếu lương thực. Muốn tiếp tục chiến đấu, họ cần tìm một nơi có thể nuôi quân và mở rộng lực lượng."
-            }
-          ],
-          "id": "m0"
+          "type": "text",
+          "text": "Năm 1424, Lê Lợi và bộ chỉ huy chấp thuận đề nghị của Nguyễn Chích: chuyển quân vào Nghệ An. Nguyễn Chích từng hoạt động ở vùng này. Ông đề nghị dựa vào địa thế, sức người và của cải ở Nghệ An để nuôi quân, xây dựng chỗ đứng chân rồi mới tiến ra Bắc.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
         },
         {
-          "type": "step",
-          "when": "Cuối năm 1424",
-          "title": "Vì sao chọn Nghệ An?",
-          "paragraphs": [
-            {
-              "text": "Nguyễn Chích đề nghị tiến về phía nam, vào Nghệ An. Ông từng hoạt động ở vùng này và hiểu địa hình nơi đây. Những thắng lợi liên tiếp giúp nghĩa quân mở rộng vùng kiểm soát và có thêm nguồn tiếp tế."
-            },
-            {
-              "text": "Từ chỗ phải tìm đường thoát khỏi vòng vây, nay nghĩa quân đã có căn cứ để tiến ra Bắc."
-            }
-          ],
-          "id": "m1"
-        },
-        {
-          "type": "step",
-          "when": "1426",
-          "title": "Tiến ra Bắc",
-          "paragraphs": [
-            {
-              "text": "Khi nghĩa quân tiến ra Bắc, thắng lợi ở Tốt Động và Chúc Động làm suy yếu lực lượng quân Minh bảo vệ Đông Quan."
-            },
-            {
-              "text": "Lê Lợi và Nguyễn Trãi chuyển đại bản doanh đến bờ sông đối diện thành Đông Quan. Nghĩa quân tiếp tục vây thành trong khi chuẩn bị đối phó viện binh.",
-              "id": "m3"
-            }
-          ],
-          "id": "m2"
-        },
-        {
-          "type": "step",
-          "when": "1427",
-          "title": "Vây thành và chặn viện binh",
-          "paragraphs": [
-            {
-              "text": "Quân Minh trong thành Đông Quan trông chờ quân cứu viện. Nếu nghĩa quân dồn sức đánh thành, họ sẽ phải đối phó ra sao khi viện binh tới?"
-            },
-            {
-              "text": "Lê Lợi quyết định tiếp tục vây thành và tập trung lực lượng đánh quân cứu viện. Sau thất bại ở Chi Lăng – Xương Giang, quân Minh ở Đông Quan mất hy vọng được giải vây."
-            },
-            {
-              "text": "Cuối năm 1427, Lê Lợi và Vương Thông dự Hội thề Đông Quan, thống nhất điều kiện để quân Minh rút về nước."
-            }
-          ],
-          "id": "m4"
+          "type": "text",
+          "text": "Sau khi tiến vào Nghệ An, nghĩa quân mở rộng địa bàn hoạt động tới Tân Bình và Thuận Hóa. Vùng kiểm soát mở rộng giúp nghĩa quân bổ sung lực lượng và tiếp tế. Họ có thể chuẩn bị tiến ra Bắc từ một căn cứ rộng hơn.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
         }
       ]
     },
     {
-      "title": "Điều gì đã thay đổi?",
+      "title": "Từ Tốt Động – Chúc Động đến Đông Quan",
       "blocks": [
         {
           "type": "text",
-          "text": "Việc chuyển vào Nghệ An giúp nghĩa quân giải quyết khó khăn về tiếp tế. Đến khi vây Đông Quan, đánh bại viện binh đã tạo sức ép khiến đối phương chấp nhận rút quân."
+          "text": "Năm 1426, nghĩa quân tiến ra Bắc. Tại Tốt Động – Chúc Động, họ đánh bại cuộc phản công của quân Minh do Vương Thông chỉ huy. Vương Thông phải lui về thành Đông Quan. Nghĩa quân tiếp tục vây thành, còn quân Minh trông chờ lực lượng cứu viện.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
         },
         {
           "type": "text",
-          "text": "Cuộc khởi nghĩa kết thúc thời kỳ thuộc Minh. Năm 1428, Lê Lợi lên ngôi hoàng đế, mở đầu thời Lê sơ."
+          "text": "Năm 1427, bộ chỉ huy Lam Sơn vừa duy trì vòng vây Đông Quan, vừa tập trung lực lượng đánh viện binh. Chiến thắng Chi Lăng – Xương Giang làm tan vỡ cuộc cứu viện. Quân Minh trong thành mất chỗ trông cậy để thoát vây.",
+          "refs": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ chiến thắng đến việc rút quân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Trãi tham gia bàn việc quân và thay mặt Lê Lợi viết thư cho các tướng Minh. Những bức thư phân tích tình thế và thuyết phục đối phương ngừng chống cự. Cùng với các thắng lợi trên chiến trường, việc thương lượng mở ra cách kết thúc chiến sự.",
+          "refs": [
+            "s1",
+            "s5",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1427, hai bên dự Hội thề Đông Quan. Lê Lợi và Vương Thông đứng đầu hai phái đoàn. Hội thề xác lập cam kết để quân Minh rút về nước. Việc rút quân tiếp diễn sang đầu năm 1428. Sau thắng lợi, Nguyễn Trãi thay lời Lê Lợi soạn Bình Ngô đại cáo, công bố kết quả cuộc khởi nghĩa và khẳng định nền độc lập. Năm 1428, Lê Lợi lên ngôi, mở đầu thời Lê sơ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5",
+            "s6",
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhân dân nhiều nơi tham gia chiến đấu và giúp đỡ nghĩa quân. Lê Lợi cùng các tướng giữ được lực lượng và chủ động đổi cách đánh khi tình thế thay đổi. Kế hoạch vào Nghệ An của Nguyễn Chích giúp nghĩa quân có thêm nguồn lực, còn văn thư của Nguyễn Trãi góp phần thuyết phục đối phương. Thắng lợi chấm dứt thời thuộc Minh và mở đường cho việc xây dựng lại đất nước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s7",
+            "s10"
+          ]
         }
       ]
     }
   ],
   "sources": [
     {
-      "label": "Tài trí của vua Lê Thái Tổ trong mười năm kháng chiến chống quân Minh (1418- 1427)",
-      "url": "https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html",
-      "id": "src-1"
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia, Phương Thảo (tổng hợp), Tài trí của vua Lê Thái Tổ trong mười năm kháng chiến chống quân Minh (1418–1427), 2013, các đoạn Chí Linh, viện binh và giảng hòa. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html"
     },
     {
-      "label": "Kế sách Nguyễn Chích",
-      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/ke-sach-nguyen-chich-504036",
-      "id": "src-2"
+      "id": "s2",
+      "label": "Báo Quân đội nhân dân, Trần Vĩnh Thành, Từ Hội thề Lũng Nhai đến Hội thề Đông Quan, 2023, các đoạn về ba giai đoạn và giảng hòa. Tra ngày 24/12/2026.",
+      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tu-hoi-the-lung-nhai-den-hoi-the-dong-quan-503083"
     },
     {
-      "label": "Ngày 10-12-1427: Hội thề Đông Quan - Kết thúc thắng lợi cuộc kháng chiến chống quân Minh",
-      "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html",
-      "id": "src-3"
+      "id": "s3",
+      "label": "Báo Quân đội nhân dân, Dương Đình Lập, Kế sách Nguyễn Chích, 16/12/2025, các đoạn về đề xuất và kết quả chuyển hướng, có dẫn Cương mục bản 1998. Tra ngày 24/12/2026.",
+      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/ke-sach-nguyen-chich-504036"
     },
     {
-      "label": "Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh",
-      "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html",
-      "id": "src-4"
+      "id": "s4",
+      "label": "VTC News, Đặng Hùng, Trận đánh khiến quân tướng phương Bắc tay rụng chân rời, 2012, các đoạn về nhà Hồ, Nghệ An và Tốt Động – Chúc Động. Tra ngày 24/12/2026.",
+      "url": "https://vtcnews.vn/tran-danh-khien-quan-tuong-phuong-bac-tay-rung-chan-roi-ar86853.html"
     },
     {
-      "label": "Natural Earth",
-      "url": "https://www.naturalearthdata.com/",
-      "id": "src-5"
+      "id": "s5",
+      "label": "Báo Quân đội nhân dân, Lê Văn Lan, Thử nhận diện Chiến dịch giải phóng thành Đông Quan năm 1427, 2017, các đoạn Tốt Động – Chúc Động và giai đoạn cuối vây Đông Quan. Tra ngày 24/12/2026.",
+      "url": "https://sknc.qdnd.vn/ho-so-tu-lieu/thu-nhan-dien-chien-dich-giai-phong-thanh-dong-quan-nam-1427-500594"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia, Lê Khiêm (tổng hợp từ Trần Hồng Đức, Lược sử Việt Nam, 2009, tr. 274–276), Hội thề Đông Quan, 2013, các đoạn giảng hòa, hội thề và rút quân. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+    },
+    {
+      "id": "s7",
+      "label": "Bảo tàng Lịch sử Quốc gia, Đinh Quỳnh Hoa, Nguyễn Trãi – anh hùng dân tộc, danh nhân văn hóa (1380–1442), 19/05/2015, đoạn tham gia Lam Sơn và đoạn văn chính luận. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+    },
+    {
+      "id": "s8",
+      "label": "Báo Nhân Dân, Về xưa cùng tuấn mã, 12/02/2026, đoạn dẫn Lam Sơn thực lục về núi Chí Linh. Tra ngày 24/12/2026.",
+      "url": "https://nhandan.vn/ve-xua-cung-tuan-ma-post942553.html"
+    },
+    {
+      "id": "s9",
+      "label": "Bảo tàng Lịch sử Quốc gia, Hồng Hà, Di tích Lam Kinh, 2024, đoạn mở đầu về các mốc 1418 và 1428. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/75073/di-tich-lam-kinh-bieu-tuong-cua-long-tu-hao-ve-mot-giai-djoan-lich-su-oai-hung-chong-quan-xam-luoc.html"
+    },
+    {
+      "id": "s10",
+      "label": "Báo Quân đội nhân dân, Nguyễn Hoàng Nhiên, Khởi nghĩa Lam Sơn – sự kế thừa và phát huy truyền thống toàn dân đánh giặc, 2018, các đoạn về sự tham gia của nhân dân và ý nghĩa. Tra ngày 24/12/2026.",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/nghe-thuat-quan-su-vn/khoi-nghia-lam-son-su-ke-thua-va-phat-huy-truyen-thong-toan-dan-danh-giac-550662"
     }
   ],
-  "note": "Bản đọc thử do AI biên soạn từ dữ liệu dự án (mốc 55, 7, 9, 171 và 172). Nội dung chiến tranh cần chuyên gia duyệt. Hai bài của Bảo tàng Lịch sử Quốc gia ghi ngày hội thề khác nhau (10 và 16 tháng 12), cần đối chiếu thêm.",
-  "related": [
+  "note": "ID 55 trên dòng thời gian đánh dấu năm dựng cờ 1418. Khoảng 1418–1427 là phạm vi của bài đọc. Chuyển chuyên gia duyệt nội dung chiến tranh và đối chiếu lịch pháp của Hội thề Đông Quan.",
+  "photos": [
     {
-      "title": "Thuộc Minh",
-      "year": 1407,
-      "summary": "Nhà Minh đặt bộ máy cai trị, đổi Đông Đô thành Đông Quan. Từ Lam Sơn, Lê Lợi và nghĩa quân phát triển lực lượng, tiến đến bao vây Đông Quan và kết thúc chiến tranh bằng hội thề năm 1427."
+      "id": 22,
+      "place": "Ải Chi Lăng, Lạng Sơn",
+      "date": "22 May 2013"
     },
     {
-      "title": "Lê sơ",
-      "year": 1428,
-      "summary": "Sau chiến thắng của nghĩa quân Lam Sơn, Lê Lợi lên ngôi. Triều đình khôi phục sản xuất, củng cố quân đội, hoàn thiện luật pháp và mở rộng giáo dục, khoa cử."
+      "file": "6",
+      "caption": "Bia Vĩnh Lăng · bản phục chế chụp tại bảo tàng",
+      "source": "https://commons.wikimedia.org/wiki/File:Bia_Vinh_Lang.JPG",
+      "author": "Rungbachduong",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "place": "",
+      "artifact": false,
+      "date": "ngày 30 tháng 8 năm 2007 (2007-08-30)"
+    },
+    {
+      "id": 7,
+      "place": "Khu di tích Lam Kinh, Thanh Hóa",
+      "date": "2 August 2021"
     }
-  ],
-  "map": {
-    "src": "locations.svg",
-    "caption": "Chọn tên địa điểm để đọc đoạn tương ứng. Vị trí ước lệ trên nền địa lý hiện đại. Hai điểm sát nhau ở phía bắc là Đông Quan và bến Bồ Đề.",
-    "description": "Lam Sơn ở phía bắc miền tây Nghệ An và phía nam Đông Quan",
-    "places": [
-      {
-        "label": "Lam Sơn",
-        "target": "m0",
-        "x": 181.9,
-        "y": 121.5,
-        "radius": 3.4,
-        "labelX": 170,
-        "labelY": 123
-      },
-      {
-        "label": "Miền tây Nghệ An",
-        "target": "m1",
-        "x": 146.7,
-        "y": 185,
-        "radius": 3.4,
-        "labelX": 159,
-        "labelY": 187
-      },
-      {
-        "label": "Tốt Động – Chúc Động",
-        "target": "m2",
-        "x": 198.8,
-        "y": 53,
-        "radius": 3.4,
-        "labelX": 183,
-        "labelY": 61
-      },
-      {
-        "label": "Bến Bồ Đề",
-        "target": "m3",
-        "x": 213.3,
-        "y": 41,
-        "radius": 1.25,
-        "labelX": 228,
-        "labelY": 24
-      },
-      {
-        "label": "Đông Quan",
-        "target": "m4",
-        "x": 211,
-        "y": 41.7,
-        "radius": 1.25,
-        "labelX": 237,
-        "labelY": 54
-      }
-    ]
-  }
+  ]
 }
