@@ -21,6 +21,7 @@ function closeReader(){
  $('workspace').inert=false
  $('signature').inert=false
  readerDialog.close()
+ syncOverview()
 }
 timelineHeader.addEventListener('click',event=>{
  if(readerOpen()&&event.target.closest('.brand,nav .active')){
@@ -171,6 +172,7 @@ function openReader(id,story=false){
  fitReader()
  headerSize.observe(timelineHeader)
  readerDialog.show()
+ syncOverview()
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0

@@ -25,9 +25,6 @@
 #overviewPane.wide .storyLead{font-size:15px}
 #overviewPane .storyTools{display:flex;gap:10px;margin:6px 0}
 #overviewPane .storyTools button{font:13px Arial;color:var(--red)}
-#side>#overviewPane{width:100%;max-height:37%;border:0;border-bottom:1px solid var(--line)}
-#side>#overviewPane.wide.expanded{max-height:calc(100% - 48px);height:100%}
-#side:has(#overviewPane.wide.expanded) #article{display:none}
 #overviewPane .resizeRail{display:none}
 @media(min-width:801px){
  #overviewPane .resizeRail{display:block;position:sticky;top:0;height:0;margin-left:-16px;z-index:5}
@@ -36,11 +33,10 @@
  #overviewPane .resizeHandle:is(:focus-visible,:hover,.dragging){background:#a8372412}
  #overviewPane .resizeHandle:is(:focus-visible,:hover,.dragging):after{background:var(--red)}
 
- #workspace>#overviewPane.wide.expanded,#side:has(#overviewPane.wide.expanded){
+ #workspace>#overviewPane.wide.expanded{
   --wide:clamp(var(--normal),var(--overview-width,min(55vw,780px)),80vw);width:var(--wide);margin-left:calc(var(--normal) - var(--wide));
   position:relative;z-index:15;box-shadow:-8px 0 24px #36251422
  }
- #side:has(#overviewPane.wide.expanded){--normal:clamp(345px,29vw,448px);flex:none}
  #workspace>#overviewPane:not(.expanded) .resizeRail{margin-left:0}
  #workspace>#overviewPane:not(.expanded) .resizeHandle{width:10px}
  #workspace>#overviewPane:not(.expanded){width:44px;padding:0;overflow:hidden}
