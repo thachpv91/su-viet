@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 118,
+  "title": "Bà Triệu",
+  "kind": "Nhân vật",
+  "period": {
+    "start": 226,
+    "end": 248
+  },
+  "intro": "Năm 248, từ một căn cứ ở vùng núi Nưa, Triệu Thị Trinh cùng anh trai đứng lên chống chính quyền Đông Ngô. Vì sao nghĩa quân lại chọn vùng núi này, rồi chuyển về Bồ Điền?",
+  "summary": "Triệu Thị Trinh cùng Triệu Quốc Đạt tập hợp nghĩa quân ở vùng núi Nưa. Năm 248, cuộc khởi nghĩa chống Đông Ngô được người dân Cửu Chân hưởng ứng.",
+  "sections": [
+    {
+      "title": "Bà Triệu là ai?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bà Triệu là tên thường gọi của Triệu Thị Trinh. Bà sinh năm 226 ở vùng núi Quân Yên, thuộc quận Cửu Chân. Khi bà lớn lên, vùng đất này nằm dưới sự cai trị của Đông Ngô."
+        },
+        {
+          "type": "text",
+          "text": "Bà cùng anh trai là Triệu Quốc Đạt tập hợp những người muốn đứng lên chống ách đô hộ. Trước khi ra quân, họ cần một nơi để luyện tập và tích trữ lương thực."
+        }
+      ]
+    },
+    {
+      "title": "Từ núi Nưa đến Bồ Điền",
+      "blocks": [
+        {
+          "type": "step",
+          "when": "Trước khi khởi nghĩa",
+          "title": "Chuẩn bị ở núi Nưa",
+          "paragraphs": [
+            {
+              "text": "Bà Triệu cùng nghĩa quân vượt sông Chu đến vùng rừng núi Nưa. Tại đây họ lập căn cứ, tập hợp lực lượng và chuẩn bị lương thảo."
+            }
+          ]
+        },
+        {
+          "type": "step",
+          "when": "Năm 248",
+          "title": "Cuộc nổi dậy lan rộng",
+          "paragraphs": [
+            {
+              "text": "Khi cuộc khởi nghĩa bùng nổ, người dân Cửu Chân hưởng ứng. Phong trào lan ra cả Giao Chỉ. Nghĩa quân cần một căn cứ thuận lợi để vừa tiến công vừa phòng thủ."
+            }
+          ]
+        },
+        {
+          "type": "step",
+          "when": "Bồ Điền",
+          "title": "Giữ căn cứ bên những tuyến sông",
+          "paragraphs": [
+            {
+              "text": "Từ Bồ Điền, nghĩa quân có thể theo sông Lèn, sông Âu ra sông Mã để rút về vùng Quân Yên. Bà Triệu cùng các tướng cho dựng đồn lũy để bảo vệ căn cứ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vai trò của Bà Triệu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi Triệu Quốc Đạt mất, Bà Triệu đảm nhận việc chỉ huy toàn bộ nghĩa quân. Đông Ngô cử Lục Dận đem quân sang đàn áp. Cuộc khởi nghĩa thất bại, Bà Triệu mất năm 248."
+        },
+        {
+          "type": "text",
+          "text": "Nhìn lại từ núi Nưa đến Bồ Điền, có thể thấy công việc của người chỉ huy bắt đầu từ trước khi giao chiến, từ việc tập hợp người, chuẩn bị lương ăn đến chọn nơi đóng quân."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Cuộc khởi nghĩa của Triệu Thị Trinh",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html",
+      "id": "src-1"
+    },
+    {
+      "label": "Cuộc đấu tranh giành độc lập dân tộc, thế kỷ 1-10",
+      "url": "https://baotanglichsu.vn/vi/Articles/4045/cuoc-djau-tranh-gianh-djoc-lap-dan-toc-the-ky-1-10",
+      "id": "src-2"
+    },
+    {
+      "label": "Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên)",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html",
+      "id": "src-3"
+    },
+    {
+      "label": "Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html",
+      "id": "src-4"
+    }
+  ],
+  "note": "AI biên soạn thử từ các mốc 118, 116. Danh mục nguồn lấy từ dữ liệu dự án, chưa kiểm chứng từng nhận định. Nội dung chiến tranh cần chuyên gia duyệt. Thước thể hiện năm sinh và năm mất. Mốc khởi nghĩa trong dữ liệu vẫn là 248. Video do người dùng đề xuất, chưa thẩm định nội dung và quyền sử dụng.",
+  "video": {
+    "title": "Khởi Nghĩa Bà Triệu",
+    "channel": "EZ Sử",
+    "videoId": "6SVQ12dXV3c"
+  }
+}

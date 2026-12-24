@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 5,
+  "title": "Nhà Trần",
+  "kind": "Triều đại",
+  "period": {
+    "start": 1226,
+    "end": 1400
+  },
+  "intro": "Ai điều hành đất nước khi vua đã nhường ngôi? Bên ngoài hoàng thành, người dân Thăng Long làm nghề gì, học ở đâu? Từ những câu hỏi ấy, ta cùng tìm hiểu đời sống Đại Việt dưới triều Trần.",
+  "summary": "Nhà Trần kế thừa kinh đô Thăng Long của nhà Lý. Trong thế kỷ XIII, quân dân Đại Việt ba lần đánh bại các cuộc xâm lược của quân Mông – Nguyên.",
+  "sections": [
+    {
+      "title": "Chính trị và việc chuyển ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1226, Trần Cảnh lên ngôi, mở đầu triều Trần. Kinh đô vẫn ở Thăng Long. Điều thay đổi đáng chú ý là cách các vua Trần chuyển giao quyền lực."
+        },
+        {
+          "type": "text",
+          "text": "Trần Thái Tông nhường ngôi cho con khi vẫn còn sống. Với danh vị Thái thượng hoàng, ông tiếp tục tham gia triều chính. Người kế vị vì thế có thể cùng cha giải quyết việc nước."
+        }
+      ]
+    },
+    {
+      "title": "Kinh tế và đời sống ở Thăng Long",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau vụ mùa, triều đình huy động quân sĩ giúp dân đắp đê, đặc biệt là dọc sông Hồng. Việc bảo vệ ruộng đồng trước mùa nước lớn có hẳn một chức quan phụ trách, gọi là hà đê sứ.",
+          "source": "src-1"
+        },
+        {
+          "type": "text",
+          "text": "Ở Thăng Long, có thể hình dung hai khu vực qua hai chữ “thành” và “thị”. Trong thành là nơi làm việc của triều đình. Ngoài khu thành, người dân buôn bán, làm nghề thủ công và sống thành từng phường theo nghề.",
+          "source": "src-1"
+        }
+      ]
+    },
+    {
+      "title": "Xã hội và cơ hội học tập",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nếu sinh ra trong một gia đình bình dân, một người học giỏi có thể vào trường của triều đình không? Trước kia, nhà Thái học dành cho hoàng tử và con em quan lại. Năm 1253, triều Trần chuyển trường này thành Quốc học viện, mở thêm cơ hội cho người học giỏi xuất thân bình dân.",
+          "source": "src-1"
+        },
+        {
+          "type": "text",
+          "text": "Cũng trong năm ấy, Trần Thái Tông cho lập Giảng Võ đường. Ở đây, người học rèn cả kỹ thuật chiến đấu lẫn cách chỉ huy quân đội.",
+          "source": "src-1"
+        }
+      ]
+    },
+    {
+      "title": "Ba lần chống quân Mông – Nguyên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hãy theo dõi hai địa điểm trong ba lần kháng chiến. Ở Đông Bộ Đầu, quân Trần tổ chức phản công. Trên sông Bạch Đằng, họ đón đánh đối phương khi đoàn thuyền đang rút lui."
+        },
+        {
+          "type": "step",
+          "when": "1258",
+          "title": "Phản công ở Đông Bộ Đầu",
+          "paragraphs": [
+            {
+              "text": "Quân Trần phản công tại Đông Bộ Đầu, buộc quân Mông Cổ rút lui."
+            }
+          ]
+        },
+        {
+          "type": "step",
+          "when": "1285",
+          "title": "Vua cha và con cùng lo việc nước",
+          "paragraphs": [
+            {
+              "text": "Khi quân Nguyên xâm lược, Thượng hoàng Trần Thánh Tông cùng vua Trần Nhân Tông lãnh đạo cuộc kháng chiến. Trần Quốc Tuấn giữ vai trò chỉ huy quân đội."
+            }
+          ]
+        },
+        {
+          "type": "step",
+          "when": "1287 – 1288",
+          "title": "Chặn đường rút trên sông Bạch Đằng",
+          "paragraphs": [
+            {
+              "text": "Trần Hưng Đạo bố trí bãi cọc, tận dụng thủy triều để chặn đoàn thuyền rút lui của Ô Mã Nhi. Chiến thắng kết thúc cuộc kháng chiến chống Nguyên lần thứ ba."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Văn chương và Phật giáo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Nhân Tông từng cùng vua cha lãnh đạo hai cuộc kháng chiến chống Nguyên. Năm 1293, ông nhường ngôi cho Trần Anh Tông."
+        },
+        {
+          "type": "text",
+          "text": "Sau khi nhường ngôi, Trần Nhân Tông tu hành tại Yên Tử, gắn với sự hình thành Thiền phái Trúc Lâm."
+        },
+        {
+          "type": "text",
+          "text": "Trần Nhân Tông còn để lại hai tác phẩm viết bằng chữ Nôm là Cư trần lạc đạo phú và Đắc thú lâm tuyền thành đạo ca. Qua hai tác phẩm này, ta gặp một vị vua dùng tiếng Việt để viết về việc tu hành.",
+          "source": "src-2"
+        }
+      ]
+    },
+    {
+      "title": "Khi triều đại đổi thay",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều cải cách của Hồ Quý Ly đã bắt đầu từ những năm cuối thời Trần. Đến năm 1400, ông lên ngôi, lập nhà Hồ, đặt quốc hiệu là Đại Ngu."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Thanh Tiêu · Thăng Long thời nhà Trần (1226 – 1400) · Bảo tàng Lịch sử Quốc gia đăng lại từ Nhân Dân, 2010",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/7006/thang-long-ha-noi-nhung-chang-djuong-lich-su-thang-long-thoi-nha-tran-1226-1400.html",
+      "id": "src-1"
+    },
+    {
+      "label": "Trần Nhân Tông: Trí giả anh minh, nhà văn hóa kiệt xuất · Bảo tàng Lịch sử Quốc gia, 2012",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12603/tran-nhan-tong-tri-gia-anh-minh-nha-van-hoa-kiet-xuat.html",
+      "id": "src-2"
+    },
+    {
+      "label": "Giải mã bí quyết đại thắng Nguyên Mông của nhà Trần",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/16206/giai-ma-bi-quyet-djai-thang-nguyen-mong-cua-nha-tran.html",
+      "id": "src-3"
+    },
+    {
+      "label": "Cấm thành Thăng Long",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65298/cam-thanh-thang-long-gia-tri-dan-toc-y-nghia-toan-cau.html",
+      "id": "src-4"
+    },
+    {
+      "label": "XIV. Nhà Trần 175 năm (1225 - 1400), quốc hiệu Đại Việt, kinh đô Thăng Long (phần 1)",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html",
+      "id": "src-5"
+    },
+    {
+      "label": "Chùa Hoè Nhai và địa danh Đông Bộ Đầu - nơi ghi dấu một chiến công lẫy lừng của quâ…",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/68455/chua-hoe-nhai-va-djia-danh-djong-bo-djau-noi-ghi-dau-mot-chien-cong-lay-lung-cua-quan-dan-nha-tran.html",
+      "id": "src-6"
+    },
+    {
+      "label": "XIV. Nhà Trần 175 năm (1225 - 1400), quốc hiệu Đại Việt, kinh đô Thăng Long (phần 2)",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-2-.html",
+      "id": "src-7"
+    },
+    {
+      "label": "Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
+      "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html",
+      "id": "src-8"
+    },
+    {
+      "label": "Phật hoàng Trần Nhân Tông - Sơ tổ sáng lập Thiền phái Trúc Lâm | NSSC Quảng Ninh",
+      "url": "https://quangninh.nssc.gov.vn/phat-hoang-tran-nhan-tong/",
+      "id": "src-9"
+    },
+    {
+      "label": "Triều Hồ (1400 - 1407)",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407",
+      "id": "src-10"
+    },
+    {
+      "label": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html",
+      "id": "src-11"
+    },
+    {
+      "label": "Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html",
+      "id": "src-12"
+    }
+  ],
+  "note": "AI biên soạn thử từ các mốc 5, 28, 42, 52, 43, 54, 6. Danh mục nguồn lấy từ dữ liệu dự án, chưa kiểm chứng từng nhận định. Nội dung chiến tranh cần chuyên gia duyệt. Thước dùng năm 1226 theo quy ước của dự án."
+}

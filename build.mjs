@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync} from 'node:fs'
+import {existsSync,readdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {enhance} from './src/depth-build.mjs'
 import assert from 'node:assert/strict'
 const data=JSON.parse(readFileSync('data/history.json','utf8'))
@@ -38,6 +38,24 @@ for(const r of records){
 }
 data.records=records.filter(r=>r.status!=='draft'||patch?.records.some(p=>p.id===r.id))
 enhance(data)
+// Only include reviewed articles from the production collection.
+if(existsSync('data/articles')){
+ for(const file of readdirSync('data/articles',{recursive:true}).filter(f=>f.endsWith('.json'))){
+  const a=JSON.parse(readFileSync('data/articles/'+file,'utf8'))
+  const record=data.records.find(r=>r.id===a.recordId)
+  // Expose draft availability only, never draft text or references.
+  if(a.status==='draft'&&record)record.hasArticleDraft=true
+  if(a.status!=='published')continue
+  assert(record&&!record.article&&a.schemaVersion===1&&a.sections?.length&&a.sources?.length,file)
+  if(a.period)assert(Number.isInteger(a.period.start)&&Number.isInteger(a.period.end)&&a.period.start<=a.period.end,file)
+  for(const s of a.sources){assert(s.label);url(s.url)}
+  for(const section of a.sections){
+   assert(section.title&&section.blocks?.length,file)
+   for(const b of section.blocks)assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length,file)
+  }
+  record.article={status:a.status,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
+ }
+}
 data.hcmLibrary=JSON.parse(readFileSync('data/hcm-library.json','utf8'))
 data.hcmLibrary.license=readFileSync('LICENSE','utf8')
 data.hcmLibrary.land=readFileSync('src/hcm-land.svgpath','utf8')
@@ -66,11 +84,19 @@ for(const route of data.hcmLibrary.routes)for(const [,,x,y,id] of route)assert(i
 }
 const html=readFileSync('src/template.html','utf8')
  .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
+ .replace('OVERVIEW_CSS',()=>readFileSync('src/overview.css','utf8'))
+ .replace('SHARE_JS',()=>readFileSync('src/share.js','utf8'))
+ .replace('OVERVIEW_JS',()=>readFileSync('src/overview.js','utf8'))
+ .replace('CONTRIBUTE_JS',()=>readFileSync('src/contribute.js','utf8')
+   .replace('CONTRIBUTE_STYLE',()=>JSON.stringify(readFileSync('src/contribute.css','utf8'))))
  .replace('DYNASTY_CSS',()=>readFileSync('src/dynasties.css','utf8'))
  .replace('DYNASTY_JS',()=>readFileSync('src/dynasties.js','utf8'))
  .replace('DEPTH_CSS',()=>readFileSync('src/depth.css','utf8'))
  .replace('HCM_JS',()=>readFileSync('src/hcm.js','utf8'))
  .replace('GIAP_JS',()=>readFileSync('src/giap.js','utf8'))
+ .replace('READER_JS',()=>readFileSync('src/reader.js','utf8')
+   .replace('READER_STYLE',()=>JSON.stringify(readFileSync('src/reader.css','utf8')))
+   .replace('READER_RULER',()=>readFileSync('src/reader-ruler.js','utf8')))
  .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8'))
  .replace('FEEDBACK_STYLE',()=>readFileSync('feedback/ui.css','utf8'))
  .replace('FEEDBACK_SCRIPT',()=>readFileSync(pages?'feedback/pages.js':'feedback/ui.js','utf8'))
