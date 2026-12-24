@@ -8,6 +8,10 @@ Sử Việt là dự án cộng đồng giúp người học khám phá lịch s
 
 Mở index.html trực tiếp. Thêm #viet-nam vào URL để xem sáu dòng chủ đề. GitHub Pages dùng thư mục docs trên nhánh main. Chạy `node verify.mjs && node build.mjs --pages` và kiểm tra thay đổi trong docs trước khi phát hành. Góp ý trên Pages được gửi công khai qua GitHub Issues.
 
+## Thống kê truy cập Google Analytics
+
+Chỉ bản GitHub Pages (`node build.mjs --pages`) chèn Google Tag Manager `GTM-M35LSCDF`. Luồng GA4 của Sử Việt có mã đo lường `G-2BD1XQVKPR`. Sau khi phát hành, mở trang và xem báo cáo **Thời gian thực** trong [Google Analytics](https://analytics.google.com/). Nếu chưa có dữ liệu, kiểm tra thẻ Google trong [Tag Manager](https://tagmanager.google.com/) đã được xuất bản và trỏ đúng luồng.
+
 ## Giấy phép và sử dụng tại trường học
 
 **Giáo viên và học sinh được dùng Sử Việt miễn phí trong lớp, kể cả ở trường tư có thu học phí.** Bạn có thể trình chiếu timeline, in phiếu học tập, chuyển thể phần thuyết minh thành bài giảng và chia sẻ trên hệ thống nội bộ của trường. Không cần xin phép từng lần.

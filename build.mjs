@@ -102,7 +102,15 @@ for(const route of data.hcmLibrary.routes)for(const [,,x,y,id] of route)assert(i
  for(const source of [giap.bio,giap.death])url(source.url)
  data.giap={...giap,photos}
 }
+const gtmHead=pages?`<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M35LSCDF"></script>
+<script>
+window.dataLayer=window.dataLayer||[]
+function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date())
+</script>
+`:''
 const html=readFileSync('src/template.html','utf8')
+ .replace('<!-- GTM_HEAD -->',gtmHead)
  .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
  .replace('OVERVIEW_CSS',()=>readFileSync('src/overview.css','utf8'))
  .replace('SHARE_JS',()=>readFileSync('src/share.js','utf8'))
