@@ -6,6 +6,7 @@ on:
     branches: [main]
 permissions:
   contents: read
+  pull-requests: read
 jobs:
   verify:
     name: verify-history
@@ -18,6 +19,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Kiểm thử công cụ điều phối
+        run: node --test agent.test.mjs
+      - name: So sánh các đề xuất đang mở
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node agent.mjs check-pr
       - name: Kiểm tra dữ liệu, nguồn, niên đại, bản đồ và ảnh
         run: |
           node build.mjs

@@ -1,60 +1,61 @@
 # Sử Việt
 
-Sử Việt là dự án cộng đồng giúp người học khám phá lịch sử Việt Nam trên dòng thời gian tương tác, kết nối các triều đại, nhân vật, sự kiện và văn hóa Việt Nam với lịch sử thế giới.
+**Khi một trận đánh diễn ra, ai đang trị vì? Những tác phẩm nào ra đời quanh thời điểm ấy? Ở nơi khác trên thế giới, chuyện gì đang xảy ra?**
 
-[Mở Sử Việt](https://thachpv91.github.io/su-viet/) · [Checklist kiểm chứng dành cho AI Agent](AGENTS.md)
+Sử Việt là dự án cộng đồng giúp bạn khám phá lịch sử Việt Nam trên một dòng thời gian tương tác. Ý tưởng bắt đầu từ một khó khăn quen thuộc khi học sử. Ta nhớ tên một vị vua, một trận đánh hay một bài thơ, nhưng thường gặp chúng ở những bài học khác nhau nên khó hình dung chúng cách nhau bao lâu.
 
-[Hướng dẫn đóng góp thủ công hoặc bằng AI](CONTRIBUTING.md) · [Bản nháp mẫu](examples/cai-cach.json)
+Sử Việt đặt những mảnh ghép ấy lên cùng một trục năm. Chọn một năm, bạn có thể đọc từ trên xuống để xem triều đại, các đời vua, sự kiện, nhân vật, văn học và văn hóa nghệ thuật của cả một thời.
 
-Mở index.html trực tiếp. Thêm #viet-nam vào URL để xem sáu dòng chủ đề. GitHub Pages dùng thư mục docs trên nhánh main. Chạy `node verify.mjs && node build.mjs --pages` và kiểm tra thay đổi trong docs trước khi phát hành. Góp ý trên Pages được gửi công khai qua GitHub Issues.
+[**Khám phá dòng thời gian Việt Nam →**](https://thachpv91.github.io/su-viet/#viet-nam)
 
-## Thống kê truy cập Google Analytics
+[![Sáu dòng chủ đề lịch sử Việt Nam cùng bảng tổng quan, với mốc 1288 đang được chọn](assets/readme/viet-nam.png)](https://thachpv91.github.io/su-viet/#viet-nam)
 
-Chỉ bản GitHub Pages (`node build.mjs --pages`) chèn Google Tag Manager `GTM-M35LSCDF`. Luồng GA4 của Sử Việt có mã đo lường `G-2BD1XQVKPR`. Sau khi phát hành, mở trang và xem báo cáo **Thời gian thực** trong [Google Analytics](https://analytics.google.com/). Nếu chưa có dữ liệu, kiểm tra thẻ Google trong [Tag Manager](https://tagmanager.google.com/) đã được xuất bản và trỏ đúng luồng.
+## Bạn có thể làm gì với Sử Việt?
 
-## Giấy phép và sử dụng tại trường học
+### Đặt Việt Nam cạnh thế giới
 
-**Giáo viên và học sinh được dùng Sử Việt miễn phí trong lớp, kể cả ở trường tư có thu học phí.** Bạn có thể trình chiếu timeline, in phiếu học tập, chuyển thể phần thuyết minh thành bài giảng và chia sẻ trên hệ thống nội bộ của trường. Không cần xin phép từng lần.
+Thử tìm năm 1288 trên dòng Việt Nam, rồi nhìn xuống dòng bên dưới. Bạn có thể kéo trục thời gian để đi xa hơn hoặc phóng to để xem kỹ vài chục năm quanh mốc đó.
 
-| Thành phần | Điều khoản |
-| --- | --- |
-| Mã nguồn, giao diện phần mềm và công cụ | [PolyForm Noncommercial 1.0.0](LICENSES/PolyForm-Noncommercial-1.0.0.md) cho phép sử dụng phi thương mại và các trường hợp được liệt kê, gồm cơ sở giáo dục bất kể nguồn tài trợ. |
-| Nội dung nguyên gốc của Sử Việt | [CC BY-NC 4.0](LICENSES/CC-BY-NC-4.0.txt) cho phép chia sẻ và chuyển thể phi thương mại có ghi công. [Mục 3 của LICENSE](LICENSE) cấp thêm quyền dạy và học tại trường. |
-| Ảnh, bản đồ nền, tác phẩm và tư liệu của bên thứ ba | Xem [ghi công](CREDITS.md) và điều kiện tại nguồn từng mục. Quyền bổ sung cho trường học chỉ áp dụng cho nội dung mà dự án có quyền cấp phép. |
+[So sánh với thế giới](https://thachpv91.github.io/su-viet/#the-gioi) · [So sánh với Trung Quốc](https://thachpv91.github.io/su-viet/#trung-quoc)
 
-Ví dụ ghi công khi soạn phiếu học tập
+[![Hai dòng Việt Nam và thế giới đặt song song trong khoảng năm 950–1550](assets/readme/the-gioi.png)](https://thachpv91.github.io/su-viet/#the-gioi)
 
-> Chuyển thể từ [Sử Việt](https://thachpv91.github.io/su-viet/) · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) · Đã rút gọn và bổ sung câu hỏi.
+### Theo dấu một sự kiện trên bản đồ
 
-Ghi thêm tên tác giả, đường dẫn bài gốc và thông báo quyền nếu có. Việc bán riêng học liệu hoặc tích hợp vào sản phẩm thương mại bán cho trường nằm ngoài quyền giảng dạy bổ sung. Xem [LICENSE](LICENSE) và [liên hệ dự án](https://github.com/thachpv91/su-viet/issues) nếu cần xin phép riêng.
+Mở [kho lược đồ](https://thachpv91.github.io/su-viet/#luoc-do), lọc theo thời kỳ rồi chọn sự kiện. Bạn có thể lần theo các địa điểm trong từng chặng diễn biến hoặc chuyển sang **Ảnh tư liệu** để xem thêm.
 
-## Soạn và xem thử
+[![Kho lược đồ lịch sử với bộ lọc thời kỳ và số mốc của từng sự kiện](assets/readme/luoc-do.png)](https://thachpv91.github.io/su-viet/#luoc-do)
 
-1. Trong bảng chi tiết, chọn **Xuất bài JSON**. Giữ mã id để sửa bài, tăng revision và đặt status thành draft. Với bài mới, dùng id số chưa từng cấp và revision 1.
-2. Chạy `node build.mjs bai-sua.json`. Mở draft.html để xem bản ghép thử. Lệnh này giữ nguyên dữ liệu và trang chính.
-3. Sau khi kiểm tra nguồn và nhận phê duyệt, người quản lý cập nhật bản ghi trong data/history.json, chuyển status thành published, lưu bản cũ và chạy `node build.mjs`. Lệnh này bỏ draft, giữ sample và published. Trang chia sẻ cần triển khai lại từ index.html. Không đưa draft.html lên máy chủ.
+### Tra cứu và ôn tập
 
-## Quy ước
+- **Nhớ tên nhưng quên năm?** Tìm theo tên nhân vật, sự kiện hoặc mở [danh sách triều đại](https://thachpv91.github.io/su-viet/#trieu-dai).
+- **Muốn xem đủ các mốc?** Bấm vào tên dòng để mở danh sách, kể cả những mục nằm quá sát nhau để hiện thành thẻ.
+- **Đang ôn bài?** Chọn **Ôn tập** để chuyển đến khoảng năm gợi ý cho từng chủ đề. Lưu các bài muốn đọc lại và mở chúng trong **Đã lưu**.
 
-- src/template.html chứa giao diện. art.jpg chứa sáu ô tranh, đánh số từ 0. Mỗi bản ghi dùng văn bản thuần và liên kết HTTPS.
-- country lần lượt là 0 Việt Nam, 1 thế giới, 2 Trung Quốc, 3 Nhật Bản, 4 Anh. start và end trùng nhau với mốc đơn. Với triều đại và vua, khoảng tính từ start đến trước end. Năm của nhân vật là mốc hoạt động tiêu biểu.
-- work chứa title, author, url và authorId nếu có bài nhân vật. Tác phẩm chưa xác định năm nằm trong undatedWorks của triều đại. sources gồm các cặp label và url. Trường events, politics, people là đoạn dẫn của từng mục.
-- Một mốc được dùng lại trên timeline, trong bảng và thẻ. Nhóm Sự kiện và Nhân vật tạo các nút mốc chính. Dữ liệu chỉ minh họa, chưa được chuyên gia duyệt.
-- Đây là quy trình tệp cục bộ. Khi chuyển sang wiki, lưu phiên bản bất biến theo id và revision, tách người viết và người duyệt, lưu lý do sửa cùng nguồn và chỉ trả bản đã duyệt cho độc giả. Hiện chưa có đăng nhập, duyệt trực tuyến hay lưu lịch sử tự động.
+## Dữ liệu và cách đóng góp
 
-## V4 · Góp ý
+Hai tệp [lịch sử](data/history.json) và [Phật giáo](data/buddhism-v13.json) hiện có **493 bản ghi**, gồm 446 bản mẫu (`sample`) và 47 bản ở trạng thái `published`. Đây là trạng thái biên tập trong kho dữ liệu. Dự án vẫn đang đối chiếu nguồn và chưa được hội đồng chuyên môn thẩm định toàn bộ.
 
-Xem PLAN.md. Trang quản lý ở /admin, dùng danh tính do Sites xác thực, D1 gắn tên DB và biến bí mật HISTORY_OWNER_EMAIL. Dữ liệu người dùng không nằm trong gói trang. Chạy node build.mjs rồi node feedback/package.mjs để tạo Worker trong sites/su-viet-v4/.sites-checkout. Chạy node feedback/test.mjs với Node 22 có node:sqlite để kiểm tra quyền trên dữ liệu tạm. Không triển khai máy chủ kiểm thử. Các migration tiếp theo cần tệp số mới trong drizzle của checkout. Bản HTML cục bộ chỉ liên kết tới biểu mẫu trực tuyến.
+Khi tra cứu, hãy lưu ý rằng năm gắn với một nhân vật có thể là mốc hoạt động tiêu biểu. Nếu muốn biết hai người có sống cùng thời hay không, hãy kiểm tra năm sinh và năm mất trong nguồn dẫn.
 
-## V5 · Dữ liệu và điện thoại
+### Bổ sung sử liệu cùng AI
 
-Mở #viet-nam để học theo sáu chủ đề, #the-gioi hoặc #trung-quoc để so sánh với Việt Nam. Mặc định điện thoại ưu tiên Việt Nam. Bấm tên dòng để xem toàn bộ các mốc, kể cả những mục quá gần để đặt thành thẻ. Nút Ôn tập chọn các khoảng năm gợi ý theo chủ đề, không phải mục lục chính thức của một bộ sách.
+[Fork Sử Việt](https://github.com/thachpv91/su-viet/fork), tải bản sao về máy, mở thư mục dự án trong Codex hoặc trợ lý AI có thể đọc tệp và chạy lệnh. Sau đó chỉ cần nhắn câu này.
 
-Tệp chuẩn để sửa là data/history.json. Các tệp khác trong data lưu dữ liệu nghiên cứu ban đầu, không được nạp tự động. Số âm là năm trước Công nguyên. Mốc đầu 16.000 TCN để minh họa, không phải niên đại bắt đầu của lịch sử loài người. Trục giản lược theo năm, bỏ nhãn năm 0. approximate là niên đại ước lệ, ongoing cho phép lấy cả mốc cuối năm hiện tại. closesPeriod đưa sự kiện chuyển tiếp vào cả giai đoạn liền trước. Các trường short là nhãn ngắn cho màn hình hẹp.
+> Tôi muốn đóng góp cho Sử Việt. Hãy liệt kê những việc tôi có thể làm.
 
-Mỗi mục có sources. Kiểm tra nội dung và giấy phép từng nguồn trước khi công nhận bài đã duyệt. Các bản ghi vẫn mang trạng thái sample, không đại diện cho nội dung đã được bộ hoặc hội đồng chuyên môn phê duyệt. Không dùng Wikipedia làm nguồn lịch sử. Liên kết Wikisource để đọc thêm tác phẩm.
+Agent sẽ gợi ý việc trong **Cùng đóng góp** và các đầu mối nghiên cứu mới. Thử hỏi *“Liệt kê tất cả bản nháp cần đối chiếu”* hoặc *“Thời Trần còn những bài nào cần viết?”*
 
-Xây lại bằng node build.mjs rồi node verify.mjs để kiểm tra trục và siêu dữ liệu nguồn. Lệnh kiểm tra không kiểm chứng nội dung từng URL. Tiếp theo node feedback/package.mjs và node feedback/test.mjs. Checkout triển khai hiện hành là sites/su-viet-v5/.sites-checkout. Trang trực tuyến giữ nguyên kho góp ý D1.
+Khi đã chọn được việc, hãy nhắn như sau.
 
-## V7
-Dữ liệu gốc trong data/history.json. Các tệp data/depth-*.json bổ sung hồ sơ, quan hệ, diễn biến. Dùng mã của bài hiện có làm id lược đồ và mã giai đoạn làm period. Các khóa liên kết cần giữ ổn định khi sửa bài. Khi thay đổi tọa độ hay thứ tự mốc, chạy python3 scripts/maps.py với Shapely 2 từ thư mục gốc rồi node build.mjs và node verify.mjs. Nền Natural Earth đã cắt vùng trong scripts/ne-crop.json chỉ dùng để định hướng. Nguồn và quyền dùng ảnh trong data/photos.json và CREDITS.md. Ảnh p và t cùng mã dùng cho bản lớn và bản xem trước.
+> Tôi chọn việc số 2. Hãy tạo Issue công khai để nhận việc rồi làm bản nháp cho tôi xem.
+
+Nếu trợ lý chưa đọc quy tắc dự án, hãy nhắc nó đọc [AGENTS.md](AGENTS.md) trước. Xem [hướng dẫn cài đặt và gửi bản nháp](CONTRIBUTING.md) khi cần.
+
+### Góp ý giao diện
+
+Chữ khó đọc trên điện thoại, nút bấm khó tìm hay bạn có ý tưởng giúp việc tra cứu dễ hơn? [Gửi góp ý trên GitHub](https://github.com/thachpv91/su-viet/issues/new?template=ui.md). Chỉ cần mô tả bạn đang làm gì, gặp vướng mắc ở đâu và muốn thay đổi điều gì. Có thể đính kèm ảnh màn hình. Bạn không cần tải mã nguồn hay biết lập trình.
+
+---
+
+[Giấy phép](LICENSE) · Mã nguồn dùng PolyForm Noncommercial 1.0.0, nội dung gốc dùng CC BY-NC 4.0 kèm quyền giảng dạy bổ sung, [tư liệu bên thứ ba](CREDITS.md) theo điều kiện riêng.
