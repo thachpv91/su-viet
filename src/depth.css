@@ -83,3 +83,7 @@ dialog .byline,.muted{color:#736856;font-size:14px}.atlasGrid{display:grid;grid-
 .hpreview{display:flex;width:100%;flex-direction:column;align-items:center;background:#eee9df;border-radius:8px;margin:10px 0;overflow:hidden;padding:0}
 .hpreview img{width:100%;height:172px;object-fit:contain}
 .hpreview span{font-size:13px;line-height:1.4;padding:7px;color:#28594d}
+
+#signature #contribute{color:var(--red);font-weight:600}
+#signature{white-space:normal;text-align:center;padding-left:8px}
+@media(max-width:480px){#signature{align-self:center;line-height:1.2}#signature button,#signature a{padding:4px 0}}
