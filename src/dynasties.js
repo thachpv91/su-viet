@@ -17,6 +17,7 @@ const houses=[
 ].filter(([id])=>db[id]).map(([id,name,ids,a=db[id].a,b=db[id].b])=>({id,name,a,b,ids:ids.filter(i=>db[i])}))
 function goHouse(id){
  const h=houses.find(h=>h.id===id)
+ trackContent(id)
  if(solo()&&rows[0]!==0)rows=[0];else if(!rows.includes(0))rows.unshift(0)
  gotoYears(h.a,h.b)
 }

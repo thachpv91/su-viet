@@ -597,11 +597,12 @@ function hoContext(id){
  return '<h3>Cải cách từ cuối thời Trần</h3>'+items([168,169,1624].map(i=>db[i]))+'<button class="box" onclick="gotoYears(1396,1407)">Xem cả giai đoạn 1396–1407</button>'
 }
 function bandInfo(id,full=false){
+trackContent(id)
  if(!full&&revealOverviewPeriod(id))return
  let e=db[id]
  let pool=db.filter(j=>j.r===e.r&&j.a===j.b&&containsYear(e,j.a)).sort((a,b)=>a.a-b.a)
  let ks=e.r===0?houses.find(h=>h.id===id)?.ids.map(k=>db[k]):null
- show(e.t+' · '+stamp(e),'<div class="resources"><button onclick="gotoYears('+e.a+','+e.b+')">Phóng vào giai đoạn</button><button onclick="detail('+id+')">Tổng quan</button></div>'+hoContext(id)+(ks?.length?'<h3>Các đời vua</h3>'+items(ks):'')+(pool.length?'<h3>Các mốc cùng thời</h3>'+items(pool):''))
+ show(e.t+' · '+stamp(e),'<div class="resources"><button onclick="gotoYears('+e.a+','+e.b+')">Phóng vào giai đoạn</button><button onclick="detail('+id+',false,false)">Tổng quan</button></div>'+hoContext(id)+(ks?.length?'<h3>Các đời vua</h3>'+items(ks):'')+(pool.length?'<h3>Các mốc cùng thời</h3>'+items(pool):''))
 }
 function soloBands(phases,x,w){
  let groups=phases.map(e=>({l:Math.max(0,x(e.a)),right:Math.min(w,x(e.b)),es:[e]}))
@@ -833,6 +834,17 @@ html+=study(area,w,x,grid,cursor)
 $('chart').innerHTML=html+'</div>'+overview()
 $('lanes').scrollTop=scroll
 }
+function trackContent(id){
+ if(typeof window.gtag!=='function'||location.hostname!=='thachpv91.github.io')return
+ const r=db[id].record
+ const house=houses.find(h=>h.id===id&&h.ids.length)
+ const category=house?'Triều đại':r.type==='Vua'?'Nhân vật':r.type
+ if(!['Triều đại','Nhân vật','Sự kiện'].includes(category))return
+ window.gtag('event','view_item',{items:[{
+  item_id:'sv-'+r.id,item_name:house?.name||r.title,item_category:category,
+  item_category2:names[r.country],item_category3:r.type,quantity:1
+ }]})
+}
 let selected=-1,trail=[],side=$('side'),article=$('article')
 function dismiss(){closeReader();$("dock").hidden=true;side.hidden=true;selected=-1;trail=[];draw()}
 function goBack(){jump(trail.pop(),true)}
@@ -999,7 +1011,8 @@ function items(a){return a.map(e=>`<button class="item ${kind(e)}" onclick="jump
 function saved(){show('Đã lưu',items(marks.map(i=>db[i]).filter(Boolean)))}
 function save(i){marks=marks.includes(i)?marks.filter(j=>j!==i):marks.concat(i);try{localStorage.suviet=JSON.stringify(marks)}catch{}$('bookmark').innerHTML=icon('save')+(marks.includes(i)?'Đã lưu':'Lưu')}
 function locate(i){let e=db[i];if(!rows.includes(lineFor(e)))rows.push(e.r);year=e.a;cat='';modal.close();e.a===e.b?set(year-20,year+20):set(e.a,e.b);if(innerWidth<=800)side.style.height='145px';$('lanes').scrollTop=0}
-function detail(i,back=false){
+function detail(i,back=false,track=true){
+const newView=track&&(side.hidden||selected!==i)
 closeReader()
 modal.close()
 if(!back&&selected!==i&&selected>=0)trail.push(selected)
@@ -1031,6 +1044,7 @@ article.innerHTML=`<h2>${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e
  group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+group('Video','<p>Chưa có video được duyệt cho mục này.</p>')
 article.innerHTML+=`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button>`
 article.scrollTop=pos;draw()
+if(newView)trackContent(i)
 }
 function find(q){q=q.trim();let qYear=/^\d+\s*tcn$/i.test(q)?-parseInt(q):Number(q);let norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');$('results').innerHTML=items(db.filter(e=>norm(e.t+' '+stamp(e)+' '+names[e.r]+' '+(e.record.work?.author||'')+' '+(e.record.undatedWorks||[]).map(w=>w.title+' '+w.author).join(' ')).includes(norm(q.trim()))||(q&&qYear!==0&&qYear>=e.a&&qYear<=e.b)))}
 function search(){show('Tìm trong dòng thời gian','<input id="q" placeholder="Nhà Trần, 1288, 208 TCN…" oninput="find(this.value)"><div id="results"></div>');find('');$('q').focus()}

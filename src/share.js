@@ -59,7 +59,7 @@ function restoreSharedView(){
  compact=p.get('compact')==='1'
  cat=db.some(e=>e.type===p.get('type'))?p.get('type'):''
  const id=number('id'),read=number('read')
- if(db[id])detail(id)
+ if(db[id])detail(id,false,!db[read]||read===id)
  year=y
  draw()
  if(solo()){

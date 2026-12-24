@@ -172,6 +172,7 @@ function openReader(id,story=false){
  fitReader()
  headerSize.observe(timelineHeader)
  readerDialog.show()
+ if(side.hidden||selected!==id)trackContent(id)
  syncOverview()
  $('workspace').inert=true
  $('signature').inert=true
