@@ -1,24 +1,14 @@
-// The same panel moves into the details sidebar so a selection never creates two sidebars.
+// Keep the overview mounted so dismissing a detail restores its layout and scroll position.
 function syncOverview(){
  const panel=$('overviewPane')
- if(panel.hidden&&solo())panel.classList.add('expanded')
- panel.hidden=!solo()
- if(panel.hidden){panel.classList.remove('expanded');return}
- if(!side.hidden&&panel.dataset.selection!==String(selected)){
-  panel.classList.remove('wide')
-  if(innerWidth<=800)panel.classList.remove('expanded')
- }
- panel.dataset.selection=String(selected)
- const target=side.hidden?$('workspace'):side
- if(panel.parentElement!==target){
-  target.insertBefore(panel,side.hidden?side:article)
- }
+ panel.hidden=!solo()||!side.hidden||readerOpen()
+ if(panel.hidden)return
  const range=fmt(start)+' – '+fmt(end)
  if(!panel.firstChild){
   panel.innerHTML='<div class="resizeRail"><div class="resizeHandle" role="separator" aria-label="Độ rộng Tổng quan" aria-orientation="vertical" tabindex="0" title="Kéo để chỉnh độ rộng hoặc dùng phím ← →"></div></div><div class="paneBar"><button class="mobileTitle" aria-controls="overviewBody">Tổng quan</button><button class="widen"></button></div><div id="overviewBody" class="bodyPane"><h2></h2><div class="storyText"></div></div>'
   const handle=panel.querySelector('.resizeHandle')
   function normalWidth(){
-   return Math.round(panel.parentElement===side?limit(innerWidth*.29,345,448):limit(innerWidth*.26,295,365))
+   return Math.round(limit(innerWidth*.26,295,365))
   }
   function resizeToWidth(px){
    const normal=normalWidth()
@@ -92,6 +82,7 @@ function overviewSnapshot(sections,visible){
 }
 function updateStory(snapshot){
  const panel=$('overviewPane')
+ if(panel.hidden)return
  panel.snapshot=snapshot
  const container=panel.querySelector('.storyText')
  const groups=snapshot.groups

@@ -273,9 +273,6 @@ dialog .byline,.muted{color:#736856;font-size:14px}.atlasGrid{display:grid;grid-
 #overviewPane.wide .storyLead{font-size:15px}
 #overviewPane .storyTools{display:flex;gap:10px;margin:6px 0}
 #overviewPane .storyTools button{font:13px Arial;color:var(--red)}
-#side>#overviewPane{width:100%;max-height:37%;border:0;border-bottom:1px solid var(--line)}
-#side>#overviewPane.wide.expanded{max-height:calc(100% - 48px);height:100%}
-#side:has(#overviewPane.wide.expanded) #article{display:none}
 #overviewPane .resizeRail{display:none}
 @media(min-width:801px){
  #overviewPane .resizeRail{display:block;position:sticky;top:0;height:0;margin-left:-16px;z-index:5}
@@ -284,11 +281,10 @@ dialog .byline,.muted{color:#736856;font-size:14px}.atlasGrid{display:grid;grid-
  #overviewPane .resizeHandle:is(:focus-visible,:hover,.dragging){background:#a8372412}
  #overviewPane .resizeHandle:is(:focus-visible,:hover,.dragging):after{background:var(--red)}
 
- #workspace>#overviewPane.wide.expanded,#side:has(#overviewPane.wide.expanded){
+ #workspace>#overviewPane.wide.expanded{
   --wide:clamp(var(--normal),var(--overview-width,min(55vw,780px)),80vw);width:var(--wide);margin-left:calc(var(--normal) - var(--wide));
   position:relative;z-index:15;box-shadow:-8px 0 24px #36251422
  }
- #side:has(#overviewPane.wide.expanded){--normal:clamp(345px,29vw,448px);flex:none}
  #workspace>#overviewPane:not(.expanded) .resizeRail{margin-left:0}
  #workspace>#overviewPane:not(.expanded) .resizeHandle{width:10px}
  #workspace>#overviewPane:not(.expanded){width:44px;padding:0;overflow:hidden}
@@ -499,7 +495,7 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 <div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button></div></div>
 <div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
-<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="suggest" onclick="feedbackFor(selected)">Góp ý bài này</button><button class="circle right" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
+<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="suggest" onclick="feedbackFor(selected)">Góp ý bài này</button><button class="circle right" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
 <div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button></div>
 <dialog id="modal"></dialog>
 <script>
@@ -618,6 +614,7 @@ function closeReader(){
  $('workspace').inert=false
  $('signature').inert=false
  readerDialog.close()
+ syncOverview()
 }
 timelineHeader.addEventListener('click',event=>{
  if(readerOpen()&&event.target.closest('.brand,nav .active')){
@@ -842,6 +839,7 @@ function openReader(id,story=false){
  fitReader()
  headerSize.observe(timelineHeader)
  readerDialog.show()
+ syncOverview()
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0
@@ -1028,27 +1026,17 @@ function createContributionDialog(input,labels){
  return dialog
 }
 
-// The same panel moves into the details sidebar so a selection never creates two sidebars.
+// Keep the overview mounted so dismissing a detail restores its layout and scroll position.
 function syncOverview(){
  const panel=$('overviewPane')
- if(panel.hidden&&solo())panel.classList.add('expanded')
- panel.hidden=!solo()
- if(panel.hidden){panel.classList.remove('expanded');return}
- if(!side.hidden&&panel.dataset.selection!==String(selected)){
-  panel.classList.remove('wide')
-  if(innerWidth<=800)panel.classList.remove('expanded')
- }
- panel.dataset.selection=String(selected)
- const target=side.hidden?$('workspace'):side
- if(panel.parentElement!==target){
-  target.insertBefore(panel,side.hidden?side:article)
- }
+ panel.hidden=!solo()||!side.hidden||readerOpen()
+ if(panel.hidden)return
  const range=fmt(start)+' – '+fmt(end)
  if(!panel.firstChild){
   panel.innerHTML='<div class="resizeRail"><div class="resizeHandle" role="separator" aria-label="Độ rộng Tổng quan" aria-orientation="vertical" tabindex="0" title="Kéo để chỉnh độ rộng hoặc dùng phím ← →"></div></div><div class="paneBar"><button class="mobileTitle" aria-controls="overviewBody">Tổng quan</button><button class="widen"></button></div><div id="overviewBody" class="bodyPane"><h2></h2><div class="storyText"></div></div>'
   const handle=panel.querySelector('.resizeHandle')
   function normalWidth(){
-   return Math.round(panel.parentElement===side?limit(innerWidth*.29,345,448):limit(innerWidth*.26,295,365))
+   return Math.round(limit(innerWidth*.26,295,365))
   }
   function resizeToWidth(px){
    const normal=normalWidth()
@@ -1122,6 +1110,7 @@ function overviewSnapshot(sections,visible){
 }
 function updateStory(snapshot){
  const panel=$('overviewPane')
+ if(panel.hidden)return
  panel.snapshot=snapshot
  const container=panel.querySelector('.storyText')
  const groups=snapshot.groups
