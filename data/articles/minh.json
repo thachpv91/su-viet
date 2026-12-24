@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 7,
+  "title": "Thời thuộc Minh",
+  "kind": "Giai đoạn",
+  "period": {
+    "start": 1407,
+    "end": 1427
+  },
+  "intro": "Sau thất bại của nhà Hồ năm 1407, Đông Đô trở thành Đông Quan, nơi đặt bộ máy cai trị của nhà Minh. Từ đồng ruộng đến những vùng làm muối, người dân phải tuân theo những quy định mới về thuế khóa và buôn bán.",
+  "summary": "Sau khi đánh bại nhà Hồ, nhà Minh đặt bộ máy cai trị với trung tâm ở Đông Quan. Nhiều lực lượng đứng lên chống lại, trong đó có các cuộc khởi nghĩa của nhà Hậu Trần và khởi nghĩa Lam Sơn. Hội thề Đông Quan cuối năm 1427 mở đường cho quân Minh rút về nước.",
+  "sections": [
+    {
+      "title": "Từ Đông Đô đến Đông Quan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1407, nhà Minh đặt tên Giao Chỉ cho vùng đất vừa chiếm được và tổ chức cai trị như một đơn vị hành chính trực thuộc triều đình nhà Minh. Dưới bộ máy cai trị có các phủ, châu, huyện. Đông Đô, tức Thăng Long trước đó, được đổi tên thành Đông Quan và trở thành nơi đặt trung tâm cai trị.",
+          "refs": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thuế khóa, nghề làm muối và sách vở",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Minh thu thuế bằng sản vật, như thóc đối với ruộng và tơ đối với đất trồng dâu. Nghề làm muối cũng bị kiểm soát. Theo Việt Nam sử lược, người làm muối phải đưa muối đến cơ quan trông coi, chờ kiểm tra rồi mới được bán. Ví dụ này cho thấy bộ máy cai trị can thiệp vào cả việc sản xuất lẫn việc đem sản phẩm đi bán.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Minh còn áp đặt một số cách ăn mặc và lễ tục theo lối nhà Minh. Nhiều sách của người Việt bị thu lấy và đưa đi. Việc mất sách làm thất lạc một phần các ghi chép và tác phẩm của những thời trước.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ những cuộc khởi nghĩa đầu tiên đến Lam Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngay sau khi nhà Hồ thất bại, nhiều nơi nổi dậy chống chính quyền cai trị. Trong số đó có các cuộc khởi nghĩa do Trần Ngỗi, tức Giản Định Đế, và Trần Quý Khoáng, tức Trùng Quang Đế, lãnh đạo. Hai ông thuộc dòng họ vua Trần nên các cuộc khởi nghĩa này gắn với nhà Hậu Trần. Các cuộc khởi nghĩa ấy cuối cùng bị quân Minh đàn áp.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1418, Lê Lợi dựng cờ khởi nghĩa ở Lam Sơn, Thanh Hóa. Từ căn cứ ban đầu, nghĩa quân phát triển lực lượng qua nhiều năm. Về cuối cuộc khởi nghĩa, nghĩa quân vây thành Đông Quan. Sau khi viện binh nhà Minh thất bại, Vương Thông chấp nhận rút quân theo thỏa thuận tại Hội thề Đông Quan cuối năm 1427.",
+          "refs": [
+            "s2",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau hội thề, việc rút quân kéo sang đầu năm 1428. Cũng trong năm 1428, Lê Lợi lên ngôi, mở đầu triều Lê sơ.",
+          "refs": [
+            "s2",
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Đông Đô thời nhà Hồ và Đông Quan thời thuộc Minh (2016), đoạn về Giao Chỉ và Đông Quan · Ủy ban Nhà nước về người Việt Nam ở nước ngoài đăng lại từ Hoàng thành Thăng Long · Tra ngày 24/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/dong-do-thoi-nha-ho-va-dong-quan-thoi-thuoc-minh.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương IV, phần I–III · Bản số trên Tư liệu Văn kiện Đảng · Tra ngày 24/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s3",
+      "label": "Trần Trọng Kim · Việt Nam sử lược, chương XIII Thuộc Nhà Minh, mục 1–4 và 8 · Ủy ban Nhà nước về người Việt Nam ở nước ngoài đăng năm 2005 · Tra ngày 24/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/viet-nam-su-luoc/tu-chu-thoi-dai-chuong-xiii.-thuoc-nha-minh.html"
+    },
+    {
+      "id": "s4",
+      "label": "Hồng Anh · Tạp chí Xưa và Nay · Hội thảo khoa học: Hội thề Lũng Nhai trong khởi nghĩa Lam Sơn (2013), đoạn về khởi nghĩa của Trần Ngỗi và Trần Quý Khoáng · Bảo tàng Lịch sử Quốc gia đăng lại · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/14734/hoi-thao-khoa-hoc-hoi-the-lung-nhai-trong-khoi-nghia-lam-son.html"
+    },
+    {
+      "id": "s5",
+      "label": "Hồng Hà · Di tích Lam Kinh - biểu tượng của lòng tự hào về một giai đoạn lịch sử oai hùng chống quân xâm lược (2024), đoạn về khởi nghĩa Lam Sơn năm 1418 và Lê Lợi lên ngôi năm 1428 · Bảo tàng Lịch sử Quốc gia đăng lại từ Bộ Văn hóa, Thể thao và Du lịch · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/75073/di-tich-lam-kinh-bieu-tuong-cua-long-tu-hao-ve-mot-giai-djoan-lich-su-oai-hung-chong-quan-xam-luoc.html"
+    },
+    {
+      "id": "s6",
+      "label": "Lê Văn Lan · Báo Quân đội nhân dân, Sự kiện và Nhân chứng · Thử nhận diện Chiến dịch giải phóng thành Đông Quan năm 1427 (2017), đoạn mở đầu và hai đoạn kết · Tra ngày 24/12/2026",
+      "url": "https://sknc.qdnd.vn/ho-so-tu-lieu/thu-nhan-dien-chien-dich-giai-phong-thanh-dong-quan-nam-1427-500594"
+    }
+  ],
+  "note": "AI biên soạn bản lịch sử phổ thông và tra nguồn cho ID 7, liên kết các mốc 6, 171, 55, 172, 8 và 72. Bài dùng mốc quy ước 1407–1427 của dự án và nêu việc rút quân sang đầu 1428. Các nhận định về kháng chiến cần người có chuyên môn duyệt. Xem bảng đối chiếu minh.md.",
+  "photos": [
+    {
+      "file": "5",
+      "caption": "Đoan Môn, Hoàng thành Thăng Long · ảnh năm 2018",
+      "source": "https://commons.wikimedia.org/wiki/File:Doan_Mon_Gate_1.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "place": "Đoan Môn, Hoàng thành Thăng Long, Hà Nội",
+      "artifact": false,
+      "date": "4 August 2018"
+    },
+    {
+      "file": "4",
+      "caption": "Khu khảo cổ 18 Hoàng Diệu · ảnh năm 2011",
+      "source": "https://commons.wikimedia.org/wiki/File:Hanoi_Citadel_Covered_Excavation.jpg",
+      "author": "Chrisvomberg",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "place": "Khu khảo cổ 18 Hoàng Diệu, Hà Nội",
+      "artifact": false,
+      "date": "7 February 2011"
+    }
+  ],
+  "photoNote": "Hai ảnh cho thấy khu vực thành Thăng Long ở Hà Nội ngày nay, không phải hình phục dựng Đông Quan thế kỉ XV."
+}

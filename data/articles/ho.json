@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 6,
+  "title": "Nhà Hồ",
+  "kind": "Giai đoạn",
+  "period": {
+    "start": 1400,
+    "end": 1407
+  },
+  "intro": "Khi Hồ Quý Ly lên ngôi năm 1400, tiền giấy đã được phát hành và thành Tây Đô đã được xây dựng ở Thanh Hóa. Cuộc cải cách bắt đầu từ những năm cuối triều Trần tiếp diễn dưới triều Hồ, từ việc quản lí ruộng đất đến chuyện học hành, thi cử.",
+  "summary": "Năm 1400, Hồ Quý Ly lập nhà Hồ, đặt quốc hiệu Đại Ngu và đóng đô ở Tây Đô. Triều Hồ tiếp tục những cải cách đã bắt đầu từ cuối thời Trần. Năm 1407, cuộc kháng chiến chống quân Minh thất bại và nhà Hồ sụp đổ.",
+  "sections": [
+    {
+      "title": "Từ nhà Trần sang nhà Hồ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối thế kỉ XIV, triều Trần suy yếu. Hồ Quý Ly giữ chức quan lớn và dần nắm quyền điều hành triều chính. Năm 1397, ông cho xây thành Tây Đô ở Thanh Hóa. Năm 1400, ông buộc vua Trần Thiếu Đế nhường ngôi, lập nhà Hồ, đặt quốc hiệu Đại Ngu và đóng đô ở Tây Đô. Sau đó, Hồ Quý Ly nhường ngôi cho con là Hồ Hán Thương và tiếp tục tham gia việc nước với danh vị Thái thượng hoàng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những cải cách qua hai triều",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1396, khi nhà Trần còn trị vì, Hồ Quý Ly cho phát hành tiền giấy Thông bảo hội sao. Năm 1397, ông đặt phép hạn điền, quy định số ruộng tư mà mỗi người được giữ, có ngoại lệ dành cho một số người thuộc hoàng tộc. Người có ruộng vượt mức quy định phải nộp phần vượt cho nhà nước hoặc có thể dùng phần ấy để chuộc tội nếu có. Như vậy, phép hạn điền đặt giới hạn cho việc tích lũy ruộng tư.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau khi nhà Hồ thành lập, triều đình ban hành phép hạn nô vào năm 1401. Theo quy định chung, số gia nô mà mỗi người được giữ tùy thuộc vào phẩm cấp của chủ. Gia nô là những người lệ thuộc vào chủ và phải phục dịch cho chủ. Gia nô vượt mức có thể bị chuyển sang phục dịch nhà nước. Với những gia nô bị chuyển đi, phép này làm thay đổi người quản lí họ, còn thân phận lệ thuộc vẫn tiếp tục.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tiền giấy cho thấy ban hành một chính sách và đưa chính sách ấy vào đời sống là hai việc khác nhau. Đến năm 1403, triều đình còn phải định giá tiền giấy trong mua bán và đặt quy định xử phạt việc từ chối sử dụng. Ghi chép về việc nhiều người buôn bán chê tiền giấy cho thấy cách thanh toán mới chưa được nhiều người bán hàng đón nhận.",
+          "refs": [
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1397, triều Trần ban chiếu đặt quan coi việc học và cấp ruộng để trang trải chi phí học hành ở một số địa phương. Sử thần Ngô Sĩ Liên cho biết ông không thấy chiếu này được thi hành. Sau khi lên ngôi, Hồ Quý Ly mở khoa thi để tuyển người có học. Nguyễn Trãi là một trong những người đỗ khoa thi ấy. Về sau, ông tham gia cuộc khởi nghĩa Lam Sơn.",
+          "refs": [
+            "s1",
+            "s4",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc kháng chiến chống quân Minh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Hồ chuẩn bị chống xâm lược, trong đó có việc xây thành Đa Bang trên tuyến phòng thủ ở bờ nam sông Hồng. Năm 1406, quân Minh mở cuộc tiến công lớn. Đầu năm 1407, quân Minh chiếm Đa Bang, phá vỡ tuyến phòng thủ và tiến vào Đông Đô, tức Thăng Long. Quân nhà Hồ rút về phía nam. Trong năm 1407, Hồ Quý Ly và Hồ Hán Thương bị bắt, triều Hồ sụp đổ.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tuyến thành lũy giúp quân nhà Hồ có chỗ phòng thủ. Tuy vậy, khi quân Minh tập trung lực lượng đánh vào Đa Bang, quân nhà Hồ khó xoay xở để giữ những vị trí còn lại. Công trình Lịch sử tư tưởng quân sự Việt Nam còn chỉ ra một hạn chế khác. Triều đình chưa huy động được sự tham gia rộng rãi của người dân để hỗ trợ quân đội. Cả sức tiến công của quân Minh, cách tổ chức phòng thủ và khả năng huy động dân chúng đều cần được xem xét khi giải thích thất bại.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau khi đánh bại nhà Hồ, nhà Minh lập bộ máy cai trị. Ngay từ những năm đầu dưới quyền cai trị của nhà Minh, các cuộc nổi dậy đã diễn ra ở nhiều nơi.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Lê Khiêm tổng hợp · Bảo tàng Lịch sử Quốc gia · Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV (2013), các đoạn về chuyển ngôi, tiền giấy, hạn điền, hạn nô và giáo dục · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Hồ (1400–1407), mục trưng bày, hai đoạn giới thiệu · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+    },
+    {
+      "id": "s3",
+      "label": "Lê Thái Dũng · Vua Lê Thái Tông ban chiếu tự phê bình (2011), mục Hồ Hán Thương định phép hạn chế nô tỳ · Bảo tàng Lịch sử Quốc gia đăng lại từ bee.net.vn · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/9318/vua-le-thai-tong-ban-chieu-tu-phe-binh.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương IV, phần I–III · Bản số trên Tư liệu Văn kiện Đảng · Tra ngày 24/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s5",
+      "label": "Trần Vĩnh Thành · Báo Quân đội nhân dân, Sự kiện và Nhân chứng · Thần cơ vô dụng khi mất lòng dân (2026), đoạn về chuyển ngôi, phòng tuyến và nguyên nhân thất bại · Tra ngày 24/12/2026",
+      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/than-co-vo-dung-khi-mat-long-dan-504122"
+    },
+    {
+      "id": "s6",
+      "label": "Lê Đình Phụng · Lần đầu tiên có luật bảo vệ tiền tệ (2010), phần về phát hành và lưu thông tiền giấy · Bảo tàng Lịch sử Quốc gia đăng lại từ bee.net.vn · Tra ngày 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65355/lan-djau-tien-co-luat-bao-ve-tien-te.html"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển VIII, Đinh Sửu 1397, tờ 30a–30b, trang PDF 587 · tra 24/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=587"
+    }
+  ],
+  "note": "AI biên soạn bản lịch sử phổ thông và tra nguồn cho ID 6, liên kết các mốc 5, 168, 169, 170, 1624, 1625, 171 và 7. Các nhận định về kháng chiến và nguyên nhân thất bại cần người có chuyên môn duyệt. Xem bảng đối chiếu ho.md.",
+  "photos": [
+    {
+      "file": "3",
+      "caption": "Cổng Bắc thành Tây Đô, Thanh Hóa",
+      "source": "https://commons.wikimedia.org/wiki/File:Tay_Do_castle_North_gate.JPG",
+      "author": "vi:user:Silviculture",
+      "license": "CC BY 3.0",
+      "terms": "https://creativecommons.org/licenses/by/3.0/",
+      "place": "Cổng Bắc Thành Nhà Hồ, Thanh Hóa",
+      "artifact": false,
+      "date": "30 June 2008"
+    },
+    {
+      "file": "2",
+      "caption": "Tiền đồng thời Hồ · nhóm phía trên tủ trưng bày",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_coins,_Ho_Dynasty,_15th_century.jpg",
+      "author": "Viethavvh · Phó Nháy chỉnh ảnh",
+      "license": "Phạm vi công cộng",
+      "terms": "",
+      "place": "",
+      "artifact": false,
+      "date": "16 October 2010 (original upload date)"
+    },
+    {
+      "id": 6,
+      "place": "Thành Nhà Hồ, Thanh Hóa",
+      "date": "21 August 2011"
+    }
+  ]
+}

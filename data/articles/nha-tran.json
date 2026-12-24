@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "draft",
+  "visibility": "public",
   "recordId": 5,
   "title": "Nhà Trần",
   "kind": "Triều đại",
@@ -8,180 +9,265 @@
     "start": 1226,
     "end": 1400
   },
-  "intro": "Ai điều hành đất nước khi vua đã nhường ngôi? Bên ngoài hoàng thành, người dân Thăng Long làm nghề gì, học ở đâu? Từ những câu hỏi ấy, ta cùng tìm hiểu đời sống Đại Việt dưới triều Trần.",
-  "summary": "Nhà Trần kế thừa kinh đô Thăng Long của nhà Lý. Trong thế kỷ XIII, quân dân Đại Việt ba lần đánh bại các cuộc xâm lược của quân Mông – Nguyên.",
+  "intro": "Ở Thăng Long thời Trần, bên ngoài khu thành của vua và triều đình là những phố phường buôn bán, sản xuất hàng thủ công. Xa hơn, dọc các dòng sông, người dân khai khẩn đất hoang và đắp đê giữ ruộng. Cũng trong thế kỉ XIII, Đại Việt trải qua ba lần kháng chiến chống quân Mông – Nguyên.",
+  "summary": "Dưới thời Trần, triều đình chăm lo đê điều, tổ chức thi cử và mở rộng việc học. Quân dân Đại Việt ba lần đánh bại quân xâm lược Mông – Nguyên. Một số cải cách của Hồ Quý Ly đã bắt đầu trước khi nhà Hồ thành lập năm 1400.",
   "sections": [
     {
-      "title": "Chính trị và việc chuyển ngôi",
+      "title": "Từ nhà Lý sang nhà Trần",
       "blocks": [
         {
           "type": "text",
-          "text": "Năm 1226, Trần Cảnh lên ngôi, mở đầu triều Trần. Kinh đô vẫn ở Thăng Long. Điều thay đổi đáng chú ý là cách các vua Trần chuyển giao quyền lực."
-        },
-        {
-          "type": "text",
-          "text": "Trần Thái Tông nhường ngôi cho con khi vẫn còn sống. Với danh vị Thái thượng hoàng, ông tiếp tục tham gia triều chính. Người kế vị vì thế có thể cùng cha giải quyết việc nước."
-        }
-      ]
-    },
-    {
-      "title": "Kinh tế và đời sống ở Thăng Long",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Sau vụ mùa, triều đình huy động quân sĩ giúp dân đắp đê, đặc biệt là dọc sông Hồng. Việc bảo vệ ruộng đồng trước mùa nước lớn có hẳn một chức quan phụ trách, gọi là hà đê sứ.",
-          "source": "src-1"
-        },
-        {
-          "type": "text",
-          "text": "Ở Thăng Long, có thể hình dung hai khu vực qua hai chữ “thành” và “thị”. Trong thành là nơi làm việc của triều đình. Ngoài khu thành, người dân buôn bán, làm nghề thủ công và sống thành từng phường theo nghề.",
-          "source": "src-1"
-        }
-      ]
-    },
-    {
-      "title": "Xã hội và cơ hội học tập",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Nếu sinh ra trong một gia đình bình dân, một người học giỏi có thể vào trường của triều đình không? Trước kia, nhà Thái học dành cho hoàng tử và con em quan lại. Năm 1253, triều Trần chuyển trường này thành Quốc học viện, mở thêm cơ hội cho người học giỏi xuất thân bình dân.",
-          "source": "src-1"
-        },
-        {
-          "type": "text",
-          "text": "Cũng trong năm ấy, Trần Thái Tông cho lập Giảng Võ đường. Ở đây, người học rèn cả kỹ thuật chiến đấu lẫn cách chỉ huy quân đội.",
-          "source": "src-1"
-        }
-      ]
-    },
-    {
-      "title": "Ba lần chống quân Mông – Nguyên",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Hãy theo dõi hai địa điểm trong ba lần kháng chiến. Ở Đông Bộ Đầu, quân Trần tổ chức phản công. Trên sông Bạch Đằng, họ đón đánh đối phương khi đoàn thuyền đang rút lui."
-        },
-        {
-          "type": "step",
-          "when": "1258",
-          "title": "Phản công ở Đông Bộ Đầu",
-          "paragraphs": [
-            {
-              "text": "Quân Trần phản công tại Đông Bộ Đầu, buộc quân Mông Cổ rút lui."
-            }
+          "text": "Lý Chiêu Hoàng nhường ngôi cho Trần Cảnh. Ông trở thành vị vua đầu tiên của nhà Trần, thường được gọi là Trần Thái Tông. Một số tài liệu ghi mốc mở đầu là 1225 theo năm Ất Dậu trong sử cũ. Sự chuyển triều diễn ra vào cuối năm Ất Dậu, tương ứng tháng 1 năm 1226 dương lịch. Quốc hiệu vẫn là Đại Việt, kinh đô vẫn ở Thăng Long.",
+          "refs": [
+            "s2",
+            "s18"
           ]
         },
         {
-          "type": "step",
-          "when": "1285",
-          "title": "Vua cha và con cùng lo việc nước",
-          "paragraphs": [
-            {
-              "text": "Khi quân Nguyên xâm lược, Thượng hoàng Trần Thánh Tông cùng vua Trần Nhân Tông lãnh đạo cuộc kháng chiến. Trần Quốc Tuấn giữ vai trò chỉ huy quân đội."
-            }
+          "type": "text",
+          "text": "Năm 1258, Trần Thái Tông nhường ngôi cho con là Trần Thánh Tông, rồi làm Thái thượng hoàng và tiếp tục tham gia việc nước. Như vậy, vua mới có thể học cách điều hành triều đình khi vua cha vẫn còn ở bên để cùng giải quyết công việc.",
+          "refs": [
+            "s2",
+            "s3"
           ]
         },
         {
-          "type": "step",
-          "when": "1287 – 1288",
-          "title": "Chặn đường rút trên sông Bạch Đằng",
-          "paragraphs": [
-            {
-              "text": "Trần Hưng Đạo bố trí bãi cọc, tận dụng thủy triều để chặn đoàn thuyền rút lui của Ô Mã Nhi. Chiến thắng kết thúc cuộc kháng chiến chống Nguyên lần thứ ba."
-            }
+          "type": "text",
+          "text": "Vua và các quan ở triều đình điều hành công việc chung. Để quản lí các địa phương, năm 1242 triều đình chia đất nước thành 12 lộ, mỗi lộ có quan trông coi.",
+          "refs": [
+            "s4"
           ]
         }
       ]
     },
     {
-      "title": "Văn chương và Phật giáo",
+      "title": "Ruộng đồng, làng nghề và phố phường",
       "blocks": [
         {
           "type": "text",
-          "text": "Trần Nhân Tông từng cùng vua cha lãnh đạo hai cuộc kháng chiến chống Nguyên. Năm 1293, ông nhường ngôi cho Trần Anh Tông."
+          "text": "Để mở thêm ruộng, triều đình khuyến khích khai khẩn đất hoang. Để bảo vệ ruộng đã có, nhà Trần đặt chức hà đê sứ, tức quan trông coi việc đắp đê. Sau vụ mùa, quân sĩ được huy động giúp dân đắp đê, đặc biệt dọc sông Hồng. Với người làm ruộng ở ven sông, việc giữ đê giúp giảm nguy cơ mất mùa do nước lũ tràn vào đồng.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
         },
         {
           "type": "text",
-          "text": "Sau khi nhường ngôi, Trần Nhân Tông tu hành tại Yên Tử, gắn với sự hình thành Thiền phái Trúc Lâm."
-        },
-        {
-          "type": "text",
-          "text": "Trần Nhân Tông còn để lại hai tác phẩm viết bằng chữ Nôm là Cư trần lạc đạo phú và Đắc thú lâm tuyền thành đạo ca. Qua hai tác phẩm này, ta gặp một vị vua dùng tiếng Việt để viết về việc tu hành.",
-          "source": "src-2"
+          "text": "Ở Thăng Long, khu thành là nơi triều đình làm việc. Khu thị tập trung dân cư, người làm nghề thủ công và người buôn bán. Nhiều người cùng nghề sống và làm việc trong các phường. Ngoài kinh thành, khảo cổ ở Kim Lan, nay thuộc Hà Nội, tìm thấy bát, đĩa và dấu vết làm gốm như bao nung, con kê và đồ nung hỏng. Những vật đó giúp ta hình dung một nghề ở làng ven sông thời Trần.",
+          "refs": [
+            "s1",
+            "s5",
+            "s6"
+          ]
         }
       ]
     },
     {
-      "title": "Khi triều đại đổi thay",
+      "title": "Việc học và đời sống văn hóa",
       "blocks": [
         {
           "type": "text",
-          "text": "Nhiều cải cách của Hồ Quý Ly đã bắt đầu từ những năm cuối thời Trần. Đến năm 1400, ông lên ngôi, lập nhà Hồ, đặt quốc hiệu là Đại Ngu."
+          "text": "Triều đình mở các khoa thi để chọn người có học. Năm 1253, trường của triều đình ở Thăng Long mang tên Quốc học viện. Cũng trong năm ấy, vua Trần Thái Tông lập Giảng Võ đường để đào tạo người chỉ huy quân đội. Dưới thời Trần, người học giỏi xuất thân bình dân cũng có cơ hội theo học ở Quốc học viện.",
+          "refs": [
+            "s5",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phật giáo để lại dấu ấn trong đời sống và văn chương thời Trần. Năm 1293, Trần Nhân Tông nhường ngôi cho Trần Anh Tông. Sau đó ông tu hành ở Yên Tử và gắn với sự hình thành Thiền phái Trúc Lâm. Ông để lại Cư trần lạc đạo phú và Đắc thú lâm tuyền thành đạo ca. Hai tác phẩm dùng chữ Nôm, một lối chữ dùng để ghi tiếng Việt, để viết về việc tu hành.",
+          "refs": [
+            "s2",
+            "s9"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba lần kháng chiến trong thế kỉ XIII",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1258, quân Mông Cổ tiến vào Đại Việt. Quân Trần tạm rút khỏi Thăng Long, giữ lực lượng và chờ lúc có thể đánh trả. Vua Trần Thái Tông cùng quân Trần phản công ở Đông Bộ Đầu, buộc quân Mông Cổ rút lui. Tên gọi Mông – Nguyên thường dùng chung cho cả ba cuộc kháng chiến. Trong bài, quân xâm lược lần thứ nhất được gọi là quân Mông Cổ, còn hai lần sau là quân Nguyên.",
+          "refs": [
+            "s2",
+            "s3",
+            "s10",
+            "s11"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong cuộc kháng chiến năm 1285, Thượng hoàng Trần Thánh Tông và vua Trần Nhân Tông lãnh đạo Đại Việt chống quân Nguyên xâm lược. Trần Quốc Tuấn, tức Hưng Đạo Vương, giữ quyền tổng chỉ huy quân đội. Sau khi tạm rút khỏi Thăng Long để bảo toàn lực lượng, quân Trần phản công và thắng ở Hàm Tử, Chương Dương, lấy lại kinh thành. Quân Nguyên phải rút lui.",
+          "refs": [
+            "s2",
+            "s11",
+            "s12",
+            "s13"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1287, quân Nguyên lại tiến vào Đại Việt. Sang năm 1288, khi đoàn thuyền của Ô Mã Nhi rút về theo đường thủy, quân Trần do Trần Quốc Tuấn chỉ huy đón đánh trên sông Bạch Đằng. Quân Trần tận dụng thủy triều và bãi cọc trên sông. Đoàn thuyền quân Nguyên bị đánh bại. Chiến thắng Bạch Đằng góp phần kết thúc cuộc kháng chiến lần thứ ba.",
+          "refs": [
+            "s2",
+            "s11",
+            "s14",
+            "s15"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong cả ba cuộc kháng chiến, quân dân Đại Việt đã giữ được lực lượng khi đối phương đang mạnh và phản công khi có thời cơ. Sự phối hợp giữa triều đình, tướng lĩnh, quân sĩ và nhân dân giúp Đại Việt đánh bại ba cuộc xâm lược và giữ được nền độc lập.",
+          "refs": [
+            "s2",
+            "s4",
+            "s11",
+            "s14"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm cuối thời Trần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Về cuối thế kỉ XIV, triều Trần suy yếu và đời sống nhân dân gặp khó khăn. Khi còn giữ chức trong triều Trần, Hồ Quý Ly đã tiến hành một số cải cách. Chẳng hạn, tiền giấy được phát hành năm 1396. Năm 1400, Hồ Quý Ly lên ngôi, lập nhà Hồ và đặt quốc hiệu là Đại Ngu.",
+          "refs": [
+            "s16",
+            "s17"
+          ]
         }
       ]
     }
   ],
   "sources": [
     {
-      "label": "Thanh Tiêu · Thăng Long thời nhà Trần (1226 – 1400) · Bảo tàng Lịch sử Quốc gia đăng lại từ Nhân Dân, 2010",
-      "url": "https://baotanglichsu.vn/vi/Articles/3096/7006/thang-long-ha-noi-nhung-chang-djuong-lich-su-thang-long-thoi-nha-tran-1226-1400.html",
-      "id": "src-1"
+      "id": "s1",
+      "label": "Trần Thái Bình · Báo Điện tử Chính phủ · Thăng Long thời Trần (2009), mở đầu và đoạn quy hoạch thành – thị · tra 24/12/2026",
+      "url": "https://baochinhphu.vn/thang-long-thoi-tran-10229711.htm"
     },
     {
-      "label": "Trần Nhân Tông: Trí giả anh minh, nhà văn hóa kiệt xuất · Bảo tàng Lịch sử Quốc gia, 2012",
-      "url": "https://baotanglichsu.vn/vi/Articles/3096/12603/tran-nhan-tong-tri-gia-anh-minh-nha-van-hoa-kiet-xuat.html",
-      "id": "src-2"
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · Nhà Trần 175 năm, phần 1 (2005), các mục Trần Thái Tông, Trần Thánh Tông, Trần Nhân Tông và Trần Anh Tông · Biên niên đăng từ Quê Hương · tra 24/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
     },
     {
-      "label": "Giải mã bí quyết đại thắng Nguyên Mông của nhà Trần",
-      "url": "https://baotanglichsu.vn/VI/Articles/3096/16206/giai-ma-bi-quyet-djai-thang-nguyen-mong-cua-nha-tran.html",
-      "id": "src-3"
+      "id": "s3",
+      "label": "Lê Văn Lan · Báo Quân đội nhân dân, Sự kiện và Nhân chứng · Ngày Mồng Một năm Mậu Ngọ 1258 ở điện Thiên An (2018), đoạn phản công và chuyển ngôi · tra 24/12/2026",
+      "url": "https://sknc.qdnd.vn/nguyet-san-su-kien-va-nhan-chung-xuan-mau-tuat2018/ngay-mong-mot-nam-mau-ngo-1258-o-dien-thien-an-500884"
     },
     {
-      "label": "Cấm thành Thăng Long",
-      "url": "https://baotanglichsu.vn/vi/Articles/2001/65298/cam-thanh-thang-long-gia-tri-dan-toc-y-nghia-toan-cau.html",
-      "id": "src-4"
+      "id": "s4",
+      "label": "Tiến Đức · Giải mã bí quyết đại thắng Nguyên Mông của nhà Trần (2014), phần tổ chức quân đội và đoàn kết quân dân · Bảo tàng Lịch sử Quốc gia đăng lại từ Kiến Thức · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/16206/giai-ma-bi-quyet-djai-thang-nguyen-mong-cua-nha-tran.html"
     },
     {
-      "label": "XIV. Nhà Trần 175 năm (1225 - 1400), quốc hiệu Đại Việt, kinh đô Thăng Long (phần 1)",
-      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html",
-      "id": "src-5"
+      "id": "s5",
+      "label": "Thanh Tiêu · Thăng Long thời nhà Trần (1226–1400) (2010), phần kinh tế, văn hóa – xã hội và quy hoạch · Bảo tàng Lịch sử Quốc gia đăng lại từ Nhân Dân · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/7006/thang-long-ha-noi-nhung-chang-djuong-lich-su-thang-long-thoi-nha-tran-1226-1400.html"
     },
     {
-      "label": "Chùa Hoè Nhai và địa danh Đông Bộ Đầu - nơi ghi dấu một chiến công lẫy lừng của quâ…",
-      "url": "https://baotanglichsu.vn/VI/Articles/3096/68455/chua-hoe-nhai-va-djia-danh-djong-bo-djau-noi-ghi-dau-mot-chien-cong-lay-lung-cua-quan-dan-nha-tran.html",
-      "id": "src-6"
+      "id": "s6",
+      "label": "Nguyễn Văn Đoàn · Bảo tàng Lịch sử Việt Nam · Di vật cổ trong lòng đất Kim Lan (2008), phần gốm di chỉ cư trú và dấu vết sản xuất · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/4850/di-vat-co-trong-long-djat-kim-lan.html"
     },
     {
-      "label": "XIV. Nhà Trần 175 năm (1225 - 1400), quốc hiệu Đại Việt, kinh đô Thăng Long (phần 2)",
-      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-2-.html",
-      "id": "src-7"
+      "id": "s7",
+      "label": "Trần Nghĩa · Viện Nghiên cứu Hán Nôm · Quốc tử giám Thăng Long nơi đào tạo cho nước nhà nhiều bậc “minh triết” (2010), Tạp chí Hán Nôm số 5(102), tr. 3–14, chú thích (8) · tra 24/12/2026",
+      "url": "https://hannom.vass.gov.vn/nghien-cuu-van-ban/quoc-tu-giam-thang-long-noi-dao-tao-cho-nuoc-nha-nhieu-bac-quot-minh-triet-quot-tap-chi-han-nom-so--506658"
     },
     {
-      "label": "Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288",
-      "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html",
-      "id": "src-8"
+      "id": "s8",
+      "label": "PV · Lập Quy hoạch tổng thể bảo tồn và phát huy giá trị di tích quốc gia đặc biệt Văn Miếu – Quốc Tử Giám (2017), đoạn lịch sử Quốc học viện · Sở Văn hóa và Thể thao Hà Nội đăng theo MaskOnline · tra 24/12/2026",
+      "url": "https://sovhtt.hanoi.gov.vn/lap-quy-hoach-tong-bao-ton-va-phat-huy-gia-tri-di-tich-quoc-gia-dac-biet-van-mieu-quoc-tu-giam/"
     },
     {
-      "label": "Phật hoàng Trần Nhân Tông - Sơ tổ sáng lập Thiền phái Trúc Lâm | NSSC Quảng Ninh",
-      "url": "https://quangninh.nssc.gov.vn/phat-hoang-tran-nhan-tong/",
-      "id": "src-9"
+      "id": "s9",
+      "label": "Trần Ngọc Vương · Trần Nhân Tông: Trí giả anh minh, nhà văn hóa kiệt xuất (2012), đoạn hai tác phẩm Nôm · Bảo tàng Lịch sử Quốc gia đăng lại từ Vietnamnet · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12603/tran-nhan-tong-tri-gia-anh-minh-nha-van-hoa-kiet-xuat.html"
     },
     {
-      "label": "Triều Hồ (1400 - 1407)",
-      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407",
-      "id": "src-10"
+      "id": "s10",
+      "label": "Phạm Kim Thanh · Bảo tàng Lịch sử Quốc gia · Chùa Hoè Nhai và địa danh Đông Bộ Đầu (2018), đoạn diễn biến năm 1258 · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/68455/chua-hoe-nhai-va-djia-danh-djong-bo-djau-noi-ghi-dau-mot-chien-cong-lay-lung-cua-quan-dan-nha-tran.html"
     },
     {
-      "label": "Những cải cách của Hồ Quý Ly cuối thế kỷ XIV - đầu thế kỷ XV",
-      "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html",
-      "id": "src-11"
+      "id": "s11",
+      "label": "Lãng Xuyên · Báo Quân đội nhân dân · Những trận đánh nổi tiếng trong lịch sử Việt Nam (2009), mục Ba lần đại thắng quân Nguyên Mông · tra 24/12/2026",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/nhung-tran-danh-noi-tieng-trong-lich-su-viet-nam-438637"
     },
     {
-      "label": "Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh",
-      "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html",
-      "id": "src-12"
+      "id": "s12",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · Nhà Trần 175 năm, phần 2 (2005), mục Hưng Đạo Đại vương Trần Quốc Tuấn và Chiêu Minh Đại vương Trần Quang Khải · Biên niên đăng từ Quê Hương · tra 24/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-2-.html"
+    },
+    {
+      "id": "s13",
+      "label": "Báo Quân đội nhân dân · Di sản nghệ thuật quân sự của tổ tiên (2008), phần chỉ đạo quân sự, đoạn về Hàm Tử, Chương Dương và Thăng Long · tra 24/12/2026",
+      "url": "https://www.qdnd.vn/ho-so-su-kien/dai-tuong-vo-nguyen-giap/di-san-nghe-thuat-quan-su-cua-to-tien-260656"
+    },
+    {
+      "id": "s14",
+      "label": "Văn Tuấn · Quân đội nhân dân Cuối tuần · Trận Bạch Đằng (1288) (2023), đoạn đường rút, chỉ huy và phối hợp lực lượng · Dẫn Bách khoa tri thức Quốc phòng toàn dân, NXB Chính trị quốc gia (2003) · tra 24/12/2026",
+      "url": "https://ct.qdnd.vn/clb-chien-si/tran-bach-dang-1288-529330"
+    },
+    {
+      "id": "s15",
+      "label": "Bùi Thị Thu Phương · Bảo tàng Lịch sử Quốc gia · Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288 (2019), mở đầu và phần khảo cổ · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+    },
+    {
+      "id": "s16",
+      "label": "Lê Khiêm (tổng hợp) · Bảo tàng Lịch sử Quốc gia · Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV (2013), bối cảnh và đoạn tài chính – kinh tế · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+    },
+    {
+      "id": "s17",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Hồ (1400–1407), đoạn mở đầu giới thiệu trưng bày, trang không ghi năm · tra 24/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4082/trieu-ho-1400-1407"
+    },
+    {
+      "id": "s18",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=164",
+      "label": "Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, tr. 356 · Bản số Thư viện tỉnh Quảng Ngãi, chưa rõ năm ấn bản trong tệp tr. 193–356 · tra 24/12/2026"
     }
   ],
-  "note": "AI biên soạn thử từ các mốc 5, 28, 42, 52, 43, 54, 6. Danh mục nguồn lấy từ dữ liệu dự án, chưa kiểm chứng từng nhận định. Nội dung chiến tranh cần chuyên gia duyệt. Thước dùng năm 1226 theo quy ước của dự án."
+  "note": "AI soạn bản nháp lịch sử phổ thông từ bài nền ID 5 và đối chiếu nguồn cho từng nhận định. Hồ sơ tran.md lưu vị trí căn cứ, giới hạn kiểm chứng và các mục cần chuyên gia duyệt.",
+  "photos": [
+    {
+      "id": 16,
+      "place": "Khu di tích Đền Trần, Nam Định",
+      "date": "24 August 2011"
+    },
+    {
+      "file": "0",
+      "caption": "Đồ đựng bằng gốm hoa nâu thời Trần · thế kỉ XIII–XIV",
+      "source": "https://commons.wikimedia.org/wiki/File:Jar_for_domestic_use,_Tran_dynasty,_13th-14th_century_AD,_brown_pattern_ceramic_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05507.JPG",
+      "author": "Daderot",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "place": "Bảo tàng Lịch sử Quốc gia, 1 Tràng Tiền, Hà Nội",
+      "artifact": true,
+      "date": "6 August 2014"
+    },
+    {
+      "file": "1",
+      "caption": "Ấn đồng thời Trần · 1377",
+      "source": "https://commons.wikimedia.org/wiki/File:Tran_Dynasty_Bronze_Official_Seal,_1377.jpg",
+      "author": "Gary Todd",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "place": "Bảo tàng Lịch sử Quốc gia, 1 Tràng Tiền, Hà Nội",
+      "artifact": true,
+      "date": "28 November 2012"
+    },
+    {
+      "id": 34,
+      "place": "Đền An Sinh, Đông Triều, Quảng Ninh",
+      "date": "23 June 2018"
+    }
+  ]
 }

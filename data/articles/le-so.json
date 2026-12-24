@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 9,
+  "title": "Đại Việt thời Lê sơ",
+  "kind": "Giai đoạn",
+  "period": {
+    "start": 1428,
+    "end": 1527
+  },
+  "intro": "Năm 1428, Lê Lợi lên ngôi sau thắng lợi của khởi nghĩa Lam Sơn. Từ việc chia ruộng công ở làng xã đến việc tuyển chọn quan lại qua khoa cử, các vua Lê sơ từng bước tổ chức lại đời sống và bộ máy cai quản Đại Việt.",
+  "summary": "Triều Lê sơ bắt đầu khi Lê Lợi lên ngôi năm 1428. Từ những việc phục hồi sản xuất đầu triều, nhà Lê từng bước củng cố bộ máy cai quản, phát triển giáo dục và khoa cử. Năm 1527, nhà Mạc thay nhà Lê sơ.",
+  "sections": [
+    {
+      "title": "Từ lập triều đến tổ chức lại bộ máy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1428, Lê Lợi lên ngôi, sử gọi là Lê Thái Tổ, và khôi phục quốc hiệu Đại Việt. Việc tổ chức một chính quyền mới đi cùng với phục hồi sản xuất. Ngay năm 1429, nhà vua đã giao các quan bàn cách chia ruộng cho quân lính và dân chúng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến thời Lê Thánh Tông (1460–1497), triều đình sắp xếp lại các đơn vị hành chính địa phương. Đến năm 1471, hệ thống này có 13 đạo thừa tuyên. Các đạo là những đơn vị lớn để triều đình tổ chức việc cai quản ở địa phương. Bộ Quốc triều hình luật, thường gọi là luật Hồng Đức, có những quy định về ruộng đất, gia đình và việc xử phạt.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ruộng đồng, làng nghề và đời sống",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việc bàn chia ruộng thời Lê Thái Tổ đặt nền cho phép quân điền, tức cách phân chia ruộng công ở làng xã theo quy định của triều đình. Đến thời Lê Thánh Tông, quy chế này được hoàn chỉnh. Qua việc chia ruộng, triều đình vừa tổ chức lại việc cày cấy, vừa quản lý các nghĩa vụ của người dân với nhà nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở nông thôn, việc canh tác và thực hiện nghĩa vụ với nhà nước gắn với làng xã. Trong khi đó, hoàng thân và một số người có công được ban tước. Tước vị có thể đi kèm bổng lộc và quyền lợi riêng. Vì thế có thể thấy sự khác nhau về địa vị giữa những nhóm người cùng sống dưới một triều đại.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngoài việc làm ruộng, người dân còn sống bằng nghề thủ công và buôn bán. Tại Chu Đậu, khảo cổ học tìm thấy dấu vết lò nung, dụng cụ làm gốm và những đồ dùng như bát, bình, vại. Gốm Chu Đậu còn được tìm thấy trong tàu đắm ở Cù Lao Chàm. Các dấu tích này cho thấy nghề gốm phục vụ sinh hoạt và có sản phẩm được đưa đi buôn bán bằng đường biển.",
+          "refs": [
+            "s1",
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Học, thi và lưu danh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triều đình tổ chức học và thi để tuyển chọn người có học vấn vào bộ máy nhà nước. Năm 1484, Lê Thánh Tông cho dựng những bia Tiến sĩ đầu tiên tại Văn Miếu – Quốc Tử Giám. Một tấm bia ghi danh những người đỗ khoa Nhâm Tuất năm 1442. Hãy để ý hai mốc: năm thi cho biết khi nào người học đỗ đạt, còn năm dựng bia cho biết khi nào triều đình khắc tên họ để lưu lại.",
+          "refs": [
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bài ký trên bia khoa Nhâm Tuất do Thân Nhân Trung soạn, đặt người có tài và có đức trong mối liên hệ với sự thịnh suy của đất nước. Một dấu ấn văn hóa khác là Quốc âm thi tập của Nguyễn Trãi. Trong tập thơ này, Nguyễn Trãi dùng chữ Nôm để sáng tác bằng tiếng Việt.",
+          "refs": [
+            "s8",
+            "s9"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Lê sơ sang nhà Mạc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu thế kỉ XVI, những cuộc tranh giành quyền lực làm triều Lê sơ suy yếu. Năm 1527, Mạc Đăng Dung lên ngôi, mở đầu triều Mạc. Sang năm 1533, một chính quyền của nhà Lê được dựng lại, mở đầu giai đoạn Lê Trung hưng. Mốc 1527 đánh dấu sự kết thúc của thời Lê sơ.",
+          "refs": [
+            "s1",
+            "s10",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Khoa Lịch sử, Trường ĐH KHXH&NV, ĐHQGHN, Nguyễn Hải Kế, Nước Đại Việt thời Lê sơ – một vài đặc điểm căn bản của nền tảng chính trị, kinh tế, văn hóa – xã hội, bản đăng 2023, các mục phân kỳ, pháp điển hóa và làng xã. Tra ngày 24/12/2026.",
+      "url": "https://his.ussh.vnu.edu.vn/vi/news/nguyen-ha-phuong/nuoc-dai-viet-thoi-le-so-mot-vai-dac-diem-can-ban-cua-nen-tang-chinh-tri-kinh-te-van-hoa-xa-hoi-pgs-tskh-nguyen-hai-ke-5793.html"
+    },
+    {
+      "id": "s2",
+      "label": "NXB Chính trị quốc gia Sự thật, Lịch sử tư tưởng quân sự Việt Nam, tập 2, bản trực tuyến ghi năm 2025, Mở đầu và mục Phân chia lại ruộng đất công làng xã. Tra ngày 24/12/2026.",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-2-tu-nam-1428-den-nam-1858-326"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh và Nguyễn Thành Lương, Nhà Mạc với sự nghiệp bảo vệ chủ quyền lãnh thổ quốc gia thời kỳ đóng đô tại Thăng Long (1527–1592), Tạp chí Nghiên cứu Lịch sử số 1 (2025), bản đăng 26/02/2026, đoạn về năm 1533 và hệ thống đạo thừa tuyên. Tra ngày 24/12/2026.",
+      "url": "https://viensuhoc.vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/nha-mac-voi-su-nghiep-bao-ve-chu-quyen-lanh-tho-quoc-gia-thoi-ky-dong-do-tai-thang-long-1527-1592-560173"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia, Phạm Hoàng Mạnh Hà, Đặc quyền pháp luật của quý tộc thời Lê Sơ qua Quốc triều hình luật, 2019, đoạn mở đầu và các đoạn về tước phong, điền sản. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/69672/djac-quyen-phap-luat-cua-quy-toc-thoi-le-so-qua-quoc-trieu-hinh-luat.html"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia, Trần Anh Dũng và Nguyễn Thị Thao Giang, Gốm sứ Hải Dương trong tiến trình gốm sứ Việt Nam, Thông báo khoa học 2018, mục Lò gốm Chu Đậu, tr. 29–30. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/DataFiles/2019/01/News/Data%20Hung/thong%20bao%20khoa%20hoc%20so%202%20nam%202018/Gom%20su%20Hai%20Duong%20trong...%20Tran%20Anh%20Dung.pdf#page=6"
+    },
+    {
+      "id": "s6",
+      "label": "Mạnh Minh (TTXVN/Vietnam+), Bộ Văn hóa, Thể thao và Du lịch đăng lại, Trưng bày trên 500 tài liệu, hiện vật, hình ảnh về gốm Chu Đậu, 2019, các đoạn về khai quật và xuất khẩu. Tra ngày 24/12/2026.",
+      "url": "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=/trung-bay-tren-500-tai-lieu-hien-vat-hinh-anh-ve-gom-chu-dau-20191115200443015.htm"
+    },
+    {
+      "id": "s7",
+      "label": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám, Khu Vườn Bia Tiến Sĩ, không ghi năm, đoạn về năm dựng bia và các khoa được khắc tên. Tra ngày 24/12/2026.",
+      "url": "https://vanmieu.gov.vn/vi/doctoral-stelae-garden"
+    },
+    {
+      "id": "s8",
+      "label": "Viện Sử học, Võ Xuân Vinh, Quốc Tử Giám – Biểu tượng văn hóa của dân tộc Việt Nam, 2026, mục 3.2 về bia khoa Nhâm Tuất và tư tưởng trọng dụng hiền tài. Tra ngày 24/12/2026.",
+      "url": "https://viensuhoc.vass.gov.vn/bao-ve-nen-tang-tu-tuong-cua-dang/quoc-tu-giam-bieu-tuong-van-hoa-cua-dan-toc-viet-nam-585576"
+    },
+    {
+      "id": "s9",
+      "label": "Bảo tàng Lịch sử Quốc gia, Đinh Quỳnh Hoa, Nguyễn Trãi – anh hùng dân tộc, danh nhân văn hóa (1380–1442), 2015, đoạn về tác phẩm thơ phú. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+    },
+    {
+      "id": "s10",
+      "label": "Lê Thái Dũng (Kiến Thức), Bảo tàng Lịch sử Quốc gia đăng lại, Những cái nhất của trạng nguyên triều Mạc, 2013, mục Triều Mạc có bao nhiêu trạng nguyên. Tra ngày 24/12/2026.",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/15382/nhung-cai-nhat-cua-trang-nguyen-trieu-mac.html"
+    }
+  ],
+  "note": "Bản nháp lịch sử phổ thông. Phạm vi là thời Lê sơ, kết thúc năm 1527. Bia khoa Nhâm Tuất dùng làm tư liệu đọc qua mô tả của đơn vị quản lý và bài nghiên cứu có dẫn văn bia.",
+  "photos": [
+    {
+      "id": 8,
+      "place": "Văn Miếu – Quốc Tử Giám, Hà Nội",
+      "date": "28 May 2013"
+    },
+    {
+      "file": "8",
+      "caption": "Đĩa gốm men lam trang trí hình rồng · thế kỉ XV",
+      "source": "https://commons.wikimedia.org/wiki/File:Dia_trang_tri_rong_thoi_Le_So.png",
+      "author": "Bình Giang",
+      "license": "Phạm vi công cộng",
+      "terms": "",
+      "place": "",
+      "artifact": false,
+      "date": "8 October 2007"
+    },
+    {
+      "file": "9",
+      "caption": "Gốm thời Lê · thế kỉ XV–XVI",
+      "source": "https://commons.wikimedia.org/wiki/File:Le_Dynasty_Ceramic,_15th-16th_Century_(9735679719).jpg",
+      "author": "Gary Todd",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "place": "Bảo tàng Lịch sử Quốc gia, 1 Tràng Tiền, Hà Nội",
+      "artifact": true,
+      "date": "28 November 2012"
+    }
+  ]
+}
