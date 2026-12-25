@@ -182,6 +182,9 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 .entry b{font-size:14px;font-weight:500;color:#302e29;display:-webkit-box;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .entry.highlight{border-color:color-mix(in srgb,var(--ink) 48%,white);background:color-mix(in srgb,var(--ink) 4%,#fffefa)}
 .entry.highlight b{font-weight:bold}.entry.bookCard b{font-size:13px;color:#64517e}
+.entry.tall{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:56px auto;gap:8px 11px;align-content:start;align-items:center;padding:9px 11px}
+.entry.tall img.pic{width:76px;height:56px}
+.entry.tall em{grid-column:1/-1;font:13px/18px Arial;color:#5f584c;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .emptyLane{position:absolute;top:105px;text-align:center;width:100%;font-size:13px;color:#777267}
 .stacked .laneTitle{left:12px;right:12px;top:0;height:37px;flex-direction:row;justify-content:flex-start;width:auto;gap:10px}
 .stacked .countryName{flex-direction:row;gap:6px;font: bold 15px Arial}
@@ -709,7 +712,7 @@ function comparison(){
  const c=$('chart'),scroll=$('lanes')?.scrollTop||0
  const stacked=c.clientWidth<780,pad=stacked?12:20,left=stacked?pad:157
  const w=Math.max(100,c.clientWidth-left-pad),span=end-start,x=y=>(y-start)*w/span
- const h=Math.max(stacked?194:190,Math.min(304,Math.floor((c.clientHeight-(innerWidth<=800?46:54)-8-(span<=30?118:span<=150?72:0))/rows.length)-9))
+ const h=Math.max(stacked?194:190,Math.min(stacked?304:440,Math.floor((c.clientHeight-(innerWidth<=800?46:54)-8-(span<=30?118:span<=150?72:0))/rows.length)-9))
  const step=[1,2,5,10,20,25,50,100,200,250,500,1000,2000,5000,10000].find(n=>n*w/span>(start<0?94:64))||10000
  let ticks='',focus=x(year)
  const minor=Math.max(1,Math.floor(step/5))
@@ -729,25 +732,27 @@ function comparison(){
  candidates.sort((a,b)=>value(b)-value(a)||Math.abs(a.a-year)-Math.abs(b.a-year))
  for(let factor of [.78,.48,.24])for(const e of candidates)if(chosen.length<room&&!chosen.some(o=>Math.abs(x(e.a)-x(o.a))<factor*w/room))chosen.push(e)
  chosen.sort((a,b)=>a.a-b.a)
- const cw=Math.min(stacked?209:241,(w+8)/Math.max(1,chosen.length)-10)
  let more=moreLines(data,pts,chosen,w,span),kingHeight=kings.length?38:0
- let last=0,html='',barTop=stacked?1:Math.min(24,(h-163)/2)
+ let last=0,html='',barTop=stacked?1:Math.max(Math.min(24,(h-163)/2),(h-280)/2)
  let stem=stacked?15:Math.min(36,Math.max(15,(h-152)/3))
  let top=barTop+84+stem+kingHeight
  let lineY=barTop+76+kingHeight
+ // Dòng còn thừa chiều cao thì thẻ cao lên và kèm tóm tắt, thay vì để trống bên dưới.
+ const cardHeight=stacked?53:limit(h+kingHeight-top-16,70,160),tall=cardHeight>=116
+ const cw=Math.min(stacked?209:tall?330:241,(w+8)/Math.max(1,chosen.length)-10)
  chosen.forEach((e,i)=>{
  let p=x(e.a),l=limit(p-cw/2,last,w-(chosen.length-i)*(cw+10)+10)
  last=l+cw+10
  const kindIcon=isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':/trận|chiến|thất bại|tấn công|sụp đổ/i.test(e.t)?'swords':/biển|Caribe/.test(e.t)?'ship':/chương|thư|Chiếu/.test(e.t)?'scroll':e.type==='Văn hóa'||e.type==='Nghệ thuật'?'vn':'flag')
  const image=thumb(e),active=e.a===year,offset=limit(p-l,12,cw-12)
  html+='<svg class="connector" style="top:'+lineY+'px;height:'+(top-lineY)+'px"><path d="M'+p+' 0 L'+(l+offset)+' '+(top-lineY)+'"/></svg><i class="pinpoint '+(active?'on':'')+'" style="left:'+p+'px;top:'+lineY+'px"></i>'
- html+='<button onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+'" class="entry '+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px">'+(image||'<i>'+kindIcon+'</i>')+'<span><small>'+stamp(e)+'</small><b>'+e.t+'</b></span></button>'
+ html+='<button onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+'" class="entry '+(tall?'tall ':'')+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px'+(tall?';height:'+cardHeight+'px':'')+'">'+(image||'<i>'+kindIcon+'</i>')+'<span><small>'+stamp(e)+'</small><b>'+e.t+'</b></span>'+(tall?'<em style="-webkit-line-clamp:'+Math.floor((cardHeight-82)/18)+'">'+e.d+'</em>':'')+'</button>'
  })
  let activePhase=data.find(e=>e.type==='Giai đoạn'&&containsYear(e,year))
  const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||r===giapLine||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
  const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===6||r===giapLine?'time':r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${r===6?"Hồ Chí Minh":r===giapLine?"Võ Nguyên Giáp":names[r]}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===6||r===giapLine?'Niên biểu':r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button></div>`
 
- return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:73))+'px">'+more.join('')+'</div>'+(!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
+ return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:cardHeight+3))+'px">'+more.join('')+'</div>'+(!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
  }).join('')
  c.innerHTML='<div id="lanes" class="multi '+(stacked?'stacked':'')+'">'+laneHtml+'</div>'+overview()
  $('lanes').scrollTop=scroll
