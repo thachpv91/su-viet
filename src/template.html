@@ -307,7 +307,7 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 <div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button></div></div>
 <div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
-<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="box fullPage right" onclick="openReader(selected,db[selected].type==='Giai đoạn')" title="Mở bài này thành trang riêng, rộng hết màn hình" aria-label="Đọc toàn trang"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span>Đọc toàn trang</span></button><button class="circle" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
+<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Dùng + / − để thu phóng</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="box fullPage right" onclick="openReader(selected,db[selected].type==='Giai đoạn')" title="Mở bài này thành trang riêng, rộng hết màn hình" aria-label="Đọc toàn trang"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span>Đọc toàn trang</span></button><button class="circle" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
 <div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button></div>
 <dialog id="modal"></dialog>
 <script>
@@ -422,6 +422,7 @@ function zoom(k,f=.5){let s=end-start,n=limit(s*k,5,SPAN);set(start+(s-n)*f,star
 function move(k){let delta=k*(end-start);set(start+delta,end+delta)}
 function home(){year=1288;set(950,1550)}
 function resetAll(){
+ comparisonOrigin=null
  modal.close();rows=[0,1];previousRows=[0,1];cat='';compact=false;overviewBounds=null
  try{localStorage.removeItem('sv13-compact');history.replaceState(null,'',location.pathname)}catch{}
  dismiss();home();$('lanes').scrollTop=0
@@ -807,10 +808,17 @@ function edgeInfo(a,b){
 
 
 function draw(){
+ if(comparisonOrigin&&rows!==comparisonOrigin.pair)comparisonOrigin=null
  syncOverview()
+ $('solo').classList.toggle('returning',!!comparisonOrigin)
  $('solo').innerText=solo()?'So sánh':'Xem chi tiết'
  $('solo').onclick=solo()?toggleSolo:chooseFocus
  $('solo').title=solo()?'Trở lại các dòng so sánh':'Chọn dòng để xem chi tiết'
+ if(comparisonOrigin){
+  $('solo').innerText='← Trở về'
+  $('solo').title='Trở về Việt Nam · '+fmt(comparisonOrigin.year)
+  $('solo').onclick=returnToVietnam
+ }
  $('singleName').hidden=!solo()
  $('singleName').innerText=rows[0]===6?'Hồ Chí Minh':names[rows[0]]
  $('singleName').style.color=colors[rows[0]]
@@ -868,7 +876,6 @@ window.addEventListener("pointermove",e=>{
 window.addEventListener('pointerup',()=>pull=null)
 deck.onpointercancel=()=>pull=null
 deck.addEventListener('click',e=>{if(slid&&e.detail)e.stopPropagation()},true)
-deck.onwheel=e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){e.preventDefault();deck.scrollLeft+=e.deltaY}}
 function jump(i,back=false){
  if(compact&&!['Giai đoạn','Vua','Sự kiện'].includes(db[i].type))density(false)
  let e=db[i],span=e.a===e.b?limit(end-start,24,120):limit((e.b-e.a)*1.2,24,SPAN)
@@ -1016,11 +1023,12 @@ chart.addEventListener('keydown',e=>{
  chart.querySelector('[data-edge="'+edge+'"]').focus()
 })
 chart.addEventListener('wheel',e=>{
-if(e.target.closest('.stripList'))return;let p=e.target.closest('.plot');if(!p||e.shiftKey)return
-e.preventDefault()
-if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){move(e.deltaX/p.clientWidth);return}
-let delta=e.deltaY*(e.deltaMode?24:1)
-zoom(Math.exp(limit(delta*.003,-.55,.55)),(e.clientX-p.getBoundingClientRect().left)/p.clientWidth)
+ if(e.ctrlKey||e.metaKey||e.shiftKey||Math.abs(e.deltaX)<=Math.abs(e.deltaY))return
+ const plot=e.target.closest('.plot')
+ if(!plot?.clientWidth||e.target.closest('.stripList'))return
+ if(e.deltaX<0?start<=MIN:end>=MAX)return
+ e.preventDefault()
+ move(e.deltaX/plot.clientWidth)
 },{passive:false})
 function show(t,h){modal.className='';modal.innerHTML='<button class="circle" aria-label="Đóng" onclick="modal.close()">'+icon('x')+'</button><h2>'+t+'</h2>'+h;if(!modal.open)modal.showModal();modal.scrollTop=0}
 modal.onclick=e=>{if(e.target===modal&&((b)=>e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)(modal.getBoundingClientRect()))modal.close()}
@@ -1099,6 +1107,13 @@ article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[
  (e.type==='Vua'?within(e).map(([title,list])=>group(title,items(list),title==='Mốc sự kiện')).join(''):'')+
  group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
  group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
+if(solo()&&rows[0]===0&&e.r===0){
+ const button=document.createElement('button')
+ button.className='box compareYear'
+ button.textContent='Cùng thời'
+ button.onclick=chooseContemporary
+ article.querySelector('.actions').append(button)
+}
 panelToc()
 article.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
 article.scrollTop=pos;markToc();draw()
@@ -1107,7 +1122,7 @@ if(newView)trackContent(i)
 function find(q){q=q.trim();let qYear=/^\d+\s*tcn$/i.test(q)?-parseInt(q):Number(q);let norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');$('results').innerHTML=items(db.filter(e=>norm(e.t+' '+stamp(e)+' '+names[e.r]+' '+(e.record.work?.author||'')+' '+(e.record.undatedWorks||[]).map(w=>w.title+' '+w.author).join(' ')).includes(norm(q.trim()))||(q&&qYear!==0&&qYear>=e.a&&qYear<=e.b)))}
 function search(){show('Tìm trong dòng thời gian','<input id="q" placeholder="Nhà Trần, 1288, 208 TCN…" oninput="find(this.value)"><div id="results"></div>');find('');$('q').focus()}
 window.onkeydown=e=>{if(e.key==='Escape'&&!modal.open){if(readerOpen())closeReader();else dismiss()}if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();search()}}
-function help(){show('Cách khám phá','<p>Chọn Chi tiết cạnh tên dòng để xem các nhóm có dữ liệu. Kéo thước chung bên dưới để đổi khoảng năm hoặc kéo hai đầu để thu phóng. Ba dòng có cùng khoảng năm. Kéo một dòng để di chuyển tất cả. Chọn Triều đại để tìm tên vua hoặc mở từng triều. Dùng Bộ lọc để chuyển giữa Tinh gọn và Đầy đủ.</p><p>Vuốt thanh thời kỳ để chọn nhanh một giai đoạn. Chạm số mục dưới mỗi dòng để xem đầy đủ các mốc.</p><p>Chọn khoảng năm ở giữa thanh công cụ. Dùng nút + và − hoặc cuộn chuột trên dòng thời gian để zoom. Cuộn trên tên quốc gia để xem các dòng bên dưới. Trên điện thoại, chụm hoặc tách hai ngón tay. Kéo mép trên bảng chi tiết để đổi chiều cao.</p><p>Chọn Chỉ Việt Nam để xem các dòng chủ đề. Bấm tên dòng để xem toàn bộ mục trong khoảng năm, kể cả những mốc quá sát nhau. Năm ở dòng nhân vật là mốc hoạt động tiêu biểu.</p><p>Chạm vùng trống để đánh dấu năm. Chọn thanh triều đại để xem các mốc, rồi phóng vào nhà Trần để xem các đời vua.</p><p>Dữ liệu mẫu chọn lọc, chưa qua hội đồng duyệt. Các giai đoạn thế giới là khung so sánh. Dấu ≈ chỉ mốc ước lệ. Ảnh có tác giả và nguồn trong phần chú thích. Tranh minh họa AI được ghi riêng. Mục đã lưu dùng bộ nhớ trình duyệt. Dữ liệu dựa trên nguồn ghi trong từng bài. Wikisource chỉ dùng để đọc tác phẩm. Các giai đoạn có thể chồng lấn trong thực tế. Trục năm ưu tiên quá trình lịch sử chính và chỉ ra mốc giao thời trong phần tóm tắt.</p>')}
+function help(){show('Cách khám phá','<p>Chọn Chi tiết cạnh tên dòng để xem các nhóm có dữ liệu. Kéo thước chung bên dưới để đổi khoảng năm hoặc kéo hai đầu để thu phóng. Ba dòng có cùng khoảng năm. Kéo một dòng để di chuyển tất cả. Chọn Triều đại để tìm tên vua hoặc mở từng triều. Dùng Bộ lọc để chuyển giữa Tinh gọn và Đầy đủ.</p><p>Vuốt thanh thời kỳ để chọn nhanh một giai đoạn. Chạm số mục dưới mỗi dòng để xem đầy đủ các mốc.</p><p>Chọn khoảng năm ở giữa thanh công cụ. Dùng nút + và − để thu phóng. Cuộn dọc để xem nội dung, vuốt ngang trên biểu đồ để đổi khoảng năm. Trên điện thoại, chụm hoặc tách hai ngón tay. Kéo mép trên bảng chi tiết để đổi chiều cao.</p><p>Chọn Chỉ Việt Nam để xem các dòng chủ đề. Bấm tên dòng để xem toàn bộ mục trong khoảng năm, kể cả những mốc quá sát nhau. Năm ở dòng nhân vật là mốc hoạt động tiêu biểu.</p><p>Chạm vùng trống để đánh dấu năm. Chọn thanh triều đại để xem các mốc, rồi phóng vào nhà Trần để xem các đời vua.</p><p>Dữ liệu mẫu chọn lọc, chưa qua hội đồng duyệt. Các giai đoạn thế giới là khung so sánh. Dấu ≈ chỉ mốc ước lệ. Ảnh có tác giả và nguồn trong phần chú thích. Tranh minh họa AI được ghi riêng. Mục đã lưu dùng bộ nhớ trình duyệt. Dữ liệu dựa trên nguồn ghi trong từng bài. Wikisource chỉ dùng để đọc tác phẩm. Các giai đoạn có thể chồng lấn trong thực tế. Trục năm ưu tiên quá trình lịch sử chính và chỉ ra mốc giao thời trong phần tóm tắt.</p>')}
 function paint(){
 let c=$('land'),g=c.getContext('2d');c.width=1600;c.height=268;let seed=11,rand=()=>((seed=seed*16807%2147483647)/2147483647)
 g.fillStyle='#c65b42';g.beginPath();g.arc(1050,103,54,0,7);g.fill()
@@ -1142,6 +1157,7 @@ if(location.hash==='#luoc-do'&&!location.pathname.startsWith('/admin'))atlas()
 if(location.hash==='#trung-quoc')rows=[0,2]
 if(location.hash==='#the-gioi')rows=[0,1]
 window.addEventListener('hashchange',()=>{
+ comparisonOrigin=null
  if(location.pathname.startsWith('/admin'))return
  if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}modal.close()
  if(restoreSharedView())return

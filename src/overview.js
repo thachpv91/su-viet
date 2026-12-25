@@ -5,7 +5,7 @@ function syncOverview(){
  if(panel.hidden)return
  const range=fmt(start)+' – '+fmt(end)
  if(!panel.firstChild){
-  panel.innerHTML='<div class="resizeRail"><div class="resizeHandle" role="separator" aria-label="Độ rộng Tổng quan" aria-orientation="vertical" tabindex="0" title="Kéo để chỉnh độ rộng hoặc dùng phím ← →"></div></div><div class="paneBar"><button class="mobileTitle" aria-controls="overviewBody">Tổng quan</button><button class="widen"></button></div><div id="overviewBody" class="bodyPane"><h2></h2><div class="storyText"></div></div>'
+  panel.innerHTML='<div class="resizeRail"><div class="resizeHandle" role="separator" aria-label="Độ rộng Tổng quan" aria-orientation="vertical" tabindex="0" title="Kéo để chỉnh độ rộng hoặc dùng phím ← →"></div></div><div class="paneBar"><button class="mobileTitle" aria-controls="overviewBody">Tổng quan</button><button class="widen"></button></div><div id="overviewBody" class="bodyPane"><h2></h2><div id="yearContext" hidden></div><div class="storyText"></div></div>'
   const handle=panel.querySelector('.resizeHandle')
   function normalWidth(){
    return Math.round(limit(innerWidth*.26,295,365))
@@ -84,6 +84,7 @@ function updateStory(snapshot){
  const panel=$('overviewPane')
  if(panel.hidden)return
  panel.snapshot=snapshot
+ updateYearContext(snapshot)
  const container=panel.querySelector('.storyText')
  const groups=snapshot.groups
  const wide=panel.classList.contains('wide'),size=wide?6:3
@@ -153,4 +154,67 @@ function revealOverviewPeriod(id){
  syncOverview()
  group.querySelector('[data-story-id="'+id+'"]').scrollIntoView({block:'nearest'})
  return true
+}
+
+function updateYearContext({line,year,groups}){
+ const box=$('yearContext')
+ box.hidden=line!==0
+ const title=$('overviewPane').querySelector('.mobileTitle')
+ title.textContent=line===0&&innerWidth<=800?'Tổng quan · '+fmt(year):'Tổng quan'
+ if(box.hidden)return
+ const atYear=track=>groups.find(g=>g.track===track)?.items.filter(item=>
+  item.start<=year&&year<=item.end) || []
+ const periods=atYear(0),kings=atYear(1),events=atYear(2)
+ const key=[year,...periods.concat(kings,events).map(item=>item.id)].join('/')
+ if(box.dataset.key===key)return
+ box.dataset.key=key
+ const labels=list=>list.map(item=>safe(item.title)).join(' · ')
+ box.innerHTML='<div class="yearHeading"><strong>'+fmt(year)+'</strong><button class="compareYear" onclick="chooseContemporary()">Cùng thời</button></div>'+
+  (periods.length?'<b>'+labels(periods)+'</b>':'')+
+  (kings.length?'<div>'+labels(kings)+'</div>':'')+
+  events.map(item=>'<button class="yearEvent" onclick="detail('+item.id+')">'+safe(item.title)+'</button>').join('')
+}
+
+// The return point belongs to this comparison only, never to a shared URL.
+let comparisonOrigin=null
+function chooseContemporary(){
+ const choices=[1,2,3,4].map(r=>{
+  const phases=db.filter(e=>e.r===r&&e.type==='Giai đoạn'&&containsYear(e,year))
+  const label=phases.map(e=>safe(e.t)).join(' · ')||'Chưa có thông tin thời kỳ'
+  return '<button class="item" onclick="compareWith('+r+')">'+safe(names[r])+'<small>'+label+'</small></button>'
+ })
+ show('Cùng thời · '+fmt(year),choices.join(''))
+}
+
+function compareWith(line){
+ const pair=[0,line]
+ comparisonOrigin={pair,start,end,year,cat,compact,previousRows,overviewBounds,selected,trail,
+  panelTop:$('overviewPane').scrollTop,articleTop:article.scrollTop,lanesTop:$('lanes').scrollTop}
+ rows=pair
+ modal.close()
+ dismiss()
+ $('lanes').scrollTop=0
+ $('solo').focus({preventScroll:true})
+}
+
+function returnToVietnam(){
+ const origin=comparisonOrigin
+ comparisonOrigin=null
+ rows=[0]
+ start=origin.start
+ end=origin.end
+ year=origin.year
+ cat=origin.cat
+ compact=origin.compact
+ previousRows=origin.previousRows
+ overviewBounds=origin.overviewBounds
+ dismiss()
+ if(origin.selected>=0){
+  detail(origin.selected,true,false)
+  trail=origin.trail
+  $('back').style.visibility=trail.length?'visible':'hidden'
+  article.scrollTop=origin.articleTop
+ }else $('overviewPane').scrollTop=origin.panelTop
+ $('lanes').scrollTop=origin.lanesTop
+ document.querySelector(origin.selected>=0?'#article .compareYear':'#yearContext .compareYear')?.focus({preventScroll:true})
 }
