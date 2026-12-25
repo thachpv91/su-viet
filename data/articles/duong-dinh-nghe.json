@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 130,
+  "title": "Dương Đình Nghệ",
+  "kind": "Nhân vật",
+  "intro": "Nhà sử học Ngô Thì Sĩ kể rằng Dương Đình Nghệ mở trường đánh vật để mời người tài khắp nơi đến tụ họp. Tập vật chỉ là một phần. Ông đang gom người để đánh đuổi quân Nam Hán khỏi thành Đại La.",
+  "sections": [
+    {
+      "title": "Ba nghìn người con nuôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Họ Dương là dòng họ lớn ở châu Ái, nay là Thanh Hóa. Dương Đình Nghệ làm tướng cho họ Khúc và được giao coi giữ vùng này. Năm 930, quân Nam Hán bắt Khúc Thừa Mỹ, chiếm Đại La. Họ có đánh xuống phía nam nhưng chỉ nắm chắc vùng quanh Đại La, nên ông vẫn giữ được đất và quân ở châu Ái.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký toàn thư chép ông nuôi ba nghìn con nuôi. Đó là những người khỏe mạnh theo ông và mang họ Dương. Ngày thường họ là người thân cận trong nhà, khi có trận thì thành quân lính. Lý Tiến, viên quan Nam Hán giữ Đại La, biết chuyện và cho người phi ngựa về báo vua.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều người giỏi từ các nơi cũng kéo về làng Giàng, vùng Hàm Rồng của Thanh Hóa. Ở Thanh Hóa nay còn đền thờ ông. Tương truyền đền dựng trên nền nhà cũ của ông. Gần đó có những chỗ mang tên Kho lúa, Kho bạc, Kho tiền, gợi lại thời ông nuôi quân.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vây thành Đại La",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 931, Dương Đình Nghệ đem quân từ làng Giàng ra bắc, vây thành Đại La. Lý Tiến không chống nổi, phải giữ thành chờ cứu viện. Vua Nam Hán sai Trần Bảo đem quân sang giúp. Trần Bảo chưa tới thì thành đã mất, Lý Tiến bỏ chạy về nước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trần Bảo đến nơi liền cho quân vây thành để chiếm lại. Lần này, bên trong là quân của Dương Đình Nghệ. Ông không ngồi yên giữ thành mà đưa quân ra ngoài đánh. Trần Bảo thua, chết tại trận. Quân Nam Hán phải rút chạy.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các sách cùng ghi năm 931 nhưng khác nhau về tháng. Viện Sử học viết là đầu năm, Viện Lịch sử quân sự ghi tháng 3, còn Toàn thư ghi chuyện nuôi quân ở tháng 12 rồi chép trận đánh là trong năm ấy.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tự cai quản đất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thắng trận, Dương Đình Nghệ tự xưng Tiết độ sứ và đóng ở Đại La như họ Khúc trước đó. Tiết độ sứ vốn là tên chức quan của nhà Đường, nhưng người nắm quyền bây giờ là người Việt.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông chia tướng đi giữ các vùng quan trọng. Đinh Công Trứ, cha của Đinh Bộ Lĩnh, coi châu Hoan, vùng Nghệ An và Hà Tĩnh. Ngô Quyền coi châu Ái, quê hương họ Dương. Dương Đình Nghệ tin Ngô Quyền và gả con gái cho.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị tướng dưới quyền sát hại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 3 âm lịch năm 937, Kiều Công Tiễn giết Dương Đình Nghệ để đoạt chức Tiết độ sứ. Kiều Công Tiễn là nha tướng, tức tướng dưới quyền trực tiếp của ông. Người đứng ra hỏi tội là Ngô Quyền. Năm 938, ông đem quân từ châu Ái ra Đại La, còn Nam Hán lấy cớ cứu Kiều Công Tiễn để đánh sang lần nữa.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 82 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 37–43, 47 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=37"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, các năm 931, 937, 938 và phần đầu kỷ nhà Ngô, trang PDF 103–105 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=104"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương I, mục về cuộc đấu tranh giành và giữ nền độc lập đầu thế kỷ X · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương II, tr. 65 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=64"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 130, bám sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 18, đối chiếu công trình của Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc 127, 129, 131. Hồ sơ proposals/bai-doc/130-duong-dinh-nghe.md lưu căn cứ từng nhận định, chỗ các nguồn lệch nhau và phần cần người có chuyên môn duyệt. Chưa công khai."
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 128,
+  "title": "Khúc Hạo",
+  "kind": "Nhân vật",
+  "intro": "Họ tên là gì, quê ở đâu? Dưới thời Khúc Hạo, những điều ấy của người dân được ghi vào sổ hộ khẩu. Lập sổ là một việc trong cuộc cải cách ông làm sau khi nối chức cha năm 907.",
+  "sections": [
+    {
+      "title": "Nối chức của cha",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khúc Hạo là con của Khúc Thừa Dụ, hào trưởng đất Hồng Châu, nay thuộc thành phố Hải Phòng. Hào trưởng là người có thế lực đứng đầu một vùng. Năm 905, Khúc Thừa Dụ chiếm thành Đại La, nay ở Hà Nội, rồi tự xưng Tiết độ sứ. Đó vốn là chức quan nhà Đường giao cho người cai trị nước ta. Năm 907, Khúc Hạo lên thay cha.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng năm 907, nhà Đường sụp đổ. Trung Quốc chia thành nhiều nước đánh lẫn nhau, nên họ Khúc có dịp tự sắp xếp công việc trong nước. Nhưng mối lo vẫn còn. Nhà Hậu Lương, triều đại lên thay nhà Đường, lại phong cho Lưu Ẩn ở Quảng Châu chức Tĩnh Hải quân Tiết độ sứ, tức quyền cai quản nước ta trên danh nghĩa.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Có người trông coi đến tận làng xã",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khúc Hạo chia lại các vùng trong nước. Từ lớn đến nhỏ có lộ, phủ, châu, giáp và xã. Giáp thay cho hương, đơn vị có từ thời Đường. Sách An Nam chí nguyên ghi khi đó có tất cả 314 giáp. Trước kia, nhà Đường mới đặt 159 hương.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mỗi giáp gồm một số xã, có quản giáp đứng đầu và phó tri giáp giúp việc. Mỗi xã có lệnh trưởng và tá lệnh trưởng. Họ lo thu thuế và gọi lính. Quan lại nhà Đường trước đó chỉ với tới cấp hương. Giờ đây, chính quyền của người Việt có người làm việc ở tận làng xã.",
+          "refs": [
+            "s2",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thuế ruộng và sổ hộ khẩu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khúc Hạo định lại thuế ruộng cho công bằng hơn. Ông bỏ lực dịch, tức những việc nặng người dân phải làm không công cho quan. Mỗi nơi lập sổ hộ khẩu, ghi rõ họ tên và quê quán, giao cho người đứng đầu giáp giữ. Nhờ có sổ, chính quyền biết số dân và quản lý các nơi theo cùng một cách.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ tả cách cai trị ấy là rộng rãi, đơn giản, dân được sống yên vui. Lời ấy nằm trong Khâm định Việt sử thông giám cương mục, bộ sử do triều Nguyễn soạn, cách thời Khúc Hạo gần một nghìn năm. Phần chép năm 907 của Đại Việt sử ký toàn thư không kể việc cải cách. Vì vậy ta biết ông đặt ra những quy định gì, còn từng nơi làm theo đến đâu thì chưa rõ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cho con sang Quảng Châu dò xét",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi Lưu Ẩn chết, em trai lên thay và đến năm 917 thì lập nước Nam Hán, ở vùng sát biên giới nước ta. Khúc Hạo cử con là Khúc Thừa Mỹ làm sứ giả sang Quảng Châu. Bề ngoài là để kết thân, thật ra là để xem Nam Hán mạnh yếu thế nào.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo Đại Việt sử ký toàn thư, Khúc Hạo mất năm 917, Khúc Thừa Mỹ nối chức. Một sách khác ghi ông chỉ giữ chức hơn bốn năm, tức là mất sớm hơn. Khi ông qua đời, công việc còn dang dở. Dù vậy, đơn vị giáp ông đặt ra vẫn còn được dùng ở thời Đinh và thời Lý.",
+          "refs": [
+            "s2",
+            "s3",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 81 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 29–37 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=28"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, các năm 907, 911, 917, trang PDF 102–103, chú thích 213 ở trang PDF 116 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=102"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương I, mục về cuộc đấu tranh giành và giữ nền độc lập đầu thế kỷ X, và chương II, đoạn về các cấp hành chính thời họ Khúc · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vài nét về cuộc cải cách đầu tiên trong lịch sử Việt Nam, các đoạn về hành chính, thuế và hộ tịch · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/19556/vai-net-ve-cuoc-cai-cach-djau-tien-trong-lich-su-viet-nam.html"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương II và IV, tr. 64, 174–175 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=63"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 128, bám sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 18, đối chiếu công trình của Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc 127, 129. Hồ sơ proposals/bai-doc/128-khuc-hao.md lưu căn cứ từng nhận định, chỗ các nguồn lệch nhau và phần cần người có chuyên môn duyệt. Chưa công khai."
+}

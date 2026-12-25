@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 167,
+  "title": "Kháng chiến chống Tống",
+  "kind": "Sự kiện",
+  "intro": "Tháng 10 năm 980 theo âm lịch, hai sứ giả Đại Cồ Việt lên đường sang nhà Tống. Họ mang lá thư đứng tên cậu bé Đinh Toàn, xin được nối ngôi cha. Thật ra Lê Hoàn đã lên làm vua. Ông gửi lá thư ấy để kéo dài thời gian, vì quân Tống sắp sang.",
+  "sections": [
+    {
+      "title": "Trước khi giặc đến",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Tống vừa đánh dẹp xong các nước nhỏ ở Trung Quốc. Nghe tin vua Đinh Tiên Hoàng bị giết, viên quan coi Ung Châu là Hầu Nhân Bảo xin đem quân sang chiếm nước ta. Đại thần Lư Đa Tốn bàn nên đánh thật nhanh, khiến ta không kịp trở tay. Vua Tống giao cho Hầu Nhân Bảo làm tổng chỉ huy. Sách của Viện Sử học ghi quân Tống có 3 vạn người, còn sách của Viện Lịch sử quân sự tính khoảng 4 vạn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua Tống viết thư đe dọa, rồi đòi mẹ con Đinh Toàn sang quy phục. Lê Hoàn không nghe. Ông cho quân giữ những chỗ hiểm yếu trên đường từ biển vào Đại La và Hoa Lư. Trên sông Bạch Đằng, quân ta đóng cọc xuống lòng sông để chặn thuyền, như Ngô Quyền đã làm hơn 40 năm trước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mùa xuân năm 981",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Tống tiến sang theo cả đường thủy và đường bộ. Đại Việt sử ký toàn thư chép rằng Hầu Nhân Bảo và Tôn Toàn Hưng đến Lạng Sơn, thủy quân của Lưu Trừng đến sông Bạch Đằng, còn Trần Khâm Tộ đến Tây Kết, bên sông Hồng.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc đầu, quân ta không chặn được thuyền giặc ở cửa sông Bạch Đằng. Trên sông này, quân ta mất hơn một nghìn người và 200 thuyền chiến, theo sử nhà Tống mà sách của Viện Sử học dẫn lại. Dù chịu tổn thất, quân dân Đại Cồ Việt vẫn bám các khúc sông mà đánh. Bạch Đằng, Lục Đầu Giang và Đại La đều là nơi có trận lớn. Các cánh quân Tống phải chờ nhau, khó phối hợp, không vào được Hoa Lư.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Hoàn bèn cho người giả vờ xin hàng. Hầu Nhân Bảo tin là thật, mắc mưu và bị giết. Nghe tin ấy, các cánh quân khác vội rút. Quân ta đuổi đánh Trần Khâm Tộ, diệt quá nửa cánh quân này và bắt hai tướng Quách Quân Biện, Triệu Phụng Huân. Quân Tống phải rút về nước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "mapId": 167
+    },
+    {
+      "title": "Hầu Nhân Bảo chết ở đâu?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách giáo khoa chỉ viết ông ta tử trận, không nêu nơi chốn. Toàn thư nhắc đến sông Chi Lăng. Các nhà nghiên cứu ở Viện Sử học và Viện Lịch sử quân sự cho rằng trận ấy diễn ra ở sông Bạch Đằng. Một bài của Bảo tàng Lịch sử Quốc gia lại kể quân ta mai phục ở Bình Lỗ, vùng Phù Lỗ, Hà Nội, và Hầu Nhân Bảo chết tại đó. Lược đồ trong bài theo cách kể của Bảo tàng. Em nên xem điểm Bình Lỗ là một cách giải thích, chưa phải điều chắc chắn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tên Lạng Sơn cũng chưa rõ. Một bộ sử cũ khác ghi là Lãng Sơn. Theo sách của Viện Sử học, một số nghiên cứu gần đây cho rằng nơi này ở vùng Kiếp Bạc, Lục Đầu Giang, không phải Lạng Sơn ngày nay. Sách cũng ghi rõ việc này cần được nghiên cứu thêm.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nối lại hòa bình",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Tống ra lệnh lui quân và trị tội các tướng thua trận. Năm 983, Lê Hoàn cử sứ sang nối lại quan hệ. Năm 986, nhà Tống sai sứ sang phong chức cho ông. Nhân dịp ấy, ông trả hai viên tướng bị bắt về nước. Đến năm 993, nhà Tống phong ông làm Giao Chỉ Quận Vương, chính thức công nhận ông là người đứng đầu nước ta. Phải đến năm 1075, thời nhà Lý, hai bên mới lại có chiến tranh lớn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 10, tr. 48–49, và bài 12, tr. 58–59 · Thẩm định theo Quyết định 466/QĐ-BGDĐT ngày 2/3/2026 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương III, tr. 101–124 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=100"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương II, các đoạn về cuộc kháng chiến chống Tống năm 981 · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển I, các năm 980–981, 983, 986, 993, trang PDF 127–131, 137–140, 145 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=127"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Mùa Xuân năm 981 - Kháng chiến chống quân Tống lần thứ nhất thắng lợi, các đoạn về diễn biến · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68137/mua-xuan-nam-981-khang-chien-chong-quan-tong-lan-thu-nhat-thang-loi.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 167 theo yêu cầu cần đạt lớp 7 (Thông tư 32/2018/TT-BGDĐT) và sách giáo khoa Lịch sử và Địa lí 7 bản 2026, liên kết các mốc 3, 91, 166. Hồ sơ proposals/bai-doc/167-khang-chien-chong-tong-981.md lưu căn cứ từng nhận định và chỗ các nguồn lệch nhau. Bài dùng lược đồ có sẵn mapId 167 và nói rõ điểm Bình Lỗ, Lạng Sơn chưa chắc chắn. Chưa đặt visibility public."
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 49,
+  "title": "Đinh Bộ Lĩnh lên ngôi",
+  "kind": "Nhân vật",
+  "intro": "Dẹp xong các sứ quân, Đinh Bộ Lĩnh phải chọn nơi đóng đô. Sử cũ chép rằng ông thích một khu đất đẹp ở Đàm thôn, nhưng nơi ấy chật và khó phòng thủ. Ông bèn chọn Hoa Lư. Năm 968, ông lên ngôi hoàng đế ở đó.",
+  "sections": [
+    {
+      "title": "Nước Đại Cồ Việt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Gần ba mươi năm trước, Ngô Quyền xưng vương. Đinh Bộ Lĩnh chọn danh hiệu cao hơn là hoàng đế, danh hiệu mà vua nhà Tống ở phương Bắc cũng dùng. Ông đặt tên nước là Đại Cồ Việt, thường được hiểu là nước Việt lớn. Làm như vậy, ông cho thấy nước ta có vua riêng, tên nước riêng, không phải một vùng đất của phương Bắc.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà vua còn đặt niên hiệu là Thái Bình. Niên hiệu là tên dùng để gọi những năm một vị vua trị vì. Đại Việt sử ký toàn thư ghi việc này vào đầu năm 970, và nhắc rằng Lý Nam Đế cũng từng đặt niên hiệu từ thế kỉ VI. Còn tên Đinh Tiên Hoàng mà ta quen gọi chỉ có sau khi ông mất.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kinh đô giữa núi và sông",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Kinh đô Hoa Lư nằm ở vùng Trường Yên, tỉnh Ninh Bình, rộng khoảng 300 héc-ta. Đây là chỗ khác với động Hoa Lư ở Gia Viễn, nơi ông dựng căn cứ thuở đầu. Kinh đô có núi che ba mặt, phía bắc là sông Hoàng Long. Chỗ nào giữa hai ngọn núi còn trống, nhà vua cho đắp tường đất có xây gạch, cao chừng 8 đến 10 mét. Núi và tường nối nhau thành hai khu, thành Ngoại và thành Nội. Thuyền từ đây theo sông Hoàng Long ra sông Đáy, rồi đi tiếp ra Bắc, vào Nam.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các nhà khảo cổ đã tìm thấy ở Hoa Lư những viên gạch in hình hoa sen, chim phượng và nhiều cột đá khắc kinh Phật. Một cột tìm được năm 1963 có dòng chữ ghi rằng Đinh Liễn, con cả của vua, cho dựng một trăm cột kinh vào năm 973.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xếp đặt việc nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Giúp vua có các quan văn, quan võ và những nhà sư học rộng. Năm 971, nhà vua định cấp bậc cho họ. Nguyễn Bặc đứng đầu các quan. Lê Hoàn chỉ huy quân đội. Nhà sư Ngô Chân Lưu được ban hiệu Khuông Việt đại sư. Ở địa phương có các cấp đạo, giáp, xã.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 974, quân đội được chia thành 10 đạo. Nếu tính theo con số trong Toàn thư, nhà Đinh có tới một triệu lính, trong khi cả nước chỉ khoảng ba triệu người. Các nhà nghiên cứu ở Viện Sử học cho rằng con số ấy không chính xác.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình đúc tiền đồng mang tên Thái Bình. Năm 976, thuyền buôn nước ngoài đến dâng sản vật. Nhà Đinh chưa có bộ luật viết thành văn, nhưng xử tội rất nặng. Toàn thư kể nhà vua đặt vạc dầu ở sân triều và nuôi hổ trong cũi để không ai dám làm trái lệnh. Với nhà Tống, vua giữ quan hệ hòa hiếu, năm 972 cử Đinh Liễn đi sứ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biến cố năm 979",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đinh Liễn từng cùng cha chịu gian khổ. Thế nhưng năm 978, nhà vua lập người con nhỏ là Hạng Lang làm thái tử, tức người sẽ nối ngôi. Đầu năm 979, Đinh Liễn bất bình, sai người giết em.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm ấy, đến lượt nhà vua và Đinh Liễn bị ám sát. Toàn thư chép người ra tay là Đỗ Thích, một viên quan hầu trong cung, nhân đêm vua say rượu nằm ngoài sân. Đinh Toàn, một người con khác của vua, lên ngôi khi mới sáu tuổi. Năm 980, ngôi vua chuyển sang Lê Hoàn. Nhà Đinh chỉ có hai đời vua, nhưng tên nước Đại Cồ Việt và kinh đô Hoa Lư vẫn được nhà Tiền Lê giữ lại.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 45, và bài 10, tr. 48–49 · Thẩm định theo Quyết định 466/QĐ-BGDĐT ngày 2/3/2026 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương II và III, tr. 77–100 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=76"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển I, các năm 968–980, trang PDF 121–126 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=121"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Đinh với sự nghiệp thống nhất đất nước, các đoạn về quốc hiệu, niên hiệu và đi sứ năm 972 · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/10060/nha-djinh-voi-su-nghiep-thong-nhat-djat-nuoc.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 49 theo yêu cầu cần đạt lớp 7 (Thông tư 32/2018/TT-BGDĐT) và sách giáo khoa Lịch sử và Địa lí 7 bản 2026, liên kết các mốc 2, 83, 84, 165, 166. Hồ sơ proposals/bai-doc/49-dinh-bo-linh-len-ngoi.md lưu căn cứ từng nhận định và chỗ các nguồn lệch nhau. Chưa có ảnh hay lược đồ mới. Chưa đặt visibility public."
+}

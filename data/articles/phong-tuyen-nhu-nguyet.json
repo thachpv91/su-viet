@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 89,
+  "title": "Phòng tuyến Như Nguyệt",
+  "kind": "Sự kiện",
+  "intro": "Đầu năm 1077, quân Tống đóng bè lớn, mỗi bè chở được 500 người, để sang bờ nam sông Như Nguyệt. Lên tới nơi, họ gặp những lớp rào tre dày, chặt và đốt đều không phá nổi. Qua được chỗ này là họ gần tới Thăng Long.",
+  "sections": [
+    {
+      "title": "Vì sao chặn giặc ở con sông này",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người xưa gọi khúc sông Cầu từ chỗ gặp sông Cà Lồ xuôi xuống Vạn Xuân (thuộc Hải Phòng ngày nay) là sông Như Nguyệt. Dòng sông chắn ngang đường bộ từ biên giới phía bắc về kinh thành. Thượng nguồn nhiều núi, khó đi. Đoạn này thì có sẵn bến đò, dễ qua hơn.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 3 năm 1076, sau khi phá kho lương của nhà Tống ở Ung Châu, Lý Thường Kiệt đưa quân về nước. Ông đoán nhà Tống sẽ đánh trả nên cho đắp lũy đất cao ở bờ nam, đóng tre thành nhiều lớp rào. Theo Viện Lịch sử quân sự, còn có cả hố chông. Lũy dài bao nhiêu thì các sách ước tính khác nhau, từ hơn 30 đến gần 100 ki-lô-mét, vì sử cũ chỉ nhắc ngắn gọn đến hàng rào dọc sông.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bộ binh chủ lực đóng sau lũy. Một đạo thủy quân ở Vạn Xuân sẵn sàng ngược sông tiếp ứng. Ngoài vùng biển đông bắc, tướng Lý Kế Nguyên chờ chặn thuyền Tống. Ở gần biên giới, các tù trưởng, tức thủ lĩnh miền núi, giữ những cửa ải hiểm trở.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai lần quân Tống vượt sông",
+      "mapId": 89,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 8 tháng 1 năm 1077, đại quân của Quách Quỳ qua biên giới. Biết ở ải Giáp Khẩu, tức Chi Lăng, có quân mai phục, ông ta cho quân đi vòng. Mười ngày sau, họ tới bờ bắc. Quách Quỳ đóng trại đối diện Thị Cầu, phó tướng Triệu Tiết đóng gần bến Như Nguyệt. Họ phải chờ thuyền.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhưng đoàn thuyền ấy không tới. Lý Kế Nguyên đã chặn đánh họ ở Vĩnh An, vùng Móng Cái ngày nay. Thuyền Tống lùi lại, nằm chờ cho đến hết chiến tranh.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chờ mãi không được, quân Tống bắc cầu phao, tức cầu nổi trên mặt nước, ở bến Như Nguyệt. Toán quân của Miêu Lý chọc thủng một đoạn lũy rồi tiến về phía Thăng Long. Quân ta chặn đánh, cắt đường lui của họ. Cầu phao đã bị cắt, quân bên bờ bắc đưa bè sang cứu cũng không được.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lần thứ hai, quân Tống sang bằng những chiếc bè chở 500 người. Từ trên lũy, quân ta đánh xuống. Bè đã quay về chở thêm người nên toán quân sang trước không còn lối rút. Sau lần thua này, Quách Quỳ ra lệnh ai còn bàn chuyện đánh sẽ bị chém. Theo lời truyền, bài thơ Nam quốc sơn hà đã vang lên trong ngôi đền bên sông vào những ngày ấy.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Các sách kể trận phản công ra sao",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, cuối mùa xuân năm 1077, Lý Thường Kiệt cho quân lặng lẽ vượt sông trong đêm, đánh vào trại quân Tống. Quân Tống thua to. Viện Lịch sử quân sự kể kĩ hơn. Chiến thuyền từ Vạn Xuân đánh trại Quách Quỳ trước để thu hút đối phương. Sau đó Lý Thường Kiệt qua bến Như Nguyệt, đánh úp trại Triệu Tiết.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách của Viện Sử học lại kể khác. Quân ta nhiều lần cho thuyền sang khiêu chiến nhưng bị máy bắn đá đẩy lùi, rồi hai bên giằng co hơn một tháng. Sử cũ chép về trận này rất ngắn. Dù kể khác nhau, cả ba sách đều viết rằng quân Tống không tới được Thăng Long và lâm vào cảnh khốn đốn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mở lối cho quân Tống rút",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúc ấy quân Tống thiếu lương, nhiều người ốm và chết. Lý Thường Kiệt cử người sang bàn hòa. Nếu quân Tống rút, Đại Việt sẽ sai sứ sang triều cống, tức dâng lễ vật cho vua Tống. Phần đất họ đang chiếm thì tạm để yên. Quách Quỳ nhận lời và cho quân rút trong đêm. Lý Thường Kiệt không đuổi đánh.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Văn bia chùa Linh Xứng giải thích rằng làm như vậy tướng sĩ đỡ vất vả, bớt đổ máu mà vẫn giữ được tông miếu, nơi thờ tổ tiên nhà vua. Quân ta theo sau, lần lượt thu lại đất. Riêng châu Quảng Nguyên, năm 1079 nhà Tống mới trả.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 12, tr. 58–61 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VI, tr. 276–293 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=84"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương II, các mục về kháng chiến chống Tống · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, các năm 1076, 1079, trang PDF 229–231 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=230"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Như Nguyệt - nơi gắn liền những chiến công hiển hách, các đoạn về diễn biến năm 1077 · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 89, theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 12, đối chiếu Viện Sử học, Viện Lịch sử quân sự, Bảo tàng Lịch sử Quốc gia và Đại Việt sử ký toàn thư. Liên kết các mốc 4, 91. Hồ sơ proposals/bai-doc/89-phong-tuyen-nhu-nguyet.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

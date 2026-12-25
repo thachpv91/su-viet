@@ -1,3 +1,4 @@
+MAP_VIEW
 const photos=new Map(pack.photos.map(p=>[p.id,p]))
 const battles=pack.records.filter(r=>r.campaign).map(r=>r.campaign).sort((a,b)=>db[a.id].a-db[b.id].a)
 const photoURL=(id,small=false)=>'./assets/'+(small?'t':'p')+id+'.webp'
@@ -40,23 +41,44 @@ function ties(e){
  return `<details class="ties" ${e.type!=='Giai đoạn'?'open':''}><summary>Quan hệ nhân vật · ${links.length}</summary>${links.map(r=>`<section class="tie"><div><button onclick="jump(${r.a})">${db[r.a].t}</button><i></i><button onclick="jump(${r.b})">${db[r.b].t}</button></div><p>${safe(r.text)}</p>${citations(r.sources)}</section>`).join('')}</details>`
 }
 function relatedMaps(e){
- return (e.record.campaigns||[]).map(id=>{
+ // Lược đồ đã hiện sẵn trong khung bên thì không cần nút mở nữa.
+ const a=e.record.article
+ const shown=id=>a?shortArticle(e)&&a.sections.some(x=>x.mapId===id):id===e.id
+ return (e.record.campaigns||[]).filter(id=>!shown(id)).map(id=>{
  let c=db[id].record.campaign
  return `<button class="openMap" onclick="battle(${id})"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7l9-4 8 4 9-4v22l-9 4-8-4-9 4ZM12 3v22M20 7v22" stroke="currentColor" stroke-width="1.8" fill="none"/></svg><span><small>Lược đồ · ${c.steps.length} mốc</small>${safe(c.title)}</span><b>›</b></button>`
  }).join('')
 }
+// Khung bên hiện trọn nội dung. Chỉ bài dài mới cần mở trang đọc riêng.
+function articleLead(e){
+ const a=e.record.article
+ const parts=a.sections.map((s,i)=>`<button class="chapter" onclick="openReader(${e.id},false,${i})"><b>${i+1}.</b> ${safe(s.title)}</button>`).join('')
+ return (a.status==='draft'?'<small>Bản nháp · Chờ thẩm định</small>':'')+`<p>${safe(a.intro||e.record.summary)}</p>`+(shortArticle(e)?'':`<button class="box primary readFull" onclick="openReader(${e.id})">Đọc bài đầy đủ</button><div class="leadParts">${parts}</div>`)
+}
+function campaignSteps(e){
+ const c=e.record.campaign
+ if(!c)return ''
+ return '<div class="mapSteps">'+inlineMap(e.id,false)+'<div>'+c.steps.map((s,i)=>`<div class="panelStep"><small>${i+1} · ${safe(s.when)}</small><strong>${safe(s.place)}</strong><p>${safe(s.text)}</p></div>`).join('')+'</div></div>'+citations(c.sources)
+}
+const periodOf=e=>db.filter(x=>x.r===e.r&&x.type==='Giai đoạn'&&x!==e).sort((a,b)=>a.a-b.a).find(x=>relatedYear(x,e))
+function contextLead(context){
+ return context?`<button class="chapter" onclick="jump(${context.id})"><strong>${stamp(context)} · ${context.t}</strong>${context.d}</button>`:''
+}
+const withinTypes={Vua:'Các đời vua','Sự kiện':'Mốc sự kiện','Nhân vật':'Nhân vật cùng thời','Văn học':'Văn học','Nghệ thuật':'Nghệ thuật','Văn hóa':'Văn hóa'}
+function within(e){
+ const list=db.filter(x=>x.r===e.r&&x!==e&&x.type!=='Giai đoạn'&&relatedYear(e,x)).sort((a,b)=>a.a-b.a)
+ return Object.entries(withinTypes).map(([type,title])=>[title,list.filter(x=>x.type===type)]).filter(([,group])=>group.length)
+}
 function battle(id,n=0,fromGiap=false){
- let c=db[id].record.campaign,s=c.steps[n],m=pack.maps[id]
+ let c=db[id].record.campaign,s=c.steps[n]
  const action=j=>'battle('+id+','+j+(fromGiap?',true':'')+')'
- const pin=([x,y,u,v],i)=>{
-  let active=i===n
-  return `<g tabindex="0" role="button" aria-label="${i+1}. ${safe(c.steps[i].place)}" onclick="${action(i)}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${action(i)}}"><path d="M${x},${y} L${u},${v}" stroke="#663e30" stroke-width="1.2"/><circle cx="${x}" cy="${y}" r="2.6" fill="#65321e"/><circle cx="${u}" cy="${v}" r="18" fill="transparent"/><circle cx="${u}" cy="${v}" r="${active?15:12}" fill="${active?'#a83724':'#fffefa'}" stroke="${active?'#fff':'#75563f'}" stroke-width="1.6"/><text x="${u}" y="${v+5}" text-anchor="middle" fill="${active?'#fff':'#523a28'}" font-size="14" font-weight="bold">${i+1}</text></g>`
- }
- const map=`<svg class="geo" viewBox="0 0 360 226" aria-label="Vị trí gần đúng của các mốc"><defs><pattern width="45" height="45" id="graticule" patternUnits="userSpaceOnUse"><path d="M45 0H0V45" fill="none" stroke="#544520" stroke-opacity=".15"/></pattern></defs><rect width="360" height="226" fill="#bbd9d9"/><path d="${m.land}" fill="#ede7ce" stroke="#739896" stroke-width="1"/><path d="${m.water}" fill="none" stroke="#70a7b7" stroke-linejoin="round" stroke-width="1.6"/><rect width="360" height="226" fill="url(#graticule)"/><path d="M17 12l-5 15 5-3 5 3Z" fill="#524639"/><text x="17" y="39" font-size="10" text-anchor="middle">B</text><g transform="translate(10 210)"><path d="M0 -4V0H${m.scale}V-4" fill="none" stroke="#554735" stroke-width="1.6"/><text x="${m.scale+5}" y="3" font-size="11">${m.km} km</text></g>${m.points.map(pin).join('')}</svg>`
- show(safe(c.title),`${fromGiap?giapNav(1):''}<div class="mapGrid"><div>${map}<p class="mapNote">Vị trí ước lệ trên nền địa lý hiện đại. Số chỉ thứ tự diễn giải, không thể hiện đường hành quân hay biên giới. <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></p><div class="indexList">${c.steps.map((t,i)=>`<button class="${n===i?'now':''}" onclick="${action(i)}"><b>${i+1}</b> ${safe(t.place)}</button>`).join('')}</div></div><div class="story"><div class="stepBar">${c.steps.map((t,i)=>`<button class="${n===i?'now':''}" aria-label="Mốc ${i+1}" onclick="${action(i)}">${i+1}</button>`).join('')}</div><small>${safe(s.when)}</small><h3>${safe(s.place)}</h3><p>${safe(s.text)}</p>${fromGiap?giapCampaignRole(id):''}<details><summary>Nguồn tham khảo</summary>${citations(c.sources)}</details></div></div><div class="stepNav"><button class="box" onclick="${n?action(n-1):fromGiap?'giapIndex(1)':'atlas(shelf)'}">${n?'Mốc trước':'Các lược đồ'}</button><span>${n+1} / ${c.steps.length}</span><button class="box primary" onclick="${n<c.steps.length-1?action(n+1):(fromGiap?'giapJump(':'jump(')+id+')'}">${n<c.steps.length-1?'Mốc tiếp':'Xem trên trục'}</button></div>`)
+ show(safe(c.title),`${fromGiap?giapNav(1):''}<div class="mapGrid"><div><div class="mapBox"></div>${mapNote}</div><div class="story"><div class="stepBar">${c.steps.map((t,i)=>`<button class="${n===i?'now':''}" aria-label="Mốc ${i+1}" onclick="${action(i)}">${i+1}</button>`).join('')}</div><small>${safe(s.when)}</small><h3>${safe(s.place)}</h3><p>${safe(s.text)}</p>${fromGiap?giapCampaignRole(id):''}<details><summary>Nguồn tham khảo</summary>${citations(c.sources)}</details></div></div><div class="stepNav"><button class="box" onclick="${n?action(n-1):fromGiap?'giapIndex(1)':'atlas(shelf)'}">${n?'Mốc trước':'Các lược đồ'}</button><span>${n+1} / ${c.steps.length}</span><button class="box primary" onclick="${n<c.steps.length-1?action(n+1):(fromGiap?'giapJump(':'jump(')+id+')'}">${n<c.steps.length-1?'Mốc tiếp':'Xem trên trục'}</button></div>`)
  modal.classList.add('battle');modal.scrollTop=0
+ const box=modal.querySelector('.mapBox')
+ const small=innerWidth<=800
+ box.innerHTML=mapView(id,n,action,small?Math.min(box.clientWidth,innerHeight*.38*360/226):box.clientWidth)
  let x0,y0
- const surface=modal.querySelector('.geo')
+ const surface=box.firstChild
  surface.ontouchstart=event=>{x0=event.touches[0].clientX;y0=event.touches[0].clientY}
  surface.ontouchend=event=>{let dx=event.changedTouches[0].clientX-x0,dy=event.changedTouches[0].clientY-y0;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){event.preventDefault();battle(id,limit(n+(dx<0?1:-1),0,c.steps.length-1),fromGiap)}}
 }

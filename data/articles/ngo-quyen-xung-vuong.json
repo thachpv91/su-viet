@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 164,
+  "title": "Ngô Quyền xưng vương",
+  "kind": "Nhân vật",
+  "intro": "Đại Việt sử ký toàn thư chép mùa xuân năm 939 chỉ bằng vài dòng. Ngô Quyền xưng vương, lập bà họ Dương làm hoàng hậu, đặt các chức quan và định lễ nghi trong triều. Ông không dùng tên một chức quan của phương Bắc như những người đi trước.",
+  "sections": [
+    {
+      "title": "Bỏ chức Tiết độ sứ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 905, họ Khúc rồi Dương Đình Nghệ đã tự cai quản đất nước, nhưng vẫn xưng là Tiết độ sứ. Đó là chức quan nhà Đường đặt cho người cai trị nước ta. Vì vẫn dùng tên ấy, về danh nghĩa nước ta chưa hoàn toàn tách khỏi triều đình phương Bắc.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 938, Ngô Quyền thắng quân Nam Hán trên sông Bạch Đằng. Năm 939, ông bỏ chức Tiết độ sứ và xưng vương, tức tự nhận là vua của nước mình. Lê Văn Hưu, nhà sử học thời Trần, lưu ý rằng Ngô Quyền chưa xưng đế và chưa đặt niên hiệu, tên riêng dùng để tính các năm vua trị vì. Dù vậy, theo Lê Văn Hưu, từ đây nước Việt lại nối được dòng vua của mình.",
+          "refs": [
+            "s1",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vì sao là Cổ Loa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Họ Khúc và Dương Đình Nghệ đều đóng ở Đại La, nơi chính quyền đô hộ đặt trụ sở nhiều thế kỷ. Ngô Quyền lại chọn Cổ Loa, nay cũng thuộc Hà Nội. Hơn một nghìn năm trước, Cổ Loa là kinh đô nước Âu Lạc của An Dương Vương. Thời Bắc thuộc, đây chỉ còn là nơi đóng cơ quan của một huyện.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư không ghi vì sao ông chọn như vậy. Các tác giả của Viện Sử học giải thích theo hai hướng. Một là ông muốn nối lại với thời dựng nước. Hai là nơi này có sẵn thành cũ, dễ phòng thủ. Cổ Loa có ba vòng thành, bên ngoài là hào nước thông với sông Hoàng, thuyền đi lại được.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một triều đình còn rất mới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua đứng đầu và quyết định mọi việc. Dưới vua có quan văn, quan võ, mỗi người lo một phần việc. Triều đình định cả nghi lễ và phẩm phục, tức quần áo của các quan theo cấp bậc. Hoàng hậu họ Dương là con gái Dương Đình Nghệ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngô Quyền cử người tin cậy giữ các vùng quan trọng. Con trai ông là Ngô Xương Ngập giữ vùng Đông Bắc, phía quân Nam Hán từng đánh vào. Đinh Công Trứ giữ châu Hoan, vùng Nghệ An và Hà Tĩnh. Kiều Công Hãn giữ châu Phong, vùng Phú Thọ. Ông là cháu của Kiều Công Tiễn, người đã gọi quân Nam Hán sang, nhưng lại theo Ngô Quyền chống giặc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đất nước yên bình trở lại, văn hóa dân tộc được chú ý khôi phục. Tuy vậy, triều đình mới chưa quản được mọi nơi. Ở miền núi phía bắc, các tù trưởng, tức thủ lĩnh trong vùng, vẫn nắm quyền. Nhiều làng xã tự lo việc của mình. Sử cũ cũng không cho biết triều đình có những chức quan nào.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi Ngô Quyền mất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngô Quyền mất năm 944. Trước đó, ông dặn Dương Tam Kha, anh em của hoàng hậu, giúp con mình trị nước. Nhưng Tam Kha chiếm ngôi. Năm 950, con thứ của Ngô Quyền là Ngô Xương Văn giành lại được. Nhà Ngô vẫn yếu dần và tan rã năm 965. Đất nước rơi vào cảnh 12 sứ quân, mỗi thủ lĩnh chiếm giữ một vùng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 45–46 · Thẩm định theo Quyết định 466/QĐ-BGDĐT ngày 2/3/2026 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương II, tr. 59–69 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=58"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, kỷ nhà Ngô, các năm 939–950, trang PDF 105–107 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 29–31, 41, 46–47 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=29"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 83–85 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 164, bám sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 9, đối chiếu công trình của Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc 127, 131, 165. Hồ sơ proposals/bai-doc/164-ngo-quyen-xung-vuong.md lưu căn cứ từng nhận định, chỗ các nguồn lệch nhau và phần cần người có chuyên môn duyệt. Chưa công khai."
+}

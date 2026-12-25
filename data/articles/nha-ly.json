@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 4,
+  "title": "Nhà Lý",
+  "kind": "Triều đại",
+  "period": {
+    "start": 1009,
+    "end": 1226
+  },
+  "intro": "Hoa Lư có núi non che chở nhưng đất đai chật hẹp. Năm 1010, vua Lý Thái Tổ rời nơi ấy ra thành Đại La giữa vùng đồng bằng, rồi đổi tên kinh đô mới thành Thăng Long. Trong hơn hai trăm năm tiếp theo, nhà Lý ban hành bộ luật thành văn đầu tiên, mở khoa thi, dựng nhiều chùa tháp và đánh lui quân Tống xâm lược.",
+  "summary": "Nhà Lý bắt đầu cuối năm 1009, khi Lý Công Uẩn lên ngôi. Triều đình dời đô ra Thăng Long, đặt quốc hiệu Đại Việt, ban hành Hình thư và lập Văn Miếu. Năm 1077, quân dân Đại Việt chặn quân Tống ở sông Như Nguyệt. Đầu năm 1226, ngôi vua chuyển sang nhà Trần.",
+  "sections": [
+    {
+      "title": "Từ Hoa Lư ra Thăng Long",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1009, vua Lê Long Đĩnh qua đời, con còn nhỏ. Các nhà sư và các quan trong triều tôn Lý Công Uẩn, người chỉ huy quân bảo vệ cung điện, lên ngôi vua. Ông là Lý Thái Tổ, người mở đầu nhà Lý.",
+          "refs": [
+            "s14",
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1010, Lý Thái Tổ viết Chiếu dời đô để hỏi ý kiến các quan. Bài chiếu nêu lý do chọn Đại La. Nơi này ở giữa bốn phương, đất rộng, bằng phẳng, cao ráo, dân không khổ vì ngập lụt. Mùa thu năm ấy, triều đình dời ra Đại La và đổi tên thành Thăng Long. Đại Việt sử ký toàn thư giải thích tên gọi bằng chuyện rồng vàng hiện lên bên thuyền vua. Đây là cách sử cũ kể về điềm lành.",
+          "refs": [
+            "s14",
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Chiếu dời đô",
+          "byline": "Lý Công Uẩn · năm 1010 · nguyên văn chữ Hán, tên gốc Thiên đô chiếu",
+          "parts": [
+            {
+              "han": "昔商家至盤庚五遷。周室迨成王三徙。豈三代之數君徇于己私。妄自遷徙。以其圖大宅中。爲億万世子孫之計。上謹天命。下因民志。苟有便輒改。故國祚延長。風俗富阜。而丁黎二家。乃徇己私。忽天命。罔蹈商周之迹。常安厥邑于茲。致世代弗長。算數短促。百姓耗損。万物失宜。朕甚痛之。不得不徙。",
+              "sino": "Tích Thương gia chí Bàn Canh ngũ thiên, Chu thất đãi Thành Vương tam tỉ. Khởi Tam Đại chi sổ quân tuẫn vu kỷ tư, vọng tự thiên tỉ. Dĩ kỳ đồ đại trạch trung, vi ức vạn thế tử tôn chi kế; thượng cẩn thiên mệnh, hạ nhân dân chí, cẩu hữu tiện triếp cải. Cố quốc tộ diên trường, phong tục phú phụ. Nhi Đinh Lê nhị gia, nãi tuẫn kỷ tư, hốt thiên mệnh, võng đạo Thương Chu chi tích, thường an quyết ấp vu tư, trí thế đại phất trường, toán số đoản xúc, bách tính hao tổn, vạn vật thất nghi. Trẫm thậm thống chi, bất đắc bất tỉ.",
+              "vi": "Xưa kia, nhà Thương đến đời Bàn Canh đã năm lần dời đô, nhà Chu đến đời Thành Vương cũng ba lần dời. Có phải các vua thời ấy làm theo ý riêng, tự tiện dời đô đâu? Họ chọn nơi ở giữa để mưu việc lớn, tính kế lâu dài cho muôn đời con cháu. Trên thì kính theo mệnh trời, dưới thì thuận lòng dân, thấy nơi nào thuận tiện thì đổi. Nhờ vậy vận nước bền lâu, đời sống giàu thịnh. Thế mà hai nhà Đinh, Lê lại theo ý mình, coi nhẹ mệnh trời, không noi theo việc làm của nhà Thương, nhà Chu, cứ ở yên mãi nơi này. Vì thế triều đại không dài, vận nước ngắn ngủi, trăm họ hao tổn, muôn vật không hợp. Trẫm rất đau lòng, không thể không dời."
+            },
+            {
+              "han": "况高王故都大羅城。宅天地區域之中。得龍蟠虎踞之勢。正南北東西之位。便江山向背之宜。其地廣而坦平。厥土高而爽塏。民居蔑昏墊之困。万物極繁阜之丰。遍覽越邦。斯爲勝地。誠四方輻輳之要会。爲万世帝王之上都。",
+              "sino": "Huống Cao Vương cố đô Đại La thành, trạch thiên địa khu vực chi trung; đắc long bàn hổ cứ chi thế. Chính Nam Bắc Đông Tây chi vị; tiện giang sơn hướng bối chi nghi. Kỳ địa quảng nhi thản bình, quyết thổ cao nhi sảng khải. Dân cư miệt hôn điếm chi khốn; vạn vật cực phồn phụ chi phong. Biến lãm Việt bang, tư vi thắng địa. Thành tứ phương bức thấu chi yếu hội; vi vạn thế đế vương chi thượng đô.",
+              "vi": "Huống chi thành Đại La, đô cũ của Cao Vương, nằm giữa vùng trời đất, mang thế rồng cuộn hổ ngồi. Thành ở đúng vị trí giữa nam, bắc, đông, tây, trước sau đều có sông có núi thuận lợi. Đất ở đó rộng và phẳng, cao ráo, sáng sủa. Dân không phải khổ vì nước ngập, muôn vật sinh sôi tươi tốt. Nhìn khắp nước Việt, đây là vùng đất đẹp hơn cả. Bốn phương đều tụ về đây, xứng đáng làm kinh đô lớn của đế vương muôn đời."
+            },
+            {
+              "han": "朕欲因此地利以定厥居。卿等如何。",
+              "sino": "Trẫm dục nhân thử địa lợi dĩ định quyết cư, khanh đẳng như hà?",
+              "vi": "Trẫm muốn nhờ thế đất thuận lợi ấy để định nơi ở. Các khanh nghĩ thế nào?"
+            }
+          ],
+          "words": [
+            {
+              "word": "Trẫm",
+              "meaning": "tiếng vua tự xưng."
+            },
+            {
+              "word": "Khanh",
+              "meaning": "tiếng vua gọi các quan."
+            },
+            {
+              "word": "Thương, Chu",
+              "meaning": "hai triều đại cổ của Trung Quốc."
+            },
+            {
+              "word": "Cao Vương",
+              "meaning": "tức Cao Biền, viên quan nhà Đường từng cai quản vùng này."
+            }
+          ],
+          "credit": "Chữ Hán và phiên âm theo Viện Nghiên cứu Hán Nôm. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Bản dịch dùng trong nhà trường ở SGK Ngữ văn 8, tập một, tr. 78–79.",
+          "refs": [
+            "s15",
+            "s16"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Kinh thành dần được xây dựng với ba vòng thành. Trong cùng là nơi ở và làm việc của vua. Người dân buôn bán, làm ăn ở khu vực bên ngoài. Khi khai quật khu Hoàng thành Thăng Long, các nhà khảo cổ tìm thấy nền cung điện, giếng và cống thoát nước thời Lý nằm trên lớp di tích thời Đại La.",
+          "refs": [
+            "s14",
+            "s1",
+            "s11"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tổ chức đất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đứng đầu đất nước là vua, giúp việc có các quan văn, quan võ. Cuối năm 1010, Lý Thái Tổ đổi 10 đạo thành 24 lộ, phủ. Ở miền núi, đơn vị ngang với lộ gọi là châu. Bên dưới là hương, huyện, rồi đến xã. Năm 1054, khi vua Lý Thánh Tông lên ngôi, quốc hiệu được đổi thành Đại Việt.",
+          "refs": [
+            "s14",
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1042, vua Lý Thái Tông cho soạn và ban hành Hình thư, bộ luật thành văn đầu tiên của nước ta. Theo sử cũ, trước đó việc xử kiện rắc rối, có người bị oan. Bộ luật chia điều khoản theo từng loại để người đọc dễ hiểu. Hình thư nay không còn. Ta biết về nó qua những đoạn ghi trong các bộ sử.",
+          "refs": [
+            "s14",
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân đội có cấm quân bảo vệ kinh thành và quân ở các địa phương. Quân địa phương thay phiên nhau, hết hạn thì về làm ruộng. Cách làm này gọi là ngụ binh ư nông, nghĩa là gửi binh ở nhà nông. Triều đình vừa có người để gọi ra trận, vừa giữ được người cày cấy.",
+          "refs": [
+            "s14",
+            "s2",
+            "s10"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Với các tù trưởng miền núi, nhà Lý vừa mềm dẻo vừa cứng rắn. Nhiều công chúa được gả cho tù trưởng để thắt chặt quan hệ, còn thế lực muốn tách khỏi Đại Việt thì bị trấn áp.",
+          "refs": [
+            "s14"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ruộng đồng và buôn bán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mùa xuân năm 1038, vua Lý Thái Tông tự tay cày những đường đầu tiên trong lễ tịch điền để khuyến khích dân làm ruộng. Nhà Lý còn cho khai hoang, đào kênh, đắp đê. Năm 1108, triều đình đắp đê ở phường Cơ Xá, ven sông Hồng tại Thăng Long. Trâu là sức kéo chính nên người trộm trâu, giết trộm trâu bị phạt nặng. Lệnh năm 1117 phạt cả láng giềng biết mà không báo.",
+          "refs": [
+            "s14",
+            "s3",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nghề thủ công có hai bộ phận. Xưởng của nhà nước đúc tiền, làm vũ khí và đồ dùng cho triều đình. Người dân dệt lụa, làm gốm, làm giấy, đúc đồng. Năm 1040, vua Lý Thái Tông dạy cung nữ dệt gấm vóc, rồi đem hết gấm vóc của nước Tống trong kho ra may áo cho các quan, để tỏ ý từ nay dùng hàng trong nước.",
+          "refs": [
+            "s14",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chợ mọc lên ở nhiều nơi, cả ở vùng biên giới với nhà Tống. Năm 1149, thuyền buôn từ nhiều nơi ở Đông Nam Á đến xin buôn bán. Vua Lý Anh Tông cho lập trang Vân Đồn trên vùng đảo nay thuộc Quảng Ninh. Nơi này trở thành một thương cảng quan trọng của Đại Việt.",
+          "refs": [
+            "s14",
+            "s3",
+            "s9",
+            "s12"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người dân thời Lý",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua, quan là tầng lớp quý tộc, có nhiều đặc quyền. Một số ít dân thường có nhiều ruộng và trở thành địa chủ. Đông nhất là nông dân. Họ nhận ruộng công của làng xã để cày cấy, nộp thuế và làm nghĩa vụ với nhà nước. Người thiếu ruộng phải thuê đất của địa chủ. Thợ thủ công và người buôn bán khá đông. Nô tì có địa vị thấp nhất, phục vụ trong triều đình và nhà quan.",
+          "refs": [
+            "s14"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày hội có đua thuyền, đấu vật, đá cầu, hát chèo và múa rối nước. Văn bia năm 1121 ở tháp Sùng Thiện Diên Linh còn tả cảnh đua thuyền và múa rối trên sông.",
+          "refs": [
+            "s14",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chùa tháp và việc học",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phật giáo được các vua Lý tôn sùng và lan rộng trong dân. Đạo giáo cũng khá phổ biến, hòa cùng tín ngưỡng dân gian. Năm 1049, vua Lý Thái Tông cho dựng chùa Diên Hựu, nay thường gọi là chùa Một Cột. Chùa đã được sửa và dựng lại nhiều lần. Ngôi chùa ta thấy hôm nay không còn quy mô như văn bia năm 1121 miêu tả.",
+          "refs": [
+            "s14",
+            "s5",
+            "s7",
+            "s11"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nho học cũng bắt đầu có chỗ đứng. Năm 1070, vua Lý Thánh Tông cho dựng Văn Miếu ở Thăng Long. Năm 1075, dưới triều Lý Nhân Tông, triều đình mở khoa thi đầu tiên để chọn quan lại và Lê Văn Thịnh đỗ đầu. Năm 1076, Quốc Tử Giám được lập cho con em quý tộc, về sau nhận thêm con quan lại và người học giỏi. Các khoa thi thời Lý chưa mở theo kì hạn đều đặn.",
+          "refs": [
+            "s14",
+            "s5",
+            "s8"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kháng chiến chống Tống 1075–1077",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nửa sau thế kỉ XI, nhà Tống tập trung quân và lương thực ở vùng gần biên giới để chuẩn bị đánh Đại Việt. Triều đình giao Lý Thường Kiệt chỉ huy cuộc kháng chiến. Ông chủ trương đánh trước để chặn thế mạnh của đối phương. Từ cuối năm 1075, hơn 10 vạn quân thủy, bộ lần lượt đánh Khâm Châu, Liêm Châu, rồi vây Ung Châu. Sau 42 ngày, quân Đại Việt hạ thành, phá kho lương rồi rút về nước chuẩn bị phòng thủ.",
+          "refs": [
+            "s14",
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phòng tuyến chính nằm ở bờ nam sông Như Nguyệt, tức một đoạn sông Cầu, chặn đường tới Thăng Long. Đầu năm 1077, quân bộ nhà Tống do Quách Quỳ chỉ huy đến bờ bắc. Cánh quân thủy của họ bị chặn ở vùng biển đông bắc nên không đến hỗ trợ được. Quân Tống nhiều lần vượt sông đều bị đẩy lùi.",
+          "refs": [
+            "s14",
+            "s4",
+            "s13"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Rồi một đêm xuân năm 1077, quân ta lặng lẽ vượt sông, đánh thẳng vào doanh trại quân Tống. Quân Tống thua to và lâm vào thế rất khó khăn. Lúc ấy, Lý Thường Kiệt chủ động đề nghị giảng hòa. Quách Quỳ nhận lời rồi rút quân về nước. Nhà Lý lần lượt lấy lại các châu vùng biên bị chiếm. Riêng Quảng Nguyên được nhà Tống trả lại năm 1079.",
+          "refs": [
+            "s14",
+            "s10",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc kháng chiến có ba điểm nổi bật. Nhà Lý đánh trước để tự vệ, không ngồi chờ. Khi quân Tống sang, quân ta dựa vào sông để chặn quân bộ và tách họ khỏi quân thủy. Lúc đang thắng, ta mở đường giảng hòa để chiến tranh sớm kết thúc và bớt tổn thất. Lý Thường Kiệt là người chỉ huy suốt cả ba bước ấy.",
+          "refs": [
+            "s14",
+            "s4",
+            "s10"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bài thơ Nam quốc sơn hà gắn với trận Như Nguyệt. Tương truyền ban đêm, Lý Thường Kiệt cho người vào ngôi đền bên sông đọc vang bài thơ để khích lệ quân sĩ. Đại Việt sử ký toàn thư cũng ghi chuyện này theo lời truyền. Nhiều tài liệu cho rằng Lý Thường Kiệt là tác giả, nhưng đến nay điều đó chưa chắc chắn. Bài thơ thường được coi là bản tuyên ngôn độc lập đầu tiên của nước ta.",
+          "refs": [
+            "s14",
+            "s16",
+            "s8"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Nam quốc sơn hà",
+          "byline": "Chưa rõ tác giả · nguyên văn chữ Hán, tên bài do người đời sau đặt",
+          "verse": true,
+          "parts": [
+            {
+              "sino": "Nam quốc sơn hà Nam đế cư,",
+              "vi": "Sông núi nước Nam, vua Nam làm chủ,"
+            },
+            {
+              "sino": "Tiệt nhiên định phận tại thiên thư.",
+              "vi": "Bờ cõi đã định rạch ròi trong sách trời."
+            },
+            {
+              "sino": "Như hà nghịch lỗ lai xâm phạm,",
+              "vi": "Vì sao quân giặc dám sang xâm lấn?"
+            },
+            {
+              "sino": "Nhữ đẳng hành khan thủ bại hư.",
+              "vi": "Rồi chúng bay sẽ thấy mình thua tan."
+            }
+          ],
+          "words": [
+            {
+              "word": "Sách trời",
+              "meaning": "ý nói chủ quyền đã được định sẵn, không ai chối cãi được."
+            }
+          ],
+          "credit": "Phiên âm theo SGK Ngữ văn 8, tập một, tr. 69. Phần nghĩa do Sử Việt soạn, chờ thẩm định. SGK có thêm bản dịch thơ ở tr. 70. Toàn thư chép câu 2 là “phân định”.",
+          "refs": [
+            "s16",
+            "s8"
+          ]
+        }
+      ],
+      "mapId": 89
+    },
+    {
+      "title": "Những năm cuối thời Lý",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ cuối thế kỉ XII, triều đình suy yếu. Vua Lý Cao Tông ham vui chơi, cho xây nhiều cung điện, quan lại mua bán chức tước. Đời sống người dân khốn khó, nhiều nơi nổi dậy. Sử cũ chép năm 1208 có nạn đói lớn. Năm 1209, tướng Quách Bốc đem quân vào kinh thành, vua phải chạy khỏi Thăng Long.",
+          "refs": [
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong lúc loạn lạc, gia đình họ Trần ở vùng Hải Ấp, thuộc tỉnh Thái Bình trước đây, tập hợp được lực lượng và giúp vua trở lại kinh thành. Thế lực họ Trần từ đó lớn dần. Vua Lý Huệ Tông đau ốm, không có con trai, nên nhường ngôi cho con gái là Lý Chiêu Hoàng. Toàn thư ghi việc này vào năm 1224, còn Việt sử lược ghi năm 1225.",
+          "refs": [
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi ấy Lý Chiêu Hoàng mới khoảng bảy tuổi, quyền hành nằm trong tay Trần Thủ Độ. Ông sắp đặt để Chiêu Hoàng lấy Trần Cảnh, rồi nhường ngôi cho chồng. Sự việc diễn ra vào tháng Chạp năm Ất Dậu. Các nhà nghiên cứu ở Viện Sử học quy đổi thành tháng 1 năm 1226. Vì vậy, có sách ghi nhà Lý kết thúc năm 1225, có sách ghi năm 1226.",
+          "refs": [
+            "s6",
+            "s9"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 151–171 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=152"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 196–203 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=4"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương V, tr. 243–258 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=51"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VI, tr. 271–294 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=79"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 295–312 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=103"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 342–356 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=150"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, các năm 1010, 1038, 1040, 1042, 1049, 1054, trang PDF 169–170, 193, 195–198, 204–207 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=169"
+    },
+    {
+      "id": "s8",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, các năm 1070–1079, 1105, 1108, 1117, trang PDF 226–231, 237, 240 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=226"
+    },
+    {
+      "id": "s9",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển IV, các năm 1149, 1205–1225, trang PDF 287, 309–319 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=309"
+    },
+    {
+      "id": "s10",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương II · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s11",
+      "label": "Phan Huy Lê · Bảo tàng Lịch sử Quốc gia · Cấm thành Thăng Long: Giá trị dân tộc, ý nghĩa toàn cầu, các đoạn về ba vòng thành và di tích thời Lý · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65298/cam-thanh-thang-long-gia-tri-dan-toc-y-nghia-toan-cau.html"
+    },
+    {
+      "id": "s12",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thương cảng Vân Đồn: Lịch sử, tiềm năng kinh tế và các mối giao lưu văn hóa, đoạn về năm thành lập · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/4880/thuong-cang-van-djon-lich-su-tiem-nang-kinh-te-va-cac-moi-giao-luu-van-hoa.html"
+    },
+    {
+      "id": "s13",
+      "label": "Bảo tàng Lịch sử Quốc gia · Như Nguyệt - nơi gắn liền những chiến công hiển hách, các đoạn về diễn biến năm 1077 · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/11236/nhu-nguyet-noi-gan-lien-nhung-chien-cong-hien-hach.html"
+    },
+    {
+      "id": "s14",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 11–12, tr. 52–61 · Thẩm định theo Quyết định 466/QĐ-BGDĐT ngày 2/3/2026 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s15",
+      "label": "Viện Nghiên cứu Hán Nôm · Thiên đô chiếu, chữ Hán, phiên âm và bản dịch theo Đại Việt sử ký toàn thư, đăng 25/2/2008 · tra 25/12/2026",
+      "url": "https://hannom.vass.gov.vn/thu-muc-kho-sach/thien-do-chieu-505829"
+    },
+    {
+      "id": "s16",
+      "label": "Bùi Mạnh Hùng (Tổng Chủ biên) và các tác giả · Sách giáo khoa Ngữ văn 8, tập một, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 69–70 và 78–79 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646"
+    }
+  ],
+  "note": "AI soạn bản nháp lịch sử phổ thông cho ID 4 theo yêu cầu cần đạt lớp 7 (Thông tư 32/2018/TT-BGDĐT) và sách giáo khoa Lịch sử và Địa lí 7 bản 2026, đối chiếu nguồn cho từng nhận định, liên kết các mốc 41, 50, 51, 63–71, 89, 91, 96. Hồ sơ proposals/nha-ly.md lưu vị trí căn cứ, chỗ các nguồn lệch nhau và phần cần chuyên gia duyệt. Chưa đặt visibility public.",
+  "photos": [
+    {
+      "id": 3,
+      "place": "Chùa Một Cột, Hà Nội",
+      "date": "23 January 2024"
+    },
+    {
+      "id": 4,
+      "place": "Đền Đô, Từ Sơn, Bắc Ninh",
+      "date": "2007"
+    }
+  ]
+}

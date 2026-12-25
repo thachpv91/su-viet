@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 91,
+  "title": "Lý Thường Kiệt",
+  "kind": "Nhân vật",
+  "intro": "Năm 1104, Lý Thường Kiệt lại cầm quân đi về phía nam. Nếu sinh năm 1019 như các sách thường ghi, lúc ấy ông đã khoảng 85 tuổi. Từ khi vào cung hầu vua Lý Thái Tông, ông đã phục vụ ba đời vua Lý.",
+  "sections": [
+    {
+      "title": "Chàng trai phường Thái Hòa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lý Thường Kiệt quê ở phường Thái Hòa, kinh thành Thăng Long. Từ nhỏ ông thích đọc sách về cách dùng binh và luyện võ. Lúc còn trẻ, ông được chọn vào cung hầu vua Lý Thái Tông rồi thăng chức dần. Sang đời Lý Thánh Tông, ông được cử đi thăm hỏi dân chúng ở Thanh Hóa, Nghệ An.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ Lý là họ vua ban cho ông. Tên thật của ông, theo sách giáo khoa, là Ngô Tuấn. Đại Việt sử ký toàn thư không ghi tên ấy, cũng không ghi năm sinh. Theo báo Nhân Dân, ta biết tên Ngô Tuấn nhờ bài văn khắc trên chuông chùa Phúc Xá, đúc năm 1690. Còn năm sinh 1019 có trên tấm bia do Nhữ Bá Sĩ soạn vào thế kỉ XIX. Những tư liệu này đều ra đời rất lâu sau khi ông mất, nên chuyện tên họ và năm sinh vẫn còn được bàn thêm.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đi đầu trong cuộc chiến năm 1069",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1069, vua Lý Thánh Tông đem quân đánh Chiêm Thành, nước láng giềng phía nam. Lý Thường Kiệt chỉ huy quân tiên phong, tức đạo quân đi trước. Ông đuổi theo và bắt được vua Chiêm là Chế Củ. Để được thả về, Chế Củ dâng ba châu là Địa Lý, Ma Linh và Bố Chính. Vùng ấy nay ở khoảng Quảng Bình trước đây và bắc Quảng Trị.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người lo cuộc kháng chiến chống Tống",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1072, vua Lý Nhân Tông lên ngôi khi còn nhỏ. Nhà Tống nhân đó ráo riết chuẩn bị đánh Đại Việt. Theo Viện Sử học, Lý Thường Kiệt mời Lý Đạo Thành, vị đại thần đang coi châu Nghệ An, trở về triều cùng lo việc nước. Ông muốn các quan gác lại bất hòa trước khi có chiến tranh.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông cho rằng ngồi chờ giặc đến không bằng ra tay trước. Cuối năm 1075, ông dẫn quân theo đường biển đánh Khâm Châu, Liêm Châu, rồi cùng cánh quân bộ của Tông Đản vây Ung Châu. Trên đường đi, ông cho dán bài văn nói rõ vì sao quân Đại Việt sang đất Tống. Thành Ung Châu bị hạ sau 42 ngày. Rất nhiều người trong thành đã chết. Phá xong kho lương, ông rút quân về.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về nước, ông vừa dựng phòng tuyến vừa dò tin. Viện Sử học kể rằng 200 người Việt đã giả làm nhà sư sang đất Tống, còn dân chài ven biển cũng giúp nghe ngóng. Đầu năm 1077, ông chỉ huy quân dân chặn giặc ở sông Như Nguyệt, rồi chủ động bàn hòa để quân Tống rút về.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tương truyền, ông cho người vào đền bên sông đọc bài thơ Nam quốc sơn hà để cổ vũ quân sĩ. Nhiều người coi ông là tác giả, nhưng hiện chưa có chứng cứ chắc chắn. Viện Sử học cũng ghi bài thơ chưa rõ xuất xứ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mười chín năm ở Thanh Hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau chiến tranh, ông được giao coi trấn Thanh Hóa. Văn bia chùa Báo Ân ghi ông ở đó 19 năm. Năm 1091, vua sai ông đến giải quyết việc chuộc ruộng đất cho con cháu một dòng họ Lê. Ông còn cho dựng chùa Linh Xứng trên núi Ngưỡng Sơn. Bia chùa này do nhà sư Hải Chiếu soạn, kể lại nhiều việc ông làm.",
+          "refs": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1101, ông giữ chức trong cung ở Thăng Long. Hai năm sau, Lý Giác nổi dậy ở Diễn Châu, thuộc Nghệ An ngày nay, vua lại cử ông đi dẹp. Năm 1104, vua Chiêm là Chế Ma Na lấy lại ba châu đã dâng. Ông đem quân vào, buộc Chiêm Thành trả đất. Tháng 6 năm 1105 theo âm lịch, ông qua đời. Vua truy tặng ông tước Việt quốc công, tức phong thêm sau khi mất. Ở làng Ngọ Xá, vùng Hà Trung, Thanh Hóa, nay còn đền thờ ông.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 12, tr. 58–61 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV–VI, tr. 219–221, 235–236, 241, 265–293 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=75"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, các năm 1069–1077, 1101–1105, trang PDF 225–231, 236–237 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=237"
+    },
+    {
+      "id": "s4",
+      "label": "Báo Nhân Dân · Đình Phúc Xá, ngày 10/7/2007, đoạn về bài minh trên chuông chùa · tra 25/12/2026",
+      "url": "https://nhandan.vn/dinh-phuc-xa-post427425.html"
+    },
+    {
+      "id": "s5",
+      "label": "Báo Đại biểu Nhân dân · Đền Linh Xứng, đoạn về bia do Nhữ Bá Sĩ soạn · tra 25/12/2026",
+      "url": "https://daibieunhandan.vn/den-linh-xung-10169189.html"
+    },
+    {
+      "id": "s6",
+      "label": "Phạm Thị Thùy Vinh, Viện Nghiên cứu Hán Nôm · Về tư liệu văn khắc Hán Nôm thời Lý, Tạp chí Hán Nôm, số 6 (121), 2013, tr. 43–50, đoạn về bia chùa Báo Ân và chùa Linh Xứng · Bản lưu trang Khoa Văn học và Ngôn ngữ học, Trường ĐH KHXH&NV TP.HCM · tra 25/12/2026",
+      "url": "https://web.archive.org/web/20201127023604/http://khoavanhoc-ngonngu.edu.vn/nghien-cuu/h%C3%A1n-n%C3%B4m/7625-v%E1%BB%81-t%C6%B0-li%E1%BB%87u-v%C4%83n-kh%E1%BA%AFc-h%C3%A1n-n%C3%B4m-th%E1%BB%9Di-l%C3%BD.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 91, theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 12, đối chiếu Viện Sử học, Đại Việt sử ký toàn thư và nghiên cứu văn bia của Viện Nghiên cứu Hán Nôm. Liên kết các mốc 4, 66, 89. Hồ sơ proposals/bai-doc/91-ly-thuong-kiet.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

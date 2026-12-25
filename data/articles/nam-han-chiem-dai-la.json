@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 129,
+  "title": "Nam Hán chiếm Đại La",
+  "kind": "Sự kiện",
+  "intro": "Chiếm được thành Đại La rồi, vua Nam Hán vẫn dặn các quan rằng dân Giao Châu hay nổi dậy, chỉ có thể ràng buộc lỏng lẻo mà thôi. Giao Châu khi ấy là vùng đồng bằng Bắc Bộ, nơi có thành Đại La. Câu nói được sử cũ ghi lại cho thấy bên thắng trận cũng không chắc giữ được nơi vừa chiếm.",
+  "sections": [
+    {
+      "title": "Nước Nam Hán ở sát biên giới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi nhà Đường mất năm 907, Trung Quốc chia thành nhiều nước nhỏ. Họ Lưu giữ vùng đất phía nam, nay gồm đảo Hải Nam, Quảng Đông và Quảng Tây. Năm 917, họ lập nước riêng, sử gọi là Nam Hán.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nam Hán buôn bán nhiều với phương bắc và thu nhận những người có học chạy loạn đến. Năm 928, họ đẩy lui quân nước Sở ở phía bắc. Khi biên giới ấy tạm yên, vua Nam Hán tính chuyện chiếm nước ta, nơi họ Khúc đã tự cai quản hơn hai mươi năm.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khúc Thừa Mỹ tìm chỗ dựa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người đứng đầu nước ta lúc này là Khúc Thừa Mỹ, con của Khúc Hạo. Năm 919, ông cho sứ giả sang nhà Hậu Lương, triều đại đang nắm miền trung tâm Trung Quốc, xin công nhận mình là Tiết độ sứ. Nhà Hậu Lương đồng ý. Khúc Thừa Mỹ mong dựa vào họ để ngăn Nam Hán.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua Nam Hán rất tức giận khi biết tin. Chỗ dựa của Khúc Thừa Mỹ cũng không bền. Nhà Hậu Lương mất năm 923, bảy năm trước khi quân Nam Hán đánh chiếm Đại La.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mùa thu năm 930",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mùa thu năm 930, quân Nam Hán do Lương Khắc Trinh và Lý Thủ Dung chỉ huy đánh sang. Quân địch mạnh, còn Khúc Thừa Mỹ chưa chuẩn bị đầy đủ, cũng chưa huy động được dân chúng cùng chống giặc. Ông thua trận, bị bắt đưa về Quảng Châu. Thời họ Khúc cầm quyền kết thúc sau 25 năm.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo công trình của Viện Sử học, quân Nam Hán còn đi tiếp xuống châu Ái, nay là Thanh Hóa, rồi châu Hoan, vùng Nghệ An và Hà Tĩnh. Họ đánh sang cả nước Chiêm Thành ở phía nam và lấy nhiều của cải. Vua Nam Hán cử Lý Tiến làm Thứ sử, viên quan đứng đầu Giao Châu, cùng Lương Khắc Trinh giữ thành Đại La.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các bộ sử ghi năm không giống nhau. Đại Việt sử ký toàn thư đặt việc Khúc Thừa Mỹ bị bắt vào năm 923. Việt sử lược và sử Trung Quốc ghi năm 930. Sách giáo khoa và Viện Sử học theo năm 930. Bài này cũng vậy.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chỉ giữ được vùng quanh thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Nam Hán ra sức vơ vét. Nhưng họ chỉ kiểm soát được Đại La và vùng chung quanh. Ở nhiều nơi khác, các hào trưởng, tức người có thế lực trong vùng, và tướng cũ của họ Khúc vẫn giữ đất, giữ quân. Họ Ngô ở Đường Lâm, họ Đinh ở Hoa Lư và họ Dương ở châu Ái đều như vậy. Năm 931, Dương Đình Nghệ từ châu Ái đem quân ra vây Đại La.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 82 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 34–38 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=33"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, các năm 917, 919, 923, trang PDF 103, chú thích 217–218 ở trang PDF 117 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=103"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương I, mục về cuộc đấu tranh giành và giữ nền độc lập đầu thế kỷ X · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 129, bám sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 18, đối chiếu công trình của Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc 127, 128, 130. Hồ sơ proposals/bai-doc/129-nam-han-chiem-dai-la.md lưu căn cứ từng nhận định, chỗ các nguồn lệch nhau và phần cần người có chuyên môn duyệt. Chưa công khai."
+}
