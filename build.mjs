@@ -166,6 +166,7 @@ if(pages){
  for(const path of articleAssets)fs.copyFileSync(path,'docs/'+path)
  for(const name of fs.readdirSync('assets'))if(/^[pt]\d+\.webp$/.test(name))fs.copyFileSync('assets/'+name,'docs/assets/'+name)
  writeFileSync('docs/.nojekyll','')
+ fs.copyFileSync('src/404.html','docs/404.html')
 }
 writeFileSync(pages?'docs/index.html':preview?'draft.html':'index.html',html)
 console.log(data.records.length,'records')
