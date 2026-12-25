@@ -1,0 +1,40 @@
+{
+ "schemaVersion": 1,
+ "id": "hich-tuong-si",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Hịch tướng sĩ",
+ "byline": "Trần Quốc Tuấn · trước cuộc kháng chiến chống quân Nguyên lần thứ hai · nguyên văn chữ Hán",
+ "excerpt": true,
+ "parts": [
+  {
+   "sino": "Dư thường lâm xan vong thực, trung dạ phủ chẩm, thế tứ giao di, tâm phúc như đảo. Thường dĩ vị năng thực nhục tẩm bì, nhứ can ẩm huyết vi hận dã. Tuy dư chi bách thân, cao ư thảo dã; dư chi thiên thi, khỏa ư mã cách, diệc nguyện vi chi.",
+   "vi": "Ta thường đến bữa quên ăn, nửa đêm vỗ gối, nước mắt chan hòa, lòng đau như bị giã. Ta vẫn hận vì chưa thể ăn thịt, nằm da, nuốt gan, uống máu quân giặc. Dẫu trăm thân này bỏ ngoài đồng cỏ, nghìn xác này bọc trong da ngựa, ta cũng vui lòng."
+  }
+ ],
+ "words": [
+  {
+   "word": "Bọc trong da ngựa",
+   "meaning": "ý nói chết ngoài chiến trường."
+  },
+  {
+   "word": "Hịch",
+   "meaning": "bài văn kêu gọi mọi người đứng lên chống giặc."
+  }
+ ],
+ "credit": "Phiên âm theo Ngô Tất Tố, Việt Nam văn học: Văn học đời Trần. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Bản dịch dùng trong nhà trường của đoạn này ở SGK Ngữ văn 8, tập một, tr. 61.",
+ "full": {
+  "label": "Đọc toàn văn, bản dịch Ngô Tất Tố",
+  "url": "https://vi.wikisource.org/wiki/Hịch_tướng_sĩ_(Ngô_Tất_Tố_dịch)"
+ },
+ "sources": [
+  {
+   "label": "Ngô Tất Tố · Việt Nam văn học: Văn học đời Trần, NXB Đại Nam, 1960 · bản chép ở Wikisource tiếng Việt · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Dụ_chư_tỳ_tướng_hịch_văn_(phiên_âm)"
+  },
+  {
+   "label": "Bùi Mạnh Hùng (Tổng Chủ biên) và các tác giả · Sách giáo khoa Ngữ văn 8, tập một, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 60–63 · tra 25/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646"
+  }
+ ]
+}

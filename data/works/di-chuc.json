@@ -1,0 +1,31 @@
+{
+ "schemaVersion": 1,
+ "id": "di-chuc",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Di chúc",
+ "byline": "Hồ Chí Minh · bản công bố năm 1969 · tiếng Việt",
+ "excerpt": true,
+ "parts": [
+  {
+   "text": "Cuối cùng, tôi để lại muôn vàn tình thân yêu cho toàn dân, toàn Đảng, cho toàn thể bộ đội, cho các cháu thanh niên và nhi đồng."
+  },
+  {
+   "text": "Tôi cũng gửi lời chào thân ái đến các đồng chí, các bầu bạn và các cháu thanh niên, nhi đồng quốc tế."
+  },
+  {
+   "text": "Điều mong muốn cuối cùng của tôi là: Toàn Đảng, toàn dân ta đoàn kết phấn đấu, xây dựng một nước Việt Nam hoà bình, thống nhất, độc lập, dân chủ và giàu mạnh, và góp phần xứng đáng vào sự nghiệp cách mạng thế giới."
+  }
+ ],
+ "credit": "Đoạn kết, theo sách Di chúc của Chủ tịch Hồ Chí Minh, NXB Chính trị quốc gia, 1999.",
+ "full": {
+  "label": "Đọc toàn văn",
+  "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/toan-van-di-chuc-cua-chu-tich-ho-chi-minh-cong-bo-nam-1969-109"
+ },
+ "sources": [
+  {
+   "label": "Trang tin điện tử Hồ Chí Minh · Toàn văn Di chúc của Chủ tịch Hồ Chí Minh công bố năm 1969 · tra 25/12/2026",
+   "url": "https://hochiminh.vn/hoc-va-lam-theo-bac/di-chuc/toan-van-di-chuc-cua-chu-tich-ho-chi-minh-cong-bo-nam-1969-109"
+  }
+ ]
+}

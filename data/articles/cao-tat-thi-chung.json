@@ -38,52 +38,7 @@
         },
         {
           "type": "work",
-          "title": "Cáo tật thị chúng",
-          "byline": "Thiền sư Mãn Giác · năm 1096 · nguyên văn chữ Hán, nhan đề do người đời sau đặt",
-          "verse": true,
-          "parts": [
-            {
-              "han": "春去百花落，",
-              "sino": "Xuân khứ bách hoa lạc,",
-              "vi": "Mùa xuân qua, trăm hoa rơi rụng,"
-            },
-            {
-              "han": "春到百花開。",
-              "sino": "Xuân đáo bách hoa khai.",
-              "vi": "Mùa xuân tới, trăm hoa nở ra."
-            },
-            {
-              "han": "事逐眼前過，",
-              "sino": "Sự trục nhãn tiền quá,",
-              "vi": "Việc đời nối nhau trôi qua trước mắt,"
-            },
-            {
-              "han": "老從頭上來。",
-              "sino": "Lão tòng đầu thượng lai.",
-              "vi": "Tuổi già từ trên mái đầu tìm đến."
-            },
-            {
-              "han": "莫謂春殘花落盡，",
-              "sino": "Mạc vị xuân tàn hoa lạc tận,",
-              "vi": "Chớ bảo xuân tàn là hoa rụng hết,"
-            },
-            {
-              "han": "庭前昨夜一枝梅。",
-              "sino": "Đình tiền tạc dạ nhất chi mai.",
-              "vi": "Đêm qua, trước sân, một cành mai."
-            }
-          ],
-          "words": [
-            {
-              "word": "Trăm hoa",
-              "meaning": "muôn loài hoa, không phải đúng một trăm."
-            },
-            {
-              "word": "Mạc vị",
-              "meaning": "chớ bảo, đừng nói rằng."
-            }
-          ],
-          "credit": "Chữ Hán theo Tạp chí Nghiên cứu Phật học. Phiên âm theo Viện Sử học, Lịch sử Việt Nam, tập 2, tr. 304 và Tạp chí Hán Nôm số 2/1994. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Câu 4 có nơi đọc là “Lão tùng đầu thượng lai”.",
+          "workId": "cao-tat-thi-chung",
           "refs": [
             "s1",
             "s3",

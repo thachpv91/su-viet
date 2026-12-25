@@ -14,7 +14,7 @@ Không sửa tệp nào khác. Không commit, không tạo Issue hay PR.
 - `schemaVersion: 1`, `status: "draft"`, `recordId`, `title` (giữ tên bản ghi), `kind` (loại bản ghi), `intro`, `sections`, `sources`, `note`. Không đặt `visibility`. Không đặt `published`.
 - `sections[].blocks[]`: `{"type":"text","text":"…","refs":["s1"]}`. Mỗi đoạn phải có `refs`.
 - Mốc có lược đồ (ghi trong phần giao việc): đặt `"mapId": <ID>` vào phần kể diễn biến, chỉ một phần.
-- Tác phẩm: khối `work` như trong nha-ly.json. Chỉ đăng nguyên văn và phiên âm đã đọc được ở nguồn. Phần nghĩa tự soạn, ghi rõ trong `credit` là do Sử Việt soạn, chờ thẩm định. Không chép bản dịch hiện đại.
+- Tác phẩm: văn bản nằm ở `data/works/<id>.json`, bài đọc chỉ ghi `{"type":"work","workId":"<id>","refs":["s1"]}`. Bản ghi thời kỳ hoặc tác phẩm trỏ tới bằng `workId`. Chỉ đăng nguyên văn và phiên âm đã đọc được ở nguồn. Phần nghĩa tự soạn, ghi rõ trong `credit` là do Sử Việt soạn, chờ thẩm định. Chỉ đăng bản dịch cũ khi đã xác minh người dịch mất trên 50 năm. Quy tắc chọn nguồn và danh sách tác phẩm ở `proposals/tac-pham.md`.
 - `sources[]`: `id`, `label` (cơ quan hoặc tác giả · nhan đề · năm, bản · trang hoặc mục · ngày tra), `url`. Mọi nguồn khai báo đều phải được dùng.
 - Không thêm ảnh.
 

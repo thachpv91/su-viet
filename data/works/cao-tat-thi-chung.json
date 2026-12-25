@@ -1,0 +1,66 @@
+{
+ "schemaVersion": 1,
+ "id": "cao-tat-thi-chung",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Cáo tật thị chúng",
+ "byline": "Thiền sư Mãn Giác · năm 1096 · nguyên văn chữ Hán, nhan đề do người đời sau đặt",
+ "verse": true,
+ "parts": [
+  {
+   "han": "春去百花落，",
+   "sino": "Xuân khứ bách hoa lạc,",
+   "vi": "Mùa xuân qua, trăm hoa rơi rụng,"
+  },
+  {
+   "han": "春到百花開。",
+   "sino": "Xuân đáo bách hoa khai.",
+   "vi": "Mùa xuân tới, trăm hoa nở ra."
+  },
+  {
+   "han": "事逐眼前過，",
+   "sino": "Sự trục nhãn tiền quá,",
+   "vi": "Việc đời nối nhau trôi qua trước mắt,"
+  },
+  {
+   "han": "老從頭上來。",
+   "sino": "Lão tòng đầu thượng lai.",
+   "vi": "Tuổi già từ trên mái đầu tìm đến."
+  },
+  {
+   "han": "莫謂春殘花落盡，",
+   "sino": "Mạc vị xuân tàn hoa lạc tận,",
+   "vi": "Chớ bảo xuân tàn là hoa rụng hết,"
+  },
+  {
+   "han": "庭前昨夜一枝梅。",
+   "sino": "Đình tiền tạc dạ nhất chi mai.",
+   "vi": "Đêm qua, trước sân, một cành mai."
+  }
+ ],
+ "words": [
+  {
+   "word": "Trăm hoa",
+   "meaning": "muôn loài hoa, không phải đúng một trăm."
+  },
+  {
+   "word": "Mạc vị",
+   "meaning": "chớ bảo, đừng nói rằng."
+  }
+ ],
+ "credit": "Chữ Hán theo Tạp chí Nghiên cứu Phật học. Phiên âm theo Viện Sử học, Lịch sử Việt Nam, tập 2, tr. 304 và Tạp chí Hán Nôm số 2/1994. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Câu 4 có nơi đọc là “Lão tùng đầu thượng lai”.",
+ "sources": [
+  {
+   "label": "Thích Nữ Huệ Đàm · Tạp chí Nghiên cứu Phật học · Nội dung tư tưởng và hình thức nghệ thuật của tác phẩm “Cáo tật thị chúng” của thiền sư Mãn Giác, 12/8/2021, mục 1 và 2, dẫn Thơ văn Lý - Trần, tập 1, 1977, tr. 298 · tra 25/12/2026",
+   "url": "https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html"
+  },
+  {
+   "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 303–304 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=111"
+  },
+  {
+   "label": "Thế Anh · Trao đổi ý kiến về từ “nhất chi mai” trong bài thơ “Cáo tật thị chúng”, Tạp chí Hán Nôm, số 2/1994, Viện Nghiên cứu Hán Nôm · Bản lưu ngày 11/9/2026 · tra 25/12/2026",
+   "url": "https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "schemaVersion": 1,
+ "id": "nam-quoc-son-ha",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Nam quốc sơn hà",
+ "byline": "Chưa rõ tác giả · nguyên văn chữ Hán, tên bài do người đời sau đặt",
+ "verse": true,
+ "parts": [
+  {
+   "sino": "Nam quốc sơn hà Nam đế cư,",
+   "vi": "Sông núi nước Nam, vua Nam làm chủ,"
+  },
+  {
+   "sino": "Tiệt nhiên định phận tại thiên thư.",
+   "vi": "Bờ cõi đã định rạch ròi trong sách trời."
+  },
+  {
+   "sino": "Như hà nghịch lỗ lai xâm phạm,",
+   "vi": "Vì sao quân giặc dám sang xâm lấn?"
+  },
+  {
+   "sino": "Nhữ đẳng hành khan thủ bại hư.",
+   "vi": "Rồi chúng bay sẽ thấy mình thua tan."
+  }
+ ],
+ "words": [
+  {
+   "word": "Sách trời",
+   "meaning": "ý nói chủ quyền đã được định sẵn, không ai chối cãi được."
+  }
+ ],
+ "credit": "Phiên âm theo SGK Ngữ văn 8, tập một, tr. 69. Phần nghĩa do Sử Việt soạn, chờ thẩm định. SGK có thêm bản dịch thơ ở tr. 70. Toàn thư chép câu 2 là “phân định”.",
+ "sources": [
+  {
+   "label": "Bùi Mạnh Hùng (Tổng Chủ biên) và các tác giả · Sách giáo khoa Ngữ văn 8, tập một, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 69–70 và 78–79 · tra 25/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646"
+  },
+  {
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, các năm 1070–1079, 1105, 1108, 1117, trang PDF 226–231, 237, 240 · tra 25/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=226"
+  }
+ ]
+}
