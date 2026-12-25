@@ -1,7 +1,7 @@
 // The checklist uses the same in-memory records as the timeline.
 let contributionDialog
 function showContributions(){
- if(!contributionDialog)contributionDialog=createContributionDialog(pack.records,names)
+ if(!contributionDialog)contributionDialog=createContributionDialog(pack.records,names,eraList)
  const page=contributionDialog
  const fit=()=>page.style.top=timelineHeader.getBoundingClientRect().bottom+'px'
  const resize=new ResizeObserver(fit)
@@ -24,7 +24,7 @@ function showContributions(){
  document.addEventListener('keydown',escape,true)
  page.show()
 }
-function createContributionDialog(input,labels){
+function createContributionDialog(input,labels,eras){
  const records=input.filter(r=>r.status!=='draft').sort((a,b)=>a.start-b.start)
  const host=document.createElement('div')
  document.body.append(host)
@@ -37,21 +37,21 @@ function createContributionDialog(input,labels){
 <main>
 <h1 id="contributeTitle">Cùng đóng góp</h1>
 <p>Chọn một thời kỳ để xem các mốc đã có, tìm bài cần viết hoặc giúp đối chiếu bản nháp.</p>
-<h2>Lịch sử Việt Nam <small id="vnCount"></small></h2>
-<div class="progress"><progress aria-label="Thời kỳ có bài đọc"></progress><span></span></div>
+<div class="totals"><button data-to="#vnTitle" id="vnTotal"><strong>Lịch sử Việt Nam</strong></button><button data-to="#worldTitle" id="worldTotal"><strong>Lịch sử thế giới</strong></button></div>
+<div class="legend"><span><i class="done"></i>Đã duyệt</span><span><i class="partial"></i>Bản nháp</span><span><i></i>Mới có tóm tắt</span></div>
+<h2 id="vnTitle">Lịch sử Việt Nam</h2>
 <div class="list" id="vn"></div>
-<h2>Lịch sử thế giới <small id="totalWorld"></small></h2>
+<h2 id="worldTitle">Lịch sử thế giới</h2>
 <div class="list" id="world"></div>
 <details id="new-line"><summary>＋ Đề xuất thêm quốc gia</summary>
 <p>Đề xuất cách phân kỳ và một vài mốc tiêu biểu kèm nguồn qua Pull Request.</p>
 <input id="nation" aria-label="Tên quốc gia" placeholder="Tên quốc gia" maxlength="80"><div id="proposal"></div></details>
-<footer>Thanh tiến độ tính các thời kỳ có ít nhất một bài riêng, kể cả bản nháp. Hình tròn xanh lam biểu thị tóm tắt, hình tròn vàng là bản nháp cần đối chiếu. Dấu ✓ xanh lá chỉ bài đã duyệt. Một nhóm có dấu ✓ khi mọi mốc trong nhóm đều có bài đã duyệt. Một số mốc chỉ cần tóm tắt hoặc liên kết.<p>Đóng góp qua <a href="https://github.com/thachpv91/su-viet/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">hướng dẫn Pull Request</a>. Các ô trạng thái được điền tự động từ dữ liệu.</p></footer>
+<footer>Mỗi thanh cho biết bao nhiêu mốc đã có bài đọc riêng: xanh lá là bài đã duyệt, vàng là bản nháp cần đối chiếu nguồn, xám là mốc mới có tóm tắt. Không phải mốc nào cũng cần bài riêng, một số mốc chỉ cần tóm tắt hoặc liên kết.<p>Đóng góp qua <a href="https://github.com/thachpv91/su-viet/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">hướng dẫn Pull Request</a>. Các ô trạng thái được điền tự động từ dữ liệu.</p></footer>
 </main>
-<div id="hint" role="tooltip" hidden></div>
 `
  root.append(style,dialog)
  dialog.querySelector('#backToTimeline').onclick=()=>dialog.leave()
- dialog.onclose=()=>hideHint()
+ dialog.querySelectorAll('[data-to]').forEach(b=>b.onclick=()=>dialog.querySelector(b.dataset.to).scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}))
  const names=labels.slice()
  names[1]='Thế giới chung'
  const $=s=>dialog.querySelector(s)
@@ -63,39 +63,47 @@ function createContributionDialog(input,labels){
  }
  const year=n=>n<0?-n+' TCN':String(n)
  const approved=r=>r.article?.status==='published'
- function hideHint(){$('#hint').hidden=true}
- dialog.addEventListener('scroll',hideHint,true)
- addEventListener('resize',hideHint)
  dialog.addEventListener('keydown',e=>e.stopPropagation())
- function line(tag,title,range,rows){
-  const group=tag==='summary'
-  const done=rows.every(approved)
+ // Đếm mốc theo tình trạng bài đọc; thanh và chữ cùng lấy từ đây để luôn khớp nhau.
+ function tally(rows){
+  const done=rows.filter(approved).length
   const drafts=rows.filter(r=>r.hasArticleDraft&&!approved(r)).length
   const missing=rows.filter(r=>!r.article&&!r.hasArticleDraft&&!r.summary?.trim()).length
-  const stage=done?'done':drafts?'partial':missing?'empty':'basic'
-  const item=el(tag,null,(group?'':'entry ')+stage)
-  const name=el('span')
-  name.append(title)
-  if(range)name.append(el(group?'span':'small',range,group?'years':''))
-  const mark=el('span',done?'✓':'','check')
-  mark.tabIndex=0;mark.setAttribute('role','img')
-  const status=el('span',null,'status')
-  const label=done?'Đã duyệt':drafts?(group?drafts+' bản nháp':'Bản nháp'):missing?'Thiếu tóm tắt':rows.some(approved)?rows.filter(approved).length+' đã duyệt':'Có tóm tắt'
-  const action=done?'':drafts?'Đối chiếu nguồn':missing?'Viết tóm tắt':group?'Bổ sung bài đọc':rows[0].type==='Giai đoạn'?'Viết tổng quan':'Bổ sung chi tiết'
-  const note=done?'Nội dung đã được duyệt.':drafts?'Đối chiếu từng nhận định với nguồn trước khi trình duyệt.':missing?'Bổ sung tóm tắt và nguồn cho mốc còn thiếu.':group?'Chọn một mốc để viết thêm bối cảnh hoặc liên kết bài liên quan.':'Bạn có thể bổ sung bối cảnh, diễn biến hoặc tài liệu tham khảo.'
-  const desc=(group?rows.length+' mốc · '+rows.filter(r=>r.summary?.trim()).length+' có tóm tắt · '+drafts+' nháp · '+rows.filter(approved).length+' đã duyệt':label)+'\n'+note
-  mark.setAttribute('aria-label',desc)
-  function showHint(){
-   const tip=$('#hint'),rect=mark.getBoundingClientRect()
-   tip.textContent=desc;tip.hidden=false
-   tip.style.left=Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,rect.left-8))+'px'
-   tip.style.top=(rect.top>tip.offsetHeight+16?rect.top-tip.offsetHeight-10:rect.bottom+10)+'px'
+  return {done,drafts,missing,all:rows.length}
+ }
+ function meter({done,drafts,all}){
+  const bar=el('span',null,'meter')
+  bar.setAttribute('aria-hidden','true')
+  for(const [n,cls] of [[done,'done'],[drafts,'partial']])if(n){
+   const part=el('i',null,cls)
+   part.style.width=n/all*100+'%'
+   bar.append(part)
   }
-  mark.onmouseenter=mark.onfocus=showHint
-  mark.onmouseleave=mark.onblur=hideHint
-  status.append(el('b',label))
-  if(action)status.append(el('small',action))
-  item.append(mark,name,status)
+  return bar
+ }
+ function counts({done,drafts,missing,all}){
+  const text=el('span',null,'counts'),parts=[]
+  if(done)parts.push(el('b',done+' đã duyệt','done'))
+  if(drafts)parts.push(el('b',drafts+' bản nháp','partial'))
+  if(missing)parts.push(el('b',missing+' thiếu tóm tắt'))
+  if(!done&&!drafts)parts.unshift('Chưa có bài đọc')
+  parts.forEach((part,i)=>text.append(i?' · ':'',part))
+  text.append((done||drafts?' / ':' · ')+all+'\u00a0mốc')
+  return text
+ }
+ function groupLine(title,range,rows){
+  const n=tally(rows),item=el('summary'),name=el('span',title)
+  if(range)name.append(el('span',range,'years'))
+  item.append(name,counts(n),meter(n))
+  return item
+ }
+ function entryLine(title,info,r){
+  const {done,drafts,missing}=tally([r]),stage=done?'done':drafts?'partial':''
+  const item=el('div',null,'entry'),name=el('span'),status=el('span',null,'status')
+  name.append(title,el('small',info))
+  status.append(el('b',done?'Đã duyệt':drafts?'Bản nháp':missing?'Thiếu tóm tắt':'Có tóm tắt',stage))
+  if(!done)status.append(el('small',drafts?'Đối chiếu nguồn':missing?'Viết tóm tắt':r.type==='Giai đoạn'?'Viết tổng quan':'Bổ sung chi tiết'))
+  item.append(el('i',null,stage),name,status)
   return item
  }
  function actions(title){
@@ -115,22 +123,32 @@ function createContributionDialog(input,labels){
    const g=(r.closesPeriod&&periods.find(g=>g.period.end===r.start))||periods.findLast(g=>g.period.start<=r.start&&g.period.end>=r.start)
    if(g)g.items.push(r);else rest.push(r)
   }
-  if(!country){
-   const n=periods.filter(g=>g.items.some(r=>r.article||r.hasArticleDraft)).length
-   $('progress').max=periods.length;$('progress').value=n
-   $('.progress span').textContent=n+'/'+periods.length+' thời kỳ có bài riêng'
-  }
   if(rest.length)periods.push({period:{title:'Chưa xếp thời kỳ'},items:rest})
+  // Việt Nam gom theo đúng các nhóm trên thanh dòng thời gian; nhóm chỉ có một thời kỳ thì hiện thẳng thời kỳ đó.
+  const eraOf=p=>p.id==null?-1:eras.findLastIndex(([,from])=>from<=p.start)
+  const boxes=new Map()
+  function boxFor(period){
+   const mates=country?[]:periods.filter(g=>eraOf(g.period)===eraOf(period))
+   if(mates.length<2)return root
+   const n=eraOf(period)
+   if(!boxes.has(n)){
+    const d=el('details',null,'era'),box=el('div',null,'periods')
+    const from=mates[0].period.start,to=mates.at(-1).period.end
+    d.append(groupLine(eras[n][0],[/^\d+–\d+$/.test(eras[n][0])?'':year(from)+' – '+year(to),mates.length+'\u00a0thời\u00a0kỳ'].filter(Boolean).join(' · '),mates.flatMap(g=>g.items)),box)
+    root.append(d);boxes.set(n,box)
+   }
+   return boxes.get(n)
+  }
   for(const {period,items} of periods){
    const d=el('details',null,'period'),box=el('div',null,'inside')
    d.id='period-'+(period.id??'other-'+country)
    const range=period.id==null?'':year(period.start)+' – '+year(period.end)
-   d.append(line('summary',period.title,[range,items.length+' mốc'].filter(Boolean).join(' · '),items),box)
+   d.append(groupLine(period.title,range,items),box)
    for(const r of items){
     const label=r===period?'Tổng quan · '+r.title:r.title
     const title=el('button',label)
     if(r.article)title.onclick=()=>{dialog.leave();openReader(r.id)}
-    const entry=line('div',title,'#'+r.id+' · '+(r===period?r.type:year(r.start)+' · '+r.type),[r])
+    const entry=entryLine(title,'#'+r.id+' · '+(r===period?r.type:year(r.start)+' · '+r.type),r)
     entry.id='moc-'+r.id
     box.append(entry)
     if(!r.article){
@@ -141,18 +159,20 @@ function createContributionDialog(input,labels){
      box.append(text)
     }
    }
-   box.append(actions(names[country]+' · '+period.title));root.append(d)
+   box.append(actions(names[country]+' · '+period.title));boxFor(period).append(d)
   }
  }
  function renderLists(){
  $('#vn').replaceChildren();$('#world').replaceChildren()
- $('#vnCount').textContent=records.filter(r=>r.country===0).length+' mốc'
- $('#totalWorld').textContent=records.filter(r=>r.country!==0).length+' mốc'
+ for(const [id,rows] of [['#vnTotal',records.filter(r=>!r.country)],['#worldTotal',records.filter(r=>r.country)]]){
+  const n=tally(rows)
+  $(id).append(meter(n),counts(n))
+ }
  group(0,records.filter(r=>!r.country),$('#vn'))
  for(const n of [...new Set(records.map(r=>r.country))].sort().filter(Boolean)){
   const rows=records.filter(r=>r.country===n)
   const d=el('details'),inside=el('div',null,'inside')
-  d.id='dong-'+n;d.append(line('summary',names[n],rows.length+' mốc',rows),inside)
+  d.id='dong-'+n;d.append(groupLine(names[n],'',rows),inside)
   group(n,rows,inside)
   inside.append(actions('Thêm mốc · '+names[n]));$('#world').append(d)
  }
