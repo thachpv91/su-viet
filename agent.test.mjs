@@ -1,3 +1,4 @@
+import {linkRecords} from './src/links-build.mjs'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import {claim,reservations} from './agent.mjs'
@@ -87,4 +88,20 @@ test('Đúng ranh giới thời kỳ, mốc chuyển tiếp và dòng quốc gia
   assert.deepEqual(tasks.map(t=>t.periodId),[0,1,1,0,null])
   assert.equal(tasks.at(-1).line,'Anh')
   assert.equal(tasks[0].kind,'overview')
+})
+
+test('Liên kết bỏ tên cơ quan, chọn câu đủ nghĩa và ghi đúng nơi trích',()=>{
+ const base={start:1945,end:1945,type:'Sự kiện'}
+ const records=[
+  {...base,id:1,type:'Nhân vật',title:'Hồ Chí Minh'},
+  {...base,id:2,title:'Mốc chỉ dẫn nguồn',summary:'Bảo tàng Hồ Chí Minh ghi 1932, chuyên trang Hồ Chí Minh ghi 1933.'},
+  {...base,id:3,title:'Mốc có bài đọc',article:{sections:[{title:'Tháng Chín',blocks:[{refs:['s1'],text:'Hồ Chí Minh không nghe. Hồ Chí Minh đọc bản Tuyên ngôn trước đông đảo đồng bào.'}]}]}},
+  {...base,id:4,title:'Mốc có lược đồ',campaign:{steps:[{when:'2/9/1945',place:'Ba Đình',text:'Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.'}]}},
+ ]
+ linkRecords(records)
+ assert.equal(records[1].links,undefined)
+ assert.match(records[2].links[0].text,/Tuyên ngôn/)
+ assert.equal(records[2].links[0].at,'Tháng Chín')
+ assert.equal(records[3].links[0].at,'2/9/1945 · Ba Đình')
+ assert.equal(records[3].links[0].step,true)
 })

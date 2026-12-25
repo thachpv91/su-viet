@@ -76,13 +76,13 @@ function linkQuote({link,relation}){
  if(relation)return {text:relation.text,sources:relation.sources}
  if(!link)return null
  const from=db[link.in].record
- return {text:link.text,title:from.article?.title||from.title,draft:from.article?from.article.status==='draft':from.status!=='published',
-  sources:link.refs?from.article.sources.filter(s=>link.refs.includes(s.id)):from.article?.sources||from.sources||[]}
+ return {text:link.text,at:link.at,title:from.article?.title||from.title,draft:from.article?from.article.status==='draft':from.status!=='published',
+  sources:link.step?from.campaign.sources:link.refs?from.article.sources.filter(s=>link.refs.includes(s.id)):from.article?.sources||from.sources||[]}
 }
 function linkRow(l){
  const quote=linkQuote(l),e=db[l.id]
  return '<div class="linkRow '+linkTone(l.label)+'" data-link="'+l.id+'"><button onclick="jump('+l.id+')"><em>'+l.label+'</em><b>'+e.t+'</b><small>'+stamp(e)+'</small></button>'+
-  (quote?'<p>'+(quote.title?'“'+safe(quote.text)+'”':safe(quote.text))+'</p><details><summary>'+(quote.title?'Trích bài '+safe(quote.title)+(quote.draft?' · Chờ thẩm định':''):'Nguồn')+'</summary>'+citations(quote.sources)+'</details>':'')+'</div>'
+  (quote?(quote.at?'<small class="linkAt">'+safe(quote.at)+'</small>':'')+'<p>'+(quote.title?'“'+safe(quote.text)+'”':safe(quote.text))+'</p><details><summary>'+(quote.title?'Trích bài '+safe(quote.title)+(quote.draft?' · Chờ thẩm định':''):'Nguồn')+'</summary>'+citations(quote.sources)+'</details>':'')+'</div>'
 }
 function linkSection(e){
  if(e.type==='Giai đoạn')return ''
@@ -95,7 +95,7 @@ function readerLinks(e){
  if(e.type==='Giai đoạn')return ''
  return listedLinks(e).filter(l=>!l.relation).map(l=>{
   const quote=linkQuote(l)
-  return '<button class="jump" data-record="'+l.id+'"><small>'+l.label+' · '+stamp(db[l.id])+'</small>'+db[l.id].t+'</button>'+(quote?'<p>“'+safe(quote.text)+'”</p>':'')
+  return '<button class="jump" data-record="'+l.id+'"><small>'+l.label+' · '+stamp(db[l.id])+'</small>'+db[l.id].t+'</button>'+(quote?'<p>'+(quote.at?safe(quote.at)+': ':'')+'“'+safe(quote.text)+'”</p>':'')
  }).join('')
 }
 function heatLink(event,on){
