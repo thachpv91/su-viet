@@ -169,7 +169,7 @@ function updateYearContext({line,year,groups}){
  if(box.dataset.key===key)return
  box.dataset.key=key
  const labels=list=>list.map(item=>safe(item.title)).join(' · ')
- box.innerHTML='<div class="yearHeading"><strong>'+fmt(year)+'</strong><button class="compareYear" onclick="chooseContemporary()">Cùng thời</button></div>'+
+ box.innerHTML='<div class="yearHeading"><strong>'+fmt(year)+'</strong></div>'+
   (periods.length?'<b>'+labels(periods)+'</b>':'')+
   (kings.length?'<div>'+labels(kings)+'</div>':'')+
   events.map(item=>'<button class="yearEvent" onclick="detail('+item.id+')">'+safe(item.title)+'</button>').join('')
@@ -177,13 +177,61 @@ function updateYearContext({line,year,groups}){
 
 // The return point belongs to this comparison only, never to a shared URL.
 let comparisonOrigin=null
-function chooseContemporary(){
- const choices=[1,2,3,4].map(r=>{
-  const phases=db.filter(e=>e.r===r&&e.type==='Giai đoạn'&&containsYear(e,year))
-  const label=phases.map(e=>safe(e.t)).join(' · ')||'Chưa có thông tin thời kỳ'
-  return '<button class="item" onclick="compareWith('+r+')">'+safe(names[r])+'<small>'+label+'</small></button>'
- })
- show('Cùng thời · '+fmt(year),choices.join(''))
+// Dải Cùng thời nằm dưới thước năm, vẽ lại cùng trục nên luôn theo năm và khoảng đang xem.
+let contemporaryOpen=false
+// Thứ tự chung cho mọi nơi: Thế giới, Trung Quốc rồi các nước khác.
+const contemporaryOrder=[1,2,3,4]
+// Mỗi dòng một ô: tên nước ở trên, thời kỳ ở dưới. Ô nào không đủ chỗ thì gộp vào "+N".
+const contemporaryCells=list=>list.length?list.map(c=>'<span class="nowCell" style="--ink:'+c.color+'" title="'+safe(c.name+' · '+c.title)+'"><small>'+safe(c.name)+'</small><b>'+safe(c.title)+'</b></span>').join('')+'<span class="nowMore" hidden></span>':'<span>Chưa có dữ liệu cho năm này</span>'
+function fitContemporary(line){
+ const cells=line?[...line.querySelectorAll('.nowCell')]:[],more=line?.querySelector('.nowMore')
+ if(!more||!line.clientWidth)return
+ for(let n=cells.length-1;n>1&&line.scrollWidth>line.clientWidth;n--){
+  cells[n].hidden=true
+  more.hidden=false
+  more.textContent='+'+(cells.length-n)
+ }
+ if(line.scrollWidth<=line.clientWidth)return
+ // Khung hẹp vẫn giữ hai ô ưu tiên: nhường chỗ của "+N", chỉ ô dài mới co lại.
+ more.hidden=true
+ for(const cell of cells)cell.style.flexShrink=cell.offsetWidth>100?1:0
+ line.classList.add('tight')
+}
+const contemporaries=y=>contemporaryOrder.map(r=>({r,phases:db.filter(e=>e.r===r&&e.type==='Giai đoạn'&&containsYear(e,y))}))
+const contemporaryHeight=()=>solo()&&rows[0]===0?contemporaryOpen?44+4*30:44:0
+function setContemporary(open){
+ contemporaryOpen=open
+ draw()
+ chart.querySelector('.ctToggle')?.focus({preventScroll:true})
+}
+function contemporaryBand(w,x){
+ if(!contemporaryHeight())return ''
+ const now=contemporaries(year),toggle=' onclick="setContemporary('+!contemporaryOpen+')"'
+ const line=contemporaryOpen?'':contemporaryCells(now.filter(c=>c.phases.length).map(({r,phases})=>({name:names[r],color:colors[r],title:phases.map(e=>e.record.title).join(', ')})))
+ const tracks=!contemporaryOpen?'':now.map(({r,phases})=>{
+  const bars=db.filter(e=>e.r===r&&e.type==='Giai đoạn'&&e.b>start&&e.a<end).map(e=>{
+   const a=Math.max(0,x(e.a)),size=Math.min(w,x(e.record.ongoing?end:e.b))-a
+   return size<1?'':'<span class="ctEra'+(phases.includes(e)?' now':'')+'" title="'+safe(e.record.title)+' · '+stamp(e)+'" style="left:'+a+'px;width:'+size+'px">'+(size>44?e.t:'')+'</span>'
+  }).join('')
+  const mark=year>=start&&year<=end?'<i style="left:'+x(year)+'px"></i>':''
+  return '<div class="row ctRow" style="--ink:'+colors[r]+'"><div class="label">'+
+   (phases.length?'<button onclick="compareWith('+r+')" title="Đặt cạnh Việt Nam trên trục">'+safe(names[r])+'<u> ›</u></button>':'<span>'+safe(names[r])+'</span>')+
+   '</div><div class="plot">'+(bars||'<em>Chưa có dữ liệu trong khoảng này</em>')+mark+'</div></div>'
+ }).join('')
+ return '<div class="ctBand"><div class="ctHead"><button class="ctToggle" aria-expanded="'+contemporaryOpen+'"'+toggle+'>Cùng thời <i></i></button>'+
+  '<button class="ctLine" tabindex="-1"'+toggle+'><strong>'+fmt(year)+'</strong>'+line+'</button></div>'+tracks+'</div>'
+}
+// Các dòng khác ở năm của bài, để thước năm trong panel và trang đọc tự vẽ.
+function contemporaryLines(e){
+ return [0,...contemporaryOrder].filter(r=>r!==e.r).map(r=>({
+  name:names[r],color:colors[r],compare:e.r===0&&(()=>compareFromReader(e.id,r)),
+  phases:db.filter(p=>p.r===r&&p.type==='Giai đoạn').map(p=>({title:p.record.title,start:p.a,end:p.record.ongoing?MAX+1:p.b,when:stamp(p),now:containsYear(p,e.a)}))
+ }))
+}
+function compareFromReader(id,line){
+ rows=[0]
+ jump(id)
+ compareWith(line)
 }
 
 function compareWith(line){
@@ -216,5 +264,5 @@ function returnToVietnam(){
   article.scrollTop=origin.articleTop
  }else $('overviewPane').scrollTop=origin.panelTop
  $('lanes').scrollTop=origin.lanesTop
- document.querySelector(origin.selected>=0?'#article .compareYear':'#yearContext .compareYear')?.focus({preventScroll:true})
+ chart.querySelector('.ctToggle')?.focus({preventScroll:true})
 }

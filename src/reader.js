@@ -20,7 +20,6 @@ function closeReader(){
  headerSize.disconnect()
  inlineMaps.disconnect()
  stopRuler?.()
- $('discover').inert=false
  $('workspace').inert=false
  $('signature').inert=false
  readerDialog.close()
@@ -112,19 +111,20 @@ function openReader(id,story=false,section=-1){
  if(!story&&!article&&(e.type==='Giai đoạn'||e.type==='Vua')){
   for(const [title,group] of within(e))add(title,jumpList(group))
  }
+ add('Mục liên quan',readerLinks(e))
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
  const range=c?.span.match(/^(\d+)–(\d+)$/)
  const timeline={title:article?.title||r.title,start:range?Number(range[1]):e.a,end:range?Number(range[2]):e.b,...article?.period}
  if(!range&&!article?.period)timeline.label=r.dateLabel||((r.approximate?'≈ ':'')+fmt(e.a)+(e.a===e.b?'':' – '+(r.ongoing?'nay':fmt(e.b))))
  readerDialog.innerHTML=`<header><button autofocus class="back">‹ Quay lại</button><a target="_blank" rel="noopener" href="https://github.com/thachpv91/su-viet/blob/HEAD/CONTRIBUTING.md">Hướng dẫn góp bài qua PR ↗</a></header>
- <main><button class="ruler"></button>
+ <main><div class="ruler"></div>
  <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${article?(article.status==='draft'?' · Bản nháp · Chờ thẩm định':''):r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
  <h1 id="readerTitle" class="pageTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
  ${article?periodPhotos(e):''}
  <div class="layout"><article>${content.map(({title,body})=>`<section tabindex="-1"><h2>${title}</h2>${body}</section>`).join('')}</article>
  <details open class="toc"><summary>Mục lục</summary>${content.map(({title},i)=>`<button><small>${String(i+1).padStart(2,'0')}</small>${title}</button>`).join('')}</details></div></main>`
  const get=s=>readerDialog.querySelector(s)
- get('.back').onclick=get('.ruler').onclick=closeReader
+ get('.back').onclick=closeReader
  readerDialog.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
  readerDialog.onclick=ev=>{
   if(ev.target.closest('button[data-map],[data-turn]'))return inlineMapClick(ev)
@@ -162,11 +162,10 @@ function openReader(id,story=false,section=-1){
  readerDialog.show()
  if(side.hidden||selected!==id)trackContent(id)
  syncOverview()
- $('discover').inert=true
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0
- stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record))
+ stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record),nearbyMoments(e),{back:closeReader,others:e.a===e.b&&e.r<5?contemporaryLines(e):null,browse:e.r===0&&browseMoments,pick:i=>{jump(i);openReader(i)}})
  buttons[section]?.click()
  readerDialog.onscroll()
 }

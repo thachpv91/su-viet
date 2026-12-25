@@ -1,5 +1,6 @@
 import {existsSync,readdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {enhance} from './src/depth-build.mjs'
+import {linkRecords} from './src/links-build.mjs'
 import assert from 'node:assert/strict'
 const data=JSON.parse(readFileSync('data/history.json','utf8'))
 assert.equal(data.schemaVersion,1)
@@ -76,6 +77,7 @@ if(existsSync('data/articles')){
   record.article={status:a.status,title:a.title,photos:a.photos,photoNote:a.photoNote,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
  }
 }
+linkRecords(data.records)
 data.notes=JSON.parse(readFileSync('data/ghi-chu.json','utf8')).notes
 for(const n of data.notes){
  assert(n.terms.length&&n.terms.every(t=>/^[\p{L} ]+$/u.test(t))&&n.note&&n.sources.length)
@@ -120,6 +122,8 @@ const html=readFileSync('src/template.html','utf8')
  .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
  .replace('DISCOVER_CSS',()=>readFileSync('src/discover.css','utf8'))
  .replace('DISCOVER_JS',()=>readFileSync('src/discover.js','utf8'))
+ .replace('LINKS_CSS',()=>readFileSync('src/links.css','utf8'))
+ .replace('LINKS_JS',()=>readFileSync('src/links.js','utf8'))
  .replace('OVERVIEW_CSS',()=>readFileSync('src/overview.css','utf8'))
  .replace('SHARE_JS',()=>readFileSync('src/share.js','utf8'))
  .replace('OVERVIEW_JS',()=>readFileSync('src/overview.js','utf8'))

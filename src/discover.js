@@ -1,46 +1,24 @@
-// A chronological reading view. Keep the timeline mounted for existing deep links.
-const discovery=$('discover')
+// Mốc sự kiện dùng cho thước năm, danh sách thời kỳ và tìm kiếm.
 const searchRecords=db.filter(Boolean)
 const moments=searchRecords.filter(e=>e.r===0&&e.type==='Sự kiện'&&e.a===e.b)
  .sort((a,b)=>a.a-b.a||a.id-b.id)
-function showMoment(){
- const hash=location.hash
- const event=hash?moments.find(e=>hash==='#moc-'+e.id):moments.find(e=>e.a===1288)
- discovery.hidden=!event
- if(!event)return false
- modal.close()
- closeReader()
- const pos=moments.indexOf(event)
- const photo=firstPhoto(event)
- const period=periodOf(event)
- const rulers=db.filter(e=>e.r===0&&e.type==='Vua'&&e.a<=event.a&&event.a<=e.b)
- const context=[period&&safe(period.t),rulers.length===1&&safe(rulers[0].t)].filter(Boolean).join(' · ')
- const from=Math.max(0,Math.min(pos-2,moments.length-5))
- const links=moments.slice(from,from+5).map(e=>
-  '<a href="#moc-'+e.id+'" '+(e===event?'aria-current="page"':'')+'><span>'+stamp(e)+'</span><b>'+safe(e.t)+'</b></a>').join('')
- discovery.innerHTML=`
-  <div class="discoverWrap">
-   <div class="discoverIntro">
-    <div class="momentDate">${stamp(event)}</div>
-    <div class="momentContext">${context}</div>
-    <h1 tabindex="-1">${safe(event.t)}</h1>
-    <p>${safe(event.record.summary)}</p>
-    <div class="momentActions">
-     <button onclick="openReader(${event.id})">Đọc chi tiết →</button>
-     <button onclick="showOnTimeline(${event.id})">Xem trên trục năm</button>
-    </div>
-   </div>
-   ${photo?'<figure><img alt="'+safe(photo.caption)+'" src="'+photoURL(photo.id)+'"><figcaption>'+safe(photo.caption)+'</figcaption></figure>':''}
-   <div class="momentList"><div class="momentHeading"><h2>Các mốc sự kiện</h2><button onclick="browseMoments()">Chọn thời kỳ ▾</button></div>${links}</div>
-  </div>`
- discovery.scrollTop=0
- if(hash)discovery.querySelector('h1').focus({preventScroll:true})
- return true
+// Hai mốc trước, bài đang đọc và hai mốc sau trên cùng dòng lịch sử.
+function nearbyMoments(e){
+ if(e.a!==e.b)return []
+ const list=searchRecords.filter(x=>x===e||x.r===e.r&&x.type==='Sự kiện'&&x.a===x.b)
+  .sort((a,b)=>a.a-b.a||a.id-b.id)
+ const from=Math.max(0,Math.min(list.indexOf(e)-2,list.length-5))
+ return list.slice(from,from+5).map(x=>({id:x.id,year:x.a,when:stamp(x),title:x.record.title,current:x===e}))
 }
-function showOnTimeline(id){
- const y=db[id].a
- const a=limit(y-60,MIN,MAX-120)
- location.hash='view=1&rows=0&from='+a+'&to='+(a+120)+'&year='+y+'&panel='+(innerWidth<=800?'closed':'open')
+let stopPanelRuler
+function mountPanelRuler(e){
+ stopPanelRuler?.()
+ stopPanelRuler=null
+ const root=article.querySelector('.ruler'),near=nearbyMoments(e)
+ root.hidden=near.length<2
+ if(root.hidden)return
+ const periods=db.filter(x=>x.r===e.r&&x.type==='Giai đoạn').sort((a,b)=>a.a-b.a).map(x=>x.record)
+ stopPanelRuler=mountRuler(root,{title:e.record.title,start:e.a,end:e.b},periods,near,{pick:jump,others:contemporaryLines(e),browse:e.r===0&&browseMoments})
 }
 
 function browseMoments(){
@@ -59,7 +37,7 @@ function browseMoments(){
 const normalizeSearch=text=>text.trim().toLowerCase().normalize('NFD')
  .replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
 function find(value){
- const q=normalizeSearch(value),results=$('results')
+ const q=normalizeSearch(value).replace(/^nam\s+(?=-?\d)/,''),results=$('results')
  if(!q){
   results.innerHTML='<p>Thử tìm theo tên hoặc năm</p>'+['Bạch Đằng','Nhà Trần','1288','208 TCN'].map(label=>
    '<button class="suggestion">'+label+'</button>').join('')
