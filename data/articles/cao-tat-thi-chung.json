@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 97,
+  "title": "Cáo tật thị chúng",
+  "kind": "Văn học",
+  "intro": "Cuối tháng 11 âm lịch năm 1096, thiền sư Mãn Giác báo cho học trò biết mình đang ốm. Rồi ông đọc cho họ nghe sáu câu ngắn về hoa rụng, hoa nở và một cành mai. Đọc xong ít lâu, ông qua đời.",
+  "sections": [
+    {
+      "title": "Nhà sư trong triều Lý",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mãn Giác tên là Lý Trường, sinh năm 1052. Cha ông, Lý Hoài Tố, làm quan và từng đi sứ sang nhà Tống. Lý Trường học giỏi cả sách Nho và sách Phật, được vua Lý Nhân Tông chọn vào cung. Sau đó ông đi tu, có nhiều học trò. Vua cho dựng chùa Giáo Nguyên cạnh cung điện, mời ông đến ở để hỏi về đạo Phật và bàn việc nước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông mất ở tuổi 45, tính theo tuổi ta. Mãn Giác là tên vua ban sau khi ông qua đời.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bài kệ sáu câu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lời ông để lại là một bài kệ. Kệ là những câu thơ ngắn của nhà Phật, giúp người nghe dễ nhớ điều được dạy. Nhiều thiền sư đọc kệ trước khi mất để dặn học trò.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Cáo tật thị chúng",
+          "byline": "Thiền sư Mãn Giác · năm 1096 · nguyên văn chữ Hán, nhan đề do người đời sau đặt",
+          "verse": true,
+          "parts": [
+            {
+              "han": "春去百花落，",
+              "sino": "Xuân khứ bách hoa lạc,",
+              "vi": "Mùa xuân qua, trăm hoa rơi rụng,"
+            },
+            {
+              "han": "春到百花開。",
+              "sino": "Xuân đáo bách hoa khai.",
+              "vi": "Mùa xuân tới, trăm hoa nở ra."
+            },
+            {
+              "han": "事逐眼前過，",
+              "sino": "Sự trục nhãn tiền quá,",
+              "vi": "Việc đời nối nhau trôi qua trước mắt,"
+            },
+            {
+              "han": "老從頭上來。",
+              "sino": "Lão tòng đầu thượng lai.",
+              "vi": "Tuổi già từ trên mái đầu tìm đến."
+            },
+            {
+              "han": "莫謂春殘花落盡，",
+              "sino": "Mạc vị xuân tàn hoa lạc tận,",
+              "vi": "Chớ bảo xuân tàn là hoa rụng hết,"
+            },
+            {
+              "han": "庭前昨夜一枝梅。",
+              "sino": "Đình tiền tạc dạ nhất chi mai.",
+              "vi": "Đêm qua, trước sân, một cành mai."
+            }
+          ],
+          "words": [
+            {
+              "word": "Trăm hoa",
+              "meaning": "muôn loài hoa, không phải đúng một trăm."
+            },
+            {
+              "word": "Mạc vị",
+              "meaning": "chớ bảo, đừng nói rằng."
+            }
+          ],
+          "credit": "Chữ Hán theo Tạp chí Nghiên cứu Phật học. Phiên âm theo Viện Sử học, Lịch sử Việt Nam, tập 2, tr. 304 và Tạp chí Hán Nôm số 2/1994. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Câu 4 có nơi đọc là “Lão tùng đầu thượng lai”.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hoa rụng, hoa nở và cành mai",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hai câu đầu nói về vòng quay của mùa xuân. Tác giả kể hoa rụng trước, hoa nở sau, nên sau cảnh tàn lại có cảnh tươi. Hai câu tiếp chuyển sang con người. Việc đời cứ trôi qua, còn tuổi già hiện lên trên mái đầu đã bạc. Hoa có thể nở lại, nhưng người thì già đi.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến hai câu cuối, lời thơ dài ra, từ năm chữ thành bảy chữ. Nhà sư bảo học trò đừng nghĩ xuân tàn là hoa rụng hết, rồi chỉ vào một cành mai trước sân. Câu cuối không có chữ nào nghĩa là “nở”. Người đọc tự hình dung bông hoa mới.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người theo đạo Phật thường hiểu hoa nở, hoa rụng là những thứ luôn thay đổi, còn cành mai là điều bền lâu mà người tu hành nhận ra. Người khác lại thấy ở đó niềm vui sống và lòng tin vào cuộc đời. Cũng từng có ý kiến coi “nhất chi mai” là tên một loài cây. Tác giả Thế Anh trên Tạp chí Hán Nôm năm 1994 không đồng ý, vì trong thơ xưa cụm từ này chỉ có nghĩa là một cành mai.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhan đề từ đâu mà có",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cáo tật nghĩa là báo mình có bệnh. Thị chúng nghĩa là dạy bảo mọi người, ở đây là các học trò. Mãn Giác không đặt tên cho bài kệ. Sách Thiền uyển tập anh, sách chép chuyện các thiền sư, ghi rằng vào cuối tháng 11, ông báo bệnh, dặn mọi người rồi đọc kệ. Người đời sau lấy chính mấy chữ kể hoàn cảnh ấy làm nhan đề.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Thích Nữ Huệ Đàm · Tạp chí Nghiên cứu Phật học · Nội dung tư tưởng và hình thức nghệ thuật của tác phẩm “Cáo tật thị chúng” của thiền sư Mãn Giác, 12/8/2021, mục 1 và 2, dẫn Thơ văn Lý - Trần, tập 1, 1977, tr. 298 · tra 25/12/2026",
+      "url": "https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html"
+    },
+    {
+      "id": "s2",
+      "label": "Tạp chí Nghiên cứu Phật học · Tìm hiểu về thể loại Kệ Phật giáo, đoạn dẫn Từ điển bách khoa Việt Nam, tập 2, tr. 472 · tra 25/12/2026",
+      "url": "https://tapchinghiencuuphathoc.vn/tim-hieu-ve-the-loai-ke-phat-giao.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 303–304 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=111"
+    },
+    {
+      "id": "s4",
+      "label": "Thế Anh · Trao đổi ý kiến về từ “nhất chi mai” trong bài thơ “Cáo tật thị chúng”, Tạp chí Hán Nôm, số 2/1994, Viện Nghiên cứu Hán Nôm · Bản lưu ngày 11/9/2026 · tra 25/12/2026",
+      "url": "https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 97, đối chiếu Viện Sử học, Tạp chí Hán Nôm và Tạp chí Nghiên cứu Phật học. Phần nghĩa của bài kệ do AI soạn, cần người biết Hán văn duyệt. Liên kết các mốc 4, 66. Hồ sơ proposals/bai-doc/97-cao-tat-thi-chung.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

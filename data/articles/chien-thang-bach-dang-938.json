@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 131,
+  "title": "Chiến thắng Bạch Đằng",
+  "kind": "Sự kiện",
+  "intro": "Ở vùng cửa sông Bạch Đằng, mực nước lúc triều cao nhất và lúc thấp nhất chênh nhau tới 2–3 mét. Cuối năm 938, Ngô Quyền dùng khoảng chênh ấy để đánh thuyền chiến Nam Hán. Nước cao thì che cọc, nước thấp thì cọc chặn thuyền.",
+  "sections": [
+    {
+      "title": "Nam Hán đánh sang lần thứ hai",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 937, Kiều Công Tiễn giết Dương Đình Nghệ để đoạt chức Tiết độ sứ, chức của người đứng đầu nước ta khi đó. Ngô Quyền, con rể của Dương Đình Nghệ, đem quân từ châu Ái, nay là Thanh Hóa, ra Đại La hỏi tội. Phía Kiều Công Tiễn thì cho người sang Nam Hán xin quân cứu.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua Nam Hán là Lưu Cung muốn nhân dịp này chiếm lại nước ta. Ông giao thuyền chiến cho con trai là Hoằng Tháo, còn mình đóng quân ở Hải Môn, gần biên giới, để tiếp ứng. Theo sử cũ, viên quan Tiêu Ích can rằng đường biển xa và nguy hiểm, Ngô Quyền lại tài giỏi, nên phải đi thật thận trọng. Vua không nghe. Trước khi thuyền Nam Hán tới, Ngô Quyền đã diệt Kiều Công Tiễn. Quân Nam Hán không còn người giúp ở bên trong.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn cửa sông để chặn thuyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký toàn thư kể Ngô Quyền bàn kế với các tướng. Ông cho rằng quân Hoằng Tháo đi xa đã mệt, lại vừa mất người giúp. Chỗ mạnh của họ là thuyền chiến, nên quân ta phải tìm cách không cho thuyền chạy thoát.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân ta vót nhọn những cây gỗ lớn, bịt sắt ở đầu rồi đóng xuống vùng cửa sông Bạch Đằng, nay nằm giữa Quảng Ninh và Hải Phòng. Đây là đường thủy thuận lợi từ biển vào nước ta. Xung quanh có nhiều gò, bãi và đầm lầy để giấu quân. Quân thủy và quân bộ chờ sẵn ở hai bên bờ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nước lên che cọc, nước xuống chặn thuyền",
+      "mapId": 131,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thủy triều là hiện tượng nước biển dâng lên rồi hạ xuống hằng ngày. Khi triều lên, thuyền từ biển theo nước đi vào sông. Nước cao phủ kín đầu cọc nên người trên thuyền không biết bên dưới có gì. Khi triều xuống, mặt nước hạ thấp, cọc nhô lên ngay trên đường quay ra biển.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vì vậy, Ngô Quyền phải chọn đúng lúc. Nhử địch khi nước thấp thì cọc lộ ra, họ có thể tránh. Để địch quay ra sớm, lúc nước còn cao, thì thuyền của họ lại lướt qua trên đầu cọc. Quân ta phải nhử thuyền địch vào khi triều lên, rồi giữ chân họ ở phía trong cho tới khi nước rút.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 938, trận đánh diễn ra theo kế ấy. Lúc triều lên, đội thuyền nhẹ của ta ra đánh, rồi giả thua chạy vào. Hoằng Tháo cho quân đuổi theo, vượt qua bãi cọc. Khi nước rút, quân mai phục đổ ra đánh. Thuyền Nam Hán quay đầu chạy thì mắc vào cọc, nhiều chiếc thủng hoặc lật. Theo Toàn thư, hơn một nửa quân Nam Hán chết đuối, Hoằng Tháo bị bắt rồi bị giết. Trận đánh kết thúc trong một ngày. Vua Nam Hán chưa kịp cứu con, phải thu quân còn lại rút về.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trận thắng này chấm dứt thời Bắc thuộc, tức hơn một nghìn năm nước ta bị các triều đại phương Bắc cai trị. Mùa xuân năm sau, Ngô Quyền xưng vương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Điều ta chưa biết chắc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bãi cọc năm 938 nằm chính xác ở đâu? Sách cổ của ta và Trung Quốc chỉ ghi là ở cửa biển Bạch Đằng. Vùng này rất rộng, bờ biển và lòng sông đã thay đổi nhiều sau hơn một nghìn năm. Vì thế, lược đồ chỉ giúp em hình dung vùng diễn ra trận đánh. Năm 2019, các nhà khảo cổ khai quật bãi cọc Cao Quỳ ở Hải Phòng. Cọc ở đó thuộc thế kỷ XIII, được gắn với trận Bạch Đằng năm 1288 thời Trần, không phải trận của Ngô Quyền.",
+          "refs": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Số quân cũng chưa rõ. Nhà sử học Lê Văn Hưu viết rằng Ngô Quyền phá “trăm vạn quân” Nam Hán, tức một triệu người. Con số ấy nằm trong lời khen chiến thắng. Đoạn Toàn thư kể trận đánh không ghi mỗi bên có bao nhiêu quân, bao nhiêu thuyền.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 83–85 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 41–57 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=46"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, các năm 937–939, trang PDF 104–106 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=104"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương I, mục về tư tưởng quân sự trong giai đoạn bảo vệ nền độc lập đầu thế kỷ X, đoạn về trận Bạch Đằng · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+      "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+    },
+    {
+      "id": "s5",
+      "label": "Đào Ngọc Hùng (Tổng Chủ biên kiêm Chủ biên phần Địa lí) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 21, mục Thủy triều, tr. 165 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia · Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288, các đoạn về địa hình cửa sông, niên đại và nhận định của Viện Khảo cổ học · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3127/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 131, bám sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 18, đối chiếu công trình của Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc 127, 130, 164. Hồ sơ proposals/bai-doc/131-chien-thang-bach-dang-938.md lưu căn cứ từng nhận định, chỗ các nguồn lệch nhau và phần cần người có chuyên môn duyệt. Chưa công khai."
+}

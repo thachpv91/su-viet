@@ -5,6 +5,7 @@ const readerRoot=readerHost.attachShadow({mode:'open'})
 const readerStyle=document.createElement('style')
 readerStyle.textContent=READER_STYLE
 const readerDialog=document.createElement('dialog')
+readerDialog.className='page'
 readerDialog.setAttribute('aria-labelledby','readerTitle')
 readerRoot.append(readerStyle,readerDialog)
 const readerOpen=()=>readerDialog.open
@@ -17,6 +18,7 @@ let stopRuler
 function closeReader(){
  if(!readerOpen())return
  headerSize.disconnect()
+ inlineMaps.disconnect()
  stopRuler?.()
  $('workspace').inert=false
  $('signature').inert=false
@@ -31,14 +33,16 @@ timelineHeader.addEventListener('click',event=>{
 },true)
 READER_RULER
 READER_GALLERY
+READER_MAP
+READER_WORK
 
-function openReader(id,story=false){
+function openReader(id,story=false,section=-1){
  readerDialog.dataset.record=String(id)
  readerDialog.dataset.story=story?'1':'0'
  closeReader()
  const e=db[id],r=e.record,c=r.campaign
  const periods=db.filter(x=>x.r===e.r&&x.type==='Giai đoạn').sort((a,b)=>a.a-b.a)
- const context=periods.find(x=>relatedYear(x,e))
+ const context=periodOf(e)
  const content=[]
  const article=r.article
  const refs=new Map()
@@ -77,20 +81,8 @@ function openReader(id,story=false){
   add('Nhìn lại thời kỳ',paragraphs.concat([r.politics,r.people,r.events].filter(Boolean).map(weave)).join(''))
  }else if(article){
   addRefs(article.sources.map((s,i)=>({...s,label:'['+(i+1)+'] '+s.label})))
-  const numbers=new Map(article.sources.map((s,i)=>[s.id,i+1]))
-  for(const section of article.sections){
-   const body=section.blocks.map(b=>{
-    if(b.type==='step')return `<div class="step"><small>${safe(b.when)}</small><h3>${safe(b.title)}</h3>${b.paragraphs.map(p=>para(p.text)).join('')}</div>`
-    const links=(b.refs||[]).map(key=>{
-     const n=numbers.get(key),src=article.sources[n-1]
-     return '<a href="'+safe(src.url)+'" target="_blank" rel="noopener" title="'+safe(src.label)+'" aria-label="'+safe(src.label)+'">['+n+']</a>'
-    }).join(' ')
-    return '<p>'+safe(b.text)+(links?' <sup>'+links+'</sup>':'')+'</p>'
-   }).join('')
-   const campaign=db[section.mapId]?.record.campaign
-   add(safe(section.title),body+(campaign?'<button class="map" data-map="'+section.mapId+'">Lược đồ '+safe(campaign.span)+' · '+safe(campaign.title)+' ↗</button>':''))
-  }
-  if(c&&!article.sections.some(s=>s.mapId===id))add('Lược đồ','<button class="map" data-map="'+id+'">Xem lược đồ</button>')
+  for(const {title,body} of articleSections(article))add(title,body)
+  if(c&&!article.sections.some(s=>s.mapId===id))add('Lược đồ',inlineMap(id))
  }else{
   if(context&&context!==e){
    add('Bối cảnh · '+context.t,para(context.record.summary)+jumpList([context]))
@@ -103,7 +95,7 @@ function openReader(id,story=false){
   add('Sự kiện chính',para(r.events))
   if(c){
    addRefs(c.sources)
-   add('Diễn biến',`<button class="map">Xem lược đồ</button>`+c.steps.map(step=>
+   add('Diễn biến',inlineMap(id,false)+c.steps.map(step=>
     `<div class="step"><small>${safe(step.when)}</small><h3>${safe(step.place)}</h3>${para(step.text)}</div>`).join(''))
   }
   if(r.relations?.length)add('Quan hệ nhân vật',r.relations.map(edge=>{
@@ -117,11 +109,7 @@ function openReader(id,story=false){
   for(const x of eraItems)addRefs(x.record.sources)
  }
  if(!story&&!article&&(e.type==='Giai đoạn'||e.type==='Vua')){
-  const within=db.filter(x=>x.r===e.r&&x.id!==id&&x.type!=='Giai đoạn'&&relatedYear(e,x)).sort((a,b)=>a.a-b.a)
-  for(const type of ['Vua','Sự kiện','Nhân vật','Văn học','Nghệ thuật','Văn hóa']){
-   const group=within.filter(x=>x.type===type)
-   if(group.length)add(type==='Vua'?'Các đời vua':type==='Sự kiện'?'Mốc sự kiện':type==='Nhân vật'?'Nhân vật cùng thời':type,jumpList(group))
-  }
+  for(const [title,group] of within(e))add(title,jumpList(group))
  }
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
  const range=c?.span.match(/^(\d+)–(\d+)$/)
@@ -130,16 +118,15 @@ function openReader(id,story=false){
  readerDialog.innerHTML=`<header><button autofocus class="back">‹ Quay lại</button><a target="_blank" rel="noopener" href="https://github.com/thachpv91/su-viet/blob/HEAD/CONTRIBUTING.md">Hướng dẫn góp bài qua PR ↗</a></header>
  <main><button class="ruler"></button>
  <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${article?(article.status==='draft'?' · Bản nháp · Chờ thẩm định':''):r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
- <h1 id="readerTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
+ <h1 id="readerTitle" class="pageTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
  ${article?periodPhotos(e):''}
  <div class="layout"><article>${content.map(({title,body})=>`<section tabindex="-1"><h2>${title}</h2>${body}</section>`).join('')}</article>
  <details open class="toc"><summary>Mục lục</summary>${content.map(({title},i)=>`<button><small>${String(i+1).padStart(2,'0')}</small>${title}</button>`).join('')}</details></div></main>`
  const get=s=>readerDialog.querySelector(s)
  get('.back').onclick=get('.ruler').onclick=closeReader
- if(c&&!article)get('.map').onclick=()=>battle(id)
+ readerDialog.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
  readerDialog.onclick=ev=>{
-  const map=ev.target.closest('button[data-map]')
-  if(map)return battle(Number(map.dataset.map))
+  if(ev.target.closest('button[data-map],[data-turn]'))return inlineMapClick(ev)
   const link=ev.target.closest('button[data-record]')
   if(link){
    closeReader()
@@ -178,5 +165,6 @@ function openReader(id,story=false){
  $('signature').inert=true
  readerDialog.scrollTop=0
  stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record))
+ buttons[section]?.click()
  readerDialog.onscroll()
 }

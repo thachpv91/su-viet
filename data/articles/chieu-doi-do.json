@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "visibility": "public",
+  "recordId": 96,
+  "title": "Chiếu dời đô",
+  "kind": "Văn học",
+  "intro": "Một tấm gỗ cũ ở Đà Lạt khắc chữ Hán ngược như soi gương. Phết mực rồi in lên giấy, chữ hiện ra xuôi chiều. Đó là 214 chữ của Chiếu dời đô, bài văn vua Lý Thái Tổ viết năm 1010 để thuyết phục các quan rời kinh đô Hoa Lư.",
+  "sections": [
+    {
+      "title": "Lời vua hỏi các quan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chiếu là loại văn bản vua dùng để ban lệnh hoặc báo việc của nhà nước. Bài này viết bằng chữ Hán, tên gốc là Thiên đô chiếu. Đại Việt sử ký toàn thư ghi nhà vua tự tay viết vào mùa xuân năm 1010. Lúc ấy Lý Công Uẩn, tức vua Lý Thái Tổ, mới lên ngôi được vài tháng và triều đình còn ở Hoa Lư.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "work",
+          "title": "Chiếu dời đô",
+          "byline": "Lý Công Uẩn · năm 1010 · nguyên văn chữ Hán, tên gốc Thiên đô chiếu",
+          "parts": [
+            {
+              "han": "昔商家至盤庚五遷。周室迨成王三徙。豈三代之數君徇于己私。妄自遷徙。以其圖大宅中。爲億万世子孫之計。上謹天命。下因民志。苟有便輒改。故國祚延長。風俗富阜。而丁黎二家。乃徇己私。忽天命。罔蹈商周之迹。常安厥邑于茲。致世代弗長。算數短促。百姓耗損。万物失宜。朕甚痛之。不得不徙。",
+              "sino": "Tích Thương gia chí Bàn Canh ngũ thiên, Chu thất đãi Thành Vương tam tỉ. Khởi Tam Đại chi sổ quân tuẫn vu kỷ tư, vọng tự thiên tỉ. Dĩ kỳ đồ đại trạch trung, vi ức vạn thế tử tôn chi kế; thượng cẩn thiên mệnh, hạ nhân dân chí, cẩu hữu tiện triếp cải. Cố quốc tộ diên trường, phong tục phú phụ. Nhi Đinh Lê nhị gia, nãi tuẫn kỷ tư, hốt thiên mệnh, võng đạo Thương Chu chi tích, thường an quyết ấp vu tư, trí thế đại phất trường, toán số đoản xúc, bách tính hao tổn, vạn vật thất nghi. Trẫm thậm thống chi, bất đắc bất tỉ.",
+              "vi": "Xưa kia, nhà Thương đến đời Bàn Canh đã năm lần dời đô, nhà Chu đến đời Thành Vương cũng ba lần dời. Có phải các vua thời ấy làm theo ý riêng, tự tiện dời đô đâu? Họ chọn nơi ở giữa để mưu việc lớn, tính kế lâu dài cho muôn đời con cháu. Trên thì kính theo mệnh trời, dưới thì thuận lòng dân, thấy nơi nào thuận tiện thì đổi. Nhờ vậy vận nước bền lâu, đời sống giàu thịnh. Thế mà hai nhà Đinh, Lê lại theo ý mình, coi nhẹ mệnh trời, không noi theo việc làm của nhà Thương, nhà Chu, cứ ở yên mãi nơi này. Vì thế triều đại không dài, vận nước ngắn ngủi, trăm họ hao tổn, muôn vật không hợp. Trẫm rất đau lòng, không thể không dời."
+            },
+            {
+              "han": "况高王故都大羅城。宅天地區域之中。得龍蟠虎踞之勢。正南北東西之位。便江山向背之宜。其地廣而坦平。厥土高而爽塏。民居蔑昏墊之困。万物極繁阜之丰。遍覽越邦。斯爲勝地。誠四方輻輳之要会。爲万世帝王之上都。",
+              "sino": "Huống Cao Vương cố đô Đại La thành, trạch thiên địa khu vực chi trung; đắc long bàn hổ cứ chi thế. Chính Nam Bắc Đông Tây chi vị; tiện giang sơn hướng bối chi nghi. Kỳ địa quảng nhi thản bình, quyết thổ cao nhi sảng khải. Dân cư miệt hôn điếm chi khốn; vạn vật cực phồn phụ chi phong. Biến lãm Việt bang, tư vi thắng địa. Thành tứ phương bức thấu chi yếu hội; vi vạn thế đế vương chi thượng đô.",
+              "vi": "Huống chi thành Đại La, đô cũ của Cao Vương, nằm giữa vùng trời đất, mang thế rồng cuộn hổ ngồi. Thành ở đúng vị trí giữa nam, bắc, đông, tây, trước sau đều có sông có núi thuận lợi. Đất ở đó rộng và phẳng, cao ráo, sáng sủa. Dân không phải khổ vì nước ngập, muôn vật sinh sôi tươi tốt. Nhìn khắp nước Việt, đây là vùng đất đẹp hơn cả. Bốn phương đều tụ về đây, xứng đáng làm kinh đô lớn của đế vương muôn đời."
+            },
+            {
+              "han": "朕欲因此地利以定厥居。卿等如何。",
+              "sino": "Trẫm dục nhân thử địa lợi dĩ định quyết cư, khanh đẳng như hà?",
+              "vi": "Trẫm muốn nhờ thế đất thuận lợi ấy để định nơi ở. Các khanh nghĩ thế nào?"
+            }
+          ],
+          "words": [
+            {
+              "word": "Trẫm",
+              "meaning": "tiếng vua tự xưng."
+            },
+            {
+              "word": "Khanh",
+              "meaning": "tiếng vua gọi các quan."
+            },
+            {
+              "word": "Thương, Chu",
+              "meaning": "hai triều đại cổ của Trung Quốc."
+            },
+            {
+              "word": "Cao Vương",
+              "meaning": "tức Cao Biền, viên quan nhà Đường từng cai quản vùng này."
+            }
+          ],
+          "credit": "Chữ Hán và phiên âm theo Viện Nghiên cứu Hán Nôm. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Bản dịch dùng trong nhà trường ở SGK Ngữ văn 8, tập một, tr. 78–79.",
+          "refs": [
+            "s4",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bài chiếu thuyết phục ra sao",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đoạn đầu bắt đầu từ chuyện xưa. Nhà Thương dời đô năm lần, nhà Chu ba lần. Bài chiếu coi hai triều đại cổ ấy là tấm gương, vì họ dời đô mà vận nước bền lâu. Từ đó, nhà vua nêu cách nghĩ của mình: dời đô là để tính việc lâu dài, hợp mệnh trời và thuận lòng dân. Sau đó ông quay về chuyện gần. Hai nhà Đinh, Lê ở yên một chỗ nên ngôi vua ngắn ngủi, dân chịu thiệt. Đoạn văn khép lại bằng cảm xúc: vua đau lòng, không thể không dời.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đoạn hai chuyển sang đất đai. Nhà vua kể từng điểm mạnh của Đại La: nằm ở giữa, có sông có núi, đất rộng và phẳng, cao ráo, dân không khổ vì ngập, bốn phương dễ tụ về. “Rồng cuộn hổ ngồi” là cách người xưa gọi một thế đất đẹp, hợp để làm việc lớn. Lý do về vị trí, địa hình và đời sống được xếp nối nhau, nên người nghe thấy chọn Đại La là hợp lý.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đoạn cuối chỉ có một câu nói ý định và một câu hỏi: “Các khanh nghĩ thế nào?” Nhà vua đã nghiêng hẳn về việc dời đô, nhưng vẫn mở lời hỏi. Toàn thư chép các quan đều tán thành và vua rất vui. Mùa thu năm ấy, triều đình chuyển ra Đại La.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc kĩ hơn một chút",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bài chiếu là lời của người muốn thuyết phục, nên ta cần so với tài liệu khác. Nhà vua trách nhà Đinh, nhà Lê không chịu dời đô. Các nhà nghiên cứu ở Viện Sử học lại cho rằng Hoa Lư hợp với thời hai triều ấy, khi đất nước mới thống nhất và cần một nơi dễ phòng thủ. Sang thời Lý, hoàn cảnh đã khác nên kinh đô cũng cần đổi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bài chiếu gọi Đại La là đô cũ của Cao Vương, tức Cao Biền. Thực ra ông chỉ là quan cai trị của nhà Đường, không phải vua. Chữ “đô” ở đây chỉ một tòa thành lớn. Bài chiếu cũng viết rằng dân ở đây không khổ vì ngập. Về sau, vòng thành ngoài của Thăng Long vẫn phải chắn nước lũ như một con đê.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tấm gỗ giữ lại bài văn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bài chiếu được chép trong bộ Đại Việt sử ký toàn thư. Muốn in sách, thợ khắc chữ ngược lên ván gỗ, gọi là mộc bản. Trung tâm Lưu trữ quốc gia IV ở Đà Lạt đã tìm thấy tấm ván có bài chiếu trong kho mộc bản triều Nguyễn. Tấm ván dài 41 cm, rộng hơn 21 cm.",
+          "refs": [
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tấm ván được khắc sau khi bài chiếu ra đời nhiều thế kỉ. Bà Phạm Thị Huệ, khi đó là giám đốc trung tâm, cho rằng rất có thể nó được khắc năm 1697, thời Lê. Có ý kiến khác đoán vào đầu thời Nguyễn. Bà cũng đề nghị dịch là “rồng chầu hổ phục” thay cho “rồng cuộn hổ ngồi” quen thuộc.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 153–155, 160 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=152"
+    },
+    {
+      "id": "s2",
+      "label": "Bùi Mạnh Hùng (Tổng Chủ biên) và các tác giả · Sách giáo khoa Ngữ văn 8, tập một, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 78–79 · tra 25/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển II, năm 1010, trang PDF 168–169 · tra 25/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=168"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Nghiên cứu Hán Nôm · Thiên đô chiếu, chữ Hán, phiên âm và bản dịch theo Đại Việt sử ký toàn thư, đăng 25/2/2008 · tra 25/12/2026",
+      "url": "https://hannom.vass.gov.vn/thu-muc-kho-sach/thien-do-chieu-505829"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Lần đầu tìm thấy mộc bản khắc Chiếu dời đô, các đoạn về tấm mộc bản ở Trung tâm Lưu trữ quốc gia IV · tra 25/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/1508/50741/lan-djau-tim-thay-moc-ban-khac-chieu-doi-djo.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 96. Khối tác phẩm lấy nguyên từ bài Nhà Lý (ID 4), chữ Hán và phiên âm theo Viện Nghiên cứu Hán Nôm, phần nghĩa do Sử Việt soạn, chờ người biết Hán văn thẩm định. Hồ sơ proposals/bai-doc/96-chieu-doi-do.md ghi căn cứ. Chưa đặt visibility public."
+}

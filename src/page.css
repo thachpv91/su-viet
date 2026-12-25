@@ -1,0 +1,10 @@
+/* Dùng chung cho trang đọc (dialog.page) và khung bên khi kéo rộng (#side.page). */
+:is(#side.page,dialog.page) .pageTitle{font:bold clamp(38px,5vw,68px)/1.14 Georgia,serif;letter-spacing:-.035em;margin:10px 0 18px}
+:is(#side.page,dialog.page) .toc{align-self:start;position:sticky;top:82px;border-radius:10px;background:#fffefa;border:1px solid var(--line);padding:12px;max-height:calc(100dvh - 110px);overflow:auto}
+:is(#side.page,dialog.page) .toc summary{font:600 15px/1.5 Arial,sans-serif;padding:6px 8px 10px}
+:is(#side.page,dialog.page) .toc button{width:100%;padding:10px;display:flex;align-items:flex-start;justify-content:flex-start;gap:12px;border-radius:6px;font:15px/1.5 Arial,sans-serif;text-align:left}
+:is(#side.page,dialog.page) .toc button:is([aria-current],:hover){background:#f8ede4;color:var(--red)}
+:is(#side.page,dialog.page) .toc small{font-size:12px;padding-top:2px;color:#706755}
+@media(max-width:830px){
+ :is(#side.page,dialog.page) .toc{order:-1;position:static;width:100%;max-height:none}
+}

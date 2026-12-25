@@ -1,0 +1,19 @@
+# Cáo tật thị chúng · ID 97
+
+Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [cao-tat-thi-chung.json](../../data/articles/cao-tat-thi-chung.json), tra ngày 25/12/2026. Viện Sử học là *Lịch sử Việt Nam*, tập 2 (Trần Thị Vinh chủ biên, 2013), số trang là số in trên sách.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 97, tiểu sử Mãn Giác, hoàn cảnh đọc kệ năm 1096 | [Tạp chí Nghiên cứu Phật học, bài về Cáo tật thị chúng](https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html) | Tên, cha, chùa Giáo Nguyên, cuối tháng 11, thọ 45 tuổi | [Viện Sử học, tr. 303](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=111) (1052–1096), [Tạp chí Hán Nôm số 2/1994](https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm) | Chi tiết đời ông chủ yếu từ Thiền uyển tập anh, mới đọc qua bài nghiên cứu |
+| 97, khái niệm kệ | [Tạp chí Nghiên cứu Phật học, bài về thể kệ](https://tapchinghiencuuphathoc.vn/tim-hieu-ve-the-loai-ke-phat-giao.html) | Dẫn Từ điển bách khoa Việt Nam | Chưa đối chiếu thêm |  |
+| 97, phiên âm | [Viện Sử học, tr. 304](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=112) | In đủ sáu câu | [Tạp chí Hán Nôm số 2/1994](https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm) | Câu 4: hai nguồn này ghi “tòng”, Tạp chí Nghiên cứu Phật học ghi “tùng”. Câu 6 bản PDF Viện Sử học nhận dạng thành “Đinh”, theo Tạp chí Hán Nôm là “Đình” |
+| 97, chữ Hán | [Tạp chí Nghiên cứu Phật học, bài về Cáo tật thị chúng](https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html) | In đủ sáu câu | Khớp từng chữ với phiên âm của hai nguồn trên | **Cần người biết Hán văn.** Mới có một nguồn in chữ Hán, chưa so với bản khắc Thiền uyển tập anh |
+| 97, phần nghĩa | AI soạn | Dựa trên nguyên văn | [Viện Sử học, tr. 304](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=112), [Tạp chí Hán Nôm số 2/1994](https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm) | Cần người biết Hán văn duyệt |
+| 97, hình ảnh hoa và cành mai, “nhất chi mai” | [Tạp chí Hán Nôm số 2/1994](https://web.archive.org/web/20260911201647/https://hannom.vass.gov.vn/web/tchn/data/9402v.htm) | Thế Anh bác ý kiến coi là tên cây | [Tạp chí Nghiên cứu Phật học, bài về Cáo tật thị chúng](https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html) (cách hiểu theo thiền) | Bài nêu hai cách đọc, không chọn một |
+| 97, nhan đề do người sau đặt | [Tạp chí Nghiên cứu Phật học, bài về Cáo tật thị chúng](https://tapchinghiencuuphathoc.vn/noi-dung-tu-tuong-va-hinh-thuc-nghe-thuat-cua-tac-pham-cao-tat-thi-chung-cua-thien-su-man-giac.html) | Dẫn nguyên câu trong Thiền uyển tập anh | [Viện Sử học, tr. 303](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=111) (nghĩa nhan đề) |  |
+
+**Kết luận. Cần bổ sung nguồn.** Nội dung đủ căn cứ, riêng chữ Hán mới có một nguồn và phần nghĩa chờ người biết Hán văn duyệt.
+
+Hai liên kết hannom-en.vass.gov.vn và hannom.vass.gov.vn của bài 9402v đều báo lỗi 404 ngày 25/12/2026, nên bài dẫn bản lưu của chính trang Viện Hán Nôm. Bản ghi 97 đang gắn liên kết hỏng ấy và một liên kết Wikisource.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng; các trang SGK 58, 60, 61 (nếu dẫn) đã xem trên ảnh. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.

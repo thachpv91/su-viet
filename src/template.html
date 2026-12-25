@@ -52,7 +52,6 @@ details[open]>summary{color:var(--red)}details[open]>summary:after{content:'−'
 #article details p{margin-top:0;font-size:14px}
 #article details .item{padding:10px 0}
 #article .actions{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px}
-#article .readMore{display:inline;padding:4px 0;color:var(--red);font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 #article .actions button{margin:0;padding:0 10px}
 #article>.pic{height:145px}#article>.pic:after{top:66%}
 #article h2{margin-bottom:4px}
@@ -305,7 +304,7 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 <div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button></div></div>
 <div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
-<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="suggest" onclick="feedbackFor(selected)">Góp ý bài này</button><button class="circle right" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
+<section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn chuột để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="box fullPage right" onclick="openReader(selected,db[selected].type==='Giai đoạn')" title="Mở bài này thành trang riêng, rộng hết màn hình" aria-label="Đọc toàn trang"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span>Đọc toàn trang</span></button><button class="circle" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
 <div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button></div>
 <dialog id="modal"></dialog>
 <script>
@@ -846,6 +845,7 @@ function trackContent(id){
  }]})
 }
 let selected=-1,trail=[],side=$('side'),article=$('article')
+article.addEventListener('click',inlineMapClick)
 function dismiss(){closeReader();$("dock").hidden=true;side.hidden=true;selected=-1;trail=[];draw()}
 function goBack(){jump(trail.pop(),true)}
 const deck=$('deck')
@@ -893,6 +893,55 @@ grip.onpointerdown=e=>{if(innerWidth>800||e.target.closest('button'))return;grip
 grip.onpointermove=e=>{if(base)side.style.height=limit(base-e.clientY,96,innerHeight*.88)+'px'}
 grip.onpointerup=e=>{if(base&&base-e.clientY<120)dismiss();base=null}
 grip.onpointercancel=()=>base=null
+const sideHandle=document.createElement('div'),sideNormal=()=>Math.round(limit(innerWidth*.29,345,448))
+sideHandle.className='sideHandle'
+sideHandle.tabIndex=0
+sideHandle.title='Kéo để chỉnh độ rộng hoặc dùng phím ← →. Bấm đúp để về mặc định'
+for(const [k,v] of [['role','separator'],['aria-orientation','vertical'],['aria-label','Độ rộng chi tiết']])sideHandle.setAttribute(k,v)
+side.prepend(sideHandle)
+function sizeSide(px){
+ const wide=px>sideNormal()
+ side.classList.toggle('wide',wide)
+ if(wide)side.style.setProperty('--side-width',Math.min(innerWidth*.8,px)+'px')
+ else side.style.removeProperty('--side-width')
+ fitSide()
+}
+// Từ 820 px khung bên trình bày như trang đọc; chỉ trở lại khi hẹp hơn 780 px để không nhấp nháy.
+function fitSide(){
+ side.classList.toggle('page',innerWidth>800&&side.offsetWidth>=(side.classList.contains('page')?780:820))
+ markToc()
+}
+new ResizeObserver(()=>{fitSide();for(const [k,v] of [['min',sideNormal()],['max',innerWidth*.8],['now',side.offsetWidth]])sideHandle.setAttribute('aria-value'+k,Math.round(v))}).observe(side)
+sideHandle.onpointerdown=e=>{
+ if(e.button!==0)return
+ e.preventDefault()
+ const from=e.clientX+side.offsetWidth
+ sideHandle.setPointerCapture(e.pointerId)
+ sideHandle.classList.add('dragging')
+ sideHandle.onpointermove=ev=>sizeSide(from-ev.clientX)
+}
+sideHandle.onlostpointercapture=()=>{sideHandle.onpointermove=null;sideHandle.classList.remove('dragging')}
+sideHandle.ondblclick=()=>sizeSide(0)
+sideHandle.onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key))return
+ e.preventDefault();e.stopPropagation()
+ sizeSide(side.offsetWidth+(e.key==='ArrowLeft'?24:-24))
+}
+function panelToc(){
+ const parts=[...article.querySelectorAll('.panelMain>details')]
+ article.querySelector('.panelBody').insertAdjacentHTML('beforeend','<details open class="toc"><summary>Mục lục</summary>'+parts.map((d,i)=>`<button><small>${String(i+1).padStart(2,'0')}</small><span>${d.firstElementChild.textContent}</span></button>`).join('')+'</details>')
+ article.querySelectorAll('.toc button').forEach((b,i)=>b.onclick=()=>{parts[i].open=true;parts[i].scrollIntoView({block:'start'})})
+}
+function markToc(){
+ if(!side.classList.contains('page'))return
+ const top=article.getBoundingClientRect().top+Math.max(60,article.clientHeight*.25)
+ let current=-1
+ article.querySelectorAll('.panelMain>details').forEach((d,i)=>{if(d.getBoundingClientRect().top<=top)current=i})
+ const buttons=article.querySelectorAll('.toc button')
+ if(article.scrollTop&&article.scrollTop+article.clientHeight>=article.scrollHeight-1)current=buttons.length-1
+ buttons.forEach((b,i)=>{if(i===current)b.setAttribute('aria-current','location');else b.removeAttribute('aria-current')})
+}
+$('article').addEventListener('scroll',markToc,{passive:true})
 let drag,modal=$('modal'),chart=$('chart')
 let fingers=new Map(),pinch,block=false
 function points(){let [a,b]=[...fingers.values()];return {gap:Math.max(5,Math.hypot(a.x-b.x,a.y-b.y)),mid:(a.x+b.x)/2}}
@@ -1025,6 +1074,7 @@ let other=db.filter(j=>j.type==='Giai đoạn'&&containsYear(j,e.a)&&j!==e)
 let period=phase()
 if(period&&period!==e&&!other.includes(period))other.unshift(period)
 let same=db.filter(j=>j.a===j.b&&j.a===e.a&&j.r!==e.r&&rows.includes(j.r))
+const context=periodOf(e),around=same.concat(other).filter(j=>j!==context)
 let events=period?db.filter(j=>j.r===e.r&&j.a===j.b&&relatedYear(period,j)).sort((a,b)=>a.a-b.a):[]
 if(!range||e.a>year||year>=e.b)year=e.a
 relatedCards(e,period,events,other)
@@ -1032,18 +1082,21 @@ let info=period?.record||{},kings=(e.r===0&&houses.find(h=>h.id===e.id)?.ids.map
 let group=(title,content,open=false)=>!content?'':`<details ${open?'open':''}><summary>${title}</summary>${content||'<p>Chưa có nội dung trong bản mẫu.</p>'}</details>`
 let text=t=>t?'<p>'+t+'</p>':''
 let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?items(a):''}
-let reading=(e.record.sources||[]).map(({label,url})=>`<a href="${safe(url)}" target="_blank" rel="noopener">${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
-article.innerHTML=`<h2>${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button></div>`+
-(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':'')+`<button class="readMore" aria-label="Xem thêm về ${e.t}" onclick="openReader(${i})">Xem thêm</button>`,true)+
+const short=shortArticle(e)?e.record.article:null
+let reading=(short||e.record).sources?.map(({label,url},n)=>`<a href="${safe(url)}" target="_blank" rel="noopener">${short?'['+(n+1)+'] ':''}${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
+article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button><button class="suggest" onclick="feedbackFor(${i})">Góp ý bài này</button></div><div class="panelBody"><div class="panelMain">`+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+
 (e.type==='Giai đoạn'?
  group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
  group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+
  group('Nhân vật lịch sử',text(safe(info.people))+pick(['Nhân vật'])+(kings.length?'<h3>Các đời vua</h3>'+items(kings):''))+
  group('Văn học và thơ ca',events.filter(j=>j.type==='Văn học'&&j.record.work).map(j=>workCard(j.record.work)).join('')+(info.undatedWorks?.length?'<p>Chưa gắn năm sáng tác</p>'+info.undatedWorks.map(workCard).join(''):'')+events.filter(j=>j.type==='Văn học'&&!j.record.work).map(j=>items([j])).join('')):
- group('Bối cảnh lịch sử',items(same.concat(other)),!!same.length))+
- group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+group('Video','<p>Chưa có video được duyệt cho mục này.</p>')
-article.innerHTML+=`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button>`
-article.scrollTop=pos;draw()
+ (e.type==='Vua'?within(e).map(([title,list])=>group(title,items(list),title==='Mốc sự kiện')).join(''):'')+
+ group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
+ group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
+panelToc()
+article.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
+article.scrollTop=pos;markToc();draw()
 if(newView)trackContent(i)
 }
 function find(q){q=q.trim();let qYear=/^\d+\s*tcn$/i.test(q)?-parseInt(q):Number(q);let norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');$('results').innerHTML=items(db.filter(e=>norm(e.t+' '+stamp(e)+' '+names[e.r]+' '+(e.record.work?.author||'')+' '+(e.record.undatedWorks||[]).map(w=>w.title+' '+w.author).join(' ')).includes(norm(q.trim()))||(q&&qYear!==0&&qYear>=e.a&&qYear<=e.b)))}

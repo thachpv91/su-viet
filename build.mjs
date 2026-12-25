@@ -69,12 +69,17 @@ if(existsSync('data/articles')){
    assert(section.title&&section.blocks?.length,file)
    if(section.mapId!=null)assert(Number.isInteger(section.mapId)&&data.records.some(r=>r.id===section.mapId&&r.campaign),file)
    for(const b of section.blocks){
-    assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length,file)
+    assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length||b.type==='work'&&b.title&&b.byline&&b.credit&&b.refs?.length&&b.parts?.length&&b.parts.every(p=>p.sino&&p.vi),file)
     for(const key of b.refs||[])assert(sourceIds.has(key),file+' '+key)
    }
   }
   record.article={status:a.status,title:a.title,photos:a.photos,photoNote:a.photoNote,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
  }
+}
+data.notes=JSON.parse(readFileSync('data/ghi-chu.json','utf8')).notes
+for(const n of data.notes){
+ assert(n.terms.length&&n.terms.every(t=>/^[\p{L} ]+$/u.test(t))&&n.note&&n.sources.length)
+ for(const s of n.sources.concat(n.more||[])){assert(s.label);url(s.url)}
 }
 data.hcmLibrary=JSON.parse(readFileSync('data/hcm-library.json','utf8'))
 data.hcmLibrary.license=readFileSync('LICENSE','utf8')
@@ -109,6 +114,7 @@ function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date())
 </script>
 `:''
+const pageStyle=readFileSync('src/page.css','utf8')
 const html=readFileSync('src/template.html','utf8')
  .replace('<!-- GTM_HEAD -->',gtmHead)
  .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
@@ -119,14 +125,17 @@ const html=readFileSync('src/template.html','utf8')
    .replace('CONTRIBUTE_STYLE',()=>JSON.stringify(readFileSync('src/contribute.css','utf8'))))
  .replace('DYNASTY_CSS',()=>readFileSync('src/dynasties.css','utf8'))
  .replace('DYNASTY_JS',()=>readFileSync('src/dynasties.js','utf8'))
- .replace('DEPTH_CSS',()=>readFileSync('src/depth.css','utf8'))
+ .replace('DEPTH_CSS',()=>pageStyle+readFileSync('src/depth.css','utf8'))
  .replace('HCM_JS',()=>readFileSync('src/hcm.js','utf8'))
  .replace('GIAP_JS',()=>readFileSync('src/giap.js','utf8'))
  .replace('READER_JS',()=>readFileSync('src/reader.js','utf8')
    .replace('READER_GALLERY',()=>readFileSync('src/reader-gallery.js','utf8'))
-   .replace('READER_STYLE',()=>JSON.stringify(readFileSync('src/reader.css','utf8')))
+   .replace('READER_MAP',()=>readFileSync('src/reader-map.js','utf8').trim())
+   .replace('READER_WORK',()=>readFileSync('src/reader-work.js','utf8').trim())
+   .replace('READER_STYLE',()=>JSON.stringify(readFileSync('src/reader.css','utf8')+pageStyle))
    .replace('READER_RULER',()=>readFileSync('src/reader-ruler.js','utf8')))
- .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8'))
+ .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8')
+   .replace('MAP_VIEW',()=>readFileSync('src/map-view.js','utf8').trim()))
  .replace('FEEDBACK_STYLE',()=>readFileSync('feedback/ui.css','utf8'))
  .replace('FEEDBACK_SCRIPT',()=>readFileSync(pages?'feedback/pages.js':'feedback/ui.js','utf8'))
  .replace('ART_DATA',()=>readFileSync('art.jpg').toString('base64'))
