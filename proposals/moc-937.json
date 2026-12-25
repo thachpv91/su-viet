@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": 1750,
+      "country": 0,
+      "status": "draft",
+      "revision": 1,
+      "color": 2,
+      "title": "Kiều Công Tiễn giết Dương Đình Nghệ",
+      "start": 937,
+      "end": 937,
+      "type": "Sự kiện",
+      "summary": "Tháng 3 âm lịch năm 937, nha tướng Kiều Công Tiễn giết Dương Đình Nghệ để đoạt chức Tiết độ sứ. Ngô Quyền đem quân từ châu Ái ra Đại La hỏi tội, còn Kiều Công Tiễn cho người sang Nam Hán xin quân cứu.",
+      "sources": [
+        {
+          "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương I, tr. 37–43, 47 · Bản số Thư viện tỉnh Quảng Ngãi · tra 25/12/2026",
+          "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=37"
+        },
+        {
+          "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ quyển V, các năm 931, 937, 938 và phần đầu kỷ nhà Ngô, trang PDF 103–105 · tra 25/12/2026",
+          "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=104"
+        },
+        {
+          "label": "Viện Lịch sử quân sự Việt Nam · Lịch sử tư tưởng quân sự Việt Nam, tập I (NXB Chính trị quốc gia – Sự thật, bản số ghi năm 2025), chương I, mục về cuộc đấu tranh giành và giữ nền độc lập đầu thế kỷ X · Bản số trên Tư liệu Văn kiện Đảng · tra 25/12/2026",
+          "url": "https://tulieuvankien.dangcongsan.vn/van-kien-tu-lieu-ve-dang/book/sach-chinh-tri/lich-su-tu-tuong-quan-su-viet-nam-tap-1-tu-the-ky-iii-tr-cn-den-the-ky-xv-324"
+        }
+      ]
+    }
+  ]
+}
