@@ -28,7 +28,7 @@ function articleSections(article){
     const n=numbers.get(key),label=safe(article.sources[n-1].label)
     return `<a href="${safe(article.sources[n-1].url)}" target="_blank" rel="noopener" title="${label}" aria-label="${label}">[${n}]</a>`
    }).join(' ')
-   if(b.type==='work')return workText(b,links)
+   if(b.type==='work')return workText(pack.works[b.workId],links)
    return '<p>'+noted(b.text,seen)+(links?' <sup>'+links+'</sup>':'')+'</p>'
   }).join('')
   return {title:safe(section.title),body:(db[section.mapId]?.record.campaign?inlineMap(section.mapId):'')+body}
@@ -42,12 +42,33 @@ function shortArticle(e){
  return text.length<4800
 }
 // Văn bản thơ, chiếu đọc ngay trong bài. Thơ xếp phiên âm cạnh phần nghĩa, văn xuôi đặt phần nghĩa trước.
-function workText(b,links){
- const col=(title,key,lang)=>'<div'+(lang?' lang="'+lang+'"':'')+'><small>'+title+'</small><p>'+b.parts.map(p=>safe(p[key])).join(b.verse?'<br>':'</p><p>')+'</p></div>'
- const han=b.parts.every(p=>p.han)?col('Chữ Hán','han','zh-Hant'):''
- const body=b.verse
-  ?'<div class="verse">'+col('Phiên âm','sino')+col('Nghĩa','vi')+'</div>'+(han?'<details><summary>Xem chữ Hán</summary>'+han+'</details>':'')
+// Tác phẩm tiếng Việt chỉ có nguyên văn. Bài dài đăng đoạn trích kèm liên kết tới toàn văn.
+function workText(w,links){
+ const join=lines=>'<p>'+lines.map(safe).join(w.verse?'<br>':'</p><p>')+'</p>'
+ const col=(title,key,lang)=>'<div'+(lang?' lang="'+lang+'"':'')+'>'+(title?'<small>'+title+'</small>':'')+join(w.parts.map(p=>p[key]))+'</div>'
+ const han=w.parts.every(p=>p.han)?col('Chữ Hán','han','zh-Hant'):''
+ const old=w.translation?'<div><small>Bản dịch thơ của '+safe(w.translation.by)+'</small>'+join(w.translation.lines)+'</div>':''
+ const body=w.parts[0].text?col('','text'):w.verse
+  ?'<div class="verse">'+col('Phiên âm','sino')+col('Nghĩa','vi')+'</div>'+old+(han?'<details><summary>Xem chữ Hán</summary>'+han+'</details>':'')
   :col('Nghĩa tiếng Việt','vi')+'<details><summary>Xem phiên âm'+(han?' và chữ Hán':'')+'</summary>'+col('Phiên âm','sino')+han+'</details>'
- const words=(b.words||[]).map(w=>'<b>'+safe(w.word)+'</b>: '+safe(w.meaning)).join(' ')
- return '<div class="workText"><small class="kicker">Đọc tác phẩm</small><h3>'+safe(b.title)+'</h3><small>'+safe(b.byline)+'</small>'+body+(words?'<p class="words">'+words+'</p>':'')+'<p class="credit">'+safe(b.credit)+' <sup>'+links+'</sup></p></div>'
+ const words=(w.words||[]).map(x=>'<b>'+safe(x.word)+'</b>: '+safe(x.meaning)).join(' ')
+ const link=(s,cls)=>'<a'+(cls?' class="'+cls+'"':'')+' href="'+safe(s.url)+'" target="_blank" rel="noopener">'+safe(s.label)+' ↗</a>'
+ return '<div class="workText"><small class="kicker">'+(w.excerpt?'Đọc đoạn trích':'Đọc tác phẩm')+(w.status==='draft'?' · Chờ thẩm định':'')+'</small><h3>'+safe(w.title)+'</h3><small>'+safe(w.byline)+'</small>'+body+(w.full?link(w.full,'fullText'):'')+(words?'<p class="words">'+words+'</p>':'')+'<p class="credit">'+safe(w.credit)+(links?' <sup>'+links+'</sup>':'<br>Nguồn: '+w.sources.map(s=>link(s)).join(' · '))+'</p></div>'
+}
+// Thẻ tác phẩm. Trong trang đọc, nút đi tới mốc khác dùng data-record để đóng trang trước.
+function workCard(w,{from,open=false,reader=false}={}){
+ const go=(id,label)=>'<button '+(reader?'data-record="'+id+'"':'onclick="jump('+id+')"')+'>'+label+' ›</button>'
+ const work=pack.works[w.workId]
+ if(open&&work)return workText(work)+(w.authorId!=null?'<div class="work">Tác giả: '+go(w.authorId,safe(w.author))+'</div>':'')
+ return '<div class="work"><b>'+safe(w.title)+'</b><br>'+(w.authorId!=null?go(w.authorId,safe(w.author)):safe(w.author))+(from!=null?' '+go(from,'Hoàn cảnh ra đời'):'')+
+  (work?'<details class="readWork"><summary>'+(work.excerpt?'Đọc đoạn trích':'Đọc tác phẩm')+'</summary>'+workText(work)+'</details>':w.url?'<a href="'+safe(w.url)+'" rel="noopener" target="_blank">Đọc tác phẩm ↗</a>':'')+'</div>'
+}
+// Tác phẩm đã nằm trong bài đọc thì không lặp lại ở thẻ.
+const workInArticle=r=>!!r.article?.sections.some(s=>s.blocks.some(b=>b.type==='work'&&b.workId===r.work?.workId))
+function periodWorks(e,reader=false){
+ const list=db.filter(j=>j.r===e.r&&j.a===j.b&&j.type==='Văn học'&&relatedYear(e,j)).sort((a,b)=>a.a-b.a)
+ const undated=e.record.undatedWorks||[]
+ const plain=j=>reader?'<button class="jump" data-record="'+j.id+'"><small>'+stamp(j)+' · '+j.type+'</small>'+j.t+'</button>':items([j])
+ return list.map(j=>j.record.work?workCard(j.record.work,{from:j.id,reader}):plain(j)).join('')+
+  (undated.length?'<p>Chưa gắn năm sáng tác</p>'+undated.map(w=>workCard(w,{reader})).join(''):'')
 }

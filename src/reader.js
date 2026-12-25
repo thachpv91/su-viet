@@ -83,11 +83,13 @@ function openReader(id,story=false,section=-1){
   addRefs(article.sources.map((s,i)=>({...s,label:'['+(i+1)+'] '+s.label})))
   for(const {title,body} of articleSections(article))add(title,body)
   if(c&&!article.sections.some(s=>s.mapId===id))add('Lược đồ',inlineMap(id))
+  if(r.work&&!workInArticle(r))add('Tác phẩm',workCard(r.work,{open:true,reader:true}))
  }else{
   if(context&&context!==e){
    add('Bối cảnh · '+context.t,para(context.record.summary)+jumpList([context]))
    addRefs(context.record.sources)
   }
+  if(r.work)add('Tác phẩm',workCard(r.work,{open:true,reader:true}))
   const notes=(r.notes||[]).map(n=>{addRefs(n.sources);return para(n.text)}).join('')
   add('Tổng quan',notes)
   add('Chính trị và văn hóa',para(r.politics))
@@ -103,6 +105,7 @@ function openReader(id,story=false,section=-1){
    return para(edge.text)
   }).join(''))
  }
+ if(e.type==='Giai đoạn')add('Văn học và thơ ca',periodWorks(e,true))
  if(story){
   add('Mốc trong khoảng đang xem','<div id="nearYear">'+storyWindow()+'</div>')
   add('Các mốc trong thời kỳ',jumpList(eraItems))

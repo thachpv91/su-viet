@@ -1,0 +1,65 @@
+{
+ "schemaVersion": 1,
+ "id": "pho-gia-ve-kinh",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Phò giá về kinh",
+ "byline": "Trần Quang Khải · năm 1285 · nguyên văn chữ Hán, tên gốc Tụng giá hoàn kinh sư",
+ "verse": true,
+ "parts": [
+  {
+   "han": "奪槊章陽渡，",
+   "sino": "Đoạt sáo Chương Dương độ,",
+   "vi": "Ở bến Chương Dương, ta cướp giáo của giặc,"
+  },
+  {
+   "han": "擒胡鹹子關。",
+   "sino": "Cầm Hồ Hàm Tử quan.",
+   "vi": "Ở cửa Hàm Tử, ta bắt quân xâm lược."
+  },
+  {
+   "han": "太平須致力，",
+   "sino": "Thái bình tu trí lực,",
+   "vi": "Thái bình rồi, vẫn nên dốc hết sức mình,"
+  },
+  {
+   "han": "萬古此江山。",
+   "sino": "Vạn cổ thử giang san.",
+   "vi": "Để muôn đời còn mãi non sông này."
+  }
+ ],
+ "translation": {
+  "by": "Trần Trọng Kim",
+  "lines": [
+   "Chương Dương cướp giáo giặc,",
+   "Hàm Tử bắt quân thù.",
+   "Thái bình nên gắng sức,",
+   "Non nước ấy nghìn thu."
+  ]
+ },
+ "words": [
+  {
+   "word": "Phò giá",
+   "meaning": "đi theo hộ tống nhà vua."
+  },
+  {
+   "word": "Hồ",
+   "meaning": "ở đây chỉ quân Nguyên."
+  }
+ ],
+ "credit": "Bản dịch thơ theo Trần Trọng Kim, Việt Nam sử lược, trận Hàm Tử và Chương Dương. Chữ Hán theo Wikisource, phiên âm khớp với trang của Ủy ban Nhà nước về người Việt Nam ở nước ngoài. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Việt Nam sử lược chép câu 3 là “nghi nỗ lực”.",
+ "sources": [
+  {
+   "label": "Tụng giá hoàn kinh sư, chữ Hán và bản dịch Trần Trọng Kim · bản chép ở Wikisource tiếng Việt · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Tụng_giá_hoàn_kinh_sư"
+  },
+  {
+   "label": "Trần Trọng Kim · Việt Nam sử lược, quyển I, tr. 147–148, bản quét ở Wikisource · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Trang:Viet_Nam_Su_Luoc_1.djvu/160"
+  },
+  {
+   "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · Thái sư Trần Quang Khải · tra 25/12/2026",
+   "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/con-nguoi-viet-nam/thai-su-tran-quang-khai.html"
+  }
+ ]
+}

@@ -76,3 +76,8 @@ article sup a{font-size:12px;text-decoration:none}
 
 .term{display:inline;padding:0;font:inherit;color:inherit;text-align:inherit;border:0;background:none;border-bottom:1px dotted var(--red);cursor:help}.term[aria-expanded=true]{color:var(--red)}
 .termNote{display:block;margin:8px 0;padding:9px 12px;border-left:3px solid var(--red);background:#f8efe8;font:14px/1.5 Arial,sans-serif;border-radius:0 8px 8px 0}.termNote small{display:block;margin-top:5px;color:#605c53}
+.work{padding:16px 18px;margin:0 0 14px;border-radius:12px;background:#f6f3ea}
+.work>button{padding:4px 0;margin-right:14px;border:0;background:none;color:var(--red);font:inherit;font-size:15px;cursor:pointer}
+.work .readWork{margin-top:6px}.work .readWork>summary{padding:8px 0;color:var(--red);cursor:pointer}
+.work .workText{margin:6px 0 0}.workText .fullText{display:inline-block;margin:4px 0 8px;font-weight:bold}
+.readWork .workText h3{display:none}

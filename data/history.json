@@ -87,7 +87,7 @@
     },
     {
       "id": 4,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Giai đoạn",
@@ -112,11 +112,18 @@
           "label": "Lần đầu tìm thấy mộc bản khắc Chiếu dời đô",
           "url": "https://baotanglichsu.vn/vi/Articles/1508/50741/lan-djau-tim-thay-moc-ban-khac-chieu-doi-djo.html"
         }
+      ],
+      "undatedWorks": [
+        {
+          "title": "Nam quốc sơn hà",
+          "author": "Khuyết danh",
+          "workId": "nam-quoc-son-ha"
+        }
       ]
     },
     {
       "id": 5,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Giai đoạn",
@@ -147,14 +154,14 @@
         {
           "title": "Thiên Trường vãn vọng",
           "author": "Trần Nhân Tông",
-          "url": "https://vi.wikisource.org/wiki/Thiên_Trường_vãn_vọng",
-          "authorId": 92
+          "authorId": 92,
+          "workId": "thien-truong-van-vong"
         },
         {
           "title": "Hịch tướng sĩ",
           "author": "Trần Quốc Tuấn",
-          "url": "https://vi.wikisource.org/wiki/Hịch_tướng_sĩ",
-          "authorId": 52
+          "authorId": 52,
+          "workId": "hich-tuong-si"
         }
       ]
     },
@@ -999,7 +1006,7 @@
     },
     {
       "id": 44,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Văn học",
@@ -1012,8 +1019,8 @@
       "work": {
         "title": "Bình Ngô đại cáo",
         "author": "Nguyễn Trãi",
-        "url": "https://vi.wikisource.org/wiki/Bình_Ngô_đại_cáo",
-        "authorId": 94
+        "authorId": 94,
+        "workId": "binh-ngo-dai-cao"
       },
       "sources": [
         {
@@ -2039,7 +2046,7 @@
     },
     {
       "id": 96,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Văn học",
@@ -2051,7 +2058,7 @@
       "work": {
         "title": "Chiếu dời đô",
         "author": "Lý Công Uẩn",
-        "url": "https://vi.wikisource.org/wiki/Chiếu_dời_đô"
+        "workId": "chieu-doi-do"
       },
       "sources": [
         {
@@ -2066,7 +2073,7 @@
     },
     {
       "id": 97,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Văn học",
@@ -2078,7 +2085,7 @@
       "work": {
         "title": "Cáo tật thị chúng",
         "author": "Mãn Giác",
-        "url": "https://vi.wikisource.org/wiki/Cáo_tật_thị_chúng"
+        "workId": "cao-tat-thi-chung"
       },
       "sources": [
         {
@@ -2089,7 +2096,7 @@
     },
     {
       "id": 98,
-      "revision": 2,
+      "revision": 3,
       "status": "sample",
       "country": 0,
       "type": "Văn học",
@@ -2101,8 +2108,8 @@
       "work": {
         "title": "Phò giá về kinh",
         "author": "Trần Quang Khải",
-        "url": "https://vi.wikisource.org/wiki/Tụng_giá_hoàn_kinh_sư",
-        "authorId": 93
+        "authorId": 93,
+        "workId": "pho-gia-ve-kinh"
       },
       "sources": [
         {
@@ -3830,7 +3837,7 @@
       "id": 229,
       "country": 0,
       "status": "sample",
-      "revision": 1,
+      "revision": 2,
       "color": 4,
       "title": "Văn tế nghĩa sĩ Cần Giuộc",
       "start": 1861,
@@ -3842,7 +3849,12 @@
           "label": "Bảo tàng Lịch sử Quốc gia · Đi tìm nghĩa sĩ Cần Giuộc",
           "url": "https://baotanglichsu.vn/VI/Articles/3098/12153/dji-tim-nghia-si-can-giuoc.html"
         }
-      ]
+      ],
+      "work": {
+        "title": "Văn tế nghĩa sĩ Cần Giuộc",
+        "author": "Nguyễn Đình Chiểu",
+        "workId": "van-te-nghia-si-can-giuoc"
+      }
     },
     {
       "id": 230,
@@ -9751,7 +9763,7 @@
     {
       "id": 1733,
       "status": "published",
-      "revision": 1,
+      "revision": 2,
       "country": 0,
       "color": 0,
       "topic": "ho-chi-minh",
@@ -9765,7 +9777,13 @@
           "url": "https://baotanghochiminh.vn/nua-the-ky-luu-tru-giu-gin-va-xuat-ban-di-chuc-bac-ho.htm",
           "label": "Nửa thế kỷ lưu trữ, giữ gìn và xuất bản Di chúc Bác Hồ"
         }
-      ]
+      ],
+      "work": {
+        "title": "Di chúc",
+        "author": "Hồ Chí Minh",
+        "authorId": 380,
+        "workId": "di-chuc"
+      }
     },
     {
       "id": 1734,

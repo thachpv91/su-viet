@@ -1,0 +1,61 @@
+{
+ "schemaVersion": 1,
+ "id": "thien-truong-van-vong",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Thiên Trường vãn vọng",
+ "byline": "Trần Nhân Tông · thế kỷ XIII · nguyên văn chữ Hán, nghĩa là Ngắm cảnh Thiên Trường buổi chiều",
+ "verse": true,
+ "parts": [
+  {
+   "han": "村後村前淡似煙，",
+   "sino": "Thôn hậu thôn tiền đạm tự yên,",
+   "vi": "Sau thôn, trước thôn đều nhạt mờ như khói,"
+  },
+  {
+   "han": "半無半有夕陽邊。",
+   "sino": "Bán vô bán hữu tịch dương biên.",
+   "vi": "Bên nắng chiều, cảnh vật nửa như không, nửa như có."
+  },
+  {
+   "han": "牧童笛裡歸牛盡，",
+   "sino": "Mục đồng địch lí quy ngưu tận,",
+   "vi": "Trong tiếng sáo, trẻ chăn trâu đã đưa trâu về hết,"
+  },
+  {
+   "han": "白鷺雙雙飛下田。",
+   "sino": "Bạch lộ song song phi hạ điền.",
+   "vi": "Từng đôi cò trắng bay xuống đồng."
+  }
+ ],
+ "translation": {
+  "by": "Ngô Tất Tố",
+  "lines": [
+   "Trước xóm sau thôn tựa khói lồng,",
+   "Bóng chiều dường có lại dường không.",
+   "Mục đồng sáo vẳng, trâu về hết,",
+   "Cò trắng từng đôi liệng xuống đồng."
+  ]
+ },
+ "words": [
+  {
+   "word": "Thiên Trường",
+   "meaning": "quê hương của các vua Trần, nay thuộc tỉnh Ninh Bình."
+  },
+  {
+   "word": "Mục đồng",
+   "meaning": "trẻ chăn trâu, chăn bò."
+  }
+ ],
+ "credit": "Phiên âm và bản dịch thơ theo SGK Ngữ văn 8, tập một, dẫn Thơ văn Lý - Trần, tập II, 1989, tr. 464–465. Chữ Hán theo Wikisource. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Câu 2 bản dịch thơ có nơi chép là “Bóng chiều man mác có dường không”.",
+ "sources": [
+  {
+   "label": "Bùi Mạnh Hùng (Tổng Chủ biên) và các tác giả · Sách giáo khoa Ngữ văn 8, tập một, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 43–44 · tra 25/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-8-tap-mot.4700073646"
+  },
+  {
+   "label": "Thiên Trường vãn vọng, chữ Hán · bản chép ở Wikisource tiếng Việt · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Thiên_Trường_vãn_vọng"
+  }
+ ]
+}

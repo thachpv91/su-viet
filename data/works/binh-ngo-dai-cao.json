@@ -1,0 +1,87 @@
+{
+ "schemaVersion": 1,
+ "id": "binh-ngo-dai-cao",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Bình Ngô đại cáo",
+ "byline": "Nguyễn Trãi thay lời Lê Lợi · năm 1428 · nguyên văn chữ Hán",
+ "excerpt": true,
+ "verse": true,
+ "parts": [
+  {
+   "han": "仁義之舉，要在安民，",
+   "sino": "Nhân nghĩa chi cử, yếu tại an dân,",
+   "vi": "Làm việc nhân nghĩa cốt để dân được yên,"
+  },
+  {
+   "han": "弔伐之師，莫先去暴。",
+   "sino": "Điếu phạt chi sư, mạc tiên khử bạo.",
+   "vi": "Đem quân đánh kẻ có tội, trước hết phải trừ bạo tàn."
+  },
+  {
+   "han": "惟我大越之國，",
+   "sino": "Duy ngã Đại Việt chi quốc,",
+   "vi": "Nước Đại Việt ta"
+  },
+  {
+   "han": "實為文獻之邦。",
+   "sino": "Thực vi văn hiến chi bang.",
+   "vi": "Thật là một nước có nền văn hiến."
+  },
+  {
+   "han": "山川之封域既殊，",
+   "sino": "Sơn xuyên chi phong vực ký thù,",
+   "vi": "Bờ cõi núi sông đã riêng,"
+  },
+  {
+   "han": "南北之風俗亦異。",
+   "sino": "Nam bắc chi phong tục diệc dị.",
+   "vi": "Phong tục Nam Bắc cũng khác."
+  },
+  {
+   "han": "自趙丁李陳之肇造我國，",
+   "sino": "Tự Triệu, Đinh, Lý, Trần chi triệu tạo ngã quốc,",
+   "vi": "Từ Triệu, Đinh, Lý, Trần gây dựng nước ta,"
+  },
+  {
+   "han": "與漢唐宋元而各帝一方。",
+   "sino": "Dữ Hán, Đường, Tống, Nguyên nhi các đế nhất phương.",
+   "vi": "Cùng Hán, Đường, Tống, Nguyên, mỗi bên làm đế một phương."
+  },
+  {
+   "han": "雖強弱時有不同，",
+   "sino": "Tuy cường nhược thì hữu bất đồng,",
+   "vi": "Tuy mạnh yếu có lúc khác nhau,"
+  },
+  {
+   "han": "而豪傑世未常乏。",
+   "sino": "Nhi hào kiệt thế vị thường phạp.",
+   "vi": "Nhưng hào kiệt chưa đời nào thiếu."
+  }
+ ],
+ "words": [
+  {
+   "word": "Ngô",
+   "meaning": "ở đây chỉ giặc Minh."
+  },
+  {
+   "word": "Văn hiến",
+   "meaning": "nền văn hóa lâu đời, có người tài và sử sách ghi lại."
+  }
+ ],
+ "credit": "Chữ Hán theo Hoàng Việt văn tuyển, phiên âm theo Wikisource. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Bản dịch dùng trong nhà trường ở SGK Ngữ văn 10, tập hai, từ tr. 11. Một số bản dịch cũ ghi “Đinh, Lê, Lý, Trần”, khác nguyên văn.",
+ "full": {
+  "label": "Đọc toàn văn, bản dịch Trần Trọng Kim",
+  "url": "https://vi.wikisource.org/wiki/Bình_Ngô_đại_cáo_(Trần_Trọng_Kim_dịch)"
+ },
+ "sources": [
+  {
+   "label": "Bùi Huy Bích · Hoàng Việt văn tuyển, 1825 · bản chép ở Wikisource tiếng Việt · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Bình_Ngô_đại_cáo"
+  },
+  {
+   "label": "Sách giáo khoa Ngữ văn 10, tập hai, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tr. 11–12 · tra 25/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-ngu-van-10-tap-hai.4700663155"
+  }
+ ]
+}

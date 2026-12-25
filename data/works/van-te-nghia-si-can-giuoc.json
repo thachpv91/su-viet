@@ -1,0 +1,66 @@
+{
+ "schemaVersion": 1,
+ "id": "van-te-nghia-si-can-giuoc",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Văn tế nghĩa sĩ Cần Giuộc",
+ "byline": "Nguyễn Đình Chiểu · năm 1861 · tiếng Việt",
+ "excerpt": true,
+ "verse": true,
+ "parts": [
+  {
+   "text": "Hỡi ơi!"
+  },
+  {
+   "text": "Súng giặc đất rền;"
+  },
+  {
+   "text": "Lòng dân trời tỏ."
+  },
+  {
+   "text": "Mười năm công vỡ ruộng, chưa ắt còn danh nổi như phao;"
+  },
+  {
+   "text": "Một trận nghĩa đánh Tây, tuy là mất tiếng vang như mõ."
+  },
+  {
+   "text": "[…]"
+  },
+  {
+   "text": "Ngoài cật có một manh áo vải, nào đợi mang bao tấu, bầu ngòi;"
+  },
+  {
+   "text": "Trong tay cầm một ngọn tầm vông, chi nài sắm dao tu, nón gõ."
+  },
+  {
+   "text": "[…]"
+  },
+  {
+   "text": "Chi nhọc quan quản gióng trống kỳ, trống giục, đạp rào lướt tới, coi giặc cũng như không;"
+  },
+  {
+   "text": "Nào sợ thằng Tây bắn đạn nhỏ, đạn to, xô cửa xông vào, liều mình như chẳng có."
+  }
+ ],
+ "words": [
+  {
+   "word": "Văn tế",
+   "meaning": "bài văn đọc khi cúng người đã mất."
+  },
+  {
+   "word": "Tầm vông",
+   "meaning": "loại tre nhỏ, đặc và cứng."
+  }
+ ],
+ "credit": "Theo SGK Ngữ văn 11 nâng cao, NXB Giáo dục, 2007, tr. 30–34, qua bản chép ở Wikisource. Chưa đối chiếu với sách in, chờ thẩm định.",
+ "full": {
+  "label": "Đọc toàn văn",
+  "url": "https://vi.wikisource.org/wiki/Văn_tế_nghĩa_sĩ_Cần_Giuộc"
+ },
+ "sources": [
+  {
+   "label": "Sách giáo khoa Ngữ văn 11 nâng cao, NXB Giáo dục, 2007, tr. 30–34 · bản chép ở Wikisource tiếng Việt · tra 25/12/2026",
+   "url": "https://vi.wikisource.org/wiki/Văn_tế_nghĩa_sĩ_Cần_Giuộc"
+  }
+ ]
+}

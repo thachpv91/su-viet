@@ -20,44 +20,7 @@
         },
         {
           "type": "work",
-          "title": "Chiếu dời đô",
-          "byline": "Lý Công Uẩn · năm 1010 · nguyên văn chữ Hán, tên gốc Thiên đô chiếu",
-          "parts": [
-            {
-              "han": "昔商家至盤庚五遷。周室迨成王三徙。豈三代之數君徇于己私。妄自遷徙。以其圖大宅中。爲億万世子孫之計。上謹天命。下因民志。苟有便輒改。故國祚延長。風俗富阜。而丁黎二家。乃徇己私。忽天命。罔蹈商周之迹。常安厥邑于茲。致世代弗長。算數短促。百姓耗損。万物失宜。朕甚痛之。不得不徙。",
-              "sino": "Tích Thương gia chí Bàn Canh ngũ thiên, Chu thất đãi Thành Vương tam tỉ. Khởi Tam Đại chi sổ quân tuẫn vu kỷ tư, vọng tự thiên tỉ. Dĩ kỳ đồ đại trạch trung, vi ức vạn thế tử tôn chi kế; thượng cẩn thiên mệnh, hạ nhân dân chí, cẩu hữu tiện triếp cải. Cố quốc tộ diên trường, phong tục phú phụ. Nhi Đinh Lê nhị gia, nãi tuẫn kỷ tư, hốt thiên mệnh, võng đạo Thương Chu chi tích, thường an quyết ấp vu tư, trí thế đại phất trường, toán số đoản xúc, bách tính hao tổn, vạn vật thất nghi. Trẫm thậm thống chi, bất đắc bất tỉ.",
-              "vi": "Xưa kia, nhà Thương đến đời Bàn Canh đã năm lần dời đô, nhà Chu đến đời Thành Vương cũng ba lần dời. Có phải các vua thời ấy làm theo ý riêng, tự tiện dời đô đâu? Họ chọn nơi ở giữa để mưu việc lớn, tính kế lâu dài cho muôn đời con cháu. Trên thì kính theo mệnh trời, dưới thì thuận lòng dân, thấy nơi nào thuận tiện thì đổi. Nhờ vậy vận nước bền lâu, đời sống giàu thịnh. Thế mà hai nhà Đinh, Lê lại theo ý mình, coi nhẹ mệnh trời, không noi theo việc làm của nhà Thương, nhà Chu, cứ ở yên mãi nơi này. Vì thế triều đại không dài, vận nước ngắn ngủi, trăm họ hao tổn, muôn vật không hợp. Trẫm rất đau lòng, không thể không dời."
-            },
-            {
-              "han": "况高王故都大羅城。宅天地區域之中。得龍蟠虎踞之勢。正南北東西之位。便江山向背之宜。其地廣而坦平。厥土高而爽塏。民居蔑昏墊之困。万物極繁阜之丰。遍覽越邦。斯爲勝地。誠四方輻輳之要会。爲万世帝王之上都。",
-              "sino": "Huống Cao Vương cố đô Đại La thành, trạch thiên địa khu vực chi trung; đắc long bàn hổ cứ chi thế. Chính Nam Bắc Đông Tây chi vị; tiện giang sơn hướng bối chi nghi. Kỳ địa quảng nhi thản bình, quyết thổ cao nhi sảng khải. Dân cư miệt hôn điếm chi khốn; vạn vật cực phồn phụ chi phong. Biến lãm Việt bang, tư vi thắng địa. Thành tứ phương bức thấu chi yếu hội; vi vạn thế đế vương chi thượng đô.",
-              "vi": "Huống chi thành Đại La, đô cũ của Cao Vương, nằm giữa vùng trời đất, mang thế rồng cuộn hổ ngồi. Thành ở đúng vị trí giữa nam, bắc, đông, tây, trước sau đều có sông có núi thuận lợi. Đất ở đó rộng và phẳng, cao ráo, sáng sủa. Dân không phải khổ vì nước ngập, muôn vật sinh sôi tươi tốt. Nhìn khắp nước Việt, đây là vùng đất đẹp hơn cả. Bốn phương đều tụ về đây, xứng đáng làm kinh đô lớn của đế vương muôn đời."
-            },
-            {
-              "han": "朕欲因此地利以定厥居。卿等如何。",
-              "sino": "Trẫm dục nhân thử địa lợi dĩ định quyết cư, khanh đẳng như hà?",
-              "vi": "Trẫm muốn nhờ thế đất thuận lợi ấy để định nơi ở. Các khanh nghĩ thế nào?"
-            }
-          ],
-          "words": [
-            {
-              "word": "Trẫm",
-              "meaning": "tiếng vua tự xưng."
-            },
-            {
-              "word": "Khanh",
-              "meaning": "tiếng vua gọi các quan."
-            },
-            {
-              "word": "Thương, Chu",
-              "meaning": "hai triều đại cổ của Trung Quốc."
-            },
-            {
-              "word": "Cao Vương",
-              "meaning": "tức Cao Biền, viên quan nhà Đường từng cai quản vùng này."
-            }
-          ],
-          "credit": "Chữ Hán và phiên âm theo Viện Nghiên cứu Hán Nôm. Phần nghĩa do Sử Việt soạn, chờ thẩm định. Bản dịch dùng trong nhà trường ở SGK Ngữ văn 8, tập một, tr. 78–79.",
+          "workId": "chieu-doi-do",
           "refs": [
             "s4",
             "s2"

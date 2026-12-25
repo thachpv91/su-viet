@@ -17,6 +17,17 @@ if(patch){
  }
 }
 const records=data.records
+// Kho tác phẩm dùng chung cho thẻ ở trang thời kỳ, trang tác phẩm và bài đọc.
+const works={}
+for(const file of readdirSync('data/works').filter(f=>f.endsWith('.json'))){
+ const w=JSON.parse(readFileSync('data/works/'+file,'utf8'))
+ assert(w.schemaVersion===1&&w.id+'.json'===file&&w.title&&w.byline&&w.credit&&w.sources?.length&&w.parts?.length,file)
+ assert(w.parts.every(p=>p.text||p.sino&&p.vi)&&new Set(w.parts.map(p=>!!p.text)).size===1,file)
+ assert(!w.translation||w.translation.by&&w.translation.lines?.length,file)
+ assert(!w.excerpt||w.full,file)
+ for(const s of w.sources.concat(w.full||[])){assert(s.label,file);url(s.url)}
+ if(w.status==='published'||w.status==='draft'&&w.visibility==='public')works[w.id]=w
+}
 const ids=new Set(records.map(e=>e.id))
 assert.equal(ids.size,records.length)
 function url(s){assert.equal(new URL(s).protocol,'https:')}
@@ -34,6 +45,7 @@ for(const r of records){
  for(const w of [r.work,...r.undatedWorks??[]].filter(Boolean)){
   assert(w.title&&w.author)
   if(w.url)url(w.url)
+  if(w.workId)assert(works[w.workId],w.workId)
   if(w.authorId!=null)assert(records.some(a=>a.id===w.authorId&&a.type==='Nhân vật'&&(preview||r.status==='draft'||a.status!=='draft')))
  }
 }
@@ -70,7 +82,7 @@ if(existsSync('data/articles')){
    assert(section.title&&section.blocks?.length,file)
    if(section.mapId!=null)assert(Number.isInteger(section.mapId)&&data.records.some(r=>r.id===section.mapId&&r.campaign),file)
    for(const b of section.blocks){
-    assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length||b.type==='work'&&b.title&&b.byline&&b.credit&&b.refs?.length&&b.parts?.length&&b.parts.every(p=>p.sino&&p.vi),file)
+    assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length||b.type==='work'&&works[b.workId]&&b.refs?.length,file)
     for(const key of b.refs||[])assert(sourceIds.has(key),file+' '+key)
    }
   }
@@ -78,6 +90,7 @@ if(existsSync('data/articles')){
  }
 }
 linkRecords(data.records)
+data.works=works
 data.notes=JSON.parse(readFileSync('data/ghi-chu.json','utf8')).notes
 for(const n of data.notes){
  assert(n.terms.length&&n.terms.every(t=>/^[\p{L} ]+$/u.test(t))&&n.note&&n.sources.length)

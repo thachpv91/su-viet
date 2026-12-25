@@ -396,9 +396,6 @@ function subject(e){
 function chip(e){return isBook(e)?bookMark:pic(e)}
 function kind(e){return isBook(e)?'bookCard':topic(e)?'dhamma':''}
 
-function workCard(w){
- return '<div class="work"><b>'+safe(w.title)+'</b><br>'+(w.authorId!=null?`<button onclick="jump(${w.authorId})">${safe(w.author)} ›</button>`:safe(w.author))+(w.url?`<a href="${safe(w.url)}" rel="noopener" target="_blank">Đọc tác phẩm ↗</a>`:'')+'</div>'
-}
 function downloadRecord(i){
  let a=document.createElement('a'),r=pack.records.find(t=>t.id===i)
  a.href=URL.createObjectURL(new Blob([JSON.stringify({schemaVersion:1,records:[r]},null,2)],{type:'application/json'}))
@@ -1204,12 +1201,12 @@ let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?
 const short=shortArticle(e)?e.record.article:null
 let reading=(short||e.record).sources?.map(({label,url},n)=>`<a href="${safe(url)}" target="_blank" rel="noopener">${short?'['+(n+1)+'] ':''}${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
 article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button><button class="suggest" onclick="openReader(${i},${e.type==='Giai đoạn'})">Đọc toàn trang</button><button class="suggest" onclick="feedbackFor(${i})">Góp ý bài này</button></div><div class="ruler"></div><div class="panelBody"><div class="panelMain">`+
-(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work?workCard(e.record.work):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work&&!workInArticle(e.record)?workCard(e.record.work,{open:true}):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+
 (e.type==='Giai đoạn'?
  group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
  group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+
  group('Nhân vật lịch sử',text(safe(info.people))+pick(['Nhân vật'])+(kings.length?'<h3>Các đời vua</h3>'+items(kings):''))+
- group('Văn học và thơ ca',events.filter(j=>j.type==='Văn học'&&j.record.work).map(j=>workCard(j.record.work)).join('')+(info.undatedWorks?.length?'<p>Chưa gắn năm sáng tác</p>'+info.undatedWorks.map(workCard).join(''):'')+events.filter(j=>j.type==='Văn học'&&!j.record.work).map(j=>items([j])).join('')):
+ group('Văn học và thơ ca',periodWorks(e),true):
  (e.type==='Vua'?within(e).map(([title,list])=>group(title,items(list),title==='Mốc sự kiện')).join(''):'')+
  group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
  group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
