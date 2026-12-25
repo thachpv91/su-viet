@@ -35,12 +35,15 @@ header{padding:0 10px;gap:14px}header a{font-size:13px}dialog{font-size:18px}h2{
 .periodPhotos{margin-top:22px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px;overflow:hidden;border-radius:15px}
 .periodPhotos figure{margin:0;position:relative;overflow:hidden;scroll-snap-align:start}.periodPhotos button{width:100%;position:relative;overflow:hidden;height:clamp(155px,19vw,235px);background:#e9e1d2}
 .periodPhotos figure:only-child button{height:clamp(175px,24vw,300px)}
+.aiPic{position:relative;overflow:hidden;margin-top:22px;height:clamp(175px,24vw,300px);border-radius:15px}
+.aiPic:after{content:"";position:absolute;width:100%;aspect-ratio:1;top:50%;transform:translateY(-50%);background:var(--art) var(--x) var(--y)/300% 200% no-repeat}
 .periodPhotos img{width:100%;height:100%;object-fit:cover;display:block}
 .periodPhotos button:is(:hover,:focus-visible) img{filter:brightness(1.12)}
 .periodPhotos button:focus-visible{outline:3px solid white;outline-offset:-5px}
 .periodPhotos span{position:absolute;bottom:0;left:0;right:0;padding:40px 14px 12px;background:linear-gradient(transparent,#000b);color:white;text-shadow:0 1px 3px #111;font:14px/1.4 Arial,sans-serif}
 .periodPhotos a{position:absolute;top:8px;right:8px;display:flex;align-items:center;gap:4px;background:#fffef9;color:#493829;padding:7px 9px;border-radius:18px;box-shadow:0 1px 6px #0003;text-decoration:none;font-size:13px}
 .periodPhotos a:hover{background:#f8ecdb;text-decoration:underline}
+.periodPhotos img.record{object-position:50% 12%}
 .periodPhotos img.artifact{object-fit:contain;background:#28251f}
 .photoInfo{display:block;margin-top:8px;font:14px/1.45 Arial,sans-serif;color:#765237;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){

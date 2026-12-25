@@ -123,7 +123,7 @@ function openReader(id,story=false,section=-1){
  <main><div class="ruler"></div>
  <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${article?(article.status==='draft'?' · Bản nháp · Chờ thẩm định':''):r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
  <h1 id="readerTitle" class="pageTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
- ${article?periodPhotos(e):''}
+ ${periodPhotos(e)}
  <div class="layout"><article>${content.map(({title,body})=>`<section tabindex="-1"><h2>${title}</h2>${body}</section>`).join('')}</article>
  <details open class="toc"><summary>Mục lục</summary>${content.map(({title},i)=>`<button><small>${String(i+1).padStart(2,'0')}</small>${title}</button>`).join('')}</details></div></main>`
  const get=s=>readerDialog.querySelector(s)
