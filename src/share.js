@@ -10,6 +10,7 @@ function sharedViewURL(){
   p.set('read',readerDialog.dataset.record)
   if(readerDialog.dataset.story==='1')p.set('story','1')
  }
+ if(rows.length===1&&!solo())p.set('compare','1')
  if(solo()){
   const panel=$('overviewPane').classList
   p.set('panel',!panel.contains('expanded')?'closed':panel.contains('wide')?'wide':'open')
@@ -52,6 +53,7 @@ function restoreSharedView(){
  trail=[]
  overviewBounds=null
  rows=list
+ if(p.get('compare')==='1')compareRows=list
  previousRows=solo()?[0,1]:list.slice()
  start=a
  end=b

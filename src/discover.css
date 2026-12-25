@@ -1,0 +1,11 @@
+.suggestion{min-height:44px;color:var(--red);font-weight:bold}
+.suggestion{border:1px solid var(--line);border-radius:22px;padding:0 16px;margin:0 8px 8px 0}
+.momentPeriod{border-bottom:1px solid var(--line)}
+.momentPeriod summary{cursor:pointer;padding:16px 0;font:bold 17px Georgia}
+.momentPeriod summary small{display:block;font:14px Arial;color:#6f6458;margin:5px 0 0 18px}
+#results h3{font:700 17px Georgia;margin:20px 0 6px}
+#results{line-height:1.5}
+#modal #q{font-size:16px}
+.momentPeriod summary{position:relative;list-style:none;padding-right:32px}
+.momentPeriod summary small{margin-left:0}
+.momentPeriod summary:after{position:absolute;right:4px;top:16px;float:none}
