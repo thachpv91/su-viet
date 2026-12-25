@@ -570,10 +570,65 @@ header{height:56px;background:#fffefa;gap:34px;padding:0 22px}.brand{font-size:2
 @media(max-width:1100px){#shareView span{display:none}#shareView{padding:6px}}
 @media(max-width:500px){header .flex.right{gap:4px}}
 @media(max-width:389px){header #feedbackUI{font-size:0;padding:0;width:28px}header #feedbackUI:before{content:"✎";font-size:18px}header .flex.right{gap:2px}}
+body:has(#discover:not([hidden])) #workspace{position:fixed;inset:60px 0 0;visibility:hidden;pointer-events:none}
+body:has(#discover:not([hidden])) :is(#feedbackUI,#shareView,header .circle){display:none}
+body:has(#discover:not([hidden])) header nav .active{box-shadow:none;color:#665e53}
+#discover{flex:1;overflow:auto;min-height:0;background:#faf8f1}
+.discoverWrap{margin:auto;width:min(1100px,90%);padding:clamp(32px,6vh,72px) 0;display:grid;grid-template-columns:1.15fr 1fr;gap:40px 6%;align-items:center}
+.discoverIntro:has(+.momentList){grid-column:1/-1;max-width:720px}
+.momentDate{font:bold 36px Georgia;color:var(--red);display:inline}
+.momentContext{display:inline;margin-left:16px;font-size:16px;color:#635847;line-height:1.6}
+#discover h1{font:bold clamp(34px,4vw,52px)/1.12 Georgia;margin:18px 0 14px;outline:none;text-wrap:balance}
+#discover p{font:18px/1.62 Arial;margin:0 0 24px;color:#53493f}
+.momentActions{display:flex;gap:12px;flex-wrap:wrap}
+.momentActions button{font:bold 15px Arial;padding:0 18px;min-height:46px;border:1px solid #cfc4b4;border-radius:8px}
+.momentActions button:first-child{background:#9a3322;color:white;border-color:#9a3322}
+#discover figure{margin:0;text-align:center}
+#discover figure img{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:10px}
+#discover figcaption{font-size:13px;line-height:1.5;margin-top:8px;color:#685e52}
+.momentList{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr)}
+.momentHeading{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.momentHeading h2{font:700 23px Georgia;margin:0}
+.momentHeading button,.suggestion{min-height:44px;color:var(--red);font-weight:bold}
+.suggestion{border:1px solid var(--line);border-radius:22px;padding:0 16px;margin:0 8px 8px 0}
+.momentPeriod{border-bottom:1px solid var(--line)}
+.momentPeriod summary{cursor:pointer;padding:16px 0;font:bold 17px Georgia}
+.momentPeriod summary small{display:block;font:14px Arial;color:#6f6458;margin:5px 0 0 18px}
+#results h3{font:700 17px Georgia;margin:20px 0 6px}
+#results{line-height:1.5}
+#modal #q{font-size:16px}
+@media(max-width:650px){
+ body:has(#discover:not([hidden])) header nav{gap:6px}
+ body:has(#discover:not([hidden])) header nav button{min-width:36px}
+ body:has(#discover:not([hidden])) header nav .active svg{display:none}
+ body:has(#discover:not([hidden])) header nav .active span{display:block;font-size:13px}
+ .momentHeading h2{font-size:20px}
+ .momentHeading button{font-size:14px}
+}
+.momentList a{position:relative;padding:20px 16px 15px 0;border-top:2px solid #dcd4c6;color:inherit;text-decoration:none;font:16px/1.45 Arial}
+.momentList a:before{position:absolute;content:'';top:-6px;left:0;background:#bba98e;border-radius:50%;width:10px;height:10px}
+.momentList a[aria-current],.momentList a:hover{border-color:var(--red);color:var(--red)}
+.momentList a[aria-current]:before{background:var(--red)}
+.momentList span{display:block;font:bold 22px Georgia;margin-bottom:6px}
+.momentList a:not([aria-current]) b{font-weight:400}
+@media(max-width:800px){
+ .discoverWrap{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding:26px 0 40px}
+ .momentDate{font-size:28px}
+ .momentContext{font-size:14px;margin-left:10px}
+ #discover p{font-size:17px;margin-bottom:18px}
+ #discover figure img{max-height:240px}
+ .momentActions{gap:8px}
+ .momentActions button{font-size:14px;padding:0 10px}
+ .momentList{display:block}
+ .momentList a{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-top-width:1px}
+ .momentList span{min-width:62px;font-size:18px;margin:0}
+ .momentList a:before{display:none}
+}
+
 </style>
-<header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
-<nav><button class="active" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
-<div class="flex right"><button id="shareView" class="box" aria-label="Chia sẻ · Sao chép liên kết" title="Sao chép liên kết góc nhìn hiện tại" onclick="copyView()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5l7-4M8 13.5l7 4"/></svg><span>Chia sẻ</span></button><button id="feedbackUI" aria-label="Góp ý UI" title="Góp ý UI" class="box" onclick="feedbackFor()">Góp ý UI</button><button class="search" aria-label="Tìm kiếm" data-i="search" onclick="search()"><span>Tìm nhân vật, sự kiện...</span><small class="right">⌘ K</small></button><button class="circle" onclick="help()" aria-label="Hướng dẫn">?</button></div><canvas id="land"></canvas></header><div id="shareNote" role="status"></div><div id="workspace"><main><section class="panel"><div class="tools"><div class="flex"><button class="box primary" data-i="plus" aria-label="Chọn dòng lịch sử" onclick="choose()">Chọn dòng</button><button id="singleName" hidden onclick="chooseFocus()"></button><button class="box" id="solo" onclick="toggleSolo()">Chỉ Việt Nam</button><button class="box" data-i="filter" id="filter" onclick="filters()">Bộ lọc</button></div>
+<header><button class="brand" onclick="location.hash=''"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
+<nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
+<div class="flex right"><button id="shareView" class="box" aria-label="Chia sẻ · Sao chép liên kết" title="Sao chép liên kết góc nhìn hiện tại" onclick="copyView()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5l7-4M8 13.5l7 4"/></svg><span>Chia sẻ</span></button><button id="feedbackUI" aria-label="Góp ý UI" title="Góp ý UI" class="box" onclick="feedbackFor()">Góp ý UI</button><button class="search" aria-label="Tìm kiếm" data-i="search" onclick="search()"><span>Tìm nhân vật, sự kiện...</span><small class="right">⌘ K</small></button><button class="circle" onclick="help()" aria-label="Hướng dẫn">?</button></div><canvas id="land"></canvas></header><div id="shareNote" role="status"></div><section id="discover" hidden aria-label="Khám phá lịch sử"></section><div id="workspace"><main><section class="panel"><div class="tools"><div class="flex"><button class="box primary" data-i="plus" aria-label="Chọn dòng lịch sử" onclick="choose()">Chọn dòng</button><button id="singleName" hidden onclick="chooseFocus()"></button><button class="box" id="solo" onclick="toggleSolo()">Chỉ Việt Nam</button><button class="box" data-i="filter" id="filter" onclick="filters()">Bộ lọc</button></div>
 <div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button></div></div>
 <div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
@@ -801,6 +856,7 @@ function closeReader(){
  headerSize.disconnect()
  inlineMaps.disconnect()
  stopRuler?.()
+ $('discover').inert=false
  $('workspace').inert=false
  $('signature').inert=false
  readerDialog.close()
@@ -1102,6 +1158,7 @@ function openReader(id,story=false,section=-1){
  readerDialog.show()
  if(side.hidden||selected!==id)trackContent(id)
  syncOverview()
+ $('discover').inert=true
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0
@@ -1829,6 +1886,7 @@ function zoom(k,f=.5){let s=end-start,n=limit(s*k,5,SPAN);set(start+(s-n)*f,star
 function move(k){let delta=k*(end-start);set(start+delta,end+delta)}
 function home(){year=1288;set(950,1550)}
 function resetAll(){
+ if(!discovery.hidden){location.hash='the-gioi';return}
  comparisonOrigin=null
  modal.close();rows=[0,1];previousRows=[0,1];cat='';compact=false;overviewBounds=null
  try{localStorage.removeItem('sv13-compact');history.replaceState(null,'',location.pathname)}catch{}
@@ -2284,6 +2342,17 @@ window.addEventListener('pointerup',()=>pull=null)
 deck.onpointercancel=()=>pull=null
 deck.addEventListener('click',e=>{if(slid&&e.detail)e.stopPropagation()},true)
 function jump(i,back=false){
+ if(!discovery.hidden){
+  modal.close()
+  if(moments.includes(db[i])){
+   closeReader()
+   if(location.hash==='#moc-'+i)showMoment()
+   else location.hash='moc-'+i
+   return
+  }
+  openReader(i)
+  return
+ }
  if(compact&&!['Giai đoạn','Vua','Sự kiện'].includes(db[i].type))density(false)
  let e=db[i],span=e.a===e.b?limit(end-start,24,120):limit((e.b-e.a)*1.2,24,SPAN)
  let a=(e.a+e.b-span)/2
@@ -2526,8 +2595,7 @@ article.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
 article.scrollTop=pos;markToc();draw()
 if(newView)trackContent(i)
 }
-function find(q){q=q.trim();let qYear=/^\d+\s*tcn$/i.test(q)?-parseInt(q):Number(q);let norm=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');$('results').innerHTML=items(db.filter(e=>norm(e.t+' '+stamp(e)+' '+names[e.r]+' '+(e.record.work?.author||'')+' '+(e.record.undatedWorks||[]).map(w=>w.title+' '+w.author).join(' ')).includes(norm(q.trim()))||(q&&qYear!==0&&qYear>=e.a&&qYear<=e.b)))}
-function search(){show('Tìm trong dòng thời gian','<input id="q" placeholder="Nhà Trần, 1288, 208 TCN…" oninput="find(this.value)"><div id="results"></div>');find('');$('q').focus()}
+function search(){show('Tìm trong dòng thời gian','<input id="q" type="search" aria-label="Tên hoặc năm" placeholder="Nhà Trần, 1288, 208 TCN…" oninput="find(this.value)"><div id="results"></div>');find('');$('q').focus()}
 window.onkeydown=e=>{if(e.key==='Escape'&&!modal.open){if(readerOpen())closeReader();else dismiss()}if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();search()}}
 function help(){show('Cách khám phá','<p>Chọn Chi tiết cạnh tên dòng để xem các nhóm có dữ liệu. Kéo thước chung bên dưới để đổi khoảng năm hoặc kéo hai đầu để thu phóng. Ba dòng có cùng khoảng năm. Kéo một dòng để di chuyển tất cả. Chọn Triều đại để tìm tên vua hoặc mở từng triều. Dùng Bộ lọc để chuyển giữa Tinh gọn và Đầy đủ.</p><p>Vuốt thanh thời kỳ để chọn nhanh một giai đoạn. Chạm số mục dưới mỗi dòng để xem đầy đủ các mốc.</p><p>Chọn khoảng năm ở giữa thanh công cụ. Dùng nút + và − để thu phóng. Cuộn dọc để xem nội dung, vuốt ngang trên biểu đồ để đổi khoảng năm. Trên điện thoại, chụm hoặc tách hai ngón tay. Kéo mép trên bảng chi tiết để đổi chiều cao.</p><p>Chọn Chỉ Việt Nam để xem các dòng chủ đề. Bấm tên dòng để xem toàn bộ mục trong khoảng năm, kể cả những mốc quá sát nhau. Năm ở dòng nhân vật là mốc hoạt động tiêu biểu.</p><p>Chạm vùng trống để đánh dấu năm. Chọn thanh triều đại để xem các mốc, rồi phóng vào nhà Trần để xem các đời vua.</p><p>Dữ liệu mẫu chọn lọc, chưa qua hội đồng duyệt. Các giai đoạn thế giới là khung so sánh. Dấu ≈ chỉ mốc ước lệ. Ảnh có tác giả và nguồn trong phần chú thích. Tranh minh họa AI được ghi riêng. Mục đã lưu dùng bộ nhớ trình duyệt. Dữ liệu dựa trên nguồn ghi trong từng bài. Wikisource chỉ dùng để đọc tác phẩm. Các giai đoạn có thể chồng lấn trong thực tế. Trục năm ưu tiên quá trình lịch sử chính và chỉ ra mốc giao thời trong phần tóm tắt.</p>')}
 function paint(){
@@ -2617,6 +2685,100 @@ function restoreSharedView(){
  return true
 }
 
+// A chronological reading view. Keep the timeline mounted for existing deep links.
+const discovery=$('discover')
+const searchRecords=db.filter(Boolean)
+const moments=searchRecords.filter(e=>e.r===0&&e.type==='Sự kiện'&&e.a===e.b)
+ .sort((a,b)=>a.a-b.a||a.id-b.id)
+function showMoment(){
+ const hash=location.hash
+ const event=hash?moments.find(e=>hash==='#moc-'+e.id):moments.find(e=>e.a===1288)
+ discovery.hidden=!event
+ if(!event)return false
+ modal.close()
+ closeReader()
+ const pos=moments.indexOf(event)
+ const photo=firstPhoto(event)
+ const period=periodOf(event)
+ const rulers=db.filter(e=>e.r===0&&e.type==='Vua'&&e.a<=event.a&&event.a<=e.b)
+ const context=[period&&safe(period.t),rulers.length===1&&safe(rulers[0].t)].filter(Boolean).join(' · ')
+ const from=Math.max(0,Math.min(pos-2,moments.length-5))
+ const links=moments.slice(from,from+5).map(e=>
+  '<a href="#moc-'+e.id+'" '+(e===event?'aria-current="page"':'')+'><span>'+stamp(e)+'</span><b>'+safe(e.t)+'</b></a>').join('')
+ discovery.innerHTML=`
+  <div class="discoverWrap">
+   <div class="discoverIntro">
+    <div class="momentDate">${stamp(event)}</div>
+    <div class="momentContext">${context}</div>
+    <h1 tabindex="-1">${safe(event.t)}</h1>
+    <p>${safe(event.record.summary)}</p>
+    <div class="momentActions">
+     <button onclick="openReader(${event.id})">Đọc chi tiết →</button>
+     <button onclick="showOnTimeline(${event.id})">Xem trên trục năm</button>
+    </div>
+   </div>
+   ${photo?'<figure><img alt="'+safe(photo.caption)+'" src="'+photoURL(photo.id)+'"><figcaption>'+safe(photo.caption)+'</figcaption></figure>':''}
+   <div class="momentList"><div class="momentHeading"><h2>Các mốc sự kiện</h2><button onclick="browseMoments()">Chọn thời kỳ ▾</button></div>${links}</div>
+  </div>`
+ discovery.scrollTop=0
+ if(hash)discovery.querySelector('h1').focus({preventScroll:true})
+ return true
+}
+function showOnTimeline(id){
+ const y=db[id].a
+ const a=limit(y-60,MIN,MAX-120)
+ location.hash='view=1&rows=0&from='+a+'&to='+(a+120)+'&year='+y+'&panel='+(innerWidth<=800?'closed':'open')
+}
+
+function browseMoments(){
+ const groups=new Map()
+ for(const event of moments){
+  const name=periodOf(event)?.t||'Các mốc khác'
+  if(!groups.has(name))groups.set(name,[])
+  groups.get(name).push(event)
+ }
+ show('Sự kiện Việt Nam',Array.from(groups,([name,list])=>
+  '<details class="momentPeriod"><summary>'+safe(name)+'<small>'+stamp(list[0])+
+  (list.length>1?' – '+stamp(list.at(-1)):'')+'</small></summary>'+items(list)+'</details>'
+ ).join(''))
+}
+
+const normalizeSearch=text=>text.trim().toLowerCase().normalize('NFD')
+ .replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d')
+function find(value){
+ const q=normalizeSearch(value),results=$('results')
+ if(!q){
+  results.innerHTML='<p>Thử tìm theo tên hoặc năm</p>'+['Bạch Đằng','Nhà Trần','1288','208 TCN'].map(label=>
+   '<button class="suggestion">'+label+'</button>').join('')
+  for(const button of results.querySelectorAll('button'))button.onclick=()=>{
+   $('q').value=button.textContent
+   find(button.textContent)
+   $('q').focus()
+  }
+  return
+ }
+ const match=q.match(/^(-?\d+)\s*(tcn)?$/)
+ const y=match&&Number(match[1])*(match[2]?-1:1)
+ const group=(title,list)=>list.length?'<h3>'+title+'</h3>'+items(list):''
+ if(y){
+  const exact=[],spanning=[]
+  for(const e of searchRecords){
+   if(e.a===y&&e.b===y)exact.push(e)
+   else if(e.a<=y&&y<=e.b)spanning.push(e)
+  }
+  results.innerHTML=group('Mốc năm '+fmt(y),exact)+group('Cùng thời',spanning)
+ }else{
+  const titles=[],other=[]
+  for(const e of searchRecords){
+   if(normalizeSearch(e.t).includes(q))titles.push(e)
+   else if(normalizeSearch([stamp(e),names[e.r],e.record.work?.author,
+    ...(e.record.undatedWorks||[]).flatMap(w=>[w.title,w.author])].join(' ')).includes(q))other.push(e)
+  }
+  results.innerHTML=group('Theo tên',titles)+group('Liên quan',other)
+ }
+ if(!results.childElementCount)results.textContent='Chưa tìm thấy. Thử tên ngắn hơn hoặc nhập một năm.'
+}
+
 function initialLine(){
  const hash=location.hash
  if(hash==='#ho-chi-minh'){rows=[6];start=1890;end=1969;year=1945;return true}
@@ -2640,6 +2802,7 @@ if(location.hash==='#the-gioi')rows=[0,1]
 window.addEventListener('hashchange',()=>{
  comparisonOrigin=null
  if(location.pathname.startsWith('/admin'))return
+ if(showMoment())return
  if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}modal.close()
  if(restoreSharedView())return
  if(initialLine()){cat='';dismiss();openLessonHash();return}
@@ -2733,5 +2896,5 @@ initFeedback()
 if(location.hash==='#trieu-dai'&&!location.pathname.startsWith('/admin'))houseIndex()
 if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThera()
 if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
-if(!location.pathname.startsWith('/admin'))restoreSharedView()
+if(!location.pathname.startsWith('/admin')&&!showMoment())restoreSharedView()
 </script></html>

@@ -20,6 +20,7 @@ function closeReader(){
  headerSize.disconnect()
  inlineMaps.disconnect()
  stopRuler?.()
+ $('discover').inert=false
  $('workspace').inert=false
  $('signature').inert=false
  readerDialog.close()
@@ -161,6 +162,7 @@ function openReader(id,story=false,section=-1){
  readerDialog.show()
  if(side.hidden||selected!==id)trackContent(id)
  syncOverview()
+ $('discover').inert=true
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0

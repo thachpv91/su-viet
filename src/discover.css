@@ -1,0 +1,54 @@
+body:has(#discover:not([hidden])) #workspace{position:fixed;inset:60px 0 0;visibility:hidden;pointer-events:none}
+body:has(#discover:not([hidden])) :is(#feedbackUI,#shareView,header .circle){display:none}
+body:has(#discover:not([hidden])) header nav .active{box-shadow:none;color:#665e53}
+#discover{flex:1;overflow:auto;min-height:0;background:#faf8f1}
+.discoverWrap{margin:auto;width:min(1100px,90%);padding:clamp(32px,6vh,72px) 0;display:grid;grid-template-columns:1.15fr 1fr;gap:40px 6%;align-items:center}
+.discoverIntro:has(+.momentList){grid-column:1/-1;max-width:720px}
+.momentDate{font:bold 36px Georgia;color:var(--red);display:inline}
+.momentContext{display:inline;margin-left:16px;font-size:16px;color:#635847;line-height:1.6}
+#discover h1{font:bold clamp(34px,4vw,52px)/1.12 Georgia;margin:18px 0 14px;outline:none;text-wrap:balance}
+#discover p{font:18px/1.62 Arial;margin:0 0 24px;color:#53493f}
+.momentActions{display:flex;gap:12px;flex-wrap:wrap}
+.momentActions button{font:bold 15px Arial;padding:0 18px;min-height:46px;border:1px solid #cfc4b4;border-radius:8px}
+.momentActions button:first-child{background:#9a3322;color:white;border-color:#9a3322}
+#discover figure{margin:0;text-align:center}
+#discover figure img{display:block;width:100%;max-height:360px;object-fit:contain;border-radius:10px}
+#discover figcaption{font-size:13px;line-height:1.5;margin-top:8px;color:#685e52}
+.momentList{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr)}
+.momentHeading{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.momentHeading h2{font:700 23px Georgia;margin:0}
+.momentHeading button,.suggestion{min-height:44px;color:var(--red);font-weight:bold}
+.suggestion{border:1px solid var(--line);border-radius:22px;padding:0 16px;margin:0 8px 8px 0}
+.momentPeriod{border-bottom:1px solid var(--line)}
+.momentPeriod summary{cursor:pointer;padding:16px 0;font:bold 17px Georgia}
+.momentPeriod summary small{display:block;font:14px Arial;color:#6f6458;margin:5px 0 0 18px}
+#results h3{font:700 17px Georgia;margin:20px 0 6px}
+#results{line-height:1.5}
+#modal #q{font-size:16px}
+@media(max-width:650px){
+ body:has(#discover:not([hidden])) header nav{gap:6px}
+ body:has(#discover:not([hidden])) header nav button{min-width:36px}
+ body:has(#discover:not([hidden])) header nav .active svg{display:none}
+ body:has(#discover:not([hidden])) header nav .active span{display:block;font-size:13px}
+ .momentHeading h2{font-size:20px}
+ .momentHeading button{font-size:14px}
+}
+.momentList a{position:relative;padding:20px 16px 15px 0;border-top:2px solid #dcd4c6;color:inherit;text-decoration:none;font:16px/1.45 Arial}
+.momentList a:before{position:absolute;content:'';top:-6px;left:0;background:#bba98e;border-radius:50%;width:10px;height:10px}
+.momentList a[aria-current],.momentList a:hover{border-color:var(--red);color:var(--red)}
+.momentList a[aria-current]:before{background:var(--red)}
+.momentList span{display:block;font:bold 22px Georgia;margin-bottom:6px}
+.momentList a:not([aria-current]) b{font-weight:400}
+@media(max-width:800px){
+ .discoverWrap{display:flex;flex-direction:column;align-items:stretch;gap:24px;padding:26px 0 40px}
+ .momentDate{font-size:28px}
+ .momentContext{font-size:14px;margin-left:10px}
+ #discover p{font-size:17px;margin-bottom:18px}
+ #discover figure img{max-height:240px}
+ .momentActions{gap:8px}
+ .momentActions button{font-size:14px;padding:0 10px}
+ .momentList{display:block}
+ .momentList a{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-top-width:1px}
+ .momentList span{min-width:62px;font-size:18px;margin:0}
+ .momentList a:before{display:none}
+}
