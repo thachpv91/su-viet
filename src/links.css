@@ -21,3 +21,4 @@
 #article .linkRow details{border:0;padding:0}#article .linkRow details summary{padding:4px 0;font:13px Arial;color:#786e60}
 .stripList .linkTag{position:static;order:-1}
 .entry.tall .linkTag{grid-column:auto;display:block;color:#fff;font:bold 11px/1.3 Arial}
+.linkAt{display:block;margin-top:6px}
