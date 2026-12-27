@@ -219,6 +219,23 @@
 | Apollo 11 Crew.jpg | NASA | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg) |
 | BerlinWall-BrandenburgGate.jpg | Sue Ream , photographer (San Francisco, California) | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg) |
 | Bust of Nelson Mandela, National Portrait Gallery, London.jpg | 14GTR | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bust_of_Nelson_Mandela,_National_Portrait_Gallery,_London.jpg) |
+| DaiVietSuKyToanThu-Vol11.jpg | Ngô Sĩ Liên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DaiVietSuKyToanThu-Vol11.jpg) |
+| Đền thờ Trạng Trình.jpg | Unghoangphuc | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Tr%E1%BA%A1ng_Tr%C3%ACnh.jpg) |
+| Ấn Nguyễn Nhạc.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E1%BA%A4n_Nguy%E1%BB%85n_Nh%E1%BA%A1c.jpg) |
+| Carte-postale-ancienne-viet-nam-annam-escaliers-tombeau-de-kieng-phuc-1908.jpg | A. Pelissier | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Carte-postale-ancienne-viet-nam-annam-escaliers-tombeau-de-kieng-phuc-1908.jpg) |
+| Kim Lien Monuments Park.JPG | Liftold at Vietnamese Wikipedia | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kim_Lien_Monuments_Park.JPG) |
+| Khu mộ bà Hoàng Thị Loan.jpg | David Brewer | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Khu_m%E1%BB%99_b%C3%A0_Ho%C3%A0ng_Th%E1%BB%8B_Loan.jpg) |
+| Portrait of Nguyễn Đức Cảnh (1908-1932).jpg | Unknown photographer | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_C%E1%BA%A3nh_(1908-1932).jpg) |
+| Bản tấu của Bộ Lại ngày 11 tháng 4 năm Duy Tân 3 (1909) về việc bổ nhiệm Phó bảng Nguyễn Sinh Huy (阮生輝) giữ chức Tri huyện Bình Khê, tỉnh Bình Định.jpg | Ministry of Personnel (Nguyễn dynasty) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_t%E1%BA%A5u_c%E1%BB%A7a_B%E1%BB%99_L%E1%BA%A1i_ng%C3%A0y_11_th%C3%A1ng_4_n%C4%83m_Duy_T%C3%A2n_3_(1909)_v%E1%BB%81_vi%E1%BB%87c_b%E1%BB%95_nhi%E1%BB%87m_Ph%C3%B3_b%E1%BA%A3ng_Nguy%E1%BB%85n_Sinh_Huy_(%E9%98%AE%E7%94%9F%E8%BC%9D)_gi%E1%BB%AF_ch%E1%BB%A9c_Tri_huy%E1%BB%87n_B%C3%ACnh_Kh%C3%AA,_t%E1%BB%89nh_B%C3%ACnh_%C4%90%E1%BB%8Bnh.jpg) |
+| Ho Chi Minh Museum, Saigon.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_Museum,_Saigon.jpg) |
+| Giap.jpg | Ricardo Stuckert (PR/ABr/Brazil), remix by the uploader | CC BY 3.0 br | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giap.jpg) |
+| Thanh Niên (Canton, 1925-1930) - Indomemoires.jpg | See title. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thanh_Ni%C3%AAn_(Canton,_1925-1930)_-_Indomemoires.jpg) |
+| Enthronement of Emperor Bảo Đại 010.jpg | Thanh-Ba, Huế, Vietnam | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Enthronement_of_Emperor_B%E1%BA%A3o_%C4%90%E1%BA%A1i_010.jpg) |
+| Phan Đăng Lưu during the democratic movement of 1936-1939 in Hue.jpg | Unknown photographer | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phan_%C4%90%C4%83ng_L%C6%B0u_during_the_democratic_movement_of_1936-1939_in_Hue.jpg) |
+| Chủ tịch Hồ Chí Minh tan giờ họp Quốc hội tại Nhà Hát Lớn - Hà Nội, năm 1946 (Trung tâm Lưu trữ quốc gia III, Mục lục Tài liệu ảnh A36).jpg | The government of the Democratic Republic of Việt Nam (North Vietnam). | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A7_t%E1%BB%8Bch_H%E1%BB%93_Ch%C3%AD_Minh_tan_gi%E1%BB%9D_h%E1%BB%8Dp_Qu%E1%BB%91c_h%E1%BB%99i_t%E1%BA%A1i_Nh%C3%A0_H%C3%A1t_L%E1%BB%9Bn_-_H%C3%A0_N%E1%BB%99i,_n%C4%83m_1946_(Trung_t%C3%A2m_L%C6%B0u_tr%E1%BB%AF_qu%E1%BB%91c_gia_III,_M%E1%BB%A5c_l%E1%BB%A5c_T%C3%A0i_li%E1%BB%87u_%E1%BA%A3nh_A36).jpg) |
+| Le duc Tho and Henry Kissinger White House photo.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_duc_Tho_and_Henry_Kissinger_White_House_photo.jpg) |
+| Signatures of DuyTrinh and NTBinh.jpg | Nguyen Duy Trinh and Nguyen Thi Binh | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_DuyTrinh_and_NTBinh.jpg) |
+| Vietnam-0339 Gate Smasher (3331628983).jpg | Dennis G. Jarvis | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vietnam-0339_Gate_Smasher_(3331628983).jpg) |
 
 ## Bản đồ nền
 
