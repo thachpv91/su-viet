@@ -6,6 +6,27 @@
  "visibility": "public",
  "title": "Thánh Gióng",
  "byline": "Chuyện kể đời Hùng Vương thứ sáu, theo Đại Việt sử ký toàn thư và Lĩnh Nam chích quái",
+ "photos": [
+  {
+   "id": 501,
+   "caption": "Tranh Đông Hồ vẽ Phù Đổng Thiên Vương đánh tan giặc Ân",
+   "author": "Khuyết danh, thế kỷ 19",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg",
+   "w": 800,
+   "h": 604
+  },
+  {
+   "id": 502,
+   "caption": "Đoàn rước trong Hội Gióng ở làng Phù Đổng, ảnh năm 2011",
+   "author": "Hoangvantoanajc",
+   "license": "CC BY-SA 3.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_Gi%C3%B3ng2.jpg",
+   "w": 800,
+   "h": 475
+  }
+ ],
  "parts": [
   {
    "text": "Đời Hùng Vương thứ sáu, ở làng Phù Đổng có một nhà giàu sinh được một cậu con trai. Cậu lên ba tuổi mà chưa biết nói, cũng chưa biết ngồi dậy."

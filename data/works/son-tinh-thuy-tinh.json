@@ -6,6 +6,26 @@
  "visibility": "public",
  "title": "Sơn Tinh, Thủy Tinh",
  "byline": "Chuyện kể đời Hùng Vương thứ mười tám, theo Lĩnh Nam chích quái",
+ "photos": [
+  {
+   "id": 504,
+   "caption": "Núi Ba Vì, tức núi Tản Viên, ảnh năm 2014",
+   "author": "Nguyễn Mạnh Cường",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:M%C3%A2y_ng%C3%A0n_T%E1%BA%A3n_Vi%C3%AAn_(3).jpg",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "id": 503,
+   "caption": "Tản Viên Sơn Thánh, tranh in trong một cuốn kinh cổ",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Tranh_v%E1%BA%BD_T%E1%BA%A3n_Vi%C3%AAn_S%C6%A1n_Th%C3%A1nh_trong_quy%E1%BB%83n_Nh%E1%BA%A5t_th%C3%A0nh_kh%E1%BA%A3_c%C3%A1ch_ch%C3%A2n_kinh_%E4%B8%80%E8%AA%A0%E5%8F%AF%E6%A0%BC%E7%9C%9F%E7%B6%93.jpg",
+   "w": 800,
+   "h": 1283
+  }
+ ],
  "parts": [
   {
    "text": "Vua Hùng có người con gái là Mị Nương, đẹp nức tiếng. Vua nước Thục cho người đến hỏi nhưng vua Hùng không gả. Ngài muốn tìm cho con một người chồng thật xứng."

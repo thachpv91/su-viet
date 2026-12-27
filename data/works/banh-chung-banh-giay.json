@@ -6,6 +6,27 @@
  "visibility": "public",
  "title": "Bánh chưng, bánh giầy",
  "byline": "Chuyện kể đời Hùng Vương thứ sáu, theo bản kể của Bảo tàng Lịch sử Quốc gia và Lĩnh Nam chích quái",
+ "photos": [
+  {
+   "id": 507,
+   "caption": "Bánh chưng buộc từng cặp, xếp vào nồi chuẩn bị luộc",
+   "author": "Viethavvh",
+   "license": "CC BY-SA 4.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:N%E1%BB%93i_b%C3%A1nh_ch%C6%B0ng.JPG",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "id": 506,
+   "caption": "Bánh giầy nặn tròn, màu trắng",
+   "author": "Casablanca1911 at vi.wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_gi%E1%BA%A7y.JPG",
+   "w": 800,
+   "h": 600
+  }
+ ],
  "parts": [
   {
    "text": "Đánh xong giặc Ân, đất nước yên ổn, vua Hùng muốn truyền ngôi. Ngài gọi hai mươi hai người con đến và bảo: “Ai tìm được món ngon, cuối năm dâng lên tổ tiên cho trọn đạo hiếu, ta sẽ truyền ngôi”."

@@ -74,13 +74,18 @@ function periodWorks(e,reader=false){
 }
 // Truyền thuyết không có năm xác thực nên chỉ nằm trong trang thời kỳ, không đặt lên trục.
 const legendsOf=e=>(e.record.legends||[]).map(id=>pack.works[id]).filter(Boolean)
+function legendPhoto(p){
+ return '<figure class="talePhoto"><img loading="lazy" width="'+p.w+'" height="'+p.h+'" src="'+photoURL(p.id)+'" alt="'+safe(p.caption)+'"><figcaption>'+safe(p.caption)+' <small>'+safe(p.author)+' · '+(p.terms?'<a href="'+safe(p.terms)+'" target="_blank" rel="noopener">'+safe(p.license)+'</a>':safe(p.license))+' · <a href="'+safe(p.source)+'" target="_blank" rel="noopener">Wikimedia Commons ↗</a></small></figcaption></figure>'
+}
 function legendList(e){
  const list=legendsOf(e)
  if(!list.length)return ''
  return '<p class="taleNote">Đây là chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện cho biết người xưa nghĩ gì về buổi đầu dựng nước, không phải là sự kiện đã được xác nhận, nên không đặt lên trục năm.</p>'+
-  list.map(w=>'<details class="work tale"><summary><b>'+safe(w.title)+'</b><small>'+safe(w.byline)+(w.status==='draft'?' · Chờ thẩm định':'')+'</small></summary>'+
+  list.map(w=>'<details class="work tale"><summary>'+(w.photos?'<img loading="lazy" src="'+photoURL(w.photos[0].id,true)+'" alt="">':'')+'<b>'+safe(w.title)+'</b><small>'+safe(w.byline)+(w.status==='draft'?' · Chờ thẩm định':'')+'</small></summary>'+
+   (w.photos?legendPhoto(w.photos[0]):'')+
    '<div class="taleShort">'+(w.story?'<h4>Tóm tắt</h4>':'')+w.parts.map(p=>'<p>'+safe(p.text)+'</p>').join('')+'</div>'+
    (w.story?'<details class="taleFull"><summary><span>Xem đầy đủ</span><span>Thu về tóm tắt</span></summary>'+w.story.map(p=>(p.title?'<h4>'+safe(p.title)+'</h4>':'')+'<p>'+safe(p.text)+'</p>').join('')+'</details>':'')+
+   (w.photos||[]).slice(1).map(legendPhoto).join('')+
    (w.full?.length?'<p class="taleMore">Đọc thêm bản kể khác: '+w.full.map(s=>'<a href="'+safe(s.url)+'" target="_blank" rel="noopener">'+safe(s.label)+' ↗</a>').join(' · ')+'</p>':'')+
    '<div class="taleInfo"><p><b>Ý nghĩa và dấu vết ngày nay.</b> '+safe(w.meaning)+'</p><p><b>Sách xưa chép thế nào.</b> '+safe(w.fact)+'</p>'+
    (w.words?.length?'<p>'+w.words.map(x=>'<b>'+safe(x.word)+'</b>: '+safe(x.meaning)).join(' ')+'</p>':'')+

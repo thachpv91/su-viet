@@ -6,6 +6,27 @@
  "visibility": "public",
  "title": "Mai An Tiêm và quả dưa hấu",
  "byline": "Chuyện kể đời Hùng Vương, theo Lĩnh Nam chích quái",
+ "photos": [
+  {
+   "id": 510,
+   "caption": "Dưa hấu bày bán dịp Tết, có quả được khắc hình, ảnh năm 2014",
+   "author": "Bùi Thụy Đào Nguyên",
+   "license": "CC BY-SA 3.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:D%C6%B0a_h%E1%BA%A5u_c%C3%B3_kh%E1%BA%AFc_h%C3%ACnh.jpg",
+   "w": 800,
+   "h": 599
+  },
+  {
+   "id": 509,
+   "caption": "Đền thờ Mai An Tiêm ở Nga Sơn, Thanh Hóa, ảnh năm 2010",
+   "author": "Mai Trung Dung",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Den-tho-mai-an-tiem.jpg",
+   "w": 600,
+   "h": 400
+  }
+ ],
  "parts": [
   {
    "text": "Đời Hùng Vương có Mai An Tiêm, vốn là người nước ngoài. Năm bảy, tám tuổi, cậu được vua mua từ thuyền buôn về làm người hầu. Lớn lên, chàng khôi ngô, nhớ giỏi, được vua tin dùng và dần trở nên giàu có."

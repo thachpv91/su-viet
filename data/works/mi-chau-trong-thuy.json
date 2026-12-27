@@ -6,6 +6,28 @@
  "visibility": "public",
  "title": "Mị Châu, Trọng Thủy",
  "byline": "Chuyện kể đời An Dương Vương, theo Lĩnh Nam chích quái và Đại Việt sử ký toàn thư",
+ "photos": [
+  {
+   "id": 515,
+   "caption": "Am thờ công chúa Mỵ Châu ở Cổ Loa, ảnh năm 2013",
+   "author": "VuThiAnh",
+   "license": "CC0",
+   "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg",
+   "w": 800,
+   "h": 652
+  },
+  {
+   "id": 516,
+   "caption": "Giếng Ngọc ở Cổ Loa, nơi tương truyền Trọng Thủy gieo mình",
+   "author": "VuThiAnh",
+   "license": "CC0",
+   "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Gieng_Trong_Thuy.jpg",
+   "w": 800,
+   "h": 545
+  }
+ ],
  "parts": [
   {
    "text": "Đánh không được nước Âu Lạc có nỏ thần, Triệu Đà xin hòa rồi cầu hôn cho con trai là Trọng Thủy. An Dương Vương gả con gái Mị Châu. Mị Châu tin chồng, cho chàng xem nỏ thần. Trọng Thủy lén thay móng rùa bằng móng giả."

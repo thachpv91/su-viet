@@ -6,6 +6,18 @@
  "visibility": "public",
  "title": "Con Rồng cháu Tiên",
  "byline": "Chuyện kể buổi mở đầu đời Hùng Vương, theo Lĩnh Nam chích quái",
+ "photos": [
+  {
+   "id": 500,
+   "caption": "Cổng đền Hùng ở Phú Thọ, ảnh năm 2010",
+   "author": "Bùi Thụy Đào Nguyên",
+   "license": "CC BY-SA 3.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_%C4%91%E1%BB%81n_H%C3%B9ng_(Ph%C3%BA_Th%E1%BB%8D).jpg",
+   "w": 800,
+   "h": 1067
+  }
+ ],
  "parts": [
   {
    "text": "Ngày xưa ở phương Nam có Lạc Long Quân, con của Kinh Dương Vương và con gái vua hồ Động Đình. Lạc Long Quân là nòi rồng, sống được dưới nước. Ngài dạy dân cày cấy, trồng dâu, rồi có lúc lại về thủy phủ."
