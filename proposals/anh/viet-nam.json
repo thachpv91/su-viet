@@ -134,9 +134,8 @@
   "id": 53,
   "ten": "Đại Việt sử ký",
   "nam": 1272,
-  "trang_thai": "can-tim-them",
-  "ghi_chu": "Đây là bộ Đại Việt sử ký toàn thư (Ngô Sĩ Liên) bản hiện đại, không phải bản sách Đại Việt sử ký của Lê Văn Hưu (1272). Chỉ dùng tạm vì không có ảnh trực tiếp của Lê Văn Hưu.",
-  "da_loai": "Complete Annals of Great Viet, University of Tokyo 2014-03-08.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 400
  },
  {
   "id": 93,
@@ -343,7 +342,7 @@
   "ten": "Lê Trang Tông",
   "nam": 1533,
   "trang_thai": "can-tim-them",
-  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+  "da_loai": "Mộc bản sắc phong của Tiến sĩ Phan Nhân Tường đang lưu giữ đến ngày nay.jpg"
  },
  {
   "id": 174,
@@ -355,11 +354,11 @@
   "id": 175,
   "ten": "Nguyễn Bỉnh Khiêm",
   "nam": 1535,
-  "trang_thai": "can-tim-them",
+  "trang_thai": "da-gan",
   "tep": "Trạng Trình Nguyễn Bỉnh Khiêm n.jpg",
   "kich_thuoc": "480x640",
   "giay_phep": "Public domain",
-  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+  "anh_id": 402
  },
  {
   "id": 307,
@@ -531,8 +530,8 @@
   "id": 184,
   "ten": "Nguyễn Nhạc",
   "nam": 1778,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Bản vẽ thành Đồ Bàn (thành Hoàng đế), Bình Định năm 1913.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 403
  },
  {
   "id": 326,
@@ -540,7 +539,7 @@
   "nam": 1786,
   "trang_thai": "can-tim-them",
   "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; Lê Chiêu Thống (1786) sau thời điểm tranh, chỉ là ảnh đại diện triều đại.",
-  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+  "da_loai": "Chinese officials receiving depossed Vietnamese Emperor Le Chieu Thong.jpg"
  },
  {
   "id": 186,
@@ -658,14 +657,15 @@
   "id": 1422,
   "ten": "Cao Thắng",
   "nam": 1864,
-  "trang_thai": "can-tim-them"
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cao Thắng.jpg"
  },
  {
   "id": 334,
   "ten": "Kiến Phúc",
   "nam": 1883,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Chấp Khiêm Temple.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 406
  },
  {
   "id": 350,
@@ -681,7 +681,8 @@
   "tep": "Croquis au crayon de Hiệp-Hòa par de Champeaux.jpg",
   "kich_thuoc": "645x848",
   "giay_phep": "Public domain",
-  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp",
+  "da_loai": "Hiep Hoa.jpg"
  },
  {
   "id": 233,
@@ -708,8 +709,8 @@
   "id": 1700,
   "ten": "Nguyễn Sinh Cung chào đời",
   "nam": 1890,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Khu mộ bà Hoàng Thị Loan.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 408
  },
  {
   "id": 1701,
@@ -729,8 +730,8 @@
   "id": 1702,
   "ten": "Trở về Nghệ An",
   "nam": 1901,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Kim Lien Monuments Park.JPG"
+  "trang_thai": "da-gan",
+  "anh_id": 409
  },
  {
   "id": 1703,
@@ -750,14 +751,15 @@
   "id": 1424,
   "ten": "Nguyễn Đức Cảnh",
   "nam": 1908,
-  "trang_thai": "can-tim-them"
+  "trang_thai": "da-gan",
+  "anh_id": 410
  },
  {
   "id": 1704,
   "ten": "Đến Bình Định",
   "nam": 1909,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Tượng Cụ Phó bảng Nguyễn Sinh sắc - panoramio.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 411
  },
  {
   "id": 1705,
@@ -770,14 +772,15 @@
   "id": 238,
   "ten": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
   "nam": 1911,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Bảo tàng Bến Nhà Rồng năm 2015 (xe xích lô) (1).jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 412
  },
  {
   "id": 1740,
   "ten": "Võ Nguyên Giáp ra đời",
   "nam": 1911,
-  "trang_thai": "can-tim-them"
+  "trang_thai": "da-gan",
+  "anh_id": 413
  },
  {
   "id": 1706,
@@ -849,11 +852,11 @@
   "id": 242,
   "ten": "Báo Thanh Niên",
   "nam": 1925,
-  "trang_thai": "can-tim-them",
+  "trang_thai": "da-gan",
   "tep": "Báo \"Thanh niên\" - Liên hiệp hội Sơn La.jpg",
   "kich_thuoc": "500x423",
   "giay_phep": "Public domain",
-  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+  "anh_id": 414
  },
  {
   "id": 1712,
@@ -873,9 +876,8 @@
   "id": 340,
   "ten": "Bảo Đại",
   "nam": 1926,
-  "trang_thai": "can-tim-them",
-  "ghi_chu": "Tư liệu hiếm nhưng nhỏ hơn 800px, nhận theo quy định tư liệu hiếm. Là văn bản, không phải chân dung hay di tích.",
-  "da_loai": "Tuyên bố thoái vị của Vua Bảo Đại ngày 25-08-1945.png"
+  "trang_thai": "da-gan",
+  "anh_id": 415
  },
  {
   "id": 243,
@@ -902,7 +904,8 @@
   "id": 245,
   "ten": "Xô viết Nghệ – Tĩnh",
   "nam": 1930,
-  "trang_thai": "can-tim-them"
+  "trang_thai": "can-tim-them",
+  "da_loai": "Trang viết về sự nổi dậy của nhân dân Nghệ An-Hà Tĩnh (tức phong trào Xô Viết Nghệ Tĩnh).jpg"
  },
  {
   "id": 1715,
@@ -922,8 +925,8 @@
   "id": 246,
   "ten": "Phong trào dân chủ 1936–1939",
   "nam": 1936,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Exposition Hanoï 1902 - Grand Palais.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 417
  },
  {
   "id": 1741,
@@ -1078,9 +1081,8 @@
   "id": 1724,
   "ten": "Chủ tịch Chính phủ Liên hiệp kháng chiến",
   "nam": 1946,
-  "trang_thai": "can-tim-them",
-  "ghi_chu": "Đúng năm 1946 và đúng người, nhưng là sự kiện đàm phán với Pháp chứ không phải lễ thành lập chính phủ. Nguồn là ảnh quân đội Pháp (ECPAD), cần kiểm tra lại cơ sở PD. Ảnh 'Ho Chi Minh with Vietnamese expats in France, 1946.jpg' là phương án khác.",
-  "da_loai": "1946 Ho Chi Minh Leclerc Sainteny 2.png"
+  "trang_thai": "da-gan",
+  "anh_id": 418
  },
  {
   "id": 1430,
@@ -1187,7 +1189,8 @@
   "id": 1747,
   "ten": "Phó Thủ tướng kiêm Bộ trưởng Quốc phòng",
   "nam": 1955,
-  "trang_thai": "can-tim-them"
+  "trang_thai": "da-gan",
+  "anh_id": 167
  },
  {
   "id": 1729,
@@ -1313,15 +1316,15 @@
   "id": 1432,
   "ten": "Lê Đức Thọ",
   "nam": 1973,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Le Duc Tho at Orly Field 1972.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 419
  },
  {
   "id": 1434,
   "ten": "Nguyễn Thị Bình",
   "nam": 1973,
-  "trang_thai": "can-tim-them",
-  "ghi_chu": "Loại Photograph of the vase presented to Dr Madeleine Sharp by Nguyễn Thị Bình in recognition of anti-war campaigning - side 1.jpg: chiếc bình tặng, không phải nhân vật"
+  "trang_thai": "da-gan",
+  "anh_id": 420
  },
  {
   "id": 381,
@@ -1342,8 +1345,8 @@
   "id": 267,
   "ten": "Đại thắng mùa Xuân",
   "nam": 1975,
-  "trang_thai": "can-tim-them",
-  "da_loai": "Dinh Độc Lập 6.jpg"
+  "trang_thai": "da-gan",
+  "anh_id": 421
  },
  {
   "id": 372,

@@ -18,6 +18,8 @@ Danh sách từng mốc và ảnh: `viet-nam.json`, `nuoc-ngoai.json`. Trạng t
 
 Đợt 3 đã gắn ảnh cho 131 trên 172 mốc nước ngoài. 41 mốc để trống vì chưa có ảnh khớp hoặc nguồn chưa chắc.
 
+Đợt 4 dò lại 86 mốc Việt Nam, gắn được 18 mốc. 68 mốc còn lại đã dò hai lượt mà chưa có ảnh khớp với giấy phép mở.
+
 | Đợt | Việc | Số mốc | Ai làm |
 |---|---|---|---|
 | 1 | Gắn ảnh đã có trong kho cho mốc cùng triều, cùng di tích | 39 | Script, không cần subagent |
