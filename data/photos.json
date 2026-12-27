@@ -1335,7 +1335,8 @@
     "id": 167,
     "caption": "Đại tướng Võ Nguyên Giáp, chân dung chụp năm 1957",
     "ids": [
-      1745
+      1745,
+      1747
     ],
     "whole": true
   },
@@ -3108,6 +3109,219 @@
     "caption": "Tượng bán thân Nelson Mandela ngày nay, Phòng tranh Chân dung Quốc gia Anh",
     "ids": [
       465
+    ],
+    "whole": true
+  },
+  {
+    "name": "DaiVietSuKyToanThu-Vol11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DaiVietSuKyToanThu-Vol11.jpg",
+    "author": "Ngô Sĩ Liên",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "id": 400,
+    "caption": "Trang Đại Việt sử ký toàn thư, bộ sử đời sau còn chép lời Lê Văn Hưu",
+    "ids": [
+      53
+    ],
+    "whole": true
+  },
+  {
+    "name": "Đền thờ Trạng Trình.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Tr%E1%BA%A1ng_Tr%C3%ACnh.jpg",
+    "author": "Unghoangphuc",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 402,
+    "caption": "Cầu đá trong khu di tích Nguyễn Bỉnh Khiêm ở Vĩnh Bảo, ảnh ngày nay",
+    "ids": [
+      175
+    ]
+  },
+  {
+    "name": "Ấn Nguyễn Nhạc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E1%BA%A4n_Nguy%E1%BB%85n_Nh%E1%BA%A1c.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 403,
+    "caption": "Ấn và bút tích ghi là của vua Thái Đức Nguyễn Nhạc, trưng bày ngày nay",
+    "ids": [
+      184
+    ]
+  },
+  {
+    "name": "Carte-postale-ancienne-viet-nam-annam-escaliers-tombeau-de-kieng-phuc-1908.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carte-postale-ancienne-viet-nam-annam-escaliers-tombeau-de-kieng-phuc-1908.jpg",
+    "author": "A. Pelissier",
+    "license": "Public domain",
+    "terms": "",
+    "id": 406,
+    "caption": "Bậc thang lên lăng vua Kiến Phúc ở Huế, bưu thiếp năm 1908",
+    "ids": [
+      334
+    ]
+  },
+  {
+    "name": "Kim Lien Monuments Park.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kim_Lien_Monuments_Park.JPG",
+    "author": "Liftold at Vietnamese Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 408,
+    "caption": "Khu di tích Kim Liên ở Nghệ An, quê Chủ tịch Hồ Chí Minh, ảnh ngày nay",
+    "ids": [
+      1700
+    ]
+  },
+  {
+    "name": "Khu mộ bà Hoàng Thị Loan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Khu_m%E1%BB%99_b%C3%A0_Ho%C3%A0ng_Th%E1%BB%8B_Loan.jpg",
+    "author": "David Brewer",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 409,
+    "caption": "Mộ bà Hoàng Thị Loan, mẹ Nguyễn Sinh Cung, ở Nghệ An, ảnh năm 2013",
+    "ids": [
+      1702
+    ]
+  },
+  {
+    "name": "Portrait of Nguyễn Đức Cảnh (1908-1932).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nguy%E1%BB%85n_%C4%90%E1%BB%A9c_C%E1%BA%A3nh_(1908-1932).jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "terms": "",
+    "id": 410,
+    "caption": "Chân dung Nguyễn Đức Cảnh, ảnh chụp trước năm 1932",
+    "ids": [
+      1424
+    ],
+    "whole": true
+  },
+  {
+    "name": "Bản tấu của Bộ Lại ngày 11 tháng 4 năm Duy Tân 3 (1909) về việc bổ nhiệm Phó bảng Nguyễn Sinh Huy (阮生輝) giữ chức Tri huyện Bình Khê, tỉnh Bình Định.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_t%E1%BA%A5u_c%E1%BB%A7a_B%E1%BB%99_L%E1%BA%A1i_ng%C3%A0y_11_th%C3%A1ng_4_n%C4%83m_Duy_T%C3%A2n_3_(1909)_v%E1%BB%81_vi%E1%BB%87c_b%E1%BB%95_nhi%E1%BB%87m_Ph%C3%B3_b%E1%BA%A3ng_Nguy%E1%BB%85n_Sinh_Huy_(%E9%98%AE%E7%94%9F%E8%BC%9D)_gi%E1%BB%AF_ch%E1%BB%A9c_Tri_huy%E1%BB%87n_B%C3%ACnh_Kh%C3%AA,_t%E1%BB%89nh_B%C3%ACnh_%C4%90%E1%BB%8Bnh.jpg",
+    "author": "Ministry of Personnel (Nguyễn dynasty)",
+    "license": "Public domain",
+    "terms": "",
+    "id": 411,
+    "caption": "Bản tấu năm 1909 về việc bổ nhiệm ông Nguyễn Sinh Huy làm tri huyện Bình Khê",
+    "ids": [
+      1704
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ho Chi Minh Museum, Saigon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_Museum,_Saigon.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 412,
+    "caption": "Bến Nhà Rồng ở TP. Hồ Chí Minh, nay là bảo tàng, ảnh năm 2013",
+    "ids": [
+      238
+    ]
+  },
+  {
+    "name": "Giap.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Giap.jpg",
+    "author": "Ricardo Stuckert (PR/ABr/Brazil), remix by the uploader",
+    "license": "CC BY 3.0 br",
+    "terms": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+    "id": 413,
+    "caption": "Đại tướng Võ Nguyên Giáp lúc tuổi cao, ảnh năm 2008",
+    "ids": [
+      1740
+    ],
+    "whole": true
+  },
+  {
+    "name": "Thanh Niên (Canton, 1925-1930) - Indomemoires.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thanh_Ni%C3%AAn_(Canton,_1925-1930)_-_Indomemoires.jpg",
+    "author": "See title.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 414,
+    "caption": "Một trang báo Thanh Niên năm 1926, bản in lại",
+    "ids": [
+      242
+    ],
+    "whole": true
+  },
+  {
+    "name": "Enthronement of Emperor Bảo Đại 010.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Enthronement_of_Emperor_B%E1%BA%A3o_%C4%90%E1%BA%A1i_010.jpg",
+    "author": "Thanh-Ba, Huế, Vietnam",
+    "license": "Public domain",
+    "terms": "",
+    "id": 415,
+    "caption": "Đám rước trong lễ đăng quang của vua Bảo Đại ở Huế, tháng 1/1926",
+    "ids": [
+      340
+    ]
+  },
+  {
+    "name": "Phan Đăng Lưu during the democratic movement of 1936-1939 in Hue.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phan_%C4%90%C4%83ng_L%C6%B0u_during_the_democratic_movement_of_1936-1939_in_Hue.jpg",
+    "author": "Unknown photographer",
+    "license": "Public domain",
+    "terms": "",
+    "id": 417,
+    "caption": "Phan Đăng Lưu (hàng sau, thứ hai từ trái) và đồng chí ở Huế, 1936 – 1939",
+    "ids": [
+      246
+    ]
+  },
+  {
+    "name": "Chủ tịch Hồ Chí Minh tan giờ họp Quốc hội tại Nhà Hát Lớn - Hà Nội, năm 1946 (Trung tâm Lưu trữ quốc gia III, Mục lục Tài liệu ảnh A36).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A7_t%E1%BB%8Bch_H%E1%BB%93_Ch%C3%AD_Minh_tan_gi%E1%BB%9D_h%E1%BB%8Dp_Qu%E1%BB%91c_h%E1%BB%99i_t%E1%BA%A1i_Nh%C3%A0_H%C3%A1t_L%E1%BB%9Bn_-_H%C3%A0_N%E1%BB%99i,_n%C4%83m_1946_(Trung_t%C3%A2m_L%C6%B0u_tr%E1%BB%AF_qu%E1%BB%91c_gia_III,_M%E1%BB%A5c_l%E1%BB%A5c_T%C3%A0i_li%E1%BB%87u_%E1%BA%A3nh_A36).jpg",
+    "author": "The government of the Democratic Republic of Việt Nam (North Vietnam).",
+    "license": "Public domain",
+    "terms": "",
+    "id": 418,
+    "caption": "Chủ tịch Hồ Chí Minh rời Nhà hát Lớn Hà Nội sau giờ họp Quốc hội, năm 1946",
+    "ids": [
+      1724
+    ],
+    "whole": true
+  },
+  {
+    "name": "Le duc Tho and Henry Kissinger White House photo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_duc_Tho_and_Henry_Kissinger_White_House_photo.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 419,
+    "caption": "Lê Đức Thọ và Kissinger cùng hai đoàn đàm phán ở Paris, ngày 23/1/1973",
+    "ids": [
+      1432
+    ],
+    "whole": true
+  },
+  {
+    "name": "Signatures of DuyTrinh and NTBinh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Signatures_of_DuyTrinh_and_NTBinh.jpg",
+    "author": "Nguyen Duy Trinh and Nguyen Thi Binh",
+    "license": "Public domain",
+    "terms": "",
+    "id": 420,
+    "caption": "Chữ ký của Nguyễn Duy Trinh và Nguyễn Thị Bình trong Hiệp định Paris, 1973",
+    "ids": [
+      1434
+    ],
+    "whole": true
+  },
+  {
+    "name": "Vietnam-0339 Gate Smasher (3331628983).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnam-0339_Gate_Smasher_(3331628983).jpg",
+    "author": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 421,
+    "caption": "Xe tăng mang số 390 trưng bày ở Dinh Độc Lập, ảnh năm 2009",
+    "ids": [
+      267
     ],
     "whole": true
   }
