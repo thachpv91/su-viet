@@ -154,9 +154,20 @@ function gtag(){dataLayer.push(arguments)}
 gtag('js',new Date())
 </script>
 `:''
+// Phần cài lên màn hình chính chỉ có trên trang công khai, vì bản mở từ tệp không chạy được service worker.
+const appHead=pages?`<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fffefa">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sử Việt">
+<script>
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))
+</script>
+`:''
 const pageStyle=readFileSync('src/page.css','utf8')
 const html=readFileSync('src/template.html','utf8')
- .replace('<!-- GTM_HEAD -->',gtmHead)
+ .replace('<!-- GTM_HEAD -->',()=>gtmHead+appHead)
  .replace('V13</title>',preview?'V17 · Bản nháp</title>':'V17</title>')
  .replace('DISCOVER_CSS',()=>readFileSync('src/discover.css','utf8'))
  .replace('DISCOVER_JS',()=>readFileSync('src/discover.js','utf8'))
@@ -195,6 +206,7 @@ if(pages){
  for(const name of fs.readdirSync('assets'))if(/^[pt]\d+\.webp$/.test(name))fs.copyFileSync('assets/'+name,'docs/assets/'+name)
  writeFileSync('docs/.nojekyll','')
  fs.copyFileSync('src/404.html','docs/404.html')
+ for(const name of fs.readdirSync('src/app').filter(n=>!n.startsWith('.')))fs.copyFileSync('src/app/'+name,'docs/'+name)
 }
 writeFileSync(pages?'docs/index.html':preview?'draft.html':'index.html',html)
 console.log(data.records.length,'records')
