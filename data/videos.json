@@ -58,7 +58,7 @@
    "end": 680,
    "duration": 824,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   },
   {
    "recordId": 55,
@@ -70,7 +70,7 @@
    "end": 480,
    "duration": 1211,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   },
   {
    "recordId": 88,
@@ -82,7 +82,7 @@
    "end": 391,
    "duration": 606,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   },
   {
    "recordId": 188,
@@ -107,7 +107,7 @@
    "end": 440,
    "duration": 608,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   },
   {
    "recordId": 254,
@@ -132,7 +132,7 @@
    "end": 925,
    "duration": 1379,
    "checked": "2026-12-27",
-   "status": "draft",
+   "status": "published",
    "note": "Đoạn phim nói về giai đoạn chuẩn bị và mở màn trận Him Lam, không kể đến ngày 7/5."
   },
   {
@@ -145,7 +145,7 @@
    "end": 765,
    "duration": 1588,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   },
   {
    "recordId": 267,
@@ -157,7 +157,7 @@
    "end": 380,
    "duration": 637,
    "checked": "2026-12-27",
-   "status": "draft"
+   "status": "published"
   }
  ]
 }
