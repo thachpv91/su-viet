@@ -1,0 +1,1475 @@
+[
+ {
+  "id": 100,
+  "ten": "Thời tiền sử",
+  "nam": -16000,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 101,
+  "ten": "Văn hóa Hòa Bình",
+  "nam": -16000,
+  "trang_thai": "da-gan",
+  "anh_id": 100
+ },
+ {
+  "id": 107,
+  "ten": "Văn hóa Đồng Nai",
+  "nam": -500,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 111,
+  "ten": "Nhà Hán thôn tính Nam Việt",
+  "nam": -111,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 123,
+  "ten": "Triệu Quang Phục",
+  "nam": 548,
+  "trang_thai": "can-tim-them",
+  "tep": "Đền Triệu Quang Phục Yên Khánh.JPG",
+  "kich_thuoc": "640x480",
+  "giay_phep": "Public domain",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 125,
+  "ten": "Mai Thúc Loan",
+  "nam": 713,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Mai Hac De temple gate in 2014.jpg"
+ },
+ {
+  "id": 127,
+  "ten": "Từ họ Khúc đến Ngô Quyền",
+  "nam": 905,
+  "trang_thai": "da-gan",
+  "anh_id": 0
+ },
+ {
+  "id": 128,
+  "ten": "Khúc Hạo",
+  "nam": 907,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 129,
+  "ten": "Nam Hán chiếm Đại La",
+  "nam": 930,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 130,
+  "ten": "Dương Đình Nghệ",
+  "nam": 931,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 301,
+  "ten": "Dương Tam Kha",
+  "nam": 944,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 302,
+  "ten": "Ngô Xương Văn",
+  "nam": 950,
+  "trang_thai": "da-gan",
+  "anh_id": 0
+ },
+ {
+  "id": 86,
+  "ten": "Lê Trung Tông",
+  "nam": 1005,
+  "trang_thai": "da-gan",
+  "anh_id": 2
+ },
+ {
+  "id": 87,
+  "ten": "Lê Long Đĩnh",
+  "nam": 1005,
+  "trang_thai": "da-gan",
+  "anh_id": 2
+ },
+ {
+  "id": 41,
+  "ten": "Dời đô về Thăng Long",
+  "nam": 1010,
+  "trang_thai": "da-gan",
+  "anh_id": 4
+ },
+ {
+  "id": 96,
+  "ten": "Chiếu dời đô",
+  "nam": 1010,
+  "trang_thai": "da-gan",
+  "anh_id": 4
+ },
+ {
+  "id": 89,
+  "ten": "Phòng tuyến Như Nguyệt",
+  "nam": 1077,
+  "trang_thai": "can-tim-them",
+  "tep": "Song Cau.JPG",
+  "kich_thuoc": "800x600",
+  "giay_phep": "CC BY-SA 2.5",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 91,
+  "ten": "Lý Thường Kiệt",
+  "nam": 1077,
+  "trang_thai": "da-gan",
+  "anh_id": 102
+ },
+ {
+  "id": 97,
+  "ten": "Cáo tật thị chúng",
+  "nam": 1096,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 53,
+  "ten": "Đại Việt sử ký",
+  "nam": 1272,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Đây là bộ Đại Việt sử ký toàn thư (Ngô Sĩ Liên) bản hiện đại, không phải bản sách Đại Việt sử ký của Lê Văn Hưu (1272). Chỉ dùng tạm vì không có ảnh trực tiếp của Lê Văn Hưu.",
+  "da_loai": "Complete Annals of Great Viet, University of Tokyo 2014-03-08.jpg"
+ },
+ {
+  "id": 93,
+  "ten": "Trần Quang Khải",
+  "nam": 1285,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 98,
+  "ten": "Phò giá về kinh",
+  "nam": 1285,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 31,
+  "ten": "Trần Anh Tông",
+  "nam": 1293,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 54,
+  "ten": "Trần Nhân Tông lên Yên Tử",
+  "nam": 1299,
+  "trang_thai": "da-gan",
+  "anh_id": 104
+ },
+ {
+  "id": 32,
+  "ten": "Trần Minh Tông",
+  "nam": 1314,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 33,
+  "ten": "Trần Hiến Tông",
+  "nam": 1329,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 34,
+  "ten": "Trần Dụ Tông",
+  "nam": 1341,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 35,
+  "ten": "Dương Nhật Lễ",
+  "nam": 1369,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 36,
+  "ten": "Trần Nghệ Tông",
+  "nam": 1370,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 37,
+  "ten": "Trần Duệ Tông",
+  "nam": 1372,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 38,
+  "ten": "Trần Phế Đế",
+  "nam": 1377,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 39,
+  "ten": "Trần Thuận Tông",
+  "nam": 1388,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 168,
+  "ten": "Phát hành tiền giấy",
+  "nam": 1396,
+  "trang_thai": "da-gan",
+  "anh_id": 6
+ },
+ {
+  "id": 1624,
+  "ten": "Ban hành phép hạn điền",
+  "nam": 1397,
+  "trang_thai": "da-gan",
+  "anh_id": 6
+ },
+ {
+  "id": 40,
+  "ten": "Trần Thiếu Đế",
+  "nam": 1398,
+  "trang_thai": "da-gan",
+  "anh_id": 16
+ },
+ {
+  "id": 1625,
+  "ten": "Nhà Hồ ban hành phép hạn nô",
+  "nam": 1401,
+  "trang_thai": "da-gan",
+  "anh_id": 6
+ },
+ {
+  "id": 172,
+  "ten": "Hội thề Đông Quan",
+  "nam": 1427,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 44,
+  "ten": "Bình Ngô đại cáo",
+  "nam": 1428,
+  "trang_thai": "da-gan",
+  "anh_id": 105
+ },
+ {
+  "id": 94,
+  "ten": "Nguyễn Trãi",
+  "nam": 1428,
+  "trang_thai": "da-gan",
+  "anh_id": 106
+ },
+ {
+  "id": 73,
+  "ten": "Lê Thái Tông",
+  "nam": 1433,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 74,
+  "ten": "Lê Nhân Tông",
+  "nam": 1442,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 75,
+  "ten": "Lê Nghi Dân",
+  "nam": 1459,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 77,
+  "ten": "Lê Hiến Tông",
+  "nam": 1497,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 78,
+  "ten": "Lê Túc Tông",
+  "nam": 1504,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 79,
+  "ten": "Lê Uy Mục",
+  "nam": 1505,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 80,
+  "ten": "Lê Tương Dực",
+  "nam": 1509,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 81,
+  "ten": "Lê Chiêu Tông",
+  "nam": 1516,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 82,
+  "ten": "Lê Cung Hoàng",
+  "nam": 1522,
+  "trang_thai": "da-gan",
+  "anh_id": 7
+ },
+ {
+  "id": 306,
+  "ten": "Mạc Đăng Doanh",
+  "nam": 1530,
+  "trang_thai": "da-gan",
+  "anh_id": 9
+ },
+ {
+  "id": 310,
+  "ten": "Lê Trang Tông",
+  "nam": 1533,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 174,
+  "ten": "Khôi phục nhà Lê",
+  "nam": 1533,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 175,
+  "ten": "Nguyễn Bỉnh Khiêm",
+  "nam": 1535,
+  "trang_thai": "can-tim-them",
+  "tep": "Trạng Trình Nguyễn Bỉnh Khiêm n.jpg",
+  "kich_thuoc": "480x640",
+  "giay_phep": "Public domain",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 307,
+  "ten": "Mạc Phúc Hải",
+  "nam": 1541,
+  "trang_thai": "da-gan",
+  "anh_id": 9
+ },
+ {
+  "id": 308,
+  "ten": "Mạc Phúc Nguyên",
+  "nam": 1546,
+  "trang_thai": "da-gan",
+  "anh_id": 9
+ },
+ {
+  "id": 311,
+  "ten": "Lê Trung Tông",
+  "nam": 1548,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 312,
+  "ten": "Lê Anh Tông",
+  "nam": 1556,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 176,
+  "ten": "Nguyễn Hoàng",
+  "nam": 1558,
+  "trang_thai": "da-gan",
+  "anh_id": 108
+ },
+ {
+  "id": 309,
+  "ten": "Mạc Mậu Hợp",
+  "nam": 1562,
+  "trang_thai": "da-gan",
+  "anh_id": 9
+ },
+ {
+  "id": 313,
+  "ten": "Lê Thế Tông",
+  "nam": 1573,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 314,
+  "ten": "Lê Kính Tông",
+  "nam": 1600,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 315,
+  "ten": "Lê Thần Tông",
+  "nam": 1619,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 316,
+  "ten": "Lê Chân Tông",
+  "nam": 1643,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 317,
+  "ten": "Lê Thần Tông",
+  "nam": 1649,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 179,
+  "ten": "Từ điển Việt – Bồ – La",
+  "nam": 1651,
+  "trang_thai": "da-gan",
+  "anh_id": 109
+ },
+ {
+  "id": 318,
+  "ten": "Lê Huyền Tông",
+  "nam": 1663,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 319,
+  "ten": "Lê Gia Tông",
+  "nam": 1672,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 320,
+  "ten": "Lê Hy Tông",
+  "nam": 1675,
+  "trang_thai": "da-gan",
+  "anh_id": 107
+ },
+ {
+  "id": 181,
+  "ten": "Nguyễn Hữu Cảnh",
+  "nam": 1698,
+  "trang_thai": "da-gan",
+  "anh_id": 110
+ },
+ {
+  "id": 321,
+  "ten": "Lê Dụ Tông",
+  "nam": 1705,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; không phải chân dung vua.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 322,
+  "ten": "Lê Duy Phường",
+  "nam": 1729,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; không phải chân dung vua.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 323,
+  "ten": "Lê Thuần Tông",
+  "nam": 1732,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; không phải chân dung vua.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 324,
+  "ten": "Lê Ý Tông",
+  "nam": 1735,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; không phải chân dung vua.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 325,
+  "ten": "Lê Hiển Tông",
+  "nam": 1740,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; không phải chân dung vua.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 183,
+  "ten": "Phủ biên tạp lục",
+  "nam": 1776,
+  "trang_thai": "da-gan",
+  "anh_id": 111
+ },
+ {
+  "id": 327,
+  "ten": "Nguyễn Nhạc",
+  "nam": 1778,
+  "trang_thai": "da-gan",
+  "anh_id": 112
+ },
+ {
+  "id": 184,
+  "ten": "Nguyễn Nhạc",
+  "nam": 1778,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Bản vẽ thành Đồ Bàn (thành Hoàng đế), Bình Định năm 1913.jpg"
+ },
+ {
+  "id": 326,
+  "ten": "Lê Chiêu Thống",
+  "nam": 1786,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tranh khắc thế kỷ 17 của người châu Âu, dùng chung cho triều Lê trung hưng; Lê Chiêu Thống (1786) sau thời điểm tranh, chỉ là ảnh đại diện triều đại.",
+  "da_loai": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png"
+ },
+ {
+  "id": 186,
+  "ten": "Tây Sơn lật đổ chính quyền chúa Trịnh",
+  "nam": 1786,
+  "trang_thai": "da-gan",
+  "anh_id": 18
+ },
+ {
+  "id": 189,
+  "ten": "Nguyễn Quang Toản",
+  "nam": 1792,
+  "trang_thai": "da-gan",
+  "anh_id": 112
+ },
+ {
+  "id": 329,
+  "ten": "Cảnh Thịnh",
+  "nam": 1793,
+  "trang_thai": "da-gan",
+  "anh_id": 112
+ },
+ {
+  "id": 330,
+  "ten": "Gia Long",
+  "nam": 1802,
+  "trang_thai": "da-gan",
+  "anh_id": 114
+ },
+ {
+  "id": 190,
+  "ten": "Gia Long – Nguyễn Ánh",
+  "nam": 1802,
+  "trang_thai": "da-gan",
+  "anh_id": 114
+ },
+ {
+  "id": 191,
+  "ten": "Đặt quốc hiệu Việt Nam",
+  "nam": 1804,
+  "trang_thai": "da-gan",
+  "anh_id": 115
+ },
+ {
+  "id": 193,
+  "ten": "Nguyễn Du",
+  "nam": 1820,
+  "trang_thai": "da-gan",
+  "anh_id": 116
+ },
+ {
+  "id": 195,
+  "ten": "Khảo sát Hoàng Sa",
+  "nam": 1836,
+  "trang_thai": "da-gan",
+  "anh_id": 117
+ },
+ {
+  "id": 197,
+  "ten": "Quốc hiệu Đại Nam",
+  "nam": 1838,
+  "trang_thai": "da-gan",
+  "anh_id": 19
+ },
+ {
+  "id": 1420,
+  "ten": "Tôn Thất Thuyết",
+  "nam": 1839,
+  "trang_thai": "da-gan",
+  "anh_id": 118
+ },
+ {
+  "id": 332,
+  "ten": "Thiệu Trị",
+  "nam": 1841,
+  "trang_thai": "da-gan",
+  "anh_id": 119
+ },
+ {
+  "id": 333,
+  "ten": "Tự Đức",
+  "nam": 1847,
+  "trang_thai": "da-gan",
+  "anh_id": 120
+ },
+ {
+  "id": 1421,
+  "ten": "Phan Đình Phùng",
+  "nam": 1847,
+  "trang_thai": "da-gan",
+  "anh_id": 121
+ },
+ {
+  "id": 229,
+  "ten": "Văn tế nghĩa sĩ Cần Giuộc",
+  "nam": 1861,
+  "trang_thai": "da-gan",
+  "anh_id": 122
+ },
+ {
+  "id": 230,
+  "ten": "Hòa ước Nhâm Tuất",
+  "nam": 1862,
+  "trang_thai": "da-gan",
+  "anh_id": 123
+ },
+ {
+  "id": 231,
+  "ten": "Trương Định",
+  "nam": 1862,
+  "trang_thai": "da-gan",
+  "anh_id": 124
+ },
+ {
+  "id": 1422,
+  "ten": "Cao Thắng",
+  "nam": 1864,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 334,
+  "ten": "Kiến Phúc",
+  "nam": 1883,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Chấp Khiêm Temple.jpg"
+ },
+ {
+  "id": 350,
+  "ten": "Dục Đức",
+  "nam": 1883,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 351,
+  "ten": "Hiệp Hòa",
+  "nam": 1883,
+  "trang_thai": "can-tim-them",
+  "tep": "Croquis au crayon de Hiệp-Hòa par de Champeaux.jpg",
+  "kich_thuoc": "645x848",
+  "giay_phep": "Public domain",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 233,
+  "ten": "Hòa ước Giáp Thân",
+  "nam": 1884,
+  "trang_thai": "da-gan",
+  "anh_id": 126
+ },
+ {
+  "id": 336,
+  "ten": "Đồng Khánh",
+  "nam": 1885,
+  "trang_thai": "da-gan",
+  "anh_id": 127
+ },
+ {
+  "id": 337,
+  "ten": "Thành Thái",
+  "nam": 1889,
+  "trang_thai": "da-gan",
+  "anh_id": 13
+ },
+ {
+  "id": 1700,
+  "ten": "Nguyễn Sinh Cung chào đời",
+  "nam": 1890,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Khu mộ bà Hoàng Thị Loan.jpg"
+ },
+ {
+  "id": 1701,
+  "ten": "Theo gia đình vào Huế",
+  "nam": 1895,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Triều đình Huế - Bộ Lễ (Ministère des Rites).jpg"
+ },
+ {
+  "id": 235,
+  "ten": "Khai thác thuộc địa lần thứ nhất",
+  "nam": 1897,
+  "trang_thai": "da-gan",
+  "anh_id": 130
+ },
+ {
+  "id": 1702,
+  "ten": "Trở về Nghệ An",
+  "nam": 1901,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Kim Lien Monuments Park.JPG"
+ },
+ {
+  "id": 1703,
+  "ten": "Trở lại Huế học tập",
+  "nam": 1906,
+  "trang_thai": "da-gan",
+  "anh_id": 132
+ },
+ {
+  "id": 338,
+  "ten": "Duy Tân",
+  "nam": 1907,
+  "trang_thai": "da-gan",
+  "anh_id": 13
+ },
+ {
+  "id": 1424,
+  "ten": "Nguyễn Đức Cảnh",
+  "nam": 1908,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1704,
+  "ten": "Đến Bình Định",
+  "nam": 1909,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Tượng Cụ Phó bảng Nguyễn Sinh sắc - panoramio.jpg"
+ },
+ {
+  "id": 1705,
+  "ten": "Dạy học tại Trường Dục Thanh",
+  "nam": 1910,
+  "trang_thai": "da-gan",
+  "anh_id": 134
+ },
+ {
+  "id": 238,
+  "ten": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+  "nam": 1911,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Bảo tàng Bến Nhà Rồng năm 2015 (xe xích lô) (1).jpg"
+ },
+ {
+  "id": 1740,
+  "ten": "Võ Nguyên Giáp ra đời",
+  "nam": 1911,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1706,
+  "ten": "Những năm lao động ở nước ngoài",
+  "nam": 1912,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Ho Chi Minh plaque - New Zealand House, 80 Haymarket, St. James's, London SW1Y 4TE.jpg"
+ },
+ {
+  "id": 339,
+  "ten": "Khải Định",
+  "nam": 1916,
+  "trang_thai": "da-gan",
+  "anh_id": 137
+ },
+ {
+  "id": 1707,
+  "ten": "Từ Anh trở lại Pháp",
+  "nam": 1917,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Impasse Compoint.JPG"
+ },
+ {
+  "id": 240,
+  "ten": "Yêu sách của nhân dân An Nam",
+  "nam": 1919,
+  "trang_thai": "can-tim-them",
+  "tep": "Revendications du Peuple Annamite.jpg",
+  "kich_thuoc": "580x739",
+  "giay_phep": "CC BY 4.0",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 241,
+  "ten": "Nguyễn Ái Quốc tại Đại hội Tours",
+  "nam": 1920,
+  "trang_thai": "da-gan",
+  "anh_id": 139
+ },
+ {
+  "id": 1708,
+  "ten": "Tham gia sáng lập Hội Liên hiệp thuộc địa",
+  "nam": 1921,
+  "trang_thai": "da-gan",
+  "anh_id": 140
+ },
+ {
+  "id": 1709,
+  "ten": "Báo Người cùng khổ ra đời",
+  "nam": 1922,
+  "trang_thai": "da-gan",
+  "anh_id": 141
+ },
+ {
+  "id": 1710,
+  "ten": "Sang Liên Xô",
+  "nam": 1923,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Trotsky Lunion Ho 1924.jpg"
+ },
+ {
+  "id": 1711,
+  "ten": "Đến Quảng Châu",
+  "nam": 1924,
+  "trang_thai": "da-gan",
+  "anh_id": 143
+ },
+ {
+  "id": 242,
+  "ten": "Báo Thanh Niên",
+  "nam": 1925,
+  "trang_thai": "can-tim-them",
+  "tep": "Báo \"Thanh niên\" - Liên hiệp hội Sơn La.jpg",
+  "kich_thuoc": "500x423",
+  "giay_phep": "Public domain",
+  "ghi_chu": "ứng viên nhỏ hoặc gián tiếp"
+ },
+ {
+  "id": 1712,
+  "ten": "Thành lập Hội Việt Nam Cách mạng Thanh niên",
+  "nam": 1925,
+  "trang_thai": "da-gan",
+  "anh_id": 143
+ },
+ {
+  "id": 1713,
+  "ten": "Bản án chế độ thực dân Pháp",
+  "nam": 1925,
+  "trang_thai": "da-gan",
+  "anh_id": 144
+ },
+ {
+  "id": 340,
+  "ten": "Bảo Đại",
+  "nam": 1926,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Tư liệu hiếm nhưng nhỏ hơn 800px, nhận theo quy định tư liệu hiếm. Là văn bản, không phải chân dung hay di tích.",
+  "da_loai": "Tuyên bố thoái vị của Vua Bảo Đại ngày 25-08-1945.png"
+ },
+ {
+  "id": 243,
+  "ten": "Đường Kách mệnh",
+  "nam": 1927,
+  "trang_thai": "da-gan",
+  "anh_id": 146
+ },
+ {
+  "id": 1714,
+  "ten": "Hoạt động trong cộng đồng Việt kiều ở Xiêm",
+  "nam": 1928,
+  "trang_thai": "da-gan",
+  "anh_id": 147
+ },
+ {
+  "id": 244,
+  "ten": "Thành lập Đảng Cộng sản Việt Nam",
+  "nam": 1930,
+  "trang_thai": "can-tim-them",
+  "da_loai": "TBT Trần Phú.jpg"
+ },
+ {
+  "id": 245,
+  "ten": "Xô viết Nghệ – Tĩnh",
+  "nam": 1930,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1715,
+  "ten": "Bị bắt tại Hồng Kông",
+  "nam": 1931,
+  "trang_thai": "da-gan",
+  "anh_id": 149
+ },
+ {
+  "id": 1716,
+  "ten": "Nghiên cứu tại Moskva",
+  "nam": 1934,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Memorial plaque of Ho Shi Minh, Moscow, 2009-06-19.jpg"
+ },
+ {
+  "id": 246,
+  "ten": "Phong trào dân chủ 1936–1939",
+  "nam": 1936,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Exposition Hanoï 1902 - Grand Palais.jpg"
+ },
+ {
+  "id": 1741,
+  "ten": "Hoạt động báo chí ở Hà Nội",
+  "nam": 1936,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1717,
+  "ten": "Sang Trung Quốc chuẩn bị về nước",
+  "nam": 1938,
+  "trang_thai": "da-gan",
+  "anh_id": 152
+ },
+ {
+  "id": 1742,
+  "ten": "Dạy sử tại trường Thăng Long",
+  "nam": 1939,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại Trường THCS Thăng Long, 46A Nguyễn Văn Ngọc, Hà Nội 001.JPG: chưa chắc đúng trường Thăng Long năm 1939"
+ },
+ {
+  "id": 1743,
+  "ten": "Gặp Nguyễn Ái Quốc",
+  "nam": 1940,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 247,
+  "ten": "Thành lập Mặt trận Việt Minh",
+  "nam": 1941,
+  "trang_thai": "da-gan",
+  "anh_id": 153
+ },
+ {
+  "id": 1718,
+  "ten": "Nguyễn Ái Quốc về nước",
+  "nam": 1941,
+  "trang_thai": "da-gan",
+  "anh_id": 154
+ },
+ {
+  "id": 1719,
+  "ten": "Hội nghị Trung ương lần thứ tám",
+  "nam": 1941,
+  "trang_thai": "da-gan",
+  "anh_id": 153
+ },
+ {
+  "id": 248,
+  "ten": "Nhật ký trong tù",
+  "nam": 1942,
+  "trang_thai": "da-gan",
+  "anh_id": 155
+ },
+ {
+  "id": 1720,
+  "ten": "Sang Trung Quốc với tên Hồ Chí Minh",
+  "nam": 1942,
+  "trang_thai": "da-gan",
+  "anh_id": 156
+ },
+ {
+  "id": 249,
+  "ten": "Đề cương về văn hóa Việt Nam",
+  "nam": 1943,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1721,
+  "ten": "Được trả tự do tại Trung Quốc",
+  "nam": 1943,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Pác Bó.jpg"
+ },
+ {
+  "id": 250,
+  "ten": "Tiến quân ca",
+  "nam": 1944,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại Văn Cao Street, Hanoi.jpg: chỉ là biển tên phố"
+ },
+ {
+  "id": 251,
+  "ten": "Võ Nguyên Giáp",
+  "nam": 1944,
+  "trang_thai": "da-gan",
+  "anh_id": 158
+ },
+ {
+  "id": 1722,
+  "ten": "Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân",
+  "nam": 1944,
+  "trang_thai": "da-gan",
+  "anh_id": 159
+ },
+ {
+  "id": 252,
+  "ten": "Nhật đảo chính Pháp",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 160
+ },
+ {
+  "id": 255,
+  "ten": "Nam Bộ kháng chiến",
+  "nam": 1945,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 360,
+  "ten": "Bình dân học vụ",
+  "nam": 1945,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 380,
+  "ten": "Hồ Chí Minh",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 161
+ },
+ {
+  "id": 1723,
+  "ten": "Từ Cao Bằng về Tân Trào",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 162
+ },
+ {
+  "id": 1744,
+  "ten": "Tham gia Chính phủ lâm thời",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 158
+ },
+ {
+  "id": 256,
+  "ten": "Tổng tuyển cử và Hiến pháp đầu tiên",
+  "nam": 1946,
+  "trang_thai": "da-gan",
+  "anh_id": 163
+ },
+ {
+  "id": 257,
+  "ten": "Toàn quốc kháng chiến",
+  "nam": 1946,
+  "trang_thai": "da-gan",
+  "anh_id": 164
+ },
+ {
+  "id": 1724,
+  "ten": "Chủ tịch Chính phủ Liên hiệp kháng chiến",
+  "nam": 1946,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Đúng năm 1946 và đúng người, nhưng là sự kiện đàm phán với Pháp chứ không phải lễ thành lập chính phủ. Nguồn là ảnh quân đội Pháp (ECPAD), cần kiểm tra lại cơ sở PD. Ảnh 'Ho Chi Minh with Vietnamese expats in France, 1946.jpg' là phương án khác.",
+  "da_loai": "1946 Ho Chi Minh Leclerc Sainteny 2.png"
+ },
+ {
+  "id": 1430,
+  "ten": "Trường Chinh",
+  "nam": 1947,
+  "trang_thai": "da-gan",
+  "anh_id": 166
+ },
+ {
+  "id": 361,
+  "ten": "Đồng chí",
+  "nam": 1948,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 362,
+  "ten": "Tây Tiến",
+  "nam": 1948,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1725,
+  "ten": "Lời kêu gọi thi đua ái quốc",
+  "nam": 1948,
+  "trang_thai": "da-gan",
+  "anh_id": 53
+ },
+ {
+  "id": 1745,
+  "ten": "Phong quân hàm Đại tướng",
+  "nam": 1948,
+  "trang_thai": "da-gan",
+  "anh_id": 167
+ },
+ {
+  "id": 259,
+  "ten": "Chiến dịch Biên giới",
+  "nam": 1950,
+  "trang_thai": "da-gan",
+  "anh_id": 168
+ },
+ {
+  "id": 1726,
+  "ten": "Quan sát trận Đông Khê",
+  "nam": 1950,
+  "trang_thai": "da-gan",
+  "anh_id": 168
+ },
+ {
+  "id": 1727,
+  "ten": "Được bầu làm Chủ tịch Đảng Lao động Việt Nam",
+  "nam": 1951,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 363,
+  "ten": "Võ Thị Sáu",
+  "nam": 1952,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Nhà lưu niệm chị Võ Thị Sáu tại Vũng Tàu, tháng 9 năm 2020 (7).jpg"
+ },
+ {
+  "id": 364,
+  "ten": "Hò kéo pháo",
+  "nam": 1954,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 365,
+  "ten": "Giải phóng Điện Biên",
+  "nam": 1954,
+  "trang_thai": "da-gan",
+  "anh_id": 170
+ },
+ {
+  "id": 366,
+  "ten": "Việt Bắc",
+  "nam": 1954,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại D Viet Bac TPTN.jpg: không rõ ảnh chụp gì"
+ },
+ {
+  "id": 1431,
+  "ten": "Phạm Văn Đồng",
+  "nam": 1954,
+  "trang_thai": "da-gan",
+  "anh_id": 171
+ },
+ {
+  "id": 1728,
+  "ten": "Gặp cán bộ, chiến sĩ tại Đền Hùng",
+  "nam": 1954,
+  "trang_thai": "da-gan",
+  "anh_id": 172
+ },
+ {
+  "id": 1746,
+  "ten": "Đổi phương châm tại Điện Biên Phủ",
+  "nam": 1954,
+  "trang_thai": "da-gan",
+  "anh_id": 75
+ },
+ {
+  "id": 1747,
+  "ten": "Phó Thủ tướng kiêm Bộ trưởng Quốc phòng",
+  "nam": 1955,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1729,
+  "ten": "Chuyển về nhà sàn ở Phủ Chủ tịch",
+  "nam": 1958,
+  "trang_thai": "da-gan",
+  "anh_id": 173
+ },
+ {
+  "id": 262,
+  "ten": "Mở đường Trường Sơn",
+  "nam": 1959,
+  "trang_thai": "da-gan",
+  "anh_id": 174
+ },
+ {
+  "id": 367,
+  "ten": "Chung một dòng sông",
+  "nam": 1959,
+  "trang_thai": "da-gan",
+  "anh_id": 175
+ },
+ {
+  "id": 1730,
+  "ten": "Phát động Tết trồng cây",
+  "nam": 1959,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 263,
+  "ten": "Nguyễn Thị Định và Đồng khởi Bến Tre",
+  "nam": 1960,
+  "trang_thai": "da-gan",
+  "anh_id": 176
+ },
+ {
+  "id": 1731,
+  "ten": "Đại hội III của Đảng",
+  "nam": 1960,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1732,
+  "ten": "Trở lại Đền Hùng",
+  "nam": 1962,
+  "trang_thai": "da-gan",
+  "anh_id": 177
+ },
+ {
+  "id": 368,
+  "ten": "Rừng xà nu",
+  "nam": 1965,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1733,
+  "ten": "Viết Di chúc",
+  "nam": 1965,
+  "trang_thai": "da-gan",
+  "anh_id": 178
+ },
+ {
+  "id": 369,
+  "ten": "Chiếc lược ngà",
+  "nam": 1966,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1734,
+  "ten": "Lời kêu gọi ngày 17/7",
+  "nam": 1966,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 264,
+  "ten": "Tổng tiến công và nổi dậy Tết Mậu Thân",
+  "nam": 1968,
+  "trang_thai": "da-gan",
+  "anh_id": 179
+ },
+ {
+  "id": 370,
+  "ten": "Mười cô gái ở Ngã ba Đồng Lộc",
+  "nam": 1968,
+  "trang_thai": "da-gan",
+  "anh_id": 180
+ },
+ {
+  "id": 1433,
+  "ten": "Xuân Thủy",
+  "nam": 1968,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại Xuân Thủy Road, Hanoi 2022-06-13 05.jpg: chỉ là ảnh tên phố"
+ },
+ {
+  "id": 1735,
+  "ten": "Bổ sung Di chúc",
+  "nam": 1968,
+  "trang_thai": "da-gan",
+  "anh_id": 178
+ },
+ {
+  "id": 371,
+  "ten": "Bài thơ về tiểu đội xe không kính",
+  "nam": 1969,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1736,
+  "ten": "Chủ tịch Hồ Chí Minh qua đời",
+  "nam": 1969,
+  "trang_thai": "da-gan",
+  "anh_id": 181
+ },
+ {
+  "id": 266,
+  "ten": "Hiệp định Paris",
+  "nam": 1973,
+  "trang_thai": "da-gan",
+  "anh_id": 182
+ },
+ {
+  "id": 1432,
+  "ten": "Lê Đức Thọ",
+  "nam": 1973,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Le Duc Tho at Orly Field 1972.jpg"
+ },
+ {
+  "id": 1434,
+  "ten": "Nguyễn Thị Bình",
+  "nam": 1973,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại Photograph of the vase presented to Dr Madeleine Sharp by Nguyễn Thị Bình in recognition of anti-war campaigning - side 1.jpg: chiếc bình tặng, không phải nhân vật"
+ },
+ {
+  "id": 381,
+  "ten": "Hải chiến Hoàng Sa",
+  "nam": 1974,
+  "trang_thai": "da-gan",
+  "anh_id": 184
+ },
+ {
+  "id": 226,
+  "ten": "Thống nhất, xây dựng và bảo vệ đất nước",
+  "nam": 1975,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Địa điểm gắn với 30/4/1975, không phải ảnh về thống nhất nhà nước.",
+  "da_loai": "Dinh Độc Lập 6.jpg"
+ },
+ {
+  "id": 267,
+  "ten": "Đại thắng mùa Xuân",
+  "nam": 1975,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Dinh Độc Lập 6.jpg"
+ },
+ {
+  "id": 372,
+  "ten": "Như có Bác trong ngày đại thắng",
+  "nam": 1975,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1435,
+  "ten": "Văn Tiến Dũng",
+  "nam": 1975,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 268,
+  "ten": "Thống nhất về mặt nhà nước",
+  "nam": 1976,
+  "trang_thai": "da-gan",
+  "anh_id": 186
+ },
+ {
+  "id": 269,
+  "ten": "Việt Nam gia nhập Liên Hợp Quốc",
+  "nam": 1977,
+  "trang_thai": "da-gan",
+  "anh_id": 187
+ },
+ {
+  "id": 270,
+  "ten": "Bảo vệ biên giới Tây Nam",
+  "nam": 1978,
+  "trang_thai": "can-tim-them",
+  "ghi_chu": "Loại Bảo tàng Lịch sử Núi Bà Đen Tây Ninh, KDL Núi Bà Đen.JPG: bảo tàng không gắn trực tiếp với mốc"
+ },
+ {
+  "id": 271,
+  "ten": "Bảo vệ biên giới phía Bắc",
+  "nam": 1979,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Facade with Damage from 1979 Sino-Vietnamese War - Lang Son - Vietnam (48142922346).jpg"
+ },
+ {
+  "id": 1748,
+  "ten": "Phó Thủ tướng thường trực",
+  "nam": 1980,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 272,
+  "ten": "Đại hội VI và đường lối Đổi mới",
+  "nam": 1986,
+  "trang_thai": "da-gan",
+  "anh_id": 189
+ },
+ {
+  "id": 1436,
+  "ten": "Nguyễn Văn Linh",
+  "nam": 1986,
+  "trang_thai": "da-gan",
+  "anh_id": 190
+ },
+ {
+  "id": 382,
+  "ten": "Sự kiện Gạc Ma",
+  "nam": 1988,
+  "trang_thai": "da-gan",
+  "anh_id": 191
+ },
+ {
+  "id": 273,
+  "ten": "Quần thể di tích Cố đô Huế",
+  "nam": 1993,
+  "trang_thai": "da-gan",
+  "anh_id": 192
+ },
+ {
+  "id": 274,
+  "ten": "Việt Nam gia nhập ASEAN",
+  "nam": 1995,
+  "trang_thai": "da-gan",
+  "anh_id": 193
+ },
+ {
+  "id": 275,
+  "ten": "Việt Nam tham gia APEC",
+  "nam": 1998,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Vladimir Putin & Trần Đại Quang at APEC Summit in Da Nang, Vietnam, 10 November 2017.jpg"
+ },
+ {
+  "id": 276,
+  "ten": "Nhã nhạc cung đình Huế",
+  "nam": 2003,
+  "trang_thai": "da-gan",
+  "anh_id": 195
+ },
+ {
+  "id": 277,
+  "ten": "Việt Nam gia nhập WTO",
+  "nam": 2007,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1749,
+  "ten": "Đại tướng Võ Nguyên Giáp qua đời",
+  "nam": 2013,
+  "trang_thai": "da-gan",
+  "anh_id": 196
+ },
+ {
+  "id": 278,
+  "ten": "Hiệp định EVFTA có hiệu lực",
+  "nam": 2020,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cảng Cát Lái.jpg"
+ },
+ {
+  "id": 279,
+  "ten": "Sắp xếp lại đơn vị hành chính",
+  "nam": 2025,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 280,
+  "ten": "Đại hội XIV của Đảng",
+  "nam": 2026,
+  "trang_thai": "can-tim-them"
+ }
+]

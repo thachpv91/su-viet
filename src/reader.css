@@ -43,7 +43,7 @@ header{padding:0 10px;gap:14px}header a{font-size:13px}dialog{font-size:18px}h2{
 .periodPhotos span{position:absolute;bottom:0;left:0;right:0;padding:40px 14px 12px;background:linear-gradient(transparent,#000b);color:white;text-shadow:0 1px 3px #111;font:14px/1.4 Arial,sans-serif}
 .periodPhotos a{position:absolute;top:8px;right:8px;display:flex;align-items:center;gap:4px;background:#fffef9;color:#493829;padding:7px 9px;border-radius:18px;box-shadow:0 1px 6px #0003;text-decoration:none;font-size:13px}
 .periodPhotos a:hover{background:#f8ecdb;text-decoration:underline}
-.periodPhotos img.record{object-position:50% 12%}
+.periodPhotos img.record{object-position:50% 38%}
 .periodPhotos img.artifact{object-fit:contain;background:#28251f}
 .photoInfo{display:block;margin-top:8px;font:14px/1.45 Arial,sans-serif;color:#765237;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){

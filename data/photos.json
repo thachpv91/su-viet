@@ -11,7 +11,9 @@
       0,
       131,
       164,
-      300
+      300,
+      127,
+      302
     ]
   },
   {
@@ -43,7 +45,9 @@
       3,
       85,
       166,
-      167
+      167,
+      86,
+      87
     ]
   },
   {
@@ -58,7 +62,8 @@
       4,
       50,
       64
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Den Do (Den Ly Bat De).jpg",
@@ -77,7 +82,9 @@
       68,
       69,
       70,
-      71
+      71,
+      41,
+      96
     ]
   },
   {
@@ -92,7 +99,8 @@
       5,
       43,
       52
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Ho dynasty's citadel, Vietnam.jpg",
@@ -108,7 +116,10 @@
       170,
       171,
       303,
-      304
+      304,
+      168,
+      1624,
+      1625
     ]
   },
   {
@@ -125,7 +136,16 @@
       9,
       55,
       72,
-      173
+      173,
+      73,
+      74,
+      75,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
     ]
   },
   {
@@ -155,7 +175,11 @@
     "ids": [
       10,
       177,
-      305
+      305,
+      306,
+      307,
+      308,
+      309
     ]
   },
   {
@@ -210,7 +234,9 @@
       163,
       192,
       220,
-      221
+      221,
+      337,
+      338
     ]
   },
   {
@@ -254,7 +280,17 @@
       28,
       29,
       30,
-      92
+      92,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
     ]
   },
   {
@@ -270,7 +306,8 @@
       5,
       43,
       90
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Quang Trung Nguyễn Huệ, Gò Đống Đa.JPG",
@@ -286,8 +323,10 @@
       162,
       328,
       182,
-      185
-    ]
+      185,
+      186
+    ],
+    "whole": true
   },
   {
     "name": "Minh Mạng mausoleum.jpg",
@@ -300,7 +339,8 @@
     "ids": [
       331,
       194,
-      163
+      163,
+      197
     ]
   },
   {
@@ -357,7 +397,8 @@
     "ids": [
       104,
       105
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Pottery fruit tray Sa Huynh Culture 2.JPG",
@@ -370,7 +411,8 @@
     "ids": [
       106,
       102
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Oc Eo Culture Pottery 14.jpg",
@@ -422,7 +464,8 @@
     "ids": [
       118,
       116
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "TuongPhungHung.jpg",
@@ -435,7 +478,8 @@
     "ids": [
       126,
       124
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Emperor Ly Nam De.jpg",
@@ -449,7 +493,8 @@
       120,
       121,
       122
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Ham Nghi1.jpg",
@@ -463,7 +508,8 @@
       335,
       234,
       221
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "HoangHoaTham1903.jpg",
@@ -476,7 +522,8 @@
     "ids": [
       239,
       221
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Mr. Phan Boi Chau.jpg",
@@ -489,7 +536,8 @@
     "ids": [
       236,
       221
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Phan Chau Trinh.jpg",
@@ -502,7 +550,8 @@
     "ids": [
       237,
       222
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "Cột cờ giới tuyến1.JPG",
@@ -527,7 +576,8 @@
     "caption": "Cẩm nang đánh B-52 của bộ đội tên lửa",
     "ids": [
       265
-    ]
+    ],
+    "whole": true
   },
   {
     "name": "ATK DINH HOA.JPG",
@@ -539,7 +589,8 @@
     "caption": "An toàn khu Định Hóa, Thái Nguyên",
     "ids": [
       258,
-      224
+      224,
+      1725
     ]
   },
   {
@@ -630,7 +681,8 @@
     "id": 75,
     "caption": "Hình trích từ bản tin điện ảnh về trận Điện Biên Phủ năm 1954",
     "ids": [
-      260
+      260,
+      1746
     ]
   },
   {
@@ -643,6 +695,940 @@
     "caption": "Christian de Castries, chỉ huy tập đoàn cứ điểm Điện Biên Phủ",
     "ids": [
       260
+    ],
+    "whole": true
+  },
+  {
+    "name": "Hiem cave, Hoabinhian.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hiem_cave,_Hoabinhian.jpg",
+    "author": "Mirosław MASOJĆ, Hai Dang LE, Tomasz GRALAK, Grzegorz MICHALEC, Karina APOLINARSKA, Monika BADURA, Marzena CENDROWSKA...",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 100,
+    "caption": "Hang Hiêm: vách núi (A, mũi tên chỉ cửa hang) và lòng hang (B)",
+    "ids": [
+      101
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tuong Ly Thuong Kiet, DNQT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuong_Ly_Thuong_Kiet,_DNQT.jpg",
+    "author": "Tân",
+    "license": "Public domain",
+    "terms": "",
+    "id": 102,
+    "caption": "Tượng ngày nay: Lý Thường Kiệt cưỡi ngựa, tại Đại Nam Quốc Tự",
+    "ids": [
+      91
+    ],
+    "whole": true
+  },
+  {
+    "name": "Phong cảnh núi Yên Tử.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Phong_c%E1%BA%A3nh_n%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 104,
+    "caption": "Núi Yên Tử ngày nay, có tượng đồng và công trình trên sườn núi",
+    "ids": [
+      54
+    ]
+  },
+  {
+    "name": "Bình Ngô đại cáo 平吳大誥.png",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%ACnh_Ng%C3%B4_%C4%91%E1%BA%A1i_c%C3%A1o_%E5%B9%B3%E5%90%B3%E5%A4%A7%E8%AA%A5.png",
+    "author": "Nguyễn Trãi",
+    "license": "Public domain",
+    "terms": "",
+    "id": 105,
+    "caption": "Trang Bình Ngô đại cáo trong Hoàng Việt văn tuyển, bản in đời sau",
+    "ids": [
+      44
+    ],
+    "whole": true
+  },
+  {
+    "name": "Statue of Nguyen Trai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Trai.jpg",
+    "author": "vi:User:NHHP",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 106,
+    "caption": "Tượng Nguyễn Trãi ngày nay tại công viên Nguyễn Trãi, Hà Nội",
+    "ids": [
+      94
+    ]
+  },
+  {
+    "name": "Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png",
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A3nh_tri%E1%BB%81u_%C4%91%C3%ACnh_nh%C3%A0_L%C3%AA_trung_h%C6%B0ng_n%C4%83m_1684-1685.png",
+    "author": "Samuel Baron.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 107,
+    "caption": "Vua Lê thiết triều, tranh trong sách của Samuel Baron về Đàng Ngoài, thế kỷ 17",
+    "ids": [
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320
+    ]
+  },
+  {
+    "name": "Chùa Thiên Mụ - Huế (2024) - img 09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Thi%C3%AAn_M%E1%BB%A5_-_Hu%E1%BA%BF_(2024)_-_img_09.jpg",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 108,
+    "caption": "Tháp Phước Duyên chùa Thiên Mụ (Huế) ngày nay; tháp dựng sau thời chúa Nguyễn Hoàng",
+    "ids": [
+      176
+    ]
+  },
+  {
+    "name": "Dictionarium Annamiticum Lusitanum et Latinum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dictionarium_Annamiticum_Lusitanum_et_Latinum.jpg",
+    "author": "Alexandre de Rhodes",
+    "license": "Public domain",
+    "terms": "",
+    "id": 109,
+    "caption": "Trang bìa Từ điển Việt – Bồ – La của Alexandre de Rhodes, in tại Roma năm 1651",
+    "ids": [
+      179
+    ],
+    "whole": true
+  },
+  {
+    "name": "Đền thờ Nguyễn Hữu Cảnh tại Cù lao Phố.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_H%E1%BB%AFu_C%E1%BA%A3nh_t%E1%BA%A1i_C%C3%B9_lao_Ph%E1%BB%91.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 110,
+    "caption": "Tượng ngày nay: Nguyễn Hữu Cảnh tại đền thờ ở Cù lao Phố",
+    "ids": [
+      181
+    ],
+    "whole": true
+  },
+  {
+    "name": "Phủ biên tạp lục (q.01)-0709-01-001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%A7_bi%C3%AAn_t%E1%BA%A1p_l%E1%BB%A5c_(q.01)-0709-01-001.jpg",
+    "author": "Lê Quý Đôn (1726–1784)",
+    "license": "Public domain",
+    "terms": "",
+    "id": 111,
+    "caption": "Trang đầu bài tựa Phủ biên tạp lục, bản chép tay chữ Hán",
+    "ids": [
+      183
+    ],
+    "whole": true
+  },
+  {
+    "name": "Nhà Tây Sơn, dấu ấn.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_T%C3%A2y_S%C6%A1n,_d%E1%BA%A5u_%E1%BA%A5n.JPG",
+    "author": "Nguyễn Thanh Quang",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 112,
+    "caption": "Một số dấu, ấn thời Tây Sơn đang trưng bày",
+    "ids": [
+      327,
+      189,
+      329
+    ]
+  },
+  {
+    "name": "Lăng vua Gia Long 5.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Gia_Long_5.JPG",
+    "author": "LÊ TẤN LỘC",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 114,
+    "caption": "Bậc thềm trong khu lăng vua Gia Long ở Huế, chụp ngày nay",
+    "ids": [
+      330,
+      190
+    ]
+  },
+  {
+    "name": "Đặt quốc hiệu Việt Nam năm Gia Long thứ 3 (1804) - Đại Nam thực lục, Đệ nhất kỷ, quyển XXIII.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%B7t_qu%E1%BB%91c_hi%E1%BB%87u_Vi%E1%BB%87t_Nam_n%C4%83m_Gia_Long_th%E1%BB%A9_3_(1804)_-_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c,_%C4%90%E1%BB%87_nh%E1%BA%A5t_k%E1%BB%B7,_quy%E1%BB%83n_XXIII.jpg",
+    "author": "The imperial government of the Nguyễn Dynasty.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 115,
+    "caption": "Đại Nam thực lục chép việc đặt quốc hiệu Việt Nam (1804); gạch đỏ thêm sau",
+    "ids": [
+      191
+    ],
+    "whole": true
+  },
+  {
+    "name": "Kim Vân Kiều tân truyện.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kim_V%C3%A2n_Ki%E1%BB%81u_t%C3%A2n_truy%E1%BB%87n.jpg",
+    "author": "Nôm Foundation",
+    "license": "Public domain",
+    "terms": "",
+    "id": 116,
+    "caption": "Trang đầu Kim Vân Kiều tân truyện, bản khắc in ở Hà Nội",
+    "ids": [
+      193
+    ],
+    "whole": true
+  },
+  {
+    "name": "Đại Nam Thực Lục chính biên concerning the Hoàng Sa archipelago 08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A1i_Nam_Th%E1%BB%B1c_L%E1%BB%A5c_ch%C3%ADnh_bi%C3%AAn_concerning_the_Ho%C3%A0ng_Sa_archipelago_08.jpg",
+    "author": "The imperial government of the Nguyễn Dynasty.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 117,
+    "caption": "Đại Nam thực lục: Phạm Hữu Nhật đem thủy quân ra Hoàng Sa cắm mốc (1836)",
+    "ids": [
+      195
+    ],
+    "whole": true
+  },
+  {
+    "name": "Portrait of Regent Tôn Thất Thuyết.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Regent_T%C3%B4n_Th%E1%BA%A5t_Thuy%E1%BA%BFt.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 118,
+    "caption": "Ảnh ghi là phụ chính Tôn Thất Thuyết, in trên bìa sách xuất bản năm 1935",
+    "ids": [
+      1420
+    ],
+    "whole": true
+  },
+  {
+    "name": "Lăng vua Thiệu Trị 3.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Thi%E1%BB%87u_Tr%E1%BB%8B_3.JPG",
+    "author": "LÊ TẤN LỘC",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 119,
+    "caption": "Lăng vua Thiệu Trị nhìn từ cánh đồng, chụp ngày nay",
+    "ids": [
+      332
+    ]
+  },
+  {
+    "name": "Lăng Tự Đức - NKS.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c_-_NKS.jpg",
+    "author": "NKSTTSSHNVN",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 120,
+    "caption": "Nhà tạ bên hồ trong lăng vua Tự Đức ở Huế, chụp ngày nay",
+    "ids": [
+      333
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tượng Phan Đình Phùng.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_Phan_%C4%90%C3%ACnh_Ph%C3%B9ng.jpg",
+    "author": "Thuydaonguyen",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 121,
+    "caption": "Tượng đài Phan Đình Phùng ngày nay ở Quận 5, TP. Hồ Chí Minh",
+    "ids": [
+      1421
+    ],
+    "whole": true
+  },
+  {
+    "name": "Lăng Nguyễn Đình Chiểu.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Nguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 122,
+    "caption": "Cổng khu lăng Nguyễn Đình Chiểu, tác giả bài văn tế, chụp ngày nay",
+    "ids": [
+      229
+    ]
+  },
+  {
+    "name": "PHAN-THAN-GIAN, ANCIEN GOUVERNEUR DES PROVINCES OUEST DE L'ANCIENNE COCHINCHINE.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PHAN-THAN-GIAN,_ANCIEN_GOUVERNEUR_DES_PROVINCES_OUEST_DE_L%27ANCIENNE_COCHINCHINE.jpg",
+    "author": "L. Ruffier",
+    "license": "Public domain",
+    "terms": "",
+    "id": 123,
+    "caption": "Phan Thanh Giản, người ký hòa ước phía triều Nguyễn; tranh L. Ruffier, in 1909",
+    "ids": [
+      230
+    ],
+    "whole": true
+  },
+  {
+    "name": "Đền và mộ Trương Định.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_v%C3%A0_m%E1%BB%99_Tr%C6%B0%C6%A1ng_%C4%90%E1%BB%8Bnh.JPG",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 124,
+    "caption": "Đền thờ và mộ Trương Định ở Gò Công, chụp ngày nay",
+    "ids": [
+      231
+    ]
+  },
+  {
+    "name": "Bản sao Trang cuối của Hiệp ước Patenôtre (6-6-1884) có chữ ký của Patenôtre - đại diện nước Pháp và các quan đại thần Đại Nam Nguyễn Văn Tường, Phạm Thận Duật và Tôn Thất Phan.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_sao_Trang_cu%E1%BB%91i_c%E1%BB%A7a_Hi%E1%BB%87p_%C6%B0%E1%BB%9Bc_Paten%C3%B4tre_(6-6-1884)_c%C3%B3_ch%E1%BB%AF_k%C3%BD_c%E1%BB%A7a_Paten%C3%B4tre_-_%C4%91%E1%BA%A1i_di%E1%BB%87n_n%C6%B0%E1%BB%9Bc_Ph%C3%A1p_v%C3%A0_c%C3%A1c_quan_%C4%91%E1%BA%A1i_th%E1%BA%A7n_%C4%90%E1%BA%A1i_Nam_Nguy%E1%BB%85n_V%C4%83n_T%C6%B0%E1%BB%9Dng,_Ph%E1%BA%A1m_Th%E1%BA%ADn_Du%E1%BA%ADt_v%C3%A0_T%C3%B4n_Th%E1%BA%A5t_Phan.jpg",
+    "author": "Jules Patenôtre des Noyers (20 April 1845 – 26 December 1925).",
+    "license": "Public domain",
+    "terms": "",
+    "id": 126,
+    "caption": "Bản in trang cuối Hiệp ước Patenôtre 1884 với chữ ký, con dấu hai bên",
+    "ids": [
+      233
+    ],
+    "whole": true
+  },
+  {
+    "name": "Mausoleum of Emperor Dong Khanh (Hue) - Lăng Đồng Khánh (2024 July) - img 06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_06.jpg",
+    "author": "Chainwit.",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 127,
+    "caption": "Một tòa điện trong lăng vua Đồng Khánh ở Huế, ảnh chụp ngày nay",
+    "ids": [
+      336
+    ]
+  },
+  {
+    "name": "Long-bien-bridge-3371615.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Long-bien-bridge-3371615.jpg",
+    "author": "Quangpraha",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 130,
+    "caption": "Cầu Long Biên, công trình dựng thời Pháp thuộc, ảnh chụp ngày nay",
+    "ids": [
+      235
+    ]
+  },
+  {
+    "name": "Quoc Hoc main building (side) (7165969089).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quoc_Hoc_main_building_(side)_(7165969089).jpg",
+    "author": "Francisco Anzola",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "id": 132,
+    "caption": "Trường Quốc học Huế, ảnh chụp ngày nay",
+    "ids": [
+      1703
+    ]
+  },
+  {
+    "name": "Trường Dục Thanh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_D%E1%BB%A5c_Thanh.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 134,
+    "caption": "Di tích Trường Dục Thanh ở Phan Thiết, ảnh chụp ngày nay",
+    "ids": [
+      1705
+    ]
+  },
+  {
+    "name": "Lăng Khải Định - NKS.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_NKS.jpg",
+    "author": "NKSTTSSHNVN",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 137,
+    "caption": "Lăng vua Khải Định ở Huế, ảnh chụp ngày nay",
+    "ids": [
+      339
+    ]
+  },
+  {
+    "name": "Congrès de Tours - vue générale de la salle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Congr%C3%A8s_de_Tours_-_vue_g%C3%A9n%C3%A9rale_de_la_salle.jpg",
+    "author": "Agence de presse Meurisse",
+    "license": "Public domain",
+    "terms": "",
+    "id": 139,
+    "caption": "Quang cảnh Đại hội Tours, Pháp, tháng 12/1920",
+    "ids": [
+      241
+    ]
+  },
+  {
+    "name": "Nguyen Aïn Nuä'C (Ho-Chi-Minh), délégué indochinois, Congrès communiste de Marseille, 1921, Meurisse, BNF Gallica.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4%27C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg",
+    "author": "Agence de presse Meurisse",
+    "license": "Public domain",
+    "terms": "",
+    "id": 140,
+    "caption": "Nguyễn Ái Quốc dự Đại hội Đảng Cộng sản Pháp ở Marseille, 1921",
+    "ids": [
+      1708
+    ],
+    "whole": true
+  },
+  {
+    "name": "Civilisation supériours.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Civilisation_sup%C3%A9riours.png",
+    "author": "Ho Chi Minh",
+    "license": "Public domain",
+    "terms": "",
+    "id": 141,
+    "caption": "Tranh biếm họa của Nguyễn Ái Quốc trên báo Le Paria, 1922",
+    "ids": [
+      1709
+    ],
+    "whole": true
+  },
+  {
+    "name": "Guangzhou Yuenan Qingnian Zhengzhi Xunlianban ji Yuenan Qingnian Geming Tongzhihui Jiuzhi 2019.03.08 16-30-19.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Guangzhou_Yuenan_Qingnian_Zhengzhi_Xunlianban_ji_Yuenan_Qingnian_Geming_Tongzhihui_Jiuzhi_2019.03.08_16-30-19.jpg",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 143,
+    "caption": "Di tích lớp huấn luyện thanh niên Việt Nam ở Quảng Châu, ảnh ngày nay",
+    "ids": [
+      1711,
+      1712
+    ]
+  },
+  {
+    "name": "Le Procès de la Colonisation Française.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Proc%C3%A8s_de_la_Colonisation_Fran%C3%A7aise.jpg",
+    "author": "The original uploader was Lưu Ly at Vietnamese Wikipedia .",
+    "license": "Public domain",
+    "terms": "",
+    "id": 144,
+    "caption": "Bìa sách Bản án chế độ thực dân Pháp của Nguyễn Ái Quốc",
+    "ids": [
+      1713
+    ],
+    "whole": true
+  },
+  {
+    "name": "Duong Kach Menh (Original).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Duong_Kach_Menh_(Original).jpg",
+    "author": "Hoangkid",
+    "license": "Public domain",
+    "terms": "",
+    "id": 146,
+    "caption": "Sách Đường Kách mệnh trưng bày tại Bảo tàng Lịch sử Quốc gia",
+    "ids": [
+      243
+    ]
+  },
+  {
+    "name": "House HoChiMinh stayed@NakhonPhanom.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:House_HoChiMinh_stayed@NakhonPhanom.jpg",
+    "author": "BacLuong at Vietnamese Wikipedia",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 147,
+    "caption": "Nhà lưu niệm Bác ở Nakhon Phanom, Thái Lan, ảnh ngày nay",
+    "ids": [
+      1714
+    ]
+  },
+  {
+    "name": "Hall E Victoria Prison HK.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hall_E_Victoria_Prison_HK.jpg",
+    "author": "Yuyu",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 149,
+    "caption": "Một dãy nhà của nhà tù Victoria ở Hồng Kông, ảnh chụp năm 2007",
+    "ids": [
+      1715
+    ]
+  },
+  {
+    "name": "Guilin Office of the Eighth Route Army 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Guilin_Office_of_the_Eighth_Route_Army_01.jpg",
+    "author": "桂段",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 152,
+    "caption": "Di tích trụ sở Bát Lộ quân ở Quế Lâm (Trung Quốc), ảnh chụp năm 2013",
+    "ids": [
+      1717
+    ]
+  },
+  {
+    "name": "Cốc Bó.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BB%91c_B%C3%B3.jpg",
+    "author": "[Tycho] talk , http://shansov.net",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 153,
+    "caption": "Trong hang Cốc Bó ở Pác Bó (Cao Bằng), ảnh chụp ngày nay",
+    "ids": [
+      247,
+      1719
+    ]
+  },
+  {
+    "name": "Trường Hà, Hà Quảng, Cao Bằng, Vietnam - panoramio.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_H%C3%A0,_H%C3%A0_Qu%E1%BA%A3ng,_Cao_B%E1%BA%B1ng,_Vietnam_-_panoramio.jpg",
+    "author": "trungydang",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "id": 154,
+    "caption": "Suối và núi ở xã Trường Hà, Hà Quảng (Cao Bằng), ảnh chụp năm 2015",
+    "ids": [
+      1718
+    ]
+  },
+  {
+    "name": "Tờ cuối tập thơ Nhật ký trong tù.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:T%E1%BB%9D_cu%E1%BB%91i_t%E1%BA%ADp_th%C6%A1_Nh%E1%BA%ADt_k%C3%BD_trong_t%C3%B9.jpg",
+    "author": "7ieulong",
+    "license": "Public domain",
+    "terms": "",
+    "id": 155,
+    "caption": "Trang cuối Nhật ký trong tù, đề 29/8/1942 - 10/9/1943 và chữ “Hoàn”",
+    "ids": [
+      248
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ho Chi Minh's prison diary in 2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_prison_diary_in_2016.jpg",
+    "author": "Cookie Nguyen",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 156,
+    "caption": "Bìa và một số trang Nhật ký trong tù được trưng bày, ảnh chụp năm 2016",
+    "ids": [
+      1720
+    ]
+  },
+  {
+    "name": "Ho Chi Minh and Vo Nguyen Giap (1945).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_and_Vo_Nguyen_Giap_(1945).jpg",
+    "author": "An Ninh Võ",
+    "license": "Public domain",
+    "terms": "",
+    "id": 158,
+    "caption": "Hồ Chí Minh (trái) và Võ Nguyên Giáp (phải), ảnh năm 1945",
+    "ids": [
+      251,
+      1744
+    ],
+    "whole": true
+  },
+  {
+    "name": "Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%89_th%E1%BB%8B_th%C3%A0nh_l%E1%BA%ADp_%C4%90%E1%BB%99i_Vi%E1%BB%87t_Nam_Tuy%C3%AAn_truy%E1%BB%81n_Gi%E1%BA%A3i_ph%C3%B3ng_qu%C3%A2n.jpg",
+    "author": "Hồ Chí Minh",
+    "license": "Public domain",
+    "terms": "",
+    "id": 159,
+    "caption": "Bản chép Chỉ thị lập Đội Việt Nam Tuyên truyền Giải phóng quân, 12/1944",
+    "ids": [
+      1722
+    ],
+    "whole": true
+  },
+  {
+    "name": "French retreat to China.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:French_retreat_to_China.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 160,
+    "caption": "Lính thuộc địa Pháp rút về phía biên giới Trung Quốc, năm 1945",
+    "ids": [
+      252
+    ]
+  },
+  {
+    "name": "Hanoi, Vietnam, Ba Dinh Square.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 161,
+    "caption": "Quảng trường Ba Đình và Lăng Chủ tịch Hồ Chí Minh, ảnh chụp năm 2008",
+    "ids": [
+      380
+    ]
+  },
+  {
+    "name": "Đình Tân Trào.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 162,
+    "caption": "Đình Tân Trào (Tuyên Quang), nơi họp Quốc dân Đại hội 1945; ảnh ngày nay",
+    "ids": [
+      1723
+    ]
+  },
+  {
+    "name": "Quốc hội VNDCCH khóa I.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qu%E1%BB%91c_h%E1%BB%99i_VNDCCH_kh%C3%B3a_I.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 163,
+    "caption": "Đại biểu dự kỳ họp đầu tiên Quốc hội khóa I, ngày 2/3/1946",
+    "ids": [
+      256
+    ]
+  },
+  {
+    "name": "Oct2025. Hanoi 1946 War Statue, Hanoi, Vietnam 04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oct2025._Hanoi_1946_War_Statue,_Hanoi,_Vietnam_04.jpg",
+    "author": "Ridiculopathy",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 164,
+    "caption": "Tượng đài ngày nay ở Hà Nội về cuộc chiến đấu năm 1946",
+    "ids": [
+      257
+    ],
+    "whole": true
+  },
+  {
+    "name": "TruongChinh1955.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:TruongChinh1955.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 166,
+    "caption": "Đồng chí Trường Chinh, ảnh chụp năm 1955",
+    "ids": [
+      1430
+    ],
+    "whole": true
+  },
+  {
+    "name": "Mr. Vo Nguyen Giap.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mr._Vo_Nguyen_Giap.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 167,
+    "caption": "Đại tướng Võ Nguyên Giáp, chân dung chụp năm 1957",
+    "ids": [
+      1745
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ho Chi Minh in Dong Khe, 1950.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_in_Dong_Khe,_1950.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 168,
+    "caption": "Hồ Chí Minh ngoài mặt trận trong Chiến dịch Biên giới, năm 1950",
+    "ids": [
+      259,
+      1726
+    ],
+    "whole": true
+  },
+  {
+    "name": "The Victory Monument of Dien Bien Phu (far).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Victory_Monument_of_Dien_Bien_Phu_(far).jpg",
+    "author": "Ioe2015",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 170,
+    "caption": "Tượng đài Chiến thắng Điện Biên Phủ ngày nay",
+    "ids": [
+      365
+    ]
+  },
+  {
+    "name": "Pham Van Dong president van Noord Vietnam , kop, Bestanddeelnr 925-5159.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pham_Van_Dong_president_van_Noord_Vietnam_,_kop,_Bestanddeelnr_925-5159.jpg",
+    "author": "Fotograaf Onbekend / Anefo",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 171,
+    "caption": "Chân dung Phạm Văn Đồng (ảnh lưu trữ Hà Lan, đề năm 1972)",
+    "ids": [
+      1431
+    ],
+    "whole": true
+  },
+  {
+    "name": "Đền Hùng, đền Hạ.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng,_%C4%91%E1%BB%81n_H%E1%BA%A1.jpg",
+    "author": "Thang Nguyen from Nottingham, United Kingdom",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 172,
+    "caption": "Đền Hạ trong khu di tích Đền Hùng, ảnh chụp năm 2008",
+    "ids": [
+      1728
+    ]
+  },
+  {
+    "name": "Ho Chi Minh's Stilt House, Hanoi (2) (24622695398).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_Stilt_House,_Hanoi_(2)_(24622695398).jpg",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "id": 173,
+    "caption": "Nhà sàn Bác Hồ trong khu Phủ Chủ tịch, ảnh chụp năm 2017",
+    "ids": [
+      1729
+    ]
+  },
+  {
+    "name": "Bike used in the Ho Chi Minh Trail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bike_used_in_the_Ho_Chi_Minh_Trail.jpg",
+    "author": "Gabichan2020",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 174,
+    "caption": "Xe đạp thồ từng dùng trên đường Trường Sơn, trưng bày tại bảo tàng ở Mỹ",
+    "ids": [
+      262
+    ],
+    "whole": true
+  },
+  {
+    "name": "Cầu Hiền Lương, Quảng Trị.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng,_Qu%E1%BA%A3ng_Tr%E1%BB%8B.jpeg",
+    "author": "Linhcandng",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 175,
+    "caption": "Cầu Hiền Lương sơn hai màu bắc qua sông Bến Hải, ảnh chụp năm 2016",
+    "ids": [
+      367
+    ]
+  },
+  {
+    "name": "Đền thờ Nguyễn Thị Định.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_Th%E1%BB%8B_%C4%90%E1%BB%8Bnh.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 176,
+    "caption": "Đền thờ bà Nguyễn Thị Định ở Giồng Trôm, Bến Tre, ảnh chụp năm 2008",
+    "ids": [
+      263
+    ]
+  },
+  {
+    "name": "Đền Hùng.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng.JPG",
+    "author": "Hoangvantoanajc",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 177,
+    "caption": "Cổng đền trong Khu di tích Đền Hùng, Phú Thọ, ảnh chụp năm 2011",
+    "ids": [
+      1732
+    ]
+  },
+  {
+    "name": "Ho Chi Minh's will 1969 handwriting version correcting the opening.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_will_1969_handwriting_version_correcting_the_opening.png",
+    "author": "Ho Chi Minh",
+    "license": "Public domain",
+    "terms": "",
+    "id": 178,
+    "caption": "Một trang Di chúc Chủ tịch Hồ Chí Minh viết tay, đề ngày 10/5/1969",
+    "ids": [
+      1733,
+      1735
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tượng đài Tết Mậu Thân ở Mỹ Tho.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_T%E1%BA%BFt_M%E1%BA%ADu_Th%C3%A2n_%E1%BB%9F_M%E1%BB%B9_Tho.jpg",
+    "author": "Kwozyn",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 179,
+    "caption": "Tượng đài Tết Mậu Thân ở Mỹ Tho, ảnh chụp năm 2022",
+    "ids": [
+      264
+    ],
+    "whole": true
+  },
+  {
+    "name": "Nga Ba Dong Loc.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nga_Ba_Dong_Loc.jpg",
+    "author": "Khoitran1957",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 180,
+    "caption": "Khu mộ 10 nữ liệt sĩ thanh niên xung phong ở Ngã ba Đồng Lộc, chụp 2013",
+    "ids": [
+      370
+    ]
+  },
+  {
+    "name": "Lăng CT Hồ Chí Minh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:L%C4%83ng_CT_H%E1%BB%93_Ch%C3%AD_Minh.jpg",
+    "author": "Bùi Thụy Đào Nguyên",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 181,
+    "caption": "Lăng Chủ tịch Hồ Chí Minh ở Hà Nội, công trình xây sau khi Người qua đời",
+    "ids": [
+      1736
+    ]
+  },
+  {
+    "name": "Vietnam peace agreement signing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnam_peace_agreement_signing.jpg",
+    "author": "Robert LeRoy Knudsen",
+    "license": "Public domain",
+    "terms": "",
+    "id": 182,
+    "caption": "Phái đoàn Hoa Kỳ ký Hiệp định Paris, ngày 27/1/1973",
+    "ids": [
+      266
+    ]
+  },
+  {
+    "name": "Hoang Sa Exhibition House, Da Nang.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoang_Sa_Exhibition_House,_Da_Nang.jpeg",
+    "author": "Linhcandng",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 184,
+    "caption": "Nhà trưng bày Hoàng Sa ở Đà Nẵng, ảnh chụp năm 2019",
+    "ids": [
+      381
+    ]
+  },
+  {
+    "name": "Ba Đình Hall 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ba_%C4%90%C3%ACnh_Hall_1.jpg",
+    "author": "Hector Garcia",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 186,
+    "caption": "Hội trường Ba Đình ở Hà Nội, nơi Quốc hội khóa VI họp; ảnh chụp 2007",
+    "ids": [
+      268
+    ]
+  },
+  {
+    "name": "Headquarters of the United Nations, New York City, 20231001 1103 1006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 187,
+    "caption": "Trụ sở Liên Hợp Quốc ở New York, ảnh chụp năm 2023",
+    "ids": [
+      269
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tem phiếu thời bao cấp.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tem_phi%E1%BA%BFu_th%E1%BB%9Di_bao_c%E1%BA%A5p.jpg",
+    "author": "Myra Siason",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 189,
+    "caption": "Phiếu thực phẩm thời bao cấp (bản mẫu) trưng bày tại bảo tàng",
+    "ids": [
+      272
+    ]
+  },
+  {
+    "name": "Grave of Nguyen Van Linh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grave_of_Nguyen_Van_Linh.jpg",
+    "author": "Lee Gok Da",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 190,
+    "caption": "Bia mộ Tổng Bí thư Nguyễn Văn Linh tại TP.HCM, ảnh chụp năm 2019",
+    "ids": [
+      1436
+    ],
+    "whole": true
+  },
+  {
+    "name": "Gac Ma Fallen Soldiers Memorial, Front 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gac_Ma_Fallen_Soldiers_Memorial,_Front_01.jpg",
+    "author": "Vinhtantran",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 191,
+    "caption": "Tượng đài tại Khu tưởng niệm chiến sĩ Gạc Ma, ảnh chụp năm 2024",
+    "ids": [
+      382
+    ]
+  },
+  {
+    "name": "Hue Vietnam Citadel-of-Huế-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 192,
+    "caption": "Ngọ Môn, cổng chính Hoàng thành Huế, ảnh chụp năm 2010",
+    "ids": [
+      273
+    ]
+  },
+  {
+    "name": "Flags of ASEAN Nations fly by Saigon River.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flags_of_ASEAN_Nations_fly_by_Saigon_River.jpg",
+    "author": "Nat4Eben",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 193,
+    "caption": "Cờ ASEAN và các nước thành viên bên sông Sài Gòn, ảnh chụp năm 2025",
+    "ids": [
+      274
+    ]
+  },
+  {
+    "name": "Những người nhạc công Nhã Nhạc An Nam mặc trang phục lễ hội.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Nh%E1%BB%AFng_ng%C6%B0%E1%BB%9Di_nh%E1%BA%A1c_c%C3%B4ng_Nh%C3%A3_Nh%E1%BA%A1c_An_Nam_m%E1%BA%B7c_trang_ph%E1%BB%A5c_l%E1%BB%85_h%E1%BB%99i.jpg",
+    "author": "Unknown author",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 195,
+    "caption": "Ảnh tư liệu cũ: nhạc công cung đình mặc lễ phục đang hòa tấu",
+    "ids": [
+      276
+    ],
+    "whole": true
+  },
+  {
+    "name": "Funeral of Vo Nguyen Giap 5.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Funeral_of_Vo_Nguyen_Giap_5.JPG",
+    "author": "Hungda",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 196,
+    "caption": "Người dân Hà Nội xếp hàng viếng Đại tướng Võ Nguyên Giáp, tháng 10/2013",
+    "ids": [
+      1749
     ]
   }
 ]
