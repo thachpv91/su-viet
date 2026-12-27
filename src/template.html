@@ -653,7 +653,7 @@ function study(area,w,x,grid,cursor){
  })
  }
 
- let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';if(i===0){const tales=taleStrip(r);if(tales)extra+=`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Truyền thuyết</strong></div><div class="plot" style="height:${talesHeight}px">${tales}</div></div>`}return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6||r===giapLine?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
+ let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';if(i===0){const tales=talesInView(r);if(tales.length)extra+=`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Truyền thuyết</strong></div><div class="plot" style="height:${taleBox+34}px">${grid+cursor}<div class="taleRow" style="top:10px">${taleTrack(tales,x,w,22)}</div></div></div>`}return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6||r===giapLine?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
  }).join('')+(noData?emptySection(r):'')
 }
 function emptySection(r){
@@ -811,12 +811,12 @@ function comparison(){
  for(let factor of [.78,.48,.24])for(const e of candidates)if(chosen.length<room&&!chosen.some(o=>Math.abs(x(e.a)-x(o.a))<factor*w/room))chosen.push(e)
  chosen.sort((a,b)=>a.a-b.a)
  let more=moreLines(data,pts,chosen,w,span),kingHeight=kings.length?38:0
- const tales=taleStrip(r)
+ const tales=talesInView(r)
  let last=0,html='',barTop=stacked?1:Math.max(Math.min(24,(h-163)/2),(h-280)/2)
  let stem=stacked?15:Math.min(36,Math.max(15,(h-152)/3))
  let top=barTop+84+stem+kingHeight
  let lineY=barTop+76+kingHeight
- const taleExtra=!tales?0:chosen.length?talesHeight:Math.max(0,top+talesHeight+(stacked?37:0)-h-kingHeight)
+ const taleExtra=!tales.length?0:chosen.length?taleBox:Math.max(0,top+taleBox+(stacked?37:0)-h-kingHeight)
  // Dòng còn thừa chiều cao thì thẻ cao lên và kèm tóm tắt, thay vì để trống bên dưới.
  const cardHeight=stacked?53:limit(h+kingHeight-top-16,70,160),tall=cardHeight>=116
  const cw=Math.min(stacked?209:tall?330:241,(w+8)/Math.max(1,chosen.length)-10)
@@ -832,7 +832,7 @@ function comparison(){
  const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||r===giapLine||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
  const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===6||r===giapLine?'time':r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${lineTitle(r)}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===6||r===giapLine?'Niên biểu':r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button><button class="removeLine" data-remove="${r}" onclick="removeLine(${r},event)" title="Bỏ dòng này" aria-label="Bỏ dòng ${lineTitle(r)}">×</button></div>`
 
- return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+taleExtra+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:cardHeight+3))+'px">'+(chosen.length?tales:'')+more.join('')+'</div>'+(!chosen.length&&tales?'<div class="extraRows" style="top:'+top+'px">'+tales+'</div>':!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
+ return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+taleExtra+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:cardHeight+3)+(tales.length&&chosen.length?taleBox:0))+'px">'+more.join('')+'</div>'+(tales.length?'<div class="taleRow" style="top:'+lineY+'px">'+taleTrack(tales,x,w,(chosen.length?top+(stacked?56:cardHeight+8):top)-lineY)+'</div>':'')+(!chosen.length&&!tales.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
  }).join('')
  c.innerHTML='<div id="lanes" class="multi '+(stacked?'stacked':'')+'">'+laneHtml+(rows.length<names.length?'<div class="noLines more'+(rows.length>1?' short':'')+'"><p>'+(rows.length>1?'Thêm dòng để đối chiếu':'Chọn một nước bất kỳ để đối chiếu')+'</p>'+addLineButton()+'</div>':'')+'</div>'+overview()
  const more=c.querySelector('.noLines.more')
@@ -925,12 +925,11 @@ if($('eras').dataset.chosen!=chosen){
 }
 let scroll=$('lanes')?.scrollTop||0
 if(!rows.length)return emptyLines()
-if(!solo()){comparison();restoreTales();markLinks();return}
+if(!solo()){comparison();markLinks();return}
 html+=study(area,w,x,grid,cursor)
 $('chart').innerHTML=html+'</div>'+overview()
 $('lanes').scrollTop=scroll
 fitContemporary(chart.querySelector('.ctLine'))
-restoreTales()
 markLinks()
 }
 function trackContent(id){

@@ -72,7 +72,6 @@ function periodWorks(e,reader=false){
  return list.map(j=>j.record.work?workCard(j.record.work,{from:j.id,reader}):plain(j)).join('')+
   (undated.length?'<p>Chưa gắn năm sáng tác</p>'+undated.map(w=>workCard(w,{reader})).join(''):'')
 }
-// Truyền thuyết không có năm xác thực: trên trục nằm ở hàng riêng, xếp theo đời vua, không có điểm nối vào năm.
 const legendsOf=e=>(e.record.legends||[]).map(id=>pack.works[id]).filter(Boolean)
 function legendPhoto(p){
  return '<figure class="talePhoto"><img loading="lazy" width="'+p.w+'" height="'+p.h+'" src="'+photoURL(p.id)+'" alt="'+safe(p.caption)+'"><figcaption>'+safe(p.caption)+' <small>'+safe(p.author)+' · '+(p.terms?'<a href="'+safe(p.terms)+'" target="_blank" rel="noopener">'+safe(p.license)+'</a>':safe(p.license))+' · <a href="'+safe(p.source)+'" target="_blank" rel="noopener">Wikimedia Commons ↗</a></small></figcaption></figure>'
@@ -80,7 +79,7 @@ function legendPhoto(p){
 function legendList(e){
  const list=legendsOf(e)
  if(!list.length)return ''
- return '<p class="taleNote">Đây là chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện cho biết người xưa nghĩ gì về buổi đầu dựng nước, không phải là sự kiện đã được xác nhận. Trên trục thời gian, truyện có khung nét đứt, xếp theo thứ tự các đời vua và không ghi năm.</p>'+
+ return '<p class="taleNote">Đây là chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện cho biết người xưa nghĩ gì về buổi đầu dựng nước, không phải là sự kiện đã được xác nhận. Trên trục thời gian, truyện nối bằng nét đứt, chia đều theo thứ tự các đời vua. Vị trí đó chỉ là ước lệ, không phải năm xảy ra.</p>'+
   list.map(w=>'<details class="work tale" data-tale="'+w.id+'"><summary>'+(w.photos?'<img loading="lazy" src="'+photoURL(w.photos[0].id,true)+'" alt="">':'')+'<b>'+safe(w.title)+'</b><small>'+safe(w.byline)+(w.status==='draft'?' · Chờ thẩm định':'')+'</small></summary>'+
    (w.photos?legendPhoto(w.photos[0]):'')+
    '<div class="taleShort">'+(w.story?'<h4>Tóm tắt</h4>':'')+w.parts.map(p=>'<p>'+safe(p.text)+'</p>').join('')+'</div>'+
@@ -100,25 +99,34 @@ function goTales(root){
  if(box.localName==='details')box.open=true
  box.scrollIntoView({block:'start'})
 }
-const talesHeight=152
-let taleScroll=0
-const taleCards=eras=>eras.map(e=>legendsOf(e).map(w=>
- '<button class="taleCard" onclick="openTale('+e.id+',\''+w.id+'\')"><img src="'+photoURL(w.photos[0].id,true)+'" alt=""><span><small>'+safe(w.era)+'</small><b>'+safe(w.title)+'</b></span></button>').join('')).join('')
+const taleBox=160
+const taleOrder=['thanh-giong','con-rong-chau-tien','son-tinh-thuy-tinh','mi-chau-trong-thuy','banh-chung-banh-giay','thanh-co-loa-rua-vang','chu-dong-tu-tien-dung','mai-an-tiem','trau-cau']
+const taleCard=(e,w,style='')=>'<button class="taleCard"'+style+' title="'+safe(w.title+' · '+w.era)+'" onclick="openTale('+e.id+',\''+w.id+'\')"><img src="'+photoURL(w.photos[0].id,true)+'" alt=""><span><small>'+safe(style?w.era.replace('Đời ','').replace('thứ ',''):w.era)+'</small><b>'+safe(w.title)+'</b></span></button>'
 const taleEras=()=>db.filter(e=>e.r===0&&e.type==='Giai đoạn'&&e.record.legends).sort((a,b)=>a.a-b.a)
-function taleStrip(r){
- if(r!==0||cat)return ''
- const seen=e=>Math.min(e.b,end)-Math.max(e.a,start)
- const eras=taleEras().filter(e=>seen(e)>=Math.min((end-start)*.1,(e.b-e.a)*.5))
- const shown=eras.reduce((n,e)=>n+seen(e),0)
- if(shown<(end-start)*.2)return ''
- return '<div class="taleLane"><p><b>Truyền thuyết</b> · không có năm xác thực<button onclick="taleIndex()">Xem tất cả ›</button></p><div class="stripList" onscroll="taleScroll=this.scrollLeft">'+taleCards(eras)+'</div></div>'
+// Vị trí ước lệ: chia đều các truyện trong thời kỳ theo thứ tự đời vua. Không phải năm xảy ra.
+function talesInView(r){
+ if(r!==0||cat||end-start>2500)return []
+ return taleEras().flatMap(e=>legendsOf(e).map((w,i,all)=>({e,w,at:e.a+(i+.5)/all.length*(e.b-e.a)}))).filter(t=>t.at>=start&&t.at<=end)
 }
-function restoreTales(){
- const strip=chart.querySelector('.taleLane .stripList')
- if(strip)strip.scrollLeft=taleScroll
+function taleTrack(tales,x,w,drop){
+ if(!tales.length)return ''
+ const room=Math.max(1,Math.min(tales.length,Math.floor(w/(w<600?84:104)))),chosen=[]
+ const ranked=[...tales].sort((a,b)=>taleOrder.indexOf(a.w.id)-taleOrder.indexOf(b.w.id))
+ for(const gap of [.7,.3,0])for(const t of ranked)if(chosen.length<room&&!chosen.includes(t)&&!chosen.some(o=>Math.abs(x(o.at)-x(t.at))<gap*w/room))chosen.push(t)
+ chosen.sort((a,b)=>a.at-b.at)
+ const cw=Math.min(136,(w+6)/chosen.length-6)
+ let last=0,lines='',cards=''
+ chosen.forEach((t,i)=>{
+  const p=x(t.at),l=limit(p-cw/2,last,w-(chosen.length-i)*(cw+6)+6)
+  last=l+cw+6
+  lines+='<path d="M'+p+' 0 L'+limit(p,l+10,l+cw-10)+' '+drop+'"/>'
+  cards+=taleCard(t.e,t.w,' style="left:'+l+'px;top:'+drop+'px;width:'+cw+'px"')
+ })
+ return '<div class="taleTrack'+(cw<100?' narrow':'')+'"><svg style="height:'+drop+'px">'+lines+'</svg>'+tales.map(t=>'<button class="talePin" style="left:'+x(t.at)+'px" title="'+safe(t.w.title)+' · vị trí ước lệ" aria-label="'+safe(t.w.title)+'" onclick="openTale('+t.e.id+',\''+t.w.id+'\')"></button>').join('')+cards+
+  '<p style="top:'+(drop+134)+'px"><span><b>Truyền thuyết</b> · vị trí ước lệ</span><button onclick="taleIndex()">Xem tất cả ›</button></p></div>'
 }
 function taleIndex(){
- show('Truyền thuyết','<p>Chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện xếp theo thứ tự các đời vua trong sách, không gắn với năm nào.</p>'+taleEras().map(e=>'<h3>Thời '+e.t+'</h3><div class="taleIndex">'+taleCards([e])+'</div>').join(''))
+ show('Truyền thuyết','<p>Chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện xếp theo thứ tự các đời vua trong sách, vị trí trên trục chỉ là ước lệ, không phải năm xảy ra.</p>'+taleEras().map(e=>'<h3>Thời '+e.t+'</h3><div class="taleIndex">'+legendsOf(e).map(w=>taleCard(e,w)).join('')+'</div>').join(''))
 }
 function openTale(era,id){
  detail(era)
