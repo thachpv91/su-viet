@@ -160,7 +160,7 @@ function updateYearContext({line,year,groups}){
  const box=$('yearContext')
  box.hidden=line!==0
  const title=$('overviewPane').querySelector('.mobileTitle')
- title.textContent=line===0&&innerWidth<=800?'Tổng quan · '+fmt(year):'Tổng quan'
+ title.textContent='Tổng quan'
  if(box.hidden)return
  const atYear=track=>groups.find(g=>g.track===track)?.items.filter(item=>
   item.start<=year&&year<=item.end) || []

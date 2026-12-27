@@ -1,0 +1,37 @@
+#fullBtn{border:1px solid #ddd5c6;border-radius:9px;background:#fffefa;width:36px;height:38px;flex:none}
+#fullBtn:hover{background:#f8ede6}
+@container(max-width:640px){.tools [data-i=fit]{display:none}}
+@media(max-width:800px){#fullBtn{height:36px}}
+/* Toàn màn hình: bỏ header, hàng thời kỳ, bộ lọc, chân trang; giữ một thanh mảnh */
+body.full>header,body.full #signature,body.full .eraWrap,body.full #eras,body.full #filter,body.full .tools .primary,body.full .tools [data-i=fit],body.full .noLines.more{display:none!important}
+body.full .tools{flex-wrap:nowrap;padding:3px 8px;gap:8px;min-height:42px;border-bottom:1px solid var(--line)}
+body.full .tools .box,body.full .tools .group button,body.full #fullBtn,body.full #datesBtn{height:34px!important;min-height:34px}
+body.full .tools .range{order:0;width:auto;flex:1;justify-content:center;position:static;transform:none;height:34px}
+body.full #datesBtn b{font-size:19px}
+body.full #fullBtn{color:var(--red);width:36px}
+body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
+@media(max-width:800px){
+ body.full .tools{padding:2px 6px;gap:4px;min-height:38px}
+ body.full .tools #solo{display:none!important}
+ body.full #singleName{position:static;height:34px;font-size:13px}
+ body.full #datesBtn b{font-size:15px}
+ body.full .tools #scale{display:none}
+ body.full .tools .range button:not(#datesBtn){width:26px}
+}
+/* Thu nhỏ Tổng quan: máy tính ở chế độ toàn màn hình chỉ còn nút nhỏ */
+@media(min-width:801px){body.full #workspace>#overviewPane:not(.expanded){position:absolute;right:14px;bottom:9px;width:auto;height:auto;border:1px solid #dcc8bf;border-radius:20px;z-index:12;box-shadow:0 4px 14px #36251422}
+ body.full #workspace{position:relative}
+ body.full #workspace:has(>#overviewPane:not([hidden]):not(.expanded)) .mini .strip{margin-right:150px!important}
+ body.full #workspace>#overviewPane:not(.expanded) .resizeRail{display:none}
+ body.full #workspace>#overviewPane:not(.expanded) .paneBar{padding:0;border-radius:20px}
+ body.full #workspace>#overviewPane:not(.expanded) .mobileTitle{writing-mode:horizontal-tb;width:auto;min-height:36px;padding:0 14px;font-size:14px}
+ body.full #workspace>#overviewPane:not(.expanded) .mobileTitle:before{content:"‹"}}
+/* Điện thoại: nút Tổng quan nằm cùng hàng với thanh kéo năm, không chiếm thêm chiều cao */
+@media(max-width:800px){
+ #workspace:has(>#overviewPane:not([hidden]):not(.expanded)) main{padding-bottom:0}
+ #workspace:has(>#overviewPane:not([hidden]):not(.expanded)) .mini .strip{margin-right:128px!important}
+ #workspace>#overviewPane:not(.expanded){left:auto;right:6px;bottom:calc(5px + env(safe-area-inset-bottom));width:auto;height:36px;border:1px solid #dcc8bf;border-radius:18px;box-shadow:none;padding:0;overflow:hidden}
+ #workspace>#overviewPane:not(.expanded) .paneBar{padding:0;height:34px}
+ #workspace>#overviewPane:not(.expanded) .mobileTitle{font-size:13px;min-height:34px;padding:0 11px;gap:5px;white-space:nowrap}
+ #workspace>#overviewPane.expanded{border-radius:16px 16px 0 0}
+}
