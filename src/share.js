@@ -66,7 +66,7 @@ function restoreSharedView(){
  draw()
  if(solo()){
   const panel=$('overviewPane').classList
-  panel.toggle('expanded',p.get('panel')!=='closed')
+  panel.toggle('expanded',!smallScreen()&&p.get('panel')!=='closed')
   panel.toggle('wide',p.get('panel')==='wide')
   syncOverview()
  }
