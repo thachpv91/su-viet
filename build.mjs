@@ -42,7 +42,7 @@ for(const r of records){
  assert(r.image==null||[0,1,2,3,4,5].includes(r.image))
  assert(r.title&&r.summary)
  for(const source of r.sources??[])url(source.url)
- for(const id of r.legends??[])assert(works[id]?.kind==='Truyền thuyết'&&works[id].meaning&&works[id].fact&&(works[id].story??[]).every(p=>p.text),id)
+ for(const id of r.legends??[])assert(works[id]?.kind==='Truyền thuyết'&&works[id].meaning&&works[id].fact&&works[id].era&&(works[id].story??[]).every(p=>p.text),id)
  for(const id of r.legends??[])for(const p of works[id].photos??[]){
   assert(p.caption&&p.author&&p.license,id);url(p.source);if(p.terms)url(p.terms)
   for(const k of 'pt')assert(existsSync('assets/'+k+p.id+'.webp'),id+' '+p.id)
