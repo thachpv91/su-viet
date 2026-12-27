@@ -1,0 +1,125 @@
+{
+ "schemaVersion": 1,
+ "id": "trau-cau",
+ "kind": "Truyền thuyết",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Sự tích trầu cau",
+ "byline": "Chuyện kể đời Hùng Vương, theo Lĩnh Nam chích quái",
+ "era": "Đời Hùng Vương",
+ "photos": [
+  {
+   "id": 511,
+   "caption": "Đĩa trầu têm cánh phượng bày cùng cau",
+   "author": "vi:User:Viethavvh",
+   "license": "CC BY-SA 3.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tr%E1%BA%A7u_c%C3%A1nh_ph%C6%B0%E1%BB%A3ng.jpg",
+   "w": 800,
+   "h": 600
+  }
+ ],
+ "parts": [
+  {
+   "text": "Xưa có hai anh em họ Cao, anh là Tân, em là Lang, giống nhau đến mức khó phân biệt. Cha mẹ mất sớm, hai anh em đến học với đạo sĩ họ Lưu."
+  },
+  {
+   "text": "Nhà họ Lưu có cô con gái tên Liên. Muốn biết ai là anh, nàng dọn một bát cháo và một đôi đũa. Người em nhường anh ăn trước, nhờ thế nàng nhận ra. Sau đó nàng xin cha mẹ cho kết duyên với người anh."
+  },
+  {
+   "text": "Từ ngày có vợ, người anh có lúc quên em. Lang tủi thân, không từ biệt mà bỏ đi. Đến rừng, gặp suối sâu không có đò, chàng khóc mãi rồi chết, hóa thành một cái cây bên bờ."
+  },
+  {
+   "text": "Tân đi tìm em, đến nơi thì gieo mình chết bên gốc cây, hóa thành phiến đá. Người vợ đi tìm chồng, ôm lấy đá mà chết, hóa thành dây leo quấn quanh cây và đá, lá thơm cay."
+  },
+  {
+   "text": "Cha mẹ nàng thương xót, lập đền thờ. Người qua lại đều thắp hương, khen anh em hòa thuận, vợ chồng nghĩa tình."
+  },
+  {
+   "text": "Một mùa hè, vua Hùng đi tuần, nghỉ mát trước đền và nghe kể chuyện. Vua cho hái quả, lấy lá nhai thử, nhổ lên đá thì thấy màu đỏ tươi. Thêm vôi nung vào, môi má hồng hào. Từ đó, cưới hỏi phải có trầu cau."
+  }
+ ],
+ "story": [
+  {
+   "title": "Hai anh em họ Cao",
+   "text": "Thời thượng cổ có một vị quan lang, dáng người cao lớn. Ông được nước ban cho tước Cao hầu, nên lấy chữ Cao làm họ. Ông sinh được hai người con trai, anh tên là Tân, em tên là Lang. Hai người giống nhau đến mức không phân biệt được ai là anh, ai là em."
+  },
+  {
+   "text": "Năm anh em mười bảy, mười tám tuổi, cha mẹ đều qua đời. Hai người đến theo học đạo sĩ Lưu Huyền."
+  },
+  {
+   "title": "Bát cháo và đôi đũa",
+   "text": "Nhà họ Lưu có người con gái tên là Liên, cũng trạc mười bảy, mười tám. Hai anh em gặp nàng đều đem lòng mến, muốn được kết làm vợ chồng."
+  },
+  {
+   "text": "Cô gái chưa biết ai là anh, ai là em. Nàng bèn dọn một bát cháo và một đôi đũa, mời hai người cùng ăn. Người em nhường cho anh ăn trước, nhờ thế nàng nhận ra. Nàng về thưa với cha mẹ, rồi được gả cho người anh."
+  },
+  {
+   "text": "Từ khi chung sống, người anh có lúc quên mất em. Người em tủi phận, nghĩ rằng anh có vợ rồi thì quên em. Chàng không nói với anh một lời, lặng lẽ bỏ đi về quê."
+  },
+  {
+   "title": "Cây, đá và dây leo",
+   "text": "Đi đến giữa rừng, chàng gặp một con suối sâu, không có đò sang. Chàng khóc than thảm thiết rồi chết, hóa thành một cái cây mọc ở cửa sông."
+  },
+  {
+   "text": "Người anh không thấy em, lần theo đến nơi ấy, gieo mình chết bên gốc cây, hóa thành một tảng đá ôm lấy rễ cây."
+  },
+  {
+   "text": "Người vợ đi tìm chồng, đến đó cũng gieo mình, ôm lấy đá mà chết. Nàng hóa thành một dây leo quấn quanh cây và đá, lá thơm và cay."
+  },
+  {
+   "text": "Cha mẹ nàng tìm đến nơi, đau xót không nguôi, bèn lập đền thờ ngay tại đó. Người qua lại đều thắp hương vái lạy, khen anh em thuận hòa, vợ chồng tiết nghĩa."
+  },
+  {
+   "title": "Miếng trầu đầu tiên",
+   "text": "Một năm, vào khoảng tháng bảy, tháng tám, tiết trời còn oi bức, vua Hùng đi tuần, dừng nghỉ mát trước đền. Vua thấy cây lá xanh um, dây leo lan khắp. Vua hỏi và biết chuyện, than thở hồi lâu."
+  },
+  {
+   "text": "Vua sai người hái quả, ngắt lá dây leo, rồi tự mình nhai thử, nhổ lên tảng đá. Nước nhổ ra màu đỏ tươi, hương thơm ngào ngạt. Vua cho nung đá lấy vôi, ăn cùng quả và lá thì thấy vị rất ngon, môi má ửng hồng. Vua biết đó là vật quý, đem về và sai các nơi đem trồng. Ấy chính là cau, lá trầu và vôi ngày nay."
+  },
+  {
+   "text": "Từ đó, ở nước Nam, cưới xin, hội họp, lễ lớn hay lễ nhỏ đều lấy trầu cau làm đầu. Cây cau có nguồn gốc như thế."
+  }
+ ],
+ "full": [
+  {
+   "label": "Bảo tàng Lịch sử Quốc gia · Truyện trầu cau, từ truyền thuyết đến chứng tích vật chất (một bản kể khác)",
+   "url": "https://baotanglichsu.vn/vi/Articles/3101/15779/truyen-trau-cau-tu-truyen-thuyet-djen-chung-tich-vat-chat.html"
+  }
+ ],
+ "meaning": "Truyện gửi gắm tình anh em, nghĩa vợ chồng gắn bó đến cùng. Trầu cau vẫn có mặt trong lễ cưới hỏi, dạm ngõ và cúng lễ của người Việt.",
+ "fact": "Lĩnh Nam chích quái chép trong truyện cây cau: người em hóa cây, người anh hóa đá. Bản kể trên trang Bảo tàng Lịch sử Quốc gia lại nói người em hóa đá, người anh hóa cây; truyện giải thích tục ăn trầu chứ không phải sự việc đã được chứng minh.",
+ "words": [
+  {
+   "word": "đạo sĩ",
+   "meaning": "người tu theo đạo Lão"
+  },
+  {
+   "word": "trầu",
+   "meaning": "lá của một loại dây leo, dùng để ăn cùng cau và vôi"
+  },
+  {
+   "word": "đi tuần",
+   "meaning": "vua đi xem xét các nơi"
+  },
+  {
+   "word": "tiết nghĩa",
+   "meaning": "giữ trọn lòng ngay thẳng, chung thủy"
+  },
+  {
+   "word": "tước",
+   "meaning": "cấp bậc vua ban"
+  }
+ ],
+ "credit": "Sử Việt kể lại theo Lĩnh Nam chích quái, có đối chiếu bài viết của Bảo tàng Lịch sử Quốc gia, chờ thẩm định.",
+ "sources": [
+  {
+   "label": "Wikisource (bản chữ Hán, cộng đồng nhập) · Lĩnh Nam chích quái, Truyện cây cau (檳榔傳), Vũ Quỳnh hiệu chính, Kiều Phú san định · tra 27/12/2026",
+   "url": "https://zh.wikisource.org/wiki/%E5%B6%BA%E5%8D%97%E6%91%AD%E6%80%AA/%E6%AA%B3%E6%A6%94%E5%82%B3"
+  },
+  {
+   "label": "Bảo tàng Lịch sử Quốc gia · Truyện trầu cau, từ truyền thuyết đến chứng tích vật chất · tra 27/12/2026",
+   "url": "https://baotanglichsu.vn/vi/Articles/3101/15779/truyen-trau-cau-tu-truyen-thuyet-djen-chung-tich-vat-chat.html"
+  }
+ ]
+}

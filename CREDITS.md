@@ -236,6 +236,20 @@
 | Le duc Tho and Henry Kissinger White House photo.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_duc_Tho_and_Henry_Kissinger_White_House_photo.jpg) |
 | Signatures of DuyTrinh and NTBinh.jpg | Nguyen Duy Trinh and Nguyen Thi Binh | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Signatures_of_DuyTrinh_and_NTBinh.jpg) |
 | Vietnam-0339 Gate Smasher (3331628983).jpg | Dennis G. Jarvis | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vietnam-0339_Gate_Smasher_(3331628983).jpg) |
+| Cổng đền Hùng (Phú Thọ).jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_%C4%91%E1%BB%81n_H%C3%B9ng_(Ph%C3%BA_Th%E1%BB%8D).jpg) |
+| Tranh Đông Hồ vẽ Phù Đổng Thiên Vương.jpg | Khuyết danh, thế kỷ 19 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg) |
+| Hội Gióng2.jpg | Hoangvantoanajc | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_Gi%C3%B3ng2.jpg) |
+| Mây ngàn Tản Viên (3).jpg | Nguyễn Mạnh Cường | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C3%A2y_ng%C3%A0n_T%E1%BA%A3n_Vi%C3%AAn_(3).jpg) |
+| Tranh vẽ Tản Viên Sơn Thánh trong quyển Nhất thành khả cách chân kinh 一誠可格真經.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tranh_v%E1%BA%BD_T%E1%BA%A3n_Vi%C3%AAn_S%C6%A1n_Th%C3%A1nh_trong_quy%E1%BB%83n_Nh%E1%BA%A5t_th%C3%A0nh_kh%E1%BA%A3_c%C3%A1ch_ch%C3%A2n_kinh_%E4%B8%80%E8%AA%A0%E5%8F%AF%E6%A0%BC%E7%9C%9F%E7%B6%93.jpg) |
+| Nồi bánh chưng.JPG | Viethavvh | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:N%E1%BB%93i_b%C3%A1nh_ch%C6%B0ng.JPG) |
+| Bánh giầy.JPG | Casablanca1911 at vi.wikipedia | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%A1nh_gi%E1%BA%A7y.JPG) |
+| Tượng Chử Đồng Tử và Tiên Dung (áo đỏ).jpg | Khangoii | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_Ch%E1%BB%AD_%C4%90%E1%BB%93ng_T%E1%BB%AD_v%C3%A0_Ti%C3%AAn_Dung_(%C3%A1o_%C4%91%E1%BB%8F).jpg) |
+| Dưa hấu có khắc hình.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D%C6%B0a_h%E1%BA%A5u_c%C3%B3_kh%E1%BA%AFc_h%C3%ACnh.jpg) |
+| Den-tho-mai-an-tiem.jpg | Mai Trung Dung | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Den-tho-mai-an-tiem.jpg) |
+| Trầu cánh phượng.jpg | vi:User:Viethavvh | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tr%E1%BA%A7u_c%C3%A1nh_ph%C6%B0%E1%BB%A3ng.jpg) |
+| Muiten.jpg | vi:User:Casablanca1911 | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Muiten.jpg) |
+| Am tho cong chua My Chau.jpg | VuThiAnh | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Am_tho_cong_chua_My_Chau.jpg) |
+| Gieng Trong Thuy.jpg | VuThiAnh | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gieng_Trong_Thuy.jpg) |
 
 ## Bản đồ nền
 

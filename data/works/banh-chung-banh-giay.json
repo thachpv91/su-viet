@@ -1,0 +1,133 @@
+{
+ "schemaVersion": 1,
+ "id": "banh-chung-banh-giay",
+ "kind": "Truyền thuyết",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Bánh chưng, bánh giầy",
+ "byline": "Chuyện kể đời Hùng Vương thứ sáu, theo bản kể của Bảo tàng Lịch sử Quốc gia và Lĩnh Nam chích quái",
+ "era": "Sau giặc Ân",
+ "photos": [
+  {
+   "id": 507,
+   "caption": "Bánh chưng buộc từng cặp, xếp vào nồi chuẩn bị luộc",
+   "author": "Viethavvh",
+   "license": "CC BY-SA 4.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:N%E1%BB%93i_b%C3%A1nh_ch%C6%B0ng.JPG",
+   "w": 800,
+   "h": 600
+  },
+  {
+   "id": 506,
+   "caption": "Bánh giầy nặn tròn, màu trắng",
+   "author": "Casablanca1911 at vi.wikipedia",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_gi%E1%BA%A7y.JPG",
+   "w": 800,
+   "h": 600
+  }
+ ],
+ "parts": [
+  {
+   "text": "Đánh xong giặc Ân, đất nước yên ổn, vua Hùng muốn truyền ngôi. Ngài gọi hai mươi hai người con đến và bảo: “Ai tìm được món ngon, cuối năm dâng lên tổ tiên cho trọn đạo hiếu, ta sẽ truyền ngôi”."
+  },
+  {
+   "text": "Các con đua nhau lên rừng, xuống biển tìm của lạ. Riêng người con thứ mười tám là Lang Liêu thì mẹ đã mất, nhà vắng người giúp. Chàng lo đến mất ngủ."
+  },
+  {
+   "text": "Một đêm, chàng mơ thấy thần nhân mách: “Trong trời đất, không gì quý bằng hạt gạo. Gạo nuôi người khỏe mạnh, ăn mãi không chán. Hãy lấy gạo nếp làm bánh vuông, bánh tròn, tượng trưng cho đất và trời”."
+  },
+  {
+   "text": "Lang Liêu mừng rỡ làm theo. Chàng chọn những hạt nếp trắng, tròn đều, không vỡ. Chàng gói thành bánh vuông bằng lá xanh, đặt nhân ngon ở giữa rồi nấu chín, gọi là bánh chưng. Chàng lại đồ xôi, giã mịn, nặn thành bánh tròn, gọi là bánh giầy."
+  },
+  {
+   "text": "Đến hẹn, mâm cỗ của các hoàng tử đầy của ngon vật lạ. Lang Liêu chỉ dâng hai thứ bánh. Vua nếm thử, khen mãi, rồi chọn chàng đứng đầu và truyền ngôi cho chàng."
+  },
+  {
+   "text": "Từ đó, mỗi dịp lễ tết, người dân làm hai thứ bánh ấy để dâng cha mẹ, tổ tiên."
+  }
+ ],
+ "story": [
+  {
+   "title": "Vua Hùng chọn người nối ngôi",
+   "text": "Sau khi phá tan quân Ân, đất nước yên ổn. Vua Hùng muốn truyền ngôi cho con. Vua cho gọi các quan lang, công tử, cả thảy hai mươi hai người, đến mà bảo: “Ta muốn truyền ngôi. Ai làm được như ý ta, tìm được món ngon quý, cuối năm dâng lên tiên vương cho trọn đạo hiếu, thì ta sẽ truyền ngôi cho”."
+  },
+  {
+   "text": "Nghe vậy, các con đua nhau đi tìm của ngon vật lạ trên cạn, dưới nước, nhiều không kể xiết."
+  },
+  {
+   "text": "Riêng người con thứ mười tám là Lang Liêu thì khác. Mẹ chàng vốn ở phận đơn chiếc, hèn mọn, lại đã mất vì bệnh. Chàng có ít người giúp đỡ, khó mà lo liệu. Ngày đêm nghĩ ngợi, chàng ăn ngủ không yên."
+  },
+  {
+   "title": "Giấc mơ của Lang Liêu",
+   "text": "Một đêm, Lang Liêu mơ thấy thần nhân đến bảo: “Vật trong trời đất, đối với người không có gì quý bằng gạo. Gạo nuôi người, làm người khỏe mạnh. Ăn gạo không bao giờ chán, không thứ gì hơn được. Hãy lấy gạo nếp làm bánh, cái vuông, cái tròn, để tượng hình đất và trời. Lấy lá bọc ngoài, bên trong đặt món ngon, để tỏ công ơn lớn lao của cha mẹ sinh thành, nuôi dưỡng”."
+  },
+  {
+   "text": "Lang Liêu giật mình tỉnh dậy, mừng rỡ nói: “Thần nhân giúp ta rồi!”."
+  },
+  {
+   "title": "Bánh chưng và bánh giầy",
+   "text": "Chàng làm đúng như lời dặn. Chàng chọn thứ nếp thật trắng, lấy những hạt tròn trịa, không sứt mẻ, đem vo sạch. Chàng dùng lá xanh gói thành hình vuông, đặt nhân ngon ở giữa, tượng cho đất chứa đựng muôn vật. Bánh được nấu chín, gọi là bánh chưng."
+  },
+  {
+   "text": "Chàng lại đem gạo nếp đồ chín, giã cho thật nhuyễn, nặn thành hình tròn, tượng cho trời. Thứ bánh ấy gọi là bánh giầy."
+  },
+  {
+   "title": "Ngày dâng lễ",
+   "text": "Đến kỳ hẹn, vua bảo các con bày lễ vật ra. Vua đi xem một lượt, không thiếu thứ gì. Chỉ riêng Lang Liêu dâng bánh chưng và bánh giầy."
+  },
+  {
+   "text": "Vua lấy làm lạ, hỏi chàng. Lang Liêu đem chuyện giấc mơ thưa lại đầy đủ. Vua tự nếm thử, thấy vừa miệng, ăn không chán, hơn hẳn các món của những người con khác. Vua khen ngợi hồi lâu, rồi chấm Lang Liêu đứng đầu."
+  },
+  {
+   "text": "Từ đó, mỗi dịp lễ tết, người ta thường lấy hai thứ bánh này dâng cha mẹ. Thiên hạ bắt chước theo cho đến nay. Vì tên chàng là Liêu, người đời còn gọi là “tiết liệu”."
+  },
+  {
+   "title": "Làng xóm có từ đâu",
+   "text": "Vua truyền ngôi cho Lang Liêu. Hai mươi mốt người anh em chia nhau giữ các miền làm phên giậu cho nước, lập thành từng phe nhóm, từng vùng riêng."
+  },
+  {
+   "text": "Về sau, họ tranh nhau làm người đứng đầu, ai nấy dựng rào gỗ để che chắn cho mình. Sách xưa nói rằng những tên gọi sách, thôn, trang, phường bắt đầu có từ đó."
+  }
+ ],
+ "meaning": "Truyện đề cao lòng hiếu thảo và quý trọng hạt gạo do người làm ruộng làm ra. Tục gói bánh chưng, giã bánh giầy ngày lễ tết vẫn còn, và nghề làm hai loại bánh này ở Phú Thọ được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia.",
+ "fact": "Lĩnh Nam chích quái chép truyện trong truyện bánh chưng nhưng không ghi vua là đời thứ mấy; bản trên trang Bảo tàng Lịch sử Quốc gia nói là đời thứ sáu, với hai mươi bốn người con. Đây là truyện giải thích nguồn gốc món bánh, chưa có chứng cứ về thời điểm bánh ra đời.",
+ "words": [
+  {
+   "word": "Lang",
+   "meaning": "cách gọi con trai vua Hùng"
+  },
+  {
+   "word": "thần nhân",
+   "meaning": "vị thần hiện ra dưới hình người"
+  },
+  {
+   "word": "đồ",
+   "meaning": "nấu chín bằng hơi nước"
+  },
+  {
+   "word": "tiên vương",
+   "meaning": "các vua đời trước đã mất"
+  },
+  {
+   "word": "phên giậu",
+   "meaning": "hàng rào; nghĩa bóng là vùng che chở cho đất nước"
+  }
+ ],
+ "credit": "Sử Việt kể lại theo Lĩnh Nam chích quái, có đối chiếu bản kể của Bảo tàng Lịch sử Quốc gia, chờ thẩm định.",
+ "sources": [
+  {
+   "label": "Wikisource (bản chữ Hán, cộng đồng nhập) · Lĩnh Nam chích quái, Truyện bánh chưng (蒸餅傳), Vũ Quỳnh hiệu chính, Kiều Phú san định · tra 27/12/2026",
+   "url": "https://zh.wikisource.org/wiki/%E5%B6%BA%E5%8D%97%E6%91%AD%E6%80%AA/%E8%92%B8%E9%A4%85%E5%82%B3"
+  },
+  {
+   "label": "Bảo tàng Lịch sử Quốc gia · Vua Hùng trọng dụng hiền tài · tra 27/12/2026",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/19128/vua-hung-trong-dung-hien-tai.html"
+  },
+  {
+   "label": "Bộ Văn hóa, Thể thao và Du lịch · Điểm báo ngày 12/5/2023, mục nghề làm bánh chưng, bánh giầy (Quyết định 1180/QĐ-BVHTTDL) · tra 27/12/2026",
+   "url": "https://bvhttdl.gov.vn/diem-bao-hoat-dong-nganh-van-hoa-the-thao-va-du-lich-ngay-12-5-2023-20230512112744578.htm"
+  }
+ ]
+}

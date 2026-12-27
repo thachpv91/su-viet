@@ -653,7 +653,7 @@ function study(area,w,x,grid,cursor){
  })
  }
 
- let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6||r===giapLine?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
+ let extra=i===0&&nodes?`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Mốc chính</strong></div><div class="plot" style="height:65px">${nodes}</div></div>`:'';if(i===0){const tales=talesInView(r);if(tales.length)extra+=`<div class="row study"><div class="label"><strong style="font-size:13px;color:var(--red)">Truyền thuyết</strong></div><div class="plot" style="height:${taleBox+34}px">${grid+cursor}<div class="taleRow" style="top:10px">${taleTrack(tales,x,w,22)}</div></div></div>`}return `<div class="row study" data-track="${i}" style="--ink:${ink}"><div class="label"><button onclick="showTrack(${i})">${i===0?(r===6||r===giapLine?"Tiểu sử":r===5?"Phật giáo":r===0||r===2?"Triều đại":"Thời kỳ"):label}<small>${i===0?"Danh sách":data.length+" mục ›"}</small></button></div><div class="plot" style="height:${height}px">${grid+body+cursor}${!body?'<center style="padding-top:28px;color:#877f73">Chưa có mốc trong khoảng này</center>':''}</div></div>`+extra
  }).join('')+(noData?emptySection(r):'')
 }
 function emptySection(r){
@@ -811,10 +811,12 @@ function comparison(){
  for(let factor of [.78,.48,.24])for(const e of candidates)if(chosen.length<room&&!chosen.some(o=>Math.abs(x(e.a)-x(o.a))<factor*w/room))chosen.push(e)
  chosen.sort((a,b)=>a.a-b.a)
  let more=moreLines(data,pts,chosen,w,span),kingHeight=kings.length?38:0
+ const tales=talesInView(r)
  let last=0,html='',barTop=stacked?1:Math.max(Math.min(24,(h-163)/2),(h-280)/2)
  let stem=stacked?15:Math.min(36,Math.max(15,(h-152)/3))
  let top=barTop+84+stem+kingHeight
  let lineY=barTop+76+kingHeight
+ const taleExtra=!tales.length?0:chosen.length?taleBox:Math.max(0,top+taleBox+(stacked?37:0)-h-kingHeight)
  // Dòng còn thừa chiều cao thì thẻ cao lên và kèm tóm tắt, thay vì để trống bên dưới.
  const cardHeight=stacked?53:limit(h+kingHeight-top-16,70,160),tall=cardHeight>=116
  const cw=Math.min(stacked?209:tall?330:241,(w+8)/Math.max(1,chosen.length)-10)
@@ -830,7 +832,7 @@ function comparison(){
  const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||r===giapLine||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
  const label=`<div class="laneTitle"><button class="countryName" onclick="inspectLine(${r})">${icon(r===6||r===giapLine?'time':r===5?'wheel':r===2?'pagoda':r?'world':'vn')}<strong>${lineTitle(r)}</strong></button><button class="countInfo" onclick="countryList(${r})">${r===6||r===giapLine?'Niên biểu':r===5?'Danh mục':data.length+' mục'}${icon('right')}</button><button class="directory" onclick="inspectLine(${r})">Chi tiết</button><button class="removeLine" data-remove="${r}" onclick="removeLine(${r},event)" title="Bỏ dòng này" aria-label="Bỏ dòng ${lineTitle(r)}">×</button></div>`
 
- return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:cardHeight+3))+'px">'+more.join('')+'</div>'+(!chosen.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
+ return '<section class="independent" style="--ink:'+colors[r]+';height:'+(h+kingHeight+taleExtra+more.length*42)+'px">'+label+'<div class="plot comparePlot" style="left:'+left+'px;width:'+w+'px;top:'+(stacked?37:0)+'px"><div class="eraBand" style="top:'+barTop+'px">'+ribbon(data,x,w,r)+'</div>'+(kings.length?'<div class="extraRows" style="top:'+(barTop+36)+'px">'+kingStrip(kings,w,x)+'</div>':'')+'<div style="position:absolute;top:'+(barTop+kingHeight)+'px;width:100%">'+axis+'</div>'+html+'<div class="extraRows" style="top:'+(top+(stacked?54:cardHeight+3)+(tales.length&&chosen.length?taleBox:0))+'px">'+more.join('')+'</div>'+(tales.length?'<div class="taleRow" style="top:'+lineY+'px">'+taleTrack(tales,x,w,(chosen.length?top+(stacked?56:cardHeight+8):top)-lineY)+'</div>':'')+(!chosen.length&&!tales.length?'<button class="emptyLane" style="top:'+top+'px" onclick="'+(near?'jump('+near.id+')':'countryList('+r+')')+'">Chưa có mốc phù hợp'+(near?' · Xem năm '+fmt(near.a):' · Xem danh sách')+'</button>':'')+'</div></section>'
  }).join('')
  c.innerHTML='<div id="lanes" class="multi '+(stacked?'stacked':'')+'">'+laneHtml+(rows.length<names.length?'<div class="noLines more'+(rows.length>1?' short':'')+'"><p>'+(rows.length>1?'Thêm dòng để đối chiếu':'Chọn một nước bất kỳ để đối chiếu')+'</p>'+addLineButton()+'</div>':'')+'</div>'+overview()
  const more=c.querySelector('.noLines.more')
@@ -1202,16 +1204,18 @@ let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?
 const short=shortArticle(e)?e.record.article:null
 let reading=(short||e.record).sources?.map(({label,url},n)=>`<a href="${safe(url)}" target="_blank" rel="noopener">${short?'['+(n+1)+'] ':''}${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
 article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button><button class="suggest" onclick="openReader(${i},${e.type==='Giai đoạn'})">Đọc toàn trang</button><button class="suggest" onclick="feedbackFor(${i})">Góp ý bài này</button></div><div class="ruler"></div><div class="panelBody"><div class="panelMain">`+
-(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work&&!workInArticle(e.record)?workCard(e.record.work,{open:true}):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+group('Video',videoBox(e),true)+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+legendButton(e)+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work&&!workInArticle(e.record)?workCard(e.record.work,{open:true}):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+group('Video',videoBox(e),true)+
 (e.type==='Giai đoạn'?
  group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
  group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+
  group('Nhân vật lịch sử',text(safe(info.people))+pick(['Nhân vật'])+(kings.length?'<h3>Các đời vua</h3>'+items(kings):''))+
- group('Văn học và thơ ca',periodWorks(e),true):
+ group('Truyền thuyết',legendList(e),true)+group('Văn học và thơ ca',periodWorks(e),true):
  (e.type==='Vua'?within(e).map(([title,list])=>group(title,items(list),title==='Mốc sự kiện')).join(''):'')+
- group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
+ group('Truyền thuyết',legendList(e),true)+group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
  group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
 mountPanelRuler(e)
+const tales=article.querySelector('.toTales')
+if(tales)tales.onclick=()=>goTales(article)
 panelToc()
 article.querySelectorAll('.inlineMap').forEach(f=>inlineMaps.observe(f))
 article.scrollTop=pos;markToc();draw()

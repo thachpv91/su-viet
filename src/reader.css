@@ -84,3 +84,10 @@ article sup a{font-size:12px;text-decoration:none}
 .work .readWork{margin-top:6px}.work .readWork>summary{padding:8px 0;color:var(--red);cursor:pointer}
 .work .workText{margin:6px 0 0}.workText .fullText{display:inline-block;margin:4px 0 8px;font-weight:bold}
 .readWork .workText h3{display:none}
+.tale>summary{cursor:pointer;padding:4px 0;line-height:1.4}.tale>summary b{font-size:18px}.tale>summary small{display:block;color:#5d5340;margin-top:2px}
+.tale[open]>summary{margin-bottom:10px}.taleNote{color:#5d5340}.taleInfo{border-top:1px solid #ddd2bb;margin-top:16px;padding-top:12px}
+.taleNote,.taleInfo p{font:15px/1.55 Arial,sans-serif}.taleInfo .credit{font-size:13px;color:#5d5340}
+.toTales{padding:9px 16px;border:1px solid currentColor;border-radius:8px;background:none;color:#8f3322;font:bold 15px Arial,sans-serif;cursor:pointer}.taleFull>summary{display:inline-block;cursor:pointer;list-style:none;padding:9px 16px;margin:4px 0 10px;border:1px solid currentColor;border-radius:8px;color:#8f3322;font:bold 15px Arial,sans-serif}.taleFull>summary::-webkit-details-marker{display:none}.taleFull:not([open])>summary span+span,.taleFull[open]>summary span:first-child{display:none}.tale:has(.taleFull[open]) .taleShort{display:none}.tale h4{margin:16px 0 4px;font-size:17px;line-height:1.35}
+.tale>summary{display:grid;grid-template-columns:auto 1fr;align-content:center;align-items:center;list-style:none}.tale>summary::-webkit-details-marker{display:none}.tale>summary>b,.tale>summary>small{grid-column:2}.tale>summary>img{grid-row:1/3;margin-right:14px;width:76px;height:76px;object-fit:cover;border-radius:8px}.tale>summary>b{align-self:end}.tale>summary>small{align-self:start}
+.talePhoto{margin:14px 0}.talePhoto img{display:block;width:auto;height:auto;max-width:100%;max-height:420px;margin:0 auto;border-radius:8px}.talePhoto figcaption{margin-top:6px;font:14px/1.45 Arial,sans-serif;color:#5d5340}.talePhoto figcaption small{display:block;font-size:12px}
+.tale[open]>summary>img{display:none}.tale .talePhoto figcaption a{font-size:12px}

@@ -2224,7 +2224,16 @@
           "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
         }
       ],
-      "approximate": true
+      "approximate": true,
+      "legends": [
+        "con-rong-chau-tien",
+        "trau-cau",
+        "chu-dong-tu-tien-dung",
+        "thanh-giong",
+        "banh-chung-banh-giay",
+        "mai-an-tiem",
+        "son-tinh-thuy-tinh"
+      ]
     },
     {
       "id": 105,
@@ -2304,7 +2313,11 @@
           "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
         }
       ],
-      "approximate": true
+      "approximate": true,
+      "legends": [
+        "thanh-co-loa-rua-vang",
+        "mi-chau-trong-thuy"
+      ]
     },
     {
       "id": 109,
@@ -2327,7 +2340,11 @@
           "url": "https://baotanglichsu.vn/vi/Articles/1508/50130/thoi-ky-tien-thang-long.html"
         }
       ],
-      "approximate": true
+      "approximate": true,
+      "legends": [
+        "thanh-co-loa-rua-vang",
+        "mi-chau-trong-thuy"
+      ]
     },
     {
       "id": 110,

@@ -1,0 +1,124 @@
+{
+ "schemaVersion": 1,
+ "id": "mai-an-tiem",
+ "kind": "Truyền thuyết",
+ "status": "draft",
+ "visibility": "public",
+ "title": "Mai An Tiêm và quả dưa hấu",
+ "byline": "Chuyện kể đời Hùng Vương, theo Lĩnh Nam chích quái",
+ "era": "Đời Hùng Vương",
+ "photos": [
+  {
+   "id": 510,
+   "caption": "Dưa hấu bày bán dịp Tết, có quả được khắc hình, ảnh năm 2014",
+   "author": "Bùi Thụy Đào Nguyên",
+   "license": "CC BY-SA 3.0",
+   "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:D%C6%B0a_h%E1%BA%A5u_c%C3%B3_kh%E1%BA%AFc_h%C3%ACnh.jpg",
+   "w": 800,
+   "h": 599
+  },
+  {
+   "id": 509,
+   "caption": "Đền thờ Mai An Tiêm ở Nga Sơn, Thanh Hóa, ảnh năm 2010",
+   "author": "Mai Trung Dung",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Den-tho-mai-an-tiem.jpg",
+   "w": 600,
+   "h": 400
+  }
+ ],
+ "parts": [
+  {
+   "text": "Đời Hùng Vương có Mai An Tiêm, vốn là người nước ngoài. Năm bảy, tám tuổi, cậu được vua mua từ thuyền buôn về làm người hầu. Lớn lên, chàng khôi ngô, nhớ giỏi, được vua tin dùng và dần trở nên giàu có."
+  },
+  {
+   "text": "An Tiêm thường nói của cải mình có là do kiếp trước, không phải nhờ ơn vua. Vua nổi giận, đày cả nhà ra một bãi cát ngoài cửa biển, bốn bề không dấu chân người. Lương thực chỉ đủ dùng vài tháng."
+  },
+  {
+   "text": "Vợ chàng khóc lóc. An Tiêm cười: “Trời đã sinh ta thì trời nuôi được ta, lo gì”."
+  },
+  {
+   "text": "Một hôm, có con chim trắng từ phương tây bay đến, đậu ở chân núi, kêu mấy tiếng rồi nhả xuống cát sáu bảy hạt dưa. Hạt nảy mầm, mọc xanh tốt, kết thành quả."
+  },
+  {
+   "text": "An Tiêm bổ ra ăn thử, thấy ngọt mát, tỉnh cả người. Chàng giữ hạt, trồng tiếp, rồi đổi dưa lấy thóc gạo nuôi vợ con. Vì chim từ phương tây mang đến, dưa được gọi là tây qua. Người đánh cá, người đi buôn ăn đều thích."
+  },
+  {
+   "text": "Sau vua nhớ tới, sai người ra xem chàng còn sống không. Nghe chuyện, vua than rằng lời chàng nói quả không sai, liền gọi về và trả lại chức cũ."
+  }
+ ],
+ "story": [
+  {
+   "title": "Cậu bé từ thuyền buôn",
+   "text": "Đời Hùng Vương có người bề tôi tên là Mai Tiêm, vốn là người nước ngoài. Năm bảy, tám tuổi, cậu được vua mua từ thuyền buôn về làm người hầu."
+  },
+  {
+   "text": "Lớn lên, chàng mặt mũi đoan chính, nhớ giỏi, hiểu nhiều. Vua đặt cho tên là Mai Yển, hiệu là An Tiêm, lại ban cho một người vợ. Hai vợ chồng sinh được con trai, con gái. Vua yêu quý, giao cho nhiều công việc, gia đình dần trở nên giàu sang."
+  },
+  {
+   "text": "Người đến biếu xén tấp nập đầy cửa. Từ đó chàng sinh ra kiêu ngạo, thường nói: “Tất cả đều là của ta có từ kiếp trước, chẳng phải nhờ ơn chúa”."
+  },
+  {
+   "title": "Ra đảo hoang",
+   "text": "Vua nghe được, nổi giận: “Làm bề tôi mà kiêu ngạo, không biết ơn chủ, lại bảo của cải là do kiếp trước. Nay ta đưa ngươi ra nơi không người ngoài biển, xem còn của kiếp trước nữa không!”."
+  },
+  {
+   "text": "Vua đày cả nhà An Tiêm ra một bãi cát ngoài cửa biển thuộc huyện Nga Sơn, bốn bề không dấu chân người qua lại. Vua chỉ cho lương đủ ăn bốn, năm tháng, để ăn hết thì chết đói."
+  },
+  {
+   "text": "Vợ chàng khóc lóc thảm thiết. An Tiêm cười bảo: “Trời đã sinh ra ta, ắt sẽ nuôi được ta. Sống chết là ở trời, ta lo gì?”."
+  },
+  {
+   "title": "Hạt giống từ chim trắng",
+   "text": "Bỗng có một con chim trắng từ phương tây bay đến, đậu ở góc núi. Chim kêu ba bốn tiếng, rồi nhả sáu bảy hạt dưa xuống cát. Hạt nảy mầm, mọc um tùm, rồi kết quả."
+  },
+  {
+   "text": "An Tiêm mừng rỡ nói: “Đây không phải vật quái lạ. Đây là trời nuôi ta!”. Chàng bổ quả ra ăn, thấy vị ngọt mát, tinh thần sảng khoái. Chàng giữ lại hạt, năm sau đem trồng tiếp, ăn không hết."
+  },
+  {
+   "text": "Chàng đem dưa đổi lấy gạo, thóc nuôi vợ con. Chàng không biết quả ấy tên gì. Thấy chim ngậm hạt từ phương tây đến, chàng gọi là tây qua, nghĩa là dưa phương tây, tức dưa hấu. Người đánh cá, người đi buôn ăn đều khen ngon. Dân các làng xa gần đến mua, rồi đem giống về trồng."
+  },
+  {
+   "title": "Vua gọi về",
+   "text": "Về sau, vua nhớ đến chàng, sai người ra tận nơi xem chàng còn sống hay không. Người ấy về tâu lại mọi chuyện. Vua than rằng: “Nó bảo mọi thứ là của kiếp trước, quả thật không dối”."
+  },
+  {
+   "text": "Vua cho gọi An Tiêm về, trả lại chức cũ, ban thêm người hầu hạ. Bãi cát chàng ở được đặt tên là bãi An Tiêm, làng ấy gọi là Mai Thôn."
+  },
+  {
+   "text": "Lại có thuyết nói cha mẹ, ông bà của An Tiêm vốn ở nơi ấy, tức bãi An Tiêm thuộc huyện Nga Sơn, xứ Thanh Hoa."
+  }
+ ],
+ "meaning": "Truyện ca ngợi người biết tự sức mình mà sống, dù ở nơi hoang vắng. Ở Nga Sơn (Thanh Hóa) có đền thờ Mai An Tiêm và lễ hội tưởng nhớ ông vào tháng ba âm lịch.",
+ "fact": "Lĩnh Nam chích quái chép truyện trong truyện dưa hấu, không ghi vua đời thứ mấy và không có chi tiết khắc chữ lên dưa thả xuống biển. Bản kể ở Nga Sơn nói ông là con nuôi vua Hùng thứ mười tám; nguồn gốc giống dưa theo truyện chưa được khoa học xác nhận.",
+ "words": [
+  {
+   "word": "đày",
+   "meaning": "buộc đi xa, sống ở nơi khổ cực để chịu phạt"
+  },
+  {
+   "word": "kiếp trước",
+   "meaning": "đời sống trước đời này, theo quan niệm xưa"
+  },
+  {
+   "word": "tây qua",
+   "meaning": "dưa phương tây, tên chữ Hán của dưa hấu"
+  },
+  {
+   "word": "biếu xén",
+   "meaning": "đem quà đến cho người có quyền thế"
+  }
+ ],
+ "credit": "Sử Việt kể lại theo Lĩnh Nam chích quái, có đối chiếu trang di tích của xã Nga An, chờ thẩm định.",
+ "sources": [
+  {
+   "label": "Wikisource (bản chữ Hán, cộng đồng nhập) · Lĩnh Nam chích quái, Truyện dưa hấu (西瓜傳), Vũ Quỳnh hiệu chính, Kiều Phú san định · tra 27/12/2026",
+   "url": "https://zh.wikisource.org/wiki/%E5%B6%BA%E5%8D%97%E6%91%AD%E6%80%AA/%E8%A5%BF%E7%93%9C%E5%82%B3"
+  },
+  {
+   "label": "Cổng thông tin xã Nga An, Thanh Hóa · Di tích đền Mai An Tiêm · tra 27/12/2026",
+   "url": "https://ngaan.thanhhoa.gov.vn/lich-su-hinh-thanh/di-tich-den-mai-an-tiem-499356"
+  }
+ ]
+}
