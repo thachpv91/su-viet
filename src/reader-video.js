@@ -37,23 +37,44 @@ function videoMark(e){
  return e.record.videos?' <svg class="videoMark" viewBox="0 0 22 16" role="img" aria-label="Có video">'+playShape+'</svg>':''
 }
 function videoTile(e){
- const v=e.record.videos?.[0]
- return v?'<button class="videoTile" onclick="showVideo(this)" aria-label="Xem video · '+safe(v.title)+'"><svg viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg><strong>Video · '+videoTime(v.end-v.start)+'</strong></button>':''
+ const list=e.record.videos
+ if(!list)return ''
+ const [v]=list,many=list.length>1
+ return '<button class="videoTile" onclick="showVideo(this)" aria-label="'+(many?'Xem danh sách '+list.length+' video':'Xem video · '+safe(v.title))+'"><svg viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg><strong>'+(many?list.length+' video':'Video · '+videoTime(v.end-v.start))+'</strong></button>'
 }
 function videoInfo(e){
  const list=e.record.videos
- return list?'<button class="videoInfo" onclick="showVideo(this)"><svg class="videoMark" viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg> Có '+list.length+' video · '+safe(list[0].label)+' của '+safe(list[0].channel)+'</button>':''
+ if(!list)return ''
+ const about=list.length>1?[...new Set(list.map(v=>v.label))].map((s,i)=>i?s.toLowerCase():s).join(', '):list[0].label+' của '+list[0].channel
+ return '<button class="videoInfo" onclick="showVideo(this)"><svg class="videoMark" viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg> Có '+list.length+' video · '+safe(about)+'</button>'
 }
+// Một video thì phát luôn. Nhiều video thì đưa tới danh sách để người xem chọn.
 function showVideo(from){
- const box=from.closest('dialog,#article').querySelector('.video')
+ const box=from.closest('dialog,#article').querySelector('.videos')
  const group=box.closest('details')
  if(group)group.open=true
- box.scrollIntoView({block:'center'})
- box.querySelector('button').click()
+ const many=box.querySelector('.videoList')
+ box.scrollIntoView({block:many?'start':'center'})
+ const first=box.querySelector('.video button')
+ if(many)first.focus({preventScroll:true});else first.click()
 }
+function pickVideo(row,id,i){
+ stopVideo()
+ const box=row.closest('.videos')
+ box.querySelector('.video').outerHTML=videoFigure(db[id].record.videos[i])
+ for(const b of box.querySelectorAll('.videoList button'))b.setAttribute('aria-current',b===row)
+ const figure=box.querySelector('.video')
+ figure.scrollIntoView({block:'nearest'})
+ figure.querySelector('button').click()
+}
+function videoFigure(v){
+ return '<figure class="video"><div><button aria-label="Xem video · '+safe(v.title)+'" onclick="playVideo(this,\''+v.id+'\','+v.start+','+v.end+')"><b aria-hidden="true">▶</b> Xem đoạn '+videoTime(v.start)+'–'+videoTime(v.end)+'</button></div><figcaption><b>'+safe(v.title)+'</b><small>'+safe(v.label)+' · '+safe(v.channel)+(v.status==='draft'?' · Bản nháp':'')+'</small>'+(v.note?'<small>'+safe(v.note)+'</small>':'')+'<small>Video để xem thêm, không dùng làm nguồn của bài. Bấm xem sẽ tải trình phát YouTube. <a href="https://www.youtube.com/watch?v='+v.id+'&amp;t='+v.start+'s" target="_blank" rel="noopener">Mở trên YouTube ↗</a></small></figcaption></figure>'
+}
+// Thứ tự trong data/videos.json là thứ tự hiện, video đầu nằm sẵn trong khung phát.
 function videoBox(e){
- return (e.record.videos||[]).map(v=>{
-  const span=videoTime(v.start)+'–'+videoTime(v.end)
-  return '<figure class="video"><div><button aria-label="Xem video · '+safe(v.title)+'" onclick="playVideo(this,\''+v.id+'\','+v.start+','+v.end+')"><b aria-hidden="true">▶</b> Xem đoạn '+span+'</button></div><figcaption><b>'+safe(v.title)+'</b><small>'+safe(v.label)+' · '+safe(v.channel)+(v.status==='draft'?' · Bản nháp':'')+'</small>'+(v.note?'<small>'+safe(v.note)+'</small>':'')+'<small>Video để xem thêm, không dùng làm nguồn của bài. Bấm xem sẽ tải trình phát YouTube. <a href="https://www.youtube.com/watch?v='+v.id+'&amp;t='+v.start+'s" target="_blank" rel="noopener">Mở trên YouTube ↗</a></small></figcaption></figure>'
- }).join('')
+ const list=e.record.videos||[]
+ if(!list.length)return ''
+ const rows=list.map((v,i)=>'<button aria-current="'+(i===0)+'" onclick="pickVideo(this,'+e.id+','+i+')"><span><b>'+safe(v.title)+'</b><small>'+safe(v.label)+' · '+safe(v.channel)+(v.status==='draft'?' · Bản nháp':'')+'</small></span><time>'+videoTime(v.end-v.start)+'</time></button>')
+ const shown=rows.length>5?4:rows.length
+ return '<div class="videos">'+videoFigure(list[0])+(rows.length>1?'<div class="videoList">'+rows.slice(0,shown).join('')+(shown<rows.length?'<button class="moreVideos" onclick="this.nextElementSibling.hidden=false;this.remove()">Xem thêm '+(rows.length-shown)+' video</button><div hidden>'+rows.slice(shown).join('')+'</div>':'')+'</div>':'')+'</div>'
 }

@@ -65,6 +65,18 @@ button.rMoment:hover{background:#f1ecdf;color:var(--red)}
 .video figcaption{margin-top:8px;font:15px/1.45 Arial,sans-serif}
 .video figcaption small{display:block;margin-top:3px;font-size:13px;color:#655c4e}
 .video figcaption small a{display:inline!important;font-size:inherit;margin:0}
+.videos{scroll-margin-top:120px}
+.videoList{margin:-6px 0 20px;border-top:1px solid var(--line,#dcd6c7)}
+.videoList button{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;min-height:52px;margin:0;padding:9px 10px;border:0;border-bottom:1px solid var(--line,#dcd6c7);border-radius:0;background:none;color:#302c25;font:14px/1.4 Arial,sans-serif;text-align:left;cursor:pointer}
+.videoList span{min-width:0}
+.videoList b{font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.videoList small{display:block;margin-top:2px;font-size:13px;color:#655c4e}
+.videoList time{flex:none;font-size:13px;color:#655c4e;font-variant-numeric:tabular-nums}
+.videoList button:hover{background:#f1ecdf}
+.videoList button[aria-current=true]{background:#f8e9e3}
+.videoList button[aria-current=true] b{font-weight:bold;color:var(--red,#a83724)}
+.videoList button:focus-visible{outline:2px solid var(--red,#a83724);outline-offset:-2px}
+.videoList .moreVideos{justify-content:center;color:var(--red,#a83724);font-weight:600}
 .videoMark{width:17px;height:12.4px;vertical-align:-1.5px;flex:none;color:var(--red,#a83724)}
 .gallery .videoTile,.periodPhotos .videoTile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#302c25;color:#fff;text-align:center}
 .videoTile:hover{background:#443d32!important;color:#fff!important}
