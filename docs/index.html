@@ -801,6 +801,16 @@ body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
  #workspace>#overviewPane.expanded{border-radius:16px 16px 0 0}
 }
 
+.installGuide{font-size:16px;line-height:1.55}
+.installGuide .installNow{width:100%;min-height:48px;border-radius:10px;font-weight:600;margin-bottom:12px}
+.installGuide .installNote{background:#f8ede4;border-radius:10px;padding:10px 12px}
+.installGuide details{border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.installGuide summary{padding:12px;font-weight:600;cursor:pointer;list-style:none}
+.installGuide summary::-webkit-details-marker{display:none}
+.installGuide :is(ol,ul){margin:0;padding:0 14px 12px 34px}
+.installGuide li{margin-bottom:6px}
+#signature [hidden]{display:none}
+
 </style>
 <header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
 <nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
@@ -809,7 +819,7 @@ body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button><button id="fullBtn" onclick="setFull()" title="Toàn màn hình" aria-label="Toàn màn hình" aria-pressed="false" data-i="full"></button></div></div>
 <div id="eras" aria-label="Chọn thời kỳ"></div><div id="chart"></div></section>
 <div id="undo" role="status" hidden></div><section id="dock" hidden aria-label="Thông tin liên quan"><div class="dockhead"><strong id="caption"></strong><button class="circle" aria-label="Thẻ trước" onclick="slide(-1)">❮</button><button class="circle" aria-label="Thẻ sau" onclick="slide(1)">❯</button></div><div id="deck"></div></section><footer><span>↔ &nbsp;Kéo để di chuyển</span> · <span>Cuộn ngang để đổi năm</span> · <span>Chụm hoặc Ctrl/⌘ + cuộn để zoom</span> · <span>Chọn một giai đoạn để xem chi tiết</span><button class="right" onclick="help()">Nguồn trong từng bài · Tranh minh họa AI</button></footer></main><div id="overviewPane" class="expanded" hidden role="complementary" aria-label="Tổng quan thời kỳ"></div><aside hidden id="side" aria-label="Thông tin lịch sử"><div id="grip"><button id="back" onclick="goBack()">‹ Quay lại</button><button class="box fullPage right" onclick="openReader(selected,db[selected].type==='Giai đoạn')" title="Mở bài này thành trang riêng, rộng hết màn hình" aria-label="Đọc toàn trang"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg><span>Đọc toàn trang</span></button><button class="circle" onclick="dismiss()" aria-label="Đóng bảng">✕</button></div><div id="article"></div></aside></div>
-<div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button></div>
+<div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button><span id="install"> · <button onclick="installGuide()">Hướng dẫn cài đặt</button></span></div>
 <dialog id="modal"></dialog>
 <script>
 const $=s=>document.getElementById(s),icons={plus:'M5 12H19M12 5V19',minus:'M5 12H19',left:'M15 5L8 12L15 19',right:'M9 5L16 12L9 19',search:'M18 18L22 22M19 11A8 8 0 1 1 3 11A8 8 0 1 1 19 11',time:'M3 12H21M6 8V16M12 4V20M18 8V16',save:'M6 3H18V21L12 17L6 21Z',fit:'M4 5V10H9M4.6 10A8 8 0 1 1 4 14',full:'M8 3H3V8M16 3H21V8M8 21H3V16M16 21H21V16',shrink:'M9 3V9H3M15 3V9H21M9 21V15H3M15 21V15H21',filter:'M3 7H7M11 7H21M3 17H13M17 17H21M7 5H11V9H7ZM13 15H17V19H13Z',world:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',vn:'M12 1V4M4 9Q10 8 12 4Q14 8 20 9H4M6 10V12M18 10V12M2 14Q9 13 12 10Q15 13 22 14L20 16H4ZM5 16V21H19V16M10 21V17H14V21M2 22H22',x:'M6 6L18 18M18 6L6 18'}
@@ -3462,6 +3472,52 @@ function find(value){
  if(!results.childElementCount)results.textContent='Chưa tìm thấy. Thử tên ngắn hơn hoặc nhập một năm.'
 }
 
+// Hướng dẫn cài Sử Việt lên màn hình chính, mở sẵn phần đúng với máy đang dùng.
+let installPrompt=null
+window.addEventListener('beforeinstallprompt',e=>{installPrompt=e})
+window.addEventListener('appinstalled',()=>{installPrompt=null})
+const installed=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true
+function deviceKind(){
+ const ua=navigator.userAgent
+ // iPad mới tự nhận là máy Mac, chỉ khác ở màn hình cảm ứng.
+ if(/iPhone|iPad|iPod/.test(ua)||/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)return 'ios'
+ return /Android/.test(ua)?'android':'desktop'
+}
+const installSteps=[
+ ['ios','iPhone, iPad',[
+  'Mở trang này bằng <b>Safari</b>.',
+  'Bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên). Nếu chưa thấy, bấm nút <b>⋯</b> (ba chấm ngang) trước.',
+  'Kéo xuống, chọn <b>Thêm vào Màn hình chính</b>. Có máy ghi là “Thêm vào MH chính”.',
+  'Bấm <b>Thêm</b>. Nếu có mục mở dưới dạng ứng dụng web, hãy để bật.']],
+ ['android','Điện thoại Android',[
+  'Mở trang này bằng <b>Chrome</b>.',
+  'Bấm nút <b>⋮</b> (ba chấm dọc) ở góc trên bên phải.',
+  'Chọn <b>Thêm vào màn hình chính</b> hoặc <b>Cài đặt ứng dụng</b>.',
+  'Bấm <b>Cài đặt</b> để xác nhận.']],
+ ['desktop','Máy tính',[
+  'Chrome hoặc Edge: bấm biểu tượng cài đặt ở cuối thanh địa chỉ.',
+  'Safari trên máy Mac: mở menu <b>Tệp</b>, chọn <b>Thêm vào Dock</b>.']]
+]
+function installGuide(){
+ const kind=deviceKind()
+ const parts=[...installSteps].sort((a,b)=>(b[0]===kind)-(a[0]===kind)).map(([id,name,steps])=>
+  '<details'+(id===kind?' open':'')+'><summary>'+name+'</summary>'+(id==='desktop'?'<ul>':'<ol>')+steps.map(s=>'<li>'+s+'</li>').join('')+(id==='desktop'?'</ul>':'</ol>')+'</details>').join('')
+ show('Cài Sử Việt lên máy','<div class="installGuide"><p>'+(installed()?'Bạn đang mở Sử Việt từ bản đã cài.':'Thêm Sử Việt vào màn hình chính để mở nhanh như một ứng dụng. Không cần tải từ App Store hay Google Play.')+'</p>'
+  +(installPrompt&&!installed()?'<button class="primary installNow" onclick="installNow()">Cài ngay</button>':'')
+  +(kind==='desktop'?'':'<p class="installNote">Nếu mở trang từ Zalo, Facebook hoặc Messenger, hãy chọn mở bằng trình duyệt trước rồi mới cài.</p>')
+  +parts+'<p class="muted">Đã mở trang một lần khi có mạng thì khi mất mạng vẫn xem lại được. Ảnh chưa từng xem và video vẫn cần mạng.</p></div>')
+}
+async function installNow(){
+ const prompt=installPrompt
+ if(!prompt)return
+ // Mỗi lời mời của trình duyệt chỉ dùng được một lần.
+ installPrompt=null
+ prompt.prompt()
+ await prompt.userChoice
+ modal.close()
+}
+if(installed())$('install').hidden=true
+
 function initialLine(){
  const hash=location.hash
  if(hash==='#ho-chi-minh'){rows=[6];start=1890;end=1969;year=1945;return true}
@@ -3485,7 +3541,7 @@ if(location.hash==='#the-gioi')rows=[0,1]
 window.addEventListener('hashchange',()=>{
  comparisonOrigin=null
  if(location.pathname.startsWith('/admin'))return
- if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}modal.close()
+ if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}if(location.hash==='#cai-dat'){installGuide();return}modal.close()
  if(restoreSharedView())return
  if(initialLine()){cat='';dismiss();openLessonHash();return}
  rows=location.hash==='#trung-quoc'?[0,2]:location.hash==='#viet-nam'?[0]:[0,1];cat='';dismiss();home()
@@ -3509,6 +3565,7 @@ function initFeedback(){
 initFeedback()
 if(location.hash==='#trieu-dai'&&!location.pathname.startsWith('/admin'))houseIndex()
 if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThera()
+if(location.hash==='#cai-dat'&&!location.pathname.startsWith('/admin'))installGuide()
 if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
 if(!location.pathname.startsWith('/admin'))restoreSharedView()
 </script></html>

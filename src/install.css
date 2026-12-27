@@ -1,0 +1,9 @@
+.installGuide{font-size:16px;line-height:1.55}
+.installGuide .installNow{width:100%;min-height:48px;border-radius:10px;font-weight:600;margin-bottom:12px}
+.installGuide .installNote{background:#f8ede4;border-radius:10px;padding:10px 12px}
+.installGuide details{border:1px solid var(--line);border-radius:10px;margin-bottom:8px}
+.installGuide summary{padding:12px;font-weight:600;cursor:pointer;list-style:none}
+.installGuide summary::-webkit-details-marker{display:none}
+.installGuide :is(ol,ul){margin:0;padding:0 14px 12px 34px}
+.installGuide li{margin-bottom:6px}
+#signature [hidden]{display:none}
