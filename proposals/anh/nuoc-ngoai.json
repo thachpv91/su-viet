@@ -1,0 +1,1180 @@
+[
+ {
+  "id": 400,
+  "ten": "Từ săn bắt đến trồng trọt",
+  "nam": -16000,
+  "trang_thai": "da-gan",
+  "anh_id": 300
+ },
+ {
+  "id": 406,
+  "ten": "Bước đầu làm nông nghiệp",
+  "nam": -10000,
+  "trang_thai": "da-gan",
+  "anh_id": 301
+ },
+ {
+  "id": 401,
+  "ten": "Đô thị và chữ viết cổ",
+  "nam": -3200,
+  "trang_thai": "da-gan",
+  "anh_id": 302
+ },
+ {
+  "id": 407,
+  "ten": "Chữ viết sơ kỳ ở Lưỡng Hà",
+  "nam": -3200,
+  "trang_thai": "da-gan",
+  "anh_id": 303
+ },
+ {
+  "id": 408,
+  "ten": "Đô thị Mohenjo-daro",
+  "nam": -2600,
+  "trang_thai": "da-gan",
+  "anh_id": 304
+ },
+ {
+  "id": 409,
+  "ten": "Đại kim tự tháp Giza",
+  "nam": -2550,
+  "trang_thai": "da-gan",
+  "anh_id": 305
+ },
+ {
+  "id": 1600,
+  "ten": "Đức Phật đản sinh tại Lumbinī",
+  "nam": -623,
+  "trang_thai": "da-gan",
+  "anh_id": 306
+ },
+ {
+  "id": 1610,
+  "ten": "Đức Phật thành đạo",
+  "nam": -588,
+  "trang_thai": "da-gan",
+  "anh_id": 307
+ },
+ {
+  "id": 1611,
+  "ten": "Kinh Chuyển Pháp Luân · SN 56.11",
+  "nam": -588,
+  "trang_thai": "da-gan",
+  "anh_id": 308
+ },
+ {
+  "id": 1612,
+  "ten": "Kinh Vô Ngã Tướng · SN 22.59",
+  "nam": -588,
+  "trang_thai": "da-gan",
+  "anh_id": 308
+ },
+ {
+  "id": 1613,
+  "ten": "Kinh Lửa · SN 35.28",
+  "nam": -588,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 1601,
+  "ten": "Kết tập I · Rājagaha",
+  "nam": -543,
+  "trang_thai": "da-gan",
+  "anh_id": 310
+ },
+ {
+  "id": 1615,
+  "ten": "Kinh Đại Bát Niết-bàn · DN 16",
+  "nam": -543,
+  "trang_thai": "da-gan",
+  "anh_id": 311
+ },
+ {
+  "id": 410,
+  "ten": "Cải cách ở Athens",
+  "nam": -508,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cleisthenes Statue Aigaleo.jpg"
+ },
+ {
+  "id": 402,
+  "ten": "Các nhà nước cổ đại",
+  "nam": -500,
+  "trang_thai": "da-gan",
+  "anh_id": 313
+ },
+ {
+  "id": 1602,
+  "ten": "Kết tập II · Vesālī",
+  "nam": -443,
+  "trang_thai": "da-gan",
+  "anh_id": 314
+ },
+ {
+  "id": 411,
+  "ten": "Ashoka và Phật giáo",
+  "nam": -260,
+  "trang_thai": "da-gan",
+  "anh_id": 315
+ },
+ {
+  "id": 1603,
+  "ten": "Kết tập III · Pāṭaliputta",
+  "nam": -250,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Pataliputra6.jpg"
+ },
+ {
+  "id": 1604,
+  "ten": "Mahinda đến Sri Lanka",
+  "nam": -247,
+  "trang_thai": "da-gan",
+  "anh_id": 317
+ },
+ {
+  "id": 1605,
+  "ten": "Saṅghamittā và Ni đoàn Sri Lanka",
+  "nam": -240,
+  "trang_thai": "da-gan",
+  "anh_id": 318
+ },
+ {
+  "id": 412,
+  "ten": "Nhà Tần thống nhất Trung Hoa",
+  "nam": -221,
+  "trang_thai": "da-gan",
+  "anh_id": 319
+ },
+ {
+  "id": 1620,
+  "ten": "Đại thừa dần hình thành",
+  "nam": -50,
+  "trang_thai": "da-gan",
+  "anh_id": 320
+ },
+ {
+  "id": 413,
+  "ten": "Octavian nhận tước hiệu Augustus",
+  "nam": -27,
+  "trang_thai": "da-gan",
+  "anh_id": 321
+ },
+ {
+  "id": 1606,
+  "ten": "Kết tập IV · Sri Lanka",
+  "nam": -25,
+  "trang_thai": "can-tim-them",
+  "da_loai": "066 Fourth Council at Aluvihara (9014150224).jpg"
+ },
+ {
+  "id": 1621,
+  "ten": "Văn bản Đại thừa ở Gandhāra",
+  "nam": 100,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Fragmentary Buddhist text - Gandhara birchbark scrolls (1st C), part 31 - BL Or. 14915.jpg"
+ },
+ {
+  "id": 1622,
+  "ten": "Dịch Kinh Ban Châu Tam Muội",
+  "nam": 179,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 414,
+  "ten": "Nghệ thuật Maya cổ điển",
+  "nam": 250,
+  "trang_thai": "da-gan",
+  "anh_id": 324
+ },
+ {
+  "id": 1623,
+  "ten": "Cưu Ma La Thập dịch Kinh Pháp Hoa",
+  "nam": 406,
+  "trang_thai": "da-gan",
+  "anh_id": 325
+ },
+ {
+  "id": 1607,
+  "ten": "Buddhaghosa và chú giải Pāli",
+  "nam": 430,
+  "trang_thai": "da-gan",
+  "anh_id": 326
+ },
+ {
+  "id": 11,
+  "ten": "Từ La Mã đến Baghdad",
+  "nam": 476,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 415,
+  "ten": "Tây La Mã sụp đổ",
+  "nam": 476,
+  "trang_thai": "da-gan",
+  "anh_id": 327
+ },
+ {
+  "id": 416,
+  "ten": "Cuộc di cư đến Medina",
+  "nam": 622,
+  "trang_thai": "da-gan",
+  "anh_id": 328
+ },
+ {
+  "id": 417,
+  "ten": "Thành lập Baghdad",
+  "nam": 762,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 418,
+  "ten": "Các kinh đô Angkor",
+  "nam": 850,
+  "trang_thai": "da-gan",
+  "anh_id": 329
+ },
+ {
+  "id": 12,
+  "ten": "Các vương quốc và đế chế",
+  "nam": 1000,
+  "trang_thai": "can-tim-them",
+  "da_loai": "MaliDjennéMosquée.JPG"
+ },
+ {
+  "id": 419,
+  "ten": "Đại Zimbabwe",
+  "nam": 1050,
+  "trang_thai": "da-gan",
+  "anh_id": 331
+ },
+ {
+  "id": 45,
+  "ten": "Trận Hastings",
+  "nam": 1066,
+  "trang_thai": "da-gan",
+  "anh_id": 232
+ },
+ {
+  "id": 48,
+  "ten": "Thành Cát Tư Hãn",
+  "nam": 1206,
+  "trang_thai": "da-gan",
+  "anh_id": 332
+ },
+ {
+  "id": 46,
+  "ten": "Đại hiến chương Magna Carta",
+  "nam": 1215,
+  "trang_thai": "da-gan",
+  "anh_id": 237
+ },
+ {
+  "id": 13,
+  "ten": "Giao lưu liên vùng",
+  "nam": 1300,
+  "trang_thai": "da-gan",
+  "anh_id": 333
+ },
+ {
+  "id": 423,
+  "ten": "Mansa Musa hành hương",
+  "nam": 1324,
+  "trang_thai": "da-gan",
+  "anh_id": 334
+ },
+ {
+  "id": 424,
+  "ten": "Dịch hạch ở châu Âu",
+  "nam": 1348,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 425,
+  "ten": "Machu Picchu của người Inca",
+  "nam": 1450,
+  "trang_thai": "da-gan",
+  "anh_id": 335
+ },
+ {
+  "id": 47,
+  "ten": "Constantinople thất thủ",
+  "nam": 1453,
+  "trang_thai": "da-gan",
+  "anh_id": 336
+ },
+ {
+  "id": 427,
+  "ten": "Kinh Thánh Gutenberg",
+  "nam": 1455,
+  "trang_thai": "da-gan",
+  "anh_id": 337
+ },
+ {
+  "id": 428,
+  "ten": "Columbus đến vùng Caribe",
+  "nam": 1492,
+  "trang_thai": "da-gan",
+  "anh_id": 338
+ },
+ {
+  "id": 14,
+  "ten": "Giao thương xuyên đại dương",
+  "nam": 1500,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 434,
+  "ten": "Martin Luther và Cải cách tôn giáo",
+  "nam": 1517,
+  "trang_thai": "da-gan",
+  "anh_id": 339
+ },
+ {
+  "id": 435,
+  "ten": "Vương triều Mughal ở Ấn Độ",
+  "nam": 1526,
+  "trang_thai": "da-gan",
+  "anh_id": 340
+ },
+ {
+  "id": 436,
+  "ten": "Tuyến thương mại xuyên Thái Bình Dương",
+  "nam": 1565,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 437,
+  "ten": "Manila trở thành thủ phủ thuộc địa",
+  "nam": 1571,
+  "trang_thai": "da-gan",
+  "anh_id": 341
+ },
+ {
+  "id": 438,
+  "ten": "Nhà Thanh kiểm soát Bắc Kinh",
+  "nam": 1644,
+  "trang_thai": "da-gan",
+  "anh_id": 342
+ },
+ {
+  "id": 430,
+  "ten": "Cách mạng và công nghiệp hóa",
+  "nam": 1760,
+  "trang_thai": "da-gan",
+  "anh_id": 343
+ },
+ {
+  "id": 439,
+  "ten": "James Watt cải tiến máy hơi nước",
+  "nam": 1769,
+  "trang_thai": "da-gan",
+  "anh_id": 344
+ },
+ {
+  "id": 440,
+  "ten": "Tuyên ngôn Độc lập của Hoa Kỳ",
+  "nam": 1776,
+  "trang_thai": "da-gan",
+  "anh_id": 345
+ },
+ {
+  "id": 441,
+  "ten": "Cách mạng Pháp và quyền công dân",
+  "nam": 1789,
+  "trang_thai": "da-gan",
+  "anh_id": 346
+ },
+ {
+  "id": 442,
+  "ten": "Haiti giành độc lập",
+  "nam": 1804,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 443,
+  "ten": "Simón Bolívar và trận Boyacá",
+  "nam": 1819,
+  "trang_thai": "da-gan",
+  "anh_id": 347
+ },
+ {
+  "id": 444,
+  "ten": "Hiệp ước Nam Kinh",
+  "nam": 1842,
+  "trang_thai": "da-gan",
+  "anh_id": 255
+ },
+ {
+  "id": 445,
+  "ten": "Duy tân Minh Trị ở Nhật Bản",
+  "nam": 1868,
+  "trang_thai": "da-gan",
+  "anh_id": 349
+ },
+ {
+  "id": 1608,
+  "ten": "Kết tập V · Mandalay",
+  "nam": 1871,
+  "trang_thai": "da-gan",
+  "anh_id": 350
+ },
+ {
+  "id": 446,
+  "ten": "Hội nghị Berlin về châu Phi",
+  "nam": 1884,
+  "trang_thai": "da-gan",
+  "anh_id": 351
+ },
+ {
+  "id": 431,
+  "ten": "Hai cuộc thế chiến",
+  "nam": 1914,
+  "trang_thai": "da-gan",
+  "anh_id": 352
+ },
+ {
+  "id": 447,
+  "ten": "Chiến tranh thế giới thứ nhất bùng nổ",
+  "nam": 1914,
+  "trang_thai": "da-gan",
+  "anh_id": 353
+ },
+ {
+  "id": 448,
+  "ten": "Cách mạng tháng Mười Nga",
+  "nam": 1917,
+  "trang_thai": "da-gan",
+  "anh_id": 354
+ },
+ {
+  "id": 449,
+  "ten": "Đình chiến trên Mặt trận phía Tây",
+  "nam": 1918,
+  "trang_thai": "da-gan",
+  "anh_id": 355
+ },
+ {
+  "id": 450,
+  "ten": "Hòa ước Versailles và Hội Quốc Liên",
+  "nam": 1919,
+  "trang_thai": "da-gan",
+  "anh_id": 356
+ },
+ {
+  "id": 451,
+  "ten": "Đại khủng hoảng kinh tế",
+  "nam": 1929,
+  "trang_thai": "da-gan",
+  "anh_id": 357
+ },
+ {
+  "id": 452,
+  "ten": "Chiến tranh thế giới thứ hai ở châu Âu",
+  "nam": 1939,
+  "trang_thai": "can-tim-them",
+  "da_loai": "The Nazi-soviet Invasion of Poland, 1939 HU87205.jpg"
+ },
+ {
+  "id": 432,
+  "ten": "Chiến tranh lạnh và giải phóng dân tộc",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 370
+ },
+ {
+  "id": 453,
+  "ten": "Indonesia tuyên bố độc lập",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 360
+ },
+ {
+  "id": 454,
+  "ten": "Nhật Bản ký văn kiện đầu hàng",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 361
+ },
+ {
+  "id": 455,
+  "ten": "Liên Hợp Quốc ra đời",
+  "nam": 1945,
+  "trang_thai": "da-gan",
+  "anh_id": 362
+ },
+ {
+  "id": 456,
+  "ten": "Ấn Độ và Pakistan giành độc lập",
+  "nam": 1947,
+  "trang_thai": "da-gan",
+  "anh_id": 363
+ },
+ {
+  "id": 457,
+  "ten": "Học thuyết Truman",
+  "nam": 1947,
+  "trang_thai": "da-gan",
+  "anh_id": 364
+ },
+ {
+  "id": 458,
+  "ten": "Tuyên ngôn Quốc tế Nhân quyền",
+  "nam": 1948,
+  "trang_thai": "da-gan",
+  "anh_id": 365
+ },
+ {
+  "id": 459,
+  "ten": "Nước Cộng hòa Nhân dân Trung Hoa ra đời",
+  "nam": 1949,
+  "trang_thai": "da-gan",
+  "anh_id": 261
+ },
+ {
+  "id": 1609,
+  "ten": "Kết tập VI · Yangon",
+  "nam": 1954,
+  "trang_thai": "da-gan",
+  "anh_id": 367
+ },
+ {
+  "id": 460,
+  "ten": "Năm châu Phi",
+  "nam": 1960,
+  "trang_thai": "can-tim-them",
+  "da_loai": "New flags of 1960.jpg"
+ },
+ {
+  "id": 461,
+  "ten": "Thành lập ASEAN",
+  "nam": 1967,
+  "trang_thai": "da-gan",
+  "anh_id": 193
+ },
+ {
+  "id": 462,
+  "ten": "Neil Armstrong và Apollo 11",
+  "nam": 1969,
+  "trang_thai": "da-gan",
+  "anh_id": 369
+ },
+ {
+  "id": 463,
+  "ten": "Bức tường Berlin mở cửa",
+  "nam": 1989,
+  "trang_thai": "da-gan",
+  "anh_id": 370
+ },
+ {
+  "id": 433,
+  "ten": "Thế giới sau Chiến tranh lạnh",
+  "nam": 1991,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 464,
+  "ten": "Liên Xô tan rã",
+  "nam": 1991,
+  "trang_thai": "can-tim-them",
+  "da_loai": "RIAN archive 140800 Signing of Protocol on Establishing Commonwealth of Independent States.jpg"
+ },
+ {
+  "id": 465,
+  "ten": "Nelson Mandela và Nam Phi dân chủ",
+  "nam": 1994,
+  "trang_thai": "da-gan",
+  "anh_id": 372
+ },
+ {
+  "id": 466,
+  "ten": "Tổ chức Thương mại Thế giới ra đời",
+  "nam": 1995,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 467,
+  "ten": "Chương trình nghị sự 2030",
+  "nam": 2015,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 468,
+  "ten": "Đại dịch COVID-19",
+  "nam": 2020,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Covid-19 SP - UTI V. Nova Cachoeirinha.jpg"
+ },
+ {
+  "id": 469,
+  "ten": "Hiệp ước vì Tương lai",
+  "nam": 2024,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 500,
+  "ten": "Cuối thời Đá cũ",
+  "nam": -16000,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 501,
+  "ten": "Thời Đá mới",
+  "nam": -10000,
+  "trang_thai": "da-gan",
+  "anh_id": 200
+ },
+ {
+  "id": 516,
+  "ten": "Gốm màu Ngưỡng Thiều",
+  "nam": -5000,
+  "trang_thai": "da-gan",
+  "anh_id": 201
+ },
+ {
+  "id": 502,
+  "ten": "Sơ kỳ đồ đồng",
+  "nam": -2000,
+  "trang_thai": "da-gan",
+  "anh_id": 202
+ },
+ {
+  "id": 503,
+  "ten": "Nhà Thương",
+  "nam": -1600,
+  "trang_thai": "da-gan",
+  "anh_id": 203
+ },
+ {
+  "id": 517,
+  "ten": "Đồ đồng ở An Dương",
+  "nam": -1300,
+  "trang_thai": "da-gan",
+  "anh_id": 204
+ },
+ {
+  "id": 504,
+  "ten": "Tây Chu",
+  "nam": -1046,
+  "trang_thai": "da-gan",
+  "anh_id": 205
+ },
+ {
+  "id": 505,
+  "ten": "Xuân Thu",
+  "nam": -770,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 518,
+  "ten": "Nhà Chu dời đô",
+  "nam": -770,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 519,
+  "ten": "Khổng Tử",
+  "nam": -551,
+  "trang_thai": "da-gan",
+  "anh_id": 206
+ },
+ {
+  "id": 506,
+  "ten": "Chiến Quốc",
+  "nam": -475,
+  "trang_thai": "da-gan",
+  "anh_id": 207
+ },
+ {
+  "id": 520,
+  "ten": "Khuất Nguyên và Sở từ",
+  "nam": -300,
+  "trang_thai": "da-gan",
+  "anh_id": 208
+ },
+ {
+  "id": 507,
+  "ten": "Nhà Tần",
+  "nam": -221,
+  "trang_thai": "da-gan",
+  "anh_id": 209
+ },
+ {
+  "id": 521,
+  "ten": "Tần Thủy Hoàng",
+  "nam": -221,
+  "trang_thai": "da-gan",
+  "anh_id": 210
+ },
+ {
+  "id": 508,
+  "ten": "Tây Hán",
+  "nam": -206,
+  "trang_thai": "da-gan",
+  "anh_id": 211
+ },
+ {
+  "id": 522,
+  "ten": "Nhà Hán chiếm Nam Việt",
+  "nam": -111,
+  "trang_thai": "da-gan",
+  "anh_id": 212
+ },
+ {
+  "id": 509,
+  "ten": "Nhà Tân và chuyển tiếp",
+  "nam": 9,
+  "trang_thai": "da-gan",
+  "anh_id": 213
+ },
+ {
+  "id": 510,
+  "ten": "Đông Hán",
+  "nam": 25,
+  "trang_thai": "da-gan",
+  "anh_id": 214
+ },
+ {
+  "id": 523,
+  "ten": "Đông Hán tái chiếm đất Việt",
+  "nam": 43,
+  "trang_thai": "da-gan",
+  "anh_id": 64
+ },
+ {
+  "id": 511,
+  "ten": "Tam Quốc",
+  "nam": 220,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Cao Wei Tomb, 247 AD 06.jpg"
+ },
+ {
+  "id": 524,
+  "ten": "Khởi nghĩa chống Đông Ngô",
+  "nam": 248,
+  "trang_thai": "da-gan",
+  "anh_id": 35
+ },
+ {
+  "id": 512,
+  "ten": "Tây Tấn và Đông Tấn",
+  "nam": 265,
+  "trang_thai": "da-gan",
+  "anh_id": 217
+ },
+ {
+  "id": 513,
+  "ten": "Nam Bắc triều",
+  "nam": 420,
+  "trang_thai": "da-gan",
+  "anh_id": 218
+ },
+ {
+  "id": 525,
+  "ten": "Lý Bí chống nhà Lương",
+  "nam": 542,
+  "trang_thai": "da-gan",
+  "anh_id": 37
+ },
+ {
+  "id": 514,
+  "ten": "Nhà Tùy",
+  "nam": 581,
+  "trang_thai": "da-gan",
+  "anh_id": 219
+ },
+ {
+  "id": 526,
+  "ten": "Nhà Tùy thống nhất hai miền",
+  "nam": 589,
+  "trang_thai": "can-tim-them",
+  "da_loai": "The Sui Dynasty 581-618 AD.jpg"
+ },
+ {
+  "id": 515,
+  "ten": "Nhà Đường",
+  "nam": 618,
+  "trang_thai": "da-gan",
+  "anh_id": 221
+ },
+ {
+  "id": 527,
+  "ten": "Huyền Trang sang Ấn Độ",
+  "nam": 629,
+  "trang_thai": "da-gan",
+  "anh_id": 222
+ },
+ {
+  "id": 528,
+  "ten": "Tượng Phật ở Long Môn",
+  "nam": 673,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Ancient Buddhist Grottoes at Longmen- Grotto of Buddhas - 4.jpg"
+ },
+ {
+  "id": 529,
+  "ten": "Thơ Đường",
+  "nam": 750,
+  "trang_thai": "da-gan",
+  "anh_id": 224
+ },
+ {
+  "id": 530,
+  "ten": "An Lộc Sơn nổi dậy",
+  "nam": 755,
+  "trang_thai": "da-gan",
+  "anh_id": 225
+ },
+ {
+  "id": 20,
+  "ten": "Heian",
+  "nam": 794,
+  "trang_thai": "da-gan",
+  "anh_id": 226
+ },
+ {
+  "id": 531,
+  "ten": "Họ Khúc giành quyền tự chủ",
+  "nam": 905,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 15,
+  "ten": "Ngũ Đại Thập Quốc",
+  "nam": 907,
+  "trang_thai": "da-gan",
+  "anh_id": 227
+ },
+ {
+  "id": 24,
+  "ten": "Anglo-Saxon và Đan Mạch",
+  "nam": 927,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Statue of King Alfred the Great, Trinity Church Square, Southwark in March 2011 03.jpg"
+ },
+ {
+  "id": 16,
+  "ten": "Bắc Tống",
+  "nam": 960,
+  "trang_thai": "da-gan",
+  "anh_id": 229
+ },
+ {
+  "id": 541,
+  "ten": "Tống Thái Tổ",
+  "nam": 960,
+  "trang_thai": "da-gan",
+  "anh_id": 230
+ },
+ {
+  "id": 25,
+  "ten": "Norman",
+  "nam": 1066,
+  "trang_thai": "da-gan",
+  "anh_id": 231
+ },
+ {
+  "id": 61,
+  "ten": "Trận Hastings",
+  "nam": 1066,
+  "trang_thai": "da-gan",
+  "anh_id": 232
+ },
+ {
+  "id": 542,
+  "ten": "Quân Tống ở phòng tuyến Như Nguyệt",
+  "nam": 1077,
+  "trang_thai": "da-gan",
+  "anh_id": 102
+ },
+ {
+  "id": 17,
+  "ten": "Nam Tống",
+  "nam": 1127,
+  "trang_thai": "da-gan",
+  "anh_id": 234
+ },
+ {
+  "id": 543,
+  "ten": "Triều Tống chuyển về phương nam",
+  "nam": 1127,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 26,
+  "ten": "Plantagenet",
+  "nam": 1154,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 21,
+  "ten": "Kamakura",
+  "nam": 1185,
+  "trang_thai": "da-gan",
+  "anh_id": 235
+ },
+ {
+  "id": 60,
+  "ten": "Minamoto no Yoritomo",
+  "nam": 1192,
+  "trang_thai": "da-gan",
+  "anh_id": 236
+ },
+ {
+  "id": 62,
+  "ten": "Đại hiến chương Magna Carta",
+  "nam": 1215,
+  "trang_thai": "da-gan",
+  "anh_id": 237
+ },
+ {
+  "id": 58,
+  "ten": "Hốt Tất Liệt lập nhà Nguyên",
+  "nam": 1271,
+  "trang_thai": "da-gan",
+  "anh_id": 238
+ },
+ {
+  "id": 18,
+  "ten": "Nhà Nguyên",
+  "nam": 1279,
+  "trang_thai": "da-gan",
+  "anh_id": 239
+ },
+ {
+  "id": 56,
+  "ten": "Nam Tống sụp đổ",
+  "nam": 1279,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 57,
+  "ten": "Quân Nguyên tấn công Nhật Bản",
+  "nam": 1281,
+  "trang_thai": "da-gan",
+  "anh_id": 240
+ },
+ {
+  "id": 546,
+  "ten": "Thủy quân Nguyên thất bại ở Bạch Đằng",
+  "nam": 1288,
+  "trang_thai": "da-gan",
+  "anh_id": 5
+ },
+ {
+  "id": 22,
+  "ten": "Kenmu",
+  "nam": 1333,
+  "trang_thai": "da-gan",
+  "anh_id": 242
+ },
+ {
+  "id": 23,
+  "ten": "Muromachi",
+  "nam": 1336,
+  "trang_thai": "da-gan",
+  "anh_id": 243
+ },
+ {
+  "id": 19,
+  "ten": "Nhà Minh",
+  "nam": 1368,
+  "trang_thai": "da-gan",
+  "anh_id": 244
+ },
+ {
+  "id": 59,
+  "ten": "Nhà Minh thành lập",
+  "nam": 1368,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 548,
+  "ten": "Trịnh Hòa vượt biển",
+  "nam": 1405,
+  "trang_thai": "da-gan",
+  "anh_id": 245
+ },
+ {
+  "id": 549,
+  "ten": "Tử Cấm Thành ở Bắc Kinh",
+  "nam": 1420,
+  "trang_thai": "da-gan",
+  "anh_id": 246
+ },
+ {
+  "id": 550,
+  "ten": "Hội thề Đông Quan",
+  "nam": 1427,
+  "trang_thai": "da-gan",
+  "anh_id": 247
+ },
+ {
+  "id": 27,
+  "ten": "Tudor",
+  "nam": 1485,
+  "trang_thai": "da-gan",
+  "anh_id": 248
+ },
+ {
+  "id": 600,
+  "ten": "Mạc phủ Tokugawa",
+  "nam": 1603,
+  "trang_thai": "da-gan",
+  "anh_id": 249
+ },
+ {
+  "id": 537,
+  "ten": "Nhà Thanh",
+  "nam": 1644,
+  "trang_thai": "da-gan",
+  "anh_id": 250
+ },
+ {
+  "id": 551,
+  "ten": "Nhà Thanh vào Bắc Kinh",
+  "nam": 1644,
+  "trang_thai": "da-gan",
+  "anh_id": 251
+ },
+ {
+  "id": 620,
+  "ten": "Tuyên ngôn Nhân quyền Anh",
+  "nam": 1689,
+  "trang_thai": "da-gan",
+  "anh_id": 252
+ },
+ {
+  "id": 621,
+  "ten": "Liên hiệp Anh và Scotland",
+  "nam": 1707,
+  "trang_thai": "da-gan",
+  "anh_id": 253
+ },
+ {
+  "id": 552,
+  "ten": "Quân Thanh thất bại tại Ngọc Hồi – Đống Đa",
+  "nam": 1789,
+  "trang_thai": "da-gan",
+  "anh_id": 18
+ },
+ {
+  "id": 553,
+  "ten": "Hiệp ước Nam Kinh",
+  "nam": 1842,
+  "trang_thai": "da-gan",
+  "anh_id": 255
+ },
+ {
+  "id": 601,
+  "ten": "Minh Trị Duy tân",
+  "nam": 1868,
+  "trang_thai": "da-gan",
+  "anh_id": 256
+ },
+ {
+  "id": 554,
+  "ten": "Phong trào Nghĩa Hòa Đoàn",
+  "nam": 1900,
+  "trang_thai": "da-gan",
+  "anh_id": 257
+ },
+ {
+  "id": 555,
+  "ten": "Cách mạng Tân Hợi",
+  "nam": 1911,
+  "trang_thai": "da-gan",
+  "anh_id": 258
+ },
+ {
+  "id": 538,
+  "ten": "Trung Hoa Dân quốc ở đại lục",
+  "nam": 1912,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 556,
+  "ten": "Tôn Trung Sơn",
+  "nam": 1912,
+  "trang_thai": "da-gan",
+  "anh_id": 259
+ },
+ {
+  "id": 557,
+  "ten": "Thành lập Đảng Cộng sản Trung Quốc",
+  "nam": 1921,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 558,
+  "ten": "Chiến tranh Trung – Nhật lan rộng",
+  "nam": 1937,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Sino-Japanese war (1939).jpg"
+ },
+ {
+  "id": 539,
+  "ten": "Trung Quốc sau năm 1949",
+  "nam": 1949,
+  "trang_thai": "da-gan",
+  "anh_id": 261
+ },
+ {
+  "id": 559,
+  "ten": "Mao Trạch Đông",
+  "nam": 1949,
+  "trang_thai": "da-gan",
+  "anh_id": 261
+ },
+ {
+  "id": 560,
+  "ten": "Thiết lập quan hệ ngoại giao Việt Nam – Trung Quốc",
+  "nam": 1950,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 561,
+  "ten": "Nghị quyết 2758 của Liên Hợp Quốc",
+  "nam": 1971,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 562,
+  "ten": "Tổng thống Mỹ Nixon thăm Trung Quốc",
+  "nam": 1972,
+  "trang_thai": "da-gan",
+  "anh_id": 263
+ },
+ {
+  "id": 540,
+  "ten": "Cải cách và mở cửa",
+  "nam": 1978,
+  "trang_thai": "da-gan",
+  "anh_id": 265
+ },
+ {
+  "id": 563,
+  "ten": "Khởi đầu cải cách và mở cửa",
+  "nam": 1978,
+  "trang_thai": "da-gan",
+  "anh_id": 265
+ },
+ {
+  "id": 564,
+  "ten": "Chiến tranh biên giới Việt – Trung",
+  "nam": 1979,
+  "trang_thai": "can-tim-them",
+  "da_loai": "Facade with Damage from 1979 Sino-Vietnamese War - Lang Son - Vietnam (48142922346).jpg"
+ },
+ {
+  "id": 565,
+  "ten": "Bình thường hóa quan hệ Việt – Trung",
+  "nam": 1991,
+  "trang_thai": "can-tim-them"
+ },
+ {
+  "id": 566,
+  "ten": "Trung Quốc gia nhập WTO",
+  "nam": 2001,
+  "trang_thai": "can-tim-them"
+ }
+]

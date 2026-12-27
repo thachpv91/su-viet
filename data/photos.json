@@ -98,7 +98,8 @@
     "ids": [
       5,
       43,
-      52
+      52,
+      546
     ],
     "whole": true
   },
@@ -324,7 +325,8 @@
       328,
       182,
       185,
-      186
+      186,
+      552
     ],
     "whole": true
   },
@@ -463,7 +465,8 @@
     "caption": "Khu di tích đền Bà Triệu",
     "ids": [
       118,
-      116
+      116,
+      524
     ],
     "whole": true
   },
@@ -492,7 +495,8 @@
     "ids": [
       120,
       121,
-      122
+      122,
+      525
     ],
     "whole": true
   },
@@ -656,7 +660,8 @@
       113,
       114,
       115,
-      1410
+      1410,
+      523
     ]
   },
   {
@@ -720,7 +725,8 @@
     "id": 102,
     "caption": "Tượng ngày nay: Lý Thường Kiệt cưỡi ngựa, tại Đại Nam Quốc Tự",
     "ids": [
-      91
+      91,
+      542
     ],
     "whole": true
   },
@@ -1603,7 +1609,8 @@
     "id": 193,
     "caption": "Cờ ASEAN và các nước thành viên bên sông Sài Gòn, ảnh chụp năm 2025",
     "ids": [
-      274
+      274,
+      461
     ]
   },
   {
@@ -1630,5 +1637,1478 @@
     "ids": [
       1749
     ]
+  },
+  {
+    "name": "Yangshao Painted Pottery Jars & Bowls.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Jars_%26_Bowls.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 200,
+    "caption": "Gốm màu Ngưỡng Thiều trưng bày ở Bảo tàng Trịnh Châu",
+    "ids": [
+      501
+    ]
+  },
+  {
+    "name": "Yangshao Painted Pottery Bowl.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Bowl.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 201,
+    "caption": "Bát gốm vẽ hoa văn Ngưỡng Thiều, Bảo tàng Trịnh Châu",
+    "ids": [
+      516
+    ],
+    "whole": true
+  },
+  {
+    "name": "Xia Bronze Bell, Erlitou.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xia_Bronze_Bell,_Erlitou.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 202,
+    "caption": "Chuông đồng Nhị Lý Đầu, Bảo tàng tỉnh Hà Nam",
+    "ids": [
+      502
+    ],
+    "whole": true
+  },
+  {
+    "name": "Shang Bronze Tripod Ding 03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shang_Bronze_Tripod_Ding_03.jpg",
+    "author": "Gary Lee Todd, Ph.D.",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 203,
+    "caption": "Đỉnh đồng ba chân thời Thương, Bảo tàng tỉnh Sơn Tây",
+    "ids": [
+      503
+    ],
+    "whole": true
+  },
+  {
+    "name": "Shang Bronze Ding with Bones.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shang_Bronze_Ding_with_Bones.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 204,
+    "caption": "Đỉnh đồng vuông đựng xương, bảo tàng di chỉ Ân Khư ở An Dương",
+    "ids": [
+      517
+    ],
+    "whole": true
+  },
+  {
+    "name": "Western Zhou Bronze Li.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Li.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 205,
+    "caption": "Đồ đồng ba chân (cái lịch) thời Tây Chu, Bảo tàng tỉnh Sơn Tây",
+    "ids": [
+      504
+    ],
+    "whole": true
+  },
+  {
+    "name": "Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 206,
+    "caption": "Chân dung Khổng Tử ở phủ họ Khổng, hình dung của đời sau",
+    "ids": [
+      519
+    ],
+    "whole": true
+  },
+  {
+    "name": "Warring States Bronze Eagle with Snake 01a.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Eagle_with_Snake_01a.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 207,
+    "caption": "Tượng chim đồng đạp rắn thời Chiến Quốc, Bảo tàng tỉnh An Huy",
+    "ids": [
+      506
+    ],
+    "whole": true
+  },
+  {
+    "name": "Qu Yuan Jingzhou.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qu_Yuan_Jingzhou.jpg",
+    "author": "Dreizung",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 208,
+    "caption": "Tượng Khuất Nguyên ngày nay ở Kinh Châu",
+    "ids": [
+      520
+    ],
+    "whole": true
+  },
+  {
+    "name": "Qin Terracotta Army, Pit 1 - Warrior & Horses.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_-_Warrior_%26_Horses.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 209,
+    "caption": "Binh sĩ và ngựa đất nung trong hố số 1, lăng Tần Thủy Hoàng",
+    "ids": [
+      507
+    ]
+  },
+  {
+    "name": "Qin Shi Huang.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 210,
+    "caption": "Chân dung Tần Thủy Hoàng vẽ thế kỷ 19, hình dung của đời sau",
+    "ids": [
+      521
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ban Liang (Western Han).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ban_Liang_(Western_Han).jpg",
+    "author": "Fred Cherrygarden",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 211,
+    "caption": "Tiền đồng bán lạng thời Tây Hán, hai mặt",
+    "ids": [
+      508
+    ],
+    "whole": true
+  },
+  {
+    "name": "Gold Seal with Dragon Knob 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold_Seal_with_Dragon_Knob_01.jpg",
+    "author": "Shujianyang",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 212,
+    "caption": "Ấn vàng núm rồng của vua Nam Việt Triệu Văn đế",
+    "ids": [
+      522
+    ],
+    "whole": true
+  },
+  {
+    "name": "Xin (Wang Mang) Fresco Tomb 05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Xin_(Wang_Mang)_Fresco_Tomb_05.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 213,
+    "caption": "Hoa văn mây vẽ trên vách mộ thời Tân, Bảo tàng mộ cổ Lạc Dương",
+    "ids": [
+      509
+    ]
+  },
+  {
+    "name": "Eastern Han Bronze Cavalry & Chariots.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Cavalry_%26_Chariots.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 214,
+    "caption": "Ngựa, người cưỡi và xe bằng đồng thời Đông Hán",
+    "ids": [
+      510
+    ]
+  },
+  {
+    "name": "Gu Kaizhi 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_001.jpg",
+    "author": "Gu Kaizhi",
+    "license": "Public domain",
+    "terms": "",
+    "id": 217,
+    "caption": "Trích bản sao đời sau của tranh cuộn gắn với tên Cố Khải Chi",
+    "ids": [
+      512
+    ]
+  },
+  {
+    "name": "Yungang Grottoes 03.2025. 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_03.2025._2.jpg",
+    "author": "Dudva",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 218,
+    "caption": "Tượng Phật tạc trong hang đá Vân Cương, Đại Đồng",
+    "ids": [
+      513
+    ],
+    "whole": true
+  },
+  {
+    "name": "Sui Dynasty Blue Glazed Pottery Equestrian.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sui_Dynasty_Blue_Glazed_Pottery_Equestrian.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 219,
+    "caption": "Tượng gốm men xanh người cưỡi ngựa thời Tùy, Bảo tàng Lạc Dương",
+    "ids": [
+      514
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tang Sancai Horse 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Horse_1.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 221,
+    "caption": "Ngựa gốm tam thái thời Đường, Bảo tàng Quốc gia Trung Quốc",
+    "ids": [
+      515
+    ],
+    "whole": true
+  },
+  {
+    "name": "Statue of Xuanzang in the Giant Wild Goose Pagoda, Xi'an.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Xuanzang_in_the_Giant_Wild_Goose_Pagoda,_Xi%27an.jpg",
+    "author": "John Hill",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 222,
+    "caption": "Tượng Huyền Trang ngày nay ở tháp Đại Nhạn, Tây An",
+    "ids": [
+      527
+    ],
+    "whole": true
+  },
+  {
+    "name": "Drunken Li Bai by Hashimoto Kansetsu, c. 1920s, Honolulu Museum of Art.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Drunken_Li_Bai_by_Hashimoto_Kansetsu,_c._1920s,_Honolulu_Museum_of_Art.jpg",
+    "author": "Hiart",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 224,
+    "caption": "Lý Bạch say rượu, tranh Nhật thế kỷ 20, hình dung của đời sau",
+    "ids": [
+      529
+    ],
+    "whole": true
+  },
+  {
+    "name": "安祿山.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E7%A5%BF%E5%B1%B1.jpg",
+    "author": "混唐後傳",
+    "license": "Public domain",
+    "terms": "",
+    "id": 225,
+    "caption": "An Lộc Sơn trong tranh in thời Thanh, hình dung của đời sau",
+    "ids": [
+      530
+    ],
+    "whole": true
+  },
+  {
+    "name": "Local machiya in Heian period.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Local_machiya_in_Heian_period.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 226,
+    "caption": "Phố nhà thời Heian, bản chép lại tranh cuộn Shigisan engi",
+    "ids": [
+      20
+    ]
+  },
+  {
+    "name": "Gu Hongzhong's Night Revels 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_2.jpg",
+    "author": "Anonymous Song Chinese artist after the original by Gu Hongzhong",
+    "license": "Public domain",
+    "terms": "",
+    "id": 227,
+    "caption": "Trích Dạ yến Hàn Hi Tái, bản vẽ lại thời Tống từ tranh thời Ngũ Đại",
+    "ids": [
+      15
+    ]
+  },
+  {
+    "name": "Along the River During the Qingming Festival (detail of original).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg",
+    "author": "Zhang Zeduan",
+    "license": "Public domain",
+    "terms": "",
+    "id": 229,
+    "caption": "Cầu vồng đông người trong tranh Thanh minh thượng hà đồ",
+    "ids": [
+      16
+    ],
+    "whole": true
+  },
+  {
+    "name": "Song Taizu (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Song_Taizu_(cropped).jpg",
+    "author": "Anonymous Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 230,
+    "caption": "Chân dung Tống Thái Tổ, tranh thời Tống không rõ tác giả",
+    "ids": [
+      541
+    ],
+    "whole": true
+  },
+  {
+    "name": "Portrait of William the Conqueror (4673901).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_William_the_Conqueror_(4673901).jpg",
+    "author": "John Pye",
+    "license": "Public domain",
+    "terms": "",
+    "id": 231,
+    "caption": "William Chinh phục, tranh khắc năm 1818, hình dung của đời sau",
+    "ids": [
+      25
+    ],
+    "whole": true
+  },
+  {
+    "name": "Bayeux Tapestry scene57 Harold death.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
+    "author": "Myrabella",
+    "license": "Public domain",
+    "terms": "",
+    "id": 232,
+    "caption": "Cảnh vua Harold tử trận trên thảm Bayeux, thế kỷ 11",
+    "ids": [
+      61,
+      45
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ma Yuan mountain path in spring.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ma_Yuan_mountain_path_in_spring.jpg",
+    "author": "Ma Yuan",
+    "license": "Public domain",
+    "terms": "",
+    "id": 234,
+    "caption": "Tranh Mã Viễn thời Nam Tống: người đi dạo dưới liễu ven đường núi",
+    "ids": [
+      17
+    ]
+  },
+  {
+    "name": "The Great Buddha of Kōtoku-in (Kamakura Daibutsu).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Great_Buddha_of_K%C5%8Dtoku-in_(Kamakura_Daibutsu).jpg",
+    "author": "Dandy1022",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 235,
+    "caption": "Đại tượng Phật bằng đồng ở Kamakura, đúc thế kỷ 13, ảnh ngày nay",
+    "ids": [
+      21
+    ]
+  },
+  {
+    "name": "Minamoto no Yoritomo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg",
+    "author": "Fujiwara no Takanobu",
+    "license": "Public domain",
+    "terms": "",
+    "id": 236,
+    "caption": "Tranh cổ ở chùa Jingo-ji, truyền là chân dung Minamoto no Yoritomo",
+    "ids": [
+      60
+    ],
+    "whole": true
+  },
+  {
+    "name": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+    "author": "Original authors were the barons and King John of England . Uploaded by Earthsound .",
+    "license": "Public domain",
+    "terms": "",
+    "id": 237,
+    "caption": "Một bản Đại hiến chương Magna Carta năm 1215, lưu ở Thư viện Anh",
+    "ids": [
+      62,
+      46
+    ],
+    "whole": true
+  },
+  {
+    "name": "YuanEmperorAlbumKhubilaiPortrait.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg",
+    "author": "Araniko",
+    "license": "Public domain",
+    "terms": "",
+    "id": 238,
+    "caption": "Chân dung Hốt Tất Liệt, vẽ sau khi ông mất",
+    "ids": [
+      58
+    ],
+    "whole": true
+  },
+  {
+    "name": "YuanEmperorAlbumKhubilaiFull.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiFull.jpg",
+    "author": "Araniko",
+    "license": "Public domain",
+    "terms": "",
+    "id": 239,
+    "caption": "Trang tập tranh các vua Nguyên: chân dung Hốt Tất Liệt, vẽ sau khi ông mất",
+    "ids": [
+      18
+    ],
+    "whole": true
+  },
+  {
+    "name": "Mōko Shūrai Ekotoba.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg",
+    "author": "Author unknown. Illustration rolls were ordered by Takezaki Suenaga himself.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 240,
+    "caption": "Tranh cuộn cổ Nhật: võ sĩ chống quân Nguyên trong trận năm 1274",
+    "ids": [
+      57
+    ],
+    "whole": true
+  },
+  {
+    "name": "Emperor Godaigo by Monkan-bō Kōshin.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Emperor_Godaigo_by_Monkan-b%C5%8D_K%C5%8Dshin.jpg",
+    "author": "Monkan-bō Kōshin",
+    "license": "Public domain",
+    "terms": "",
+    "id": 242,
+    "caption": "Tranh năm 1339 vẽ Thiên hoàng Go-Daigo",
+    "ids": [
+      22
+    ],
+    "whole": true
+  },
+  {
+    "name": "Yoshimitsu Ashikaga cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Yoshimitsu_Ashikaga_cropped.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 243,
+    "caption": "Chân dung shogun Ashikaga Yoshimitsu thời Muromachi trong áo tu sĩ",
+    "ids": [
+      23
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ming Dynasty Gold Crown.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ming_Dynasty_Gold_Crown.jpg",
+    "author": "Thoslee",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 244,
+    "caption": "Mũ vàng hình rồng thời Minh, trưng bày ở Bảo tàng Cố cung Hồng Kông",
+    "ids": [
+      19
+    ],
+    "whole": true
+  },
+  {
+    "name": "Zheng He's Treasure Ship 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zheng_He%27s_Treasure_Ship_1.jpg",
+    "author": "Photograph by Mike Peel.",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 245,
+    "caption": "Mô hình tàu của Trịnh Hòa trưng bày ở Hồng Kông, hình dung của đời sau",
+    "ids": [
+      548
+    ],
+    "whole": true
+  },
+  {
+    "name": "Beijing Forbidden City Hall of Central Harmony terraces-20071018-RM-143736.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Forbidden_City_Hall_of_Central_Harmony_terraces-20071018-RM-143736.jpg",
+    "author": "Reinhold Möller Ermell",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 246,
+    "caption": "Mái ngói và lan can đá ở Tử Cấm Thành, Bắc Kinh, ảnh ngày nay",
+    "ids": [
+      549
+    ]
+  },
+  {
+    "name": "Le Loi statue.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Loi_statue.JPG",
+    "author": "Nguyễn Thanh Quang",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "id": 247,
+    "caption": "Tượng Lê Lợi ngày nay ở Thanh Hóa, hình dung của đời sau",
+    "ids": [
+      550
+    ],
+    "whole": true
+  },
+  {
+    "name": "Portrait of Henry VIII of England (Holbein).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_VIII_of_England_(Holbein).jpg",
+    "author": "Hans Holbein the Younger",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 248,
+    "caption": "Chân dung vua Henry VIII theo tranh của Holbein, khoảng năm 1540",
+    "ids": [
+      27
+    ],
+    "whole": true
+  },
+  {
+    "name": "Tokugawa Ieyasu2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG",
+    "author": "Kanō Tan'yū",
+    "license": "Public domain",
+    "terms": "",
+    "id": 249,
+    "caption": "Tranh cổ vẽ Tokugawa Ieyasu, shogun đầu tiên của dòng Tokugawa",
+    "ids": [
+      600
+    ],
+    "whole": true
+  },
+  {
+    "name": "Qianlong and the Empress.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qianlong_and_the_Empress.jpg",
+    "author": "Giuseppe Castiglione",
+    "license": "Public domain",
+    "terms": "",
+    "id": 250,
+    "caption": "Chân dung Càn Long và hoàng hậu năm 1736, tranh cung đình nhà Thanh",
+    "ids": [
+      537
+    ],
+    "whole": true
+  },
+  {
+    "name": "Dorgon, the Prince Rui (17th century).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dorgon,_the_Prince_Rui_(17th_century).jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 251,
+    "caption": "Tranh thế kỷ 17 vẽ Đa Nhĩ Cổn, nhiếp chính đầu triều Thanh",
+    "ids": [
+      551
+    ],
+    "whole": true
+  },
+  {
+    "name": "Samuel Wale, The Bill of Rights Ratified at the Revolution by King William, and Queen Mary, Previous to their Coronation (1783).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Samuel_Wale,_The_Bill_of_Rights_Ratified_at_the_Revolution_by_King_William,_and_Queen_Mary,_Previous_to_their_Coronation_(1783).jpg",
+    "author": "Samuel Wale",
+    "license": "Public domain",
+    "terms": "",
+    "id": 252,
+    "caption": "Tranh khắc năm 1783: Tuyên ngôn Nhân quyền trình lên William và Mary",
+    "ids": [
+      620
+    ],
+    "whole": true
+  },
+  {
+    "name": "Treaty of Union.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Union.jpg",
+    "author": "Scottish Parliament",
+    "license": "Public domain",
+    "terms": "",
+    "id": 253,
+    "caption": "Bản sao chính thức phía Scotland của Hiệp ước Liên hiệp năm 1707",
+    "ids": [
+      621
+    ],
+    "whole": true
+  },
+  {
+    "name": "The Signing of the Treaty of Nanking.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg",
+    "author": "Painted by Captain John Platt, Bengal Volunteers. Engraved by John Burnet.",
+    "license": "Public domain",
+    "terms": "",
+    "id": 255,
+    "caption": "Tranh khắc in năm 1846 cảnh ký Hiệp ước Nam Kinh, hình dung của đời sau",
+    "ids": [
+      553,
+      444
+    ],
+    "whole": true
+  },
+  {
+    "name": "Meiji Emperor.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meiji_Emperor.jpg",
+    "author": "Uchida Kuichi",
+    "license": "Public domain",
+    "terms": "",
+    "id": 256,
+    "caption": "Ảnh Thiên hoàng Minh Trị mặc quân phục, chụp đầu thời Minh Trị",
+    "ids": [
+      601
+    ],
+    "whole": true
+  },
+  {
+    "name": "Beijing Castle Boxer Rebellion 1900 FINAL.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg",
+    "author": "Kasai Torajirō",
+    "license": "Public domain",
+    "terms": "",
+    "id": 257,
+    "caption": "Tranh in Nhật năm 1900: liên quân đánh vào Bắc Kinh",
+    "ids": [
+      554
+    ],
+    "whole": true
+  },
+  {
+    "name": "20240621 Site of the Wuchang Uprising Military Government 05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20240621_Site_of_the_Wuchang_Uprising_Military_Government_05.jpg",
+    "author": "Windmemories",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 258,
+    "caption": "Trụ sở Quân chính phủ khởi nghĩa Vũ Xương ở Vũ Hán, ảnh ngày nay",
+    "ids": [
+      555
+    ]
+  },
+  {
+    "name": "Sun Yat-sen 1924 Guangzhou.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_1924_Guangzhou.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 259,
+    "caption": "Tôn Trung Sơn tại Quảng Châu năm 1924",
+    "ids": [
+      556
+    ],
+    "whole": true
+  },
+  {
+    "name": "Mao Zedong in 1949.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Mao_Zedong_in_1949.png",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 261,
+    "caption": "Mao Trạch Đông đeo dải băng chữ Chủ tịch, ảnh năm 1949",
+    "ids": [
+      539,
+      559,
+      459
+    ],
+    "whole": true
+  },
+  {
+    "name": "President Richard Nixon and Mao Zedong.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg",
+    "author": "Series: Nixon White House Photographs, 1/20/1969 - 8/9/1974 Collection: White House Photo Office Collection (Nixon Ad...",
+    "license": "Public domain",
+    "terms": "",
+    "id": 263,
+    "caption": "Mao Trạch Đông bắt tay Tổng thống Mỹ Nixon, ngày 21/2/1972",
+    "ids": [
+      562
+    ]
+  },
+  {
+    "name": "Takeo Fukuda and Deng Xiaoping 19781025.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Takeo_Fukuda_and_Deng_Xiaoping_19781025.jpg",
+    "author": "外務省",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 265,
+    "caption": "Đặng Tiểu Bình và Thủ tướng Nhật Fukuda Takeo ở Tokyo, tháng 10/1978",
+    "ids": [
+      563,
+      540
+    ],
+    "whole": true
+  },
+  {
+    "name": "Expansion of farming in western Eurasia, 9600 - 4000 cal BC.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Expansion_of_farming_in_western_Eurasia,_9600_-_4000_cal_BC.jpg",
+    "author": "D. Gronenborn, B. Horejs. M. Börner, M. Ober (LEIZA/ÖAI)",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 300,
+    "caption": "Bản đồ nông nghiệp lan từ Tây Á sang châu Âu, khoảng 9600–4000 TCN",
+    "ids": [
+      400
+    ],
+    "whole": true
+  },
+  {
+    "name": "Model of the round tower in Jericho (2).JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_round_tower_in_Jericho_(2).JPG",
+    "author": "Hanay",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 301,
+    "caption": "Mô hình ngày nay cắt ngang tháp đá cổ ở Jericho, trưng bày trong bảo tàng",
+    "ids": [
+      406
+    ],
+    "whole": true
+  },
+  {
+    "name": "Ziggarat of Ur 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+    "author": "Tla2006 at English Wikipedia",
+    "license": "Public domain",
+    "terms": "",
+    "id": 302,
+    "caption": "Ziggurat ở Ur (Iraq) đã được phục dựng một phần, ảnh ngày nay",
+    "ids": [
+      401
+    ]
+  },
+  {
+    "name": "British Museum Middle east 14022019 Gypsum tablet with archaic numbers Late Uruk Period 3667.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Museum_Middle_east_14022019_Gypsum_tablet_with_archaic_numbers_Late_Uruk_Period_3667.jpg",
+    "author": "Vassil",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 303,
+    "caption": "Phiến thạch cao khắc ký hiệu số ở Uruk, khoảng 3300 TCN (Bảo tàng Anh)",
+    "ids": [
+      407
+    ],
+    "whole": true
+  },
+  {
+    "name": "Mohenjo-daro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg",
+    "author": "Saqib Qayyum",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 304,
+    "caption": "Di tích Mohenjo-daro ngày nay: Bể tắm lớn và gò cao phía sau",
+    "ids": [
+      408
+    ]
+  },
+  {
+    "name": "Pyramids of Giza and boat pit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Giza_and_boat_pit.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 305,
+    "caption": "Các kim tự tháp ở Giza, Ai Cập, ảnh ngày nay",
+    "ids": [
+      409
+    ]
+  },
+  {
+    "name": "Lumbini Maya Devi Temple 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+    "author": "Rangan Datta Wiki",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 306,
+    "caption": "Đền Maya Devi ở Lumbini ngày nay, nơi truyền thống ghi Đức Phật đản sinh",
+    "ids": [
+      1600
+    ]
+  },
+  {
+    "name": "Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio (1).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio_(1).jpg",
+    "author": "Hiroki Ogawa",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "id": 307,
+    "caption": "Tăng ni, Phật tử ngày nay hành lễ bên cây bồ-đề ở Bodh Gaya",
+    "ids": [
+      1610
+    ]
+  },
+  {
+    "name": "The Dhamek Stupa , 500 CE ,Sarnath, Varanasi Uttar Pradesh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dhamek_Stupa_,_500_CE_,Sarnath,_Varanasi_Uttar_Pradesh.jpg",
+    "author": "SpeakingArch",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 308,
+    "caption": "Nền một tháp gạch tròn ở khu di tích Sarnath, ảnh ngày nay",
+    "ids": [
+      1611,
+      1612
+    ]
+  },
+  {
+    "name": "Saptaparni Caves, Rajgir.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saptaparni_Caves,_Rajgir.jpg",
+    "author": "RohitKrBiharSharif",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 310,
+    "caption": "Vách đá đồi Vaibhar (Rajgir) ngày nay, nơi tương truyền có Kết tập I",
+    "ids": [
+      1601
+    ]
+  },
+  {
+    "name": "Lamenting the Parinirvana of the Buddha, Kizil Cave 223.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lamenting_the_Parinirvana_of_the_Buddha,_Kizil_Cave_223.jpg",
+    "author": "Albert Grünwedel (July 31, 1856 – October 28, 1935)",
+    "license": "Public domain",
+    "terms": "",
+    "id": 311,
+    "caption": "Hình vẽ nét đời nay theo bích họa Kizil: than khóc khi Phật nhập diệt",
+    "ids": [
+      1615
+    ],
+    "whole": true
+  },
+  {
+    "name": "Persépolis, Irán, 2016-09-24, DD 15.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pers%C3%A9polis,_Ir%C3%A1n,_2016-09-24,_DD_15.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 313,
+    "caption": "Phù điêu lính cận vệ ở Persepolis, kinh đô đế quốc Ba Tư cổ",
+    "ids": [
+      402
+    ]
+  },
+  {
+    "name": "Stupa with Asokan Pillar at Archeological remains of Vaishali, Kolhua in Bihar, India 60.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Stupa_with_Asokan_Pillar_at_Archeological_remains_of_Vaishali,_Kolhua_in_Bihar,_India_60.jpg",
+    "author": "Amitabha Gupta",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 314,
+    "caption": "Tháp gạch và trụ đá Ashoka ở Kolhua, Vaishali, ảnh ngày nay",
+    "ids": [
+      1602
+    ]
+  },
+  {
+    "name": "The Ashoka edict.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Ashoka_edict.JPG",
+    "author": "Sudeep m",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 315,
+    "caption": "Bia đá khắc sắc lệnh của vua Ashoka ở Maski, Ấn Độ, ảnh ngày nay",
+    "ids": [
+      411
+    ]
+  },
+  {
+    "name": "Mihintale Rock.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mihintale_Rock.jpg",
+    "author": "Dennis Sylvester Hurd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 317,
+    "caption": "Tảng đá ở Mihintale, Sri Lanka ngày nay, nơi gắn với truyền thuyết Mahinda",
+    "ids": [
+      1604
+    ]
+  },
+  {
+    "name": "Sri Maha Bodhi, Anuradhapura.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sri_Maha_Bodhi,_Anuradhapura.jpg",
+    "author": "Hirushini Dematagoda",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 318,
+    "caption": "Cây bồ-đề trong khu Sri Maha Bodhi ở Anuradhapura, ảnh ngày nay",
+    "ids": [
+      1605
+    ]
+  },
+  {
+    "name": "Qin Shihuang Terracotta Army, Pit 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg",
+    "author": "Gary Todd",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 319,
+    "caption": "Tượng binh sĩ và ngựa đất nung thời Tần, trong hố khai quật ngày nay",
+    "ids": [
+      412
+    ]
+  },
+  {
+    "name": "10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali scripts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:10th-century_manuscript_of_2nd-3rd_century_Prajnaparamita_stotra,_Mahayana_Buddhism_text,_Sanskrit,_Pala-Bengali-Nepali_scripts.jpg",
+    "author": "Ms Sarah Welch",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 320,
+    "caption": "Thủ bản lá cọ kinh Bát-nhã, khoảng thế kỷ 10, muộn hơn mốc nhiều thế kỷ",
+    "ids": [
+      1620
+    ],
+    "whole": true
+  },
+  {
+    "name": "Augustus of Prima Porta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg",
+    "author": "Justin Benttinen",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 321,
+    "caption": "Tượng Augustus Prima Porta, tượng cẩm thạch La Mã",
+    "ids": [
+      413
+    ],
+    "whole": true
+  },
+  {
+    "name": "Temple of the Sun (left), Temple XIV and the Palace (right) from the top of Temple of the Cross - Palenque Maya Site, Feb 2020.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Sun_(left),_Temple_XIV_and_the_Palace_(right)_from_the_top_of_Temple_of_the_Cross_-_Palenque_Maya_Site,_Feb_2020.jpg",
+    "author": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "id": 324,
+    "caption": "Di tích Maya ở Palenque, Mexico, ảnh ngày nay",
+    "ids": [
+      414
+    ]
+  },
+  {
+    "name": "법화경변상도 고려-妙法蓮華經卷第二變相圖 高麗-Illustrated Manuscript of the Lotus Sutra MET DP270186.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%B2%95%ED%99%94%EA%B2%BD%EB%B3%80%EC%83%81%EB%8F%84_%EA%B3%A0%EB%A0%A4-%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93%E5%8D%B7%E7%AC%AC%E4%BA%8C%E8%AE%8A%E7%9B%B8%E5%9C%96_%E9%AB%98%E9%BA%97-Illustrated_Manuscript_of_the_Lotus_Sutra_MET_DP270186.jpg",
+    "author": "Unknown author",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 325,
+    "caption": "Kinh Pháp Hoa bản La Thập dịch, chép thời Cao Ly khoảng năm 1340",
+    "ids": [
+      1623
+    ],
+    "whole": true
+  },
+  {
+    "name": "213 Buddhaghosa Writes the Visuddhimagga.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:213_Buddhaghosa_Writes_the_Visuddhimagga.jpg",
+    "author": "Anandajoti",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 326,
+    "caption": "Phù điêu ngày nay ở Telangana: hình dung Buddhaghosa và bộ chú giải",
+    "ids": [
+      1607
+    ],
+    "whole": true
+  },
+  {
+    "name": "Romulus Augustulus and Odoacer.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Romulus_Augustulus_and_Odoacer.jpg",
+    "author": "Bernhard Mörlins (B. Moerlins)",
+    "license": "Public domain",
+    "terms": "",
+    "id": 327,
+    "caption": "Romulus Augustulus trao vương miện cho Odoacer, tranh khắc đời sau",
+    "ids": [
+      415
+    ],
+    "whole": true
+  },
+  {
+    "name": "Quba Mosque (2024).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg",
+    "author": "Kaliper1",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 328,
+    "caption": "Thánh đường Quba ở Medina ngày nay, gắn với cuộc di cư năm 622",
+    "ids": [
+      416
+    ],
+    "whole": true
+  },
+  {
+    "name": "Angkor Wat with its reflection (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg",
+    "author": "Satdeep Gill",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 329,
+    "caption": "Đền Angkor Wat (thế kỷ 12) soi bóng nước, ảnh ngày nay",
+    "ids": [
+      418
+    ]
+  },
+  {
+    "name": "Great-zim-aerial-looking-West.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG",
+    "author": "Janice Bell",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 331,
+    "caption": "Đại Zimbabwe nhìn từ trên cao: vòng tường đá lớn, ảnh ngày nay",
+    "ids": [
+      419
+    ]
+  },
+  {
+    "name": "YuanEmperorAlbumGenghisPortrait.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 332,
+    "caption": "Thành Cát Tư Hãn trong album thời Nguyên (hình dung của đời sau)",
+    "ids": [
+      48
+    ],
+    "whole": true
+  },
+  {
+    "name": "Catalan Atlas caravan drawing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_caravan_drawing.jpg",
+    "author": "w:Abraham Cresques",
+    "license": "Public domain",
+    "terms": "",
+    "id": 333,
+    "caption": "Đoàn lữ hành lạc đà trên Bản đồ Catalan 1375 (hình dung thời ấy)",
+    "ids": [
+      13
+    ]
+  },
+  {
+    "name": "Catalan Atlas BNF Sheet 6 Mansa Musa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg",
+    "author": "attributed to Abraham Cresques",
+    "license": "Public domain",
+    "terms": "",
+    "id": 334,
+    "caption": "Mansa Musa cầm vàng trên Bản đồ Catalan 1375 (hình dung của đời sau)",
+    "ids": [
+      423
+    ],
+    "whole": true
+  },
+  {
+    "name": "Machu Picchu, Perú, 2015-07-30, DD 47.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 335,
+    "caption": "Di tích Machu Picchu của người Inca ở Peru, ảnh ngày nay",
+    "ids": [
+      425
+    ]
+  },
+  {
+    "name": "Bellini, Gentile - Sultan Mehmet II.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+    "author": "Gentile Bellini",
+    "license": "Public domain",
+    "terms": "",
+    "id": 336,
+    "caption": "Chân dung Mehmed II, vẽ năm 1480, gắn với họa sĩ Gentile Bellini",
+    "ids": [
+      47
+    ],
+    "whole": true
+  },
+  {
+    "name": "Gutenberg Bible, New York Public Library, USA. Pic 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg",
+    "author": "Joshua Keller",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "id": 337,
+    "caption": "Một bản Kinh Thánh Gutenberg trưng bày tại Thư viện Công cộng New York",
+    "ids": [
+      427
+    ]
+  },
+  {
+    "name": "Landing of Columbus (2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2).jpg",
+    "author": "John Vanderlyn",
+    "license": "Public domain",
+    "terms": "",
+    "id": 338,
+    "caption": "Columbus đổ bộ lên đảo năm 1492, hình dung của đời sau (tranh Vanderlyn, 1847)",
+    "ids": [
+      428
+    ],
+    "whole": true
+  },
+  {
+    "name": "Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+    "author": "Lucas Cranach the Elder",
+    "license": "Public domain",
+    "terms": "",
+    "id": 339,
+    "caption": "Chân dung Martin Luther do Lucas Cranach vẽ năm 1528",
+    "ids": [
+      434
+    ],
+    "whole": true
+  },
+  {
+    "name": "Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg",
+    "author": "c.1650",
+    "license": "Public domain",
+    "terms": "",
+    "id": 340,
+    "caption": "Babur, người lập vương triều Mughal, hình dung của đời sau (tranh thế kỷ XVII)",
+    "ids": [
+      435
+    ],
+    "whole": true
+  },
+  {
+    "name": "Intramuros.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Intramuros.jpg",
+    "author": "P199",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 341,
+    "caption": "Cổng vào khu thành cổ Intramuros ở Manila ngày nay",
+    "ids": [
+      437
+    ]
+  },
+  {
+    "name": "The Forbidden City - View from Coal Hill.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+    "author": "Pixelflake",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "id": 342,
+    "caption": "Tử Cấm Thành ở Bắc Kinh ngày nay, nhìn từ đồi Cảnh Sơn",
+    "ids": [
+      438
+    ]
+  },
+  {
+    "name": "Ironbridge 2014.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ironbridge_2014.jpg",
+    "author": "Colin",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 343,
+    "caption": "Cầu Sắt bắc qua sông Severn ở Anh, xây thời cách mạng công nghiệp",
+    "ids": [
+      430
+    ]
+  },
+  {
+    "name": "James Eckford Lauder - James Watt and the Steam Engine- the Dawn of the Nineteenth Century - Google Art Project.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Eckford_Lauder_-_James_Watt_and_the_Steam_Engine-_the_Dawn_of_the_Nineteenth_Century_-_Google_Art_Project.jpg",
+    "author": "James Eckford Lauder (1811 - 1869) (Scottish) Details on Google Art Project",
+    "license": "Public domain",
+    "terms": "",
+    "id": 344,
+    "caption": "James Watt bên mô hình máy hơi nước, hình dung của đời sau (tranh năm 1855)",
+    "ids": [
+      439
+    ]
+  },
+  {
+    "name": "Declaration of Independence (1819), by John Trumbull.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+    "author": "John Trumbull",
+    "license": "Public domain",
+    "terms": "",
+    "id": 345,
+    "caption": "Trình bản thảo Tuyên ngôn Độc lập, hình dung của đời sau (tranh Trumbull)",
+    "ids": [
+      440
+    ],
+    "whole": true
+  },
+  {
+    "name": "Prise de la Bastille clean.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg",
+    "author": "Jean-Pierre Houël",
+    "license": "Public domain",
+    "terms": "",
+    "id": 346,
+    "caption": "Tấn công ngục Bastille, tranh màu nước vẽ năm 1789",
+    "ids": [
+      441
+    ],
+    "whole": true
+  },
+  {
+    "name": "Bolívar y Santander en la Batalla de Boyaca (1824) - Jose Maria Espinosa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bol%C3%ADvar_y_Santander_en_la_Batalla_de_Boyaca_(1824)_-_Jose_Maria_Espinosa.jpg",
+    "author": "José María Espinosa Prieto",
+    "license": "Public domain",
+    "terms": "",
+    "id": 347,
+    "caption": "Bolívar trên lưng ngựa ở trận Boyacá, phác họa khoảng năm 1824",
+    "ids": [
+      443
+    ],
+    "whole": true
+  },
+  {
+    "name": "Emperor-Meiji-British-Museum2018.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Emperor-Meiji-British-Museum2018.jpg",
+    "author": "Christelle Molinié",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 349,
+    "caption": "Thiên hoàng Minh Trị mặc quân phục, tranh khắc gỗ Nhật Bản cùng thời",
+    "ids": [
+      445
+    ],
+    "whole": true
+  },
+  {
+    "name": "Kuthodaw Pagoda Mandalay 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuthodaw_Pagoda_Mandalay_1.jpg",
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "id": 350,
+    "caption": "Các tháp chứa bia kinh ở chùa Kuthodaw, Mandalay ngày nay",
+    "ids": [
+      1608
+    ]
+  },
+  {
+    "name": "Berlin Conference, 1884–85.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlin_Conference,_1884%E2%80%9385.jpg",
+    "author": "anonymous",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 351,
+    "caption": "Biếm họa báo Pháp năm 1885: Bismarck chia chiếc bánh 'châu Phi'",
+    "ids": [
+      446
+    ],
+    "whole": true
+  },
+  {
+    "name": "Cheshire Regiment trench Somme 1916.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg",
+    "author": "John Warwick Brooke",
+    "license": "Public domain",
+    "terms": "",
+    "id": 352,
+    "caption": "Lính Anh trong chiến hào chiếm của quân Đức, trận Somme, tháng 7/1916",
+    "ids": [
+      431
+    ]
+  },
+  {
+    "name": "DC-1914-27-d-Sarajevo-cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg",
+    "author": "Achille Beltrame",
+    "license": "Public domain",
+    "terms": "",
+    "id": 353,
+    "caption": "Vụ ám sát ở Sarajevo, tranh minh họa trên báo Ý tháng 7/1914",
+    "ids": [
+      447
+    ],
+    "whole": true
+  },
+  {
+    "name": "After the capture of the Winter Palace 26 October 1917.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_Winter_Palace_26_October_1917.jpg",
+    "author": "Pyotr Novitsky",
+    "license": "Public domain",
+    "terms": "",
+    "id": 354,
+    "caption": "Đám đông trước Cung điện Mùa Đông ở Petrograd sau khi bị chiếm, năm 1917",
+    "ids": [
+      448
+    ]
+  },
+  {
+    "name": "Armistice - Armistice - Arrival of allied leaders in Compiegne Wood where Armistice was discussed. Photo shows the arrival of the Entente leaders in Compiegne Wood where they awaited the arrival of the German tra(...) - NARA - 20807008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Armistice_-_Armistice_-_Arrival_of_allied_leaders_in_Compiegne_Wood_where_Armistice_was_discussed._Photo_shows_the_arrival_of_the_Entente_leaders_in_Compiegne_Wood_where_they_awaited_the_arrival_of_the_German_tra(...)_-_NARA_-_20807008.jpg",
+    "author": "Unknown author Unknown author or not provided",
+    "license": "Public domain",
+    "terms": "",
+    "id": 355,
+    "caption": "Thống chế Foch và sĩ quan Đồng minh bên toa tàu ở Compiègne, năm 1918",
+    "ids": [
+      449
+    ],
+    "whole": true
+  },
+  {
+    "name": "Treaty of Versailles Signing, Hall of Mirrors.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg",
+    "author": "Helen Johns Kirtland (1890-1979) and Lucian Swift Kirtland (died 1965)",
+    "license": "Public domain",
+    "terms": "",
+    "id": 356,
+    "caption": "Lễ ký Hòa ước Versailles trong Phòng Gương, ngày 28/6/1919",
+    "ids": [
+      450
+    ]
+  },
+  {
+    "name": "Depression, Breadlines-long line of people waiting to be fed, New York City - NARA - 196499.tif",
+    "source": "https://commons.wikimedia.org/wiki/File:Depression,_Breadlines-long_line_of_people_waiting_to_be_fed,_New_York_City_-_NARA_-_196499.tif",
+    "author": "Unknown author Unknown author or not provided",
+    "license": "Public domain",
+    "terms": "",
+    "id": 357,
+    "caption": "Hàng người chờ bữa ăn giá rẻ ở New York thời Đại khủng hoảng",
+    "ids": [
+      451
+    ],
+    "whole": true
+  },
+  {
+    "name": "Sukarno reading the proclamation, Bung Karno Penjambung Lidah Rakjat 233.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sukarno_reading_the_proclamation,_Bung_Karno_Penjambung_Lidah_Rakjat_233.jpg",
+    "author": "Uncredited",
+    "license": "Public domain",
+    "terms": "",
+    "id": 360,
+    "caption": "Sukarno đọc Tuyên ngôn Độc lập Indonesia, ngày 17/8/1945",
+    "ids": [
+      453
+    ]
+  },
+  {
+    "name": "Surrender of Japan - USS Missouri.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg",
+    "author": "Army Signal Corps",
+    "license": "Public domain",
+    "terms": "",
+    "id": 361,
+    "caption": "Đoàn Nhật Bản trên tàu USS Missouri dự lễ đầu hàng, ngày 2/9/1945",
+    "ids": [
+      454
+    ]
+  },
+  {
+    "name": "The World during the Conference of San Francisco, 1945.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_World_during_the_Conference_of_San_Francisco,_1945.jpg",
+    "author": "Organizing committee of the United Nations Conference of International Organization",
+    "license": "Public domain",
+    "terms": "",
+    "id": 362,
+    "caption": "Bản đồ các nước dự Hội nghị San Francisco, lập tháng 6/1945",
+    "ids": [
+      455
+    ],
+    "whole": true
+  },
+  {
+    "name": "PM Nehru addresses the nation from the Red Fort on 15 August 1947.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:PM_Nehru_addresses_the_nation_from_the_Red_Fort_on_15_August_1947.jpg",
+    "author": "Unknown author",
+    "license": "Public domain",
+    "terms": "",
+    "id": 363,
+    "caption": "Thủ tướng Nehru nói chuyện trước đám đông từ Pháo đài Đỏ ở Delhi",
+    "ids": [
+      456
+    ]
+  },
+  {
+    "name": "Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Special_Message_to_Congress_on_Greece_and_Turkey_The_Truman_Doctrine.jpg",
+    "author": "Harry S. Truman Library & Museum",
+    "license": "Public domain",
+    "terms": "",
+    "id": 364,
+    "caption": "Tổng thống Truman đọc thông điệp trước Quốc hội Mỹ, tháng 3/1947",
+    "ids": [
+      457
+    ],
+    "whole": true
+  },
+  {
+    "name": "Eleanor Roosevelt UDHR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg",
+    "author": "FDR Presidential Library & Museum",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "id": 365,
+    "caption": "Eleanor Roosevelt cầm bản Tuyên ngôn Quốc tế Nhân quyền, năm 1949",
+    "ids": [
+      458
+    ],
+    "whole": true
+  },
+  {
+    "name": "Kaba Aye Paya 2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Kaba_Aye_Paya_2.JPG",
+    "author": "C1815",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "id": 367,
+    "caption": "Chùa Kaba Aye ở Yangon ngày nay, nơi gắn với Kết tập VI",
+    "ids": [
+      1609
+    ]
+  },
+  {
+    "name": "Apollo 11 Crew.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "terms": "",
+    "id": 369,
+    "caption": "Phi hành đoàn Apollo 11: Armstrong, Collins và Aldrin, năm 1969",
+    "ids": [
+      462
+    ],
+    "whole": true
+  },
+  {
+    "name": "BerlinWall-BrandenburgGate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+    "author": "Sue Ream , photographer (San Francisco, California)",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "id": 370,
+    "caption": "Người dân đứng trên Bức tường Berlin trước Cổng Brandenburg, tháng 11/1989",
+    "ids": [
+      463,
+      432
+    ],
+    "whole": true
+  },
+  {
+    "name": "Bust of Nelson Mandela, National Portrait Gallery, London.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_of_Nelson_Mandela,_National_Portrait_Gallery,_London.jpg",
+    "author": "14GTR",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "id": 372,
+    "caption": "Tượng bán thân Nelson Mandela ngày nay, Phòng tranh Chân dung Quốc gia Anh",
+    "ids": [
+      465
+    ],
+    "whole": true
   }
 ]
