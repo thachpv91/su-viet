@@ -20,6 +20,6 @@ function openAlbum(id,i){
 function periodPhotos(e){
  const items=albumImages(e.id)
  if(!items.length)return e.img==null?'':'<div class="aiPic" style="--x:'+e.img%3*50+'%;--y:'+(e.img>2?100:0)+'%"></div><small>Tranh minh họa AI</small>'
- const cards=items.map((p,i)=>'<figure><button onclick="openAlbum('+e.id+','+i+')" aria-label="Xem ảnh lớn · '+safe(p.caption)+'"><img class="'+(p.artifact||p.file&&!p.place?'artifact':p.file?'':'record')+'" src="'+albumSrc(p,!!p.file)+'" alt=""><span>'+safe(p.caption)+'</span></button>'+mapAnchor(p,true)+'</figure>').join('')
+ const cards=items.map((p,i)=>'<figure><button onclick="openAlbum('+e.id+','+i+')" aria-label="Xem ảnh lớn · '+safe(p.caption)+'"><img class="'+(p.artifact||p.file&&!p.place?'artifact':p.file?'':p.whole?'artifact':'record')+'" src="'+albumSrc(p,!!p.file)+'" alt=""><span>'+safe(p.caption)+'</span></button>'+mapAnchor(p,true)+'</figure>').join('')
  return '<div class="periodPhotos" role="group" aria-label="Hình ảnh liên quan">'+cards+'</div><button class="photoInfo" onclick="openAlbum('+e.id+',0)">'+items.length+' ảnh · Xem ảnh lớn và nguồn</button>'+(e.record.article?.photoNote?'<small>'+safe(e.record.article.photoNote)+'</small>':'')
 }

@@ -29,6 +29,80 @@
 | An Duong Vuong Temple Gate Co Loa.jpg | Julez A. | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_Duong_Vuong_Temple_Gate_Co_Loa.jpg) |
 | Chi Lăng 2.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chi_L%C4%83ng_2.jpg) |
 | ChuaKeo.jpg | Casablanca1911 | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:ChuaKeo.jpg) |
+| Hiem cave, Hoabinhian.jpg | Mirosław MASOJĆ, Hai Dang LE, Tomasz GRALAK, Grzegorz MICHALEC, Karina APOLINARSKA, Monika BADURA, Marzena CENDROWSKA... | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hiem_cave,_Hoabinhian.jpg) |
+| Tuong Ly Thuong Kiet, DNQT.jpg | Tân | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tuong_Ly_Thuong_Kiet,_DNQT.jpg) |
+| Phong cảnh núi Yên Tử.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Phong_c%E1%BA%A3nh_n%C3%BAi_Y%C3%AAn_T%E1%BB%AD.jpg) |
+| Bình Ngô đại cáo 平吳大誥.png | Nguyễn Trãi | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%C3%ACnh_Ng%C3%B4_%C4%91%E1%BA%A1i_c%C3%A1o_%E5%B9%B3%E5%90%B3%E5%A4%A7%E8%AA%A5.png) |
+| Statue of Nguyen Trai.jpg | vi:User:NHHP | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Statue_of_Nguyen_Trai.jpg) |
+| Cảnh triều đình nhà Lê trung hưng năm 1684-1685.png | Samuel Baron. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%E1%BA%A3nh_tri%E1%BB%81u_%C4%91%C3%ACnh_nh%C3%A0_L%C3%AA_trung_h%C6%B0ng_n%C4%83m_1684-1685.png) |
+| Chùa Thiên Mụ - Huế (2024) - img 09.jpg | Chainwit. | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Thi%C3%AAn_M%E1%BB%A5_-_Hu%E1%BA%BF_(2024)_-_img_09.jpg) |
+| Dictionarium Annamiticum Lusitanum et Latinum.jpg | Alexandre de Rhodes | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dictionarium_Annamiticum_Lusitanum_et_Latinum.jpg) |
+| Đền thờ Nguyễn Hữu Cảnh tại Cù lao Phố.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_H%E1%BB%AFu_C%E1%BA%A3nh_t%E1%BA%A1i_C%C3%B9_lao_Ph%E1%BB%91.jpg) |
+| Phủ biên tạp lục (q.01)-0709-01-001.jpg | Lê Quý Đôn (1726–1784) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ph%E1%BB%A7_bi%C3%AAn_t%E1%BA%A1p_l%E1%BB%A5c_(q.01)-0709-01-001.jpg) |
+| Nhà Tây Sơn, dấu ấn.JPG | Nguyễn Thanh Quang | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nh%C3%A0_T%C3%A2y_S%C6%A1n,_d%E1%BA%A5u_%E1%BA%A5n.JPG) |
+| Lăng vua Gia Long 5.JPG | LÊ TẤN LỘC | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Gia_Long_5.JPG) |
+| Đặt quốc hiệu Việt Nam năm Gia Long thứ 3 (1804) - Đại Nam thực lục, Đệ nhất kỷ, quyển XXIII.jpg | The imperial government of the Nguyễn Dynasty. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%B7t_qu%E1%BB%91c_hi%E1%BB%87u_Vi%E1%BB%87t_Nam_n%C4%83m_Gia_Long_th%E1%BB%A9_3_(1804)_-_%C4%90%E1%BA%A1i_Nam_th%E1%BB%B1c_l%E1%BB%A5c,_%C4%90%E1%BB%87_nh%E1%BA%A5t_k%E1%BB%B7,_quy%E1%BB%83n_XXIII.jpg) |
+| Kim Vân Kiều tân truyện.jpg | Nôm Foundation | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kim_V%C3%A2n_Ki%E1%BB%81u_t%C3%A2n_truy%E1%BB%87n.jpg) |
+| Đại Nam Thực Lục chính biên concerning the Hoàng Sa archipelago 08.jpg | The imperial government of the Nguyễn Dynasty. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A1i_Nam_Th%E1%BB%B1c_L%E1%BB%A5c_ch%C3%ADnh_bi%C3%AAn_concerning_the_Ho%C3%A0ng_Sa_archipelago_08.jpg) |
+| Portrait of Regent Tôn Thất Thuyết.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Regent_T%C3%B4n_Th%E1%BA%A5t_Thuy%E1%BA%BFt.jpg) |
+| Lăng vua Thiệu Trị 3.JPG | LÊ TẤN LỘC | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_vua_Thi%E1%BB%87u_Tr%E1%BB%8B_3.JPG) |
+| Lăng Tự Đức - NKS.jpg | NKSTTSSHNVN | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_T%E1%BB%B1_%C4%90%E1%BB%A9c_-_NKS.jpg) |
+| Tượng Phan Đình Phùng.jpg | Thuydaonguyen | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_Phan_%C4%90%C3%ACnh_Ph%C3%B9ng.jpg) |
+| Lăng Nguyễn Đình Chiểu.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_Nguy%E1%BB%85n_%C4%90%C3%ACnh_Chi%E1%BB%83u.jpg) |
+| PHAN-THAN-GIAN, ANCIEN GOUVERNEUR DES PROVINCES OUEST DE L'ANCIENNE COCHINCHINE.jpg | L. Ruffier | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PHAN-THAN-GIAN,_ANCIEN_GOUVERNEUR_DES_PROVINCES_OUEST_DE_L%27ANCIENNE_COCHINCHINE.jpg) |
+| Đền và mộ Trương Định.JPG | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_v%C3%A0_m%E1%BB%99_Tr%C6%B0%C6%A1ng_%C4%90%E1%BB%8Bnh.JPG) |
+| Bản sao Trang cuối của Hiệp ước Patenôtre (6-6-1884) có chữ ký của Patenôtre - đại diện nước Pháp và các quan đại thần Đại Nam Nguyễn Văn Tường, Phạm Thận Duật và Tôn Thất Phan.jpg | Jules Patenôtre des Noyers (20 April 1845 – 26 December 1925). | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_sao_Trang_cu%E1%BB%91i_c%E1%BB%A7a_Hi%E1%BB%87p_%C6%B0%E1%BB%9Bc_Paten%C3%B4tre_(6-6-1884)_c%C3%B3_ch%E1%BB%AF_k%C3%BD_c%E1%BB%A7a_Paten%C3%B4tre_-_%C4%91%E1%BA%A1i_di%E1%BB%87n_n%C6%B0%E1%BB%9Bc_Ph%C3%A1p_v%C3%A0_c%C3%A1c_quan_%C4%91%E1%BA%A1i_th%E1%BA%A7n_%C4%90%E1%BA%A1i_Nam_Nguy%E1%BB%85n_V%C4%83n_T%C6%B0%E1%BB%9Dng,_Ph%E1%BA%A1m_Th%E1%BA%ADn_Du%E1%BA%ADt_v%C3%A0_T%C3%B4n_Th%E1%BA%A5t_Phan.jpg) |
+| Mausoleum of Emperor Dong Khanh (Hue) - Lăng Đồng Khánh (2024 July) - img 06.jpg | Chainwit. | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mausoleum_of_Emperor_Dong_Khanh_(Hue)_-_L%C4%83ng_%C4%90%E1%BB%93ng_Kh%C3%A1nh_(2024_July)_-_img_06.jpg) |
+| Long-bien-bridge-3371615.jpg | Quangpraha | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Long-bien-bridge-3371615.jpg) |
+| Quoc Hoc main building (side) (7165969089).jpg | Francisco Anzola | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quoc_Hoc_main_building_(side)_(7165969089).jpg) |
+| Trường Dục Thanh.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_D%E1%BB%A5c_Thanh.jpg) |
+| Lăng Khải Định - NKS.jpg | NKSTTSSHNVN | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh_-_NKS.jpg) |
+| Congrès de Tours - vue générale de la salle.jpg | Agence de presse Meurisse | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Congr%C3%A8s_de_Tours_-_vue_g%C3%A9n%C3%A9rale_de_la_salle.jpg) |
+| Nguyen Aïn Nuä'C (Ho-Chi-Minh), délégué indochinois, Congrès communiste de Marseille, 1921, Meurisse, BNF Gallica.jpg | Agence de presse Meurisse | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nguyen_A%C3%AFn_Nu%C3%A4%27C_(Ho-Chi-Minh),_d%C3%A9l%C3%A9gu%C3%A9_indochinois,_Congr%C3%A8s_communiste_de_Marseille,_1921,_Meurisse,_BNF_Gallica.jpg) |
+| Civilisation supériours.png | Ho Chi Minh | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Civilisation_sup%C3%A9riours.png) |
+| Guangzhou Yuenan Qingnian Zhengzhi Xunlianban ji Yuenan Qingnian Geming Tongzhihui Jiuzhi 2019.03.08 16-30-19.jpg | Zhangzhugang | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guangzhou_Yuenan_Qingnian_Zhengzhi_Xunlianban_ji_Yuenan_Qingnian_Geming_Tongzhihui_Jiuzhi_2019.03.08_16-30-19.jpg) |
+| Le Procès de la Colonisation Française.jpg | The original uploader was Lưu Ly at Vietnamese Wikipedia . | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Proc%C3%A8s_de_la_Colonisation_Fran%C3%A7aise.jpg) |
+| Duong Kach Menh (Original).jpg | Hoangkid | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duong_Kach_Menh_(Original).jpg) |
+| House HoChiMinh stayed@NakhonPhanom.jpg | BacLuong at Vietnamese Wikipedia | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:House_HoChiMinh_stayed@NakhonPhanom.jpg) |
+| Hall E Victoria Prison HK.jpg | Yuyu | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hall_E_Victoria_Prison_HK.jpg) |
+| Guilin Office of the Eighth Route Army 01.jpg | 桂段 | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guilin_Office_of_the_Eighth_Route_Army_01.jpg) |
+| Cốc Bó.jpg | [Tycho] talk , http://shansov.net | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%E1%BB%91c_B%C3%B3.jpg) |
+| Trường Hà, Hà Quảng, Cao Bằng, Vietnam - panoramio.jpg | trungydang | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tr%C6%B0%E1%BB%9Dng_H%C3%A0,_H%C3%A0_Qu%E1%BA%A3ng,_Cao_B%E1%BA%B1ng,_Vietnam_-_panoramio.jpg) |
+| Tờ cuối tập thơ Nhật ký trong tù.jpg | 7ieulong | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%E1%BB%9D_cu%E1%BB%91i_t%E1%BA%ADp_th%C6%A1_Nh%E1%BA%ADt_k%C3%BD_trong_t%C3%B9.jpg) |
+| Ho Chi Minh's prison diary in 2016.jpg | Cookie Nguyen | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_prison_diary_in_2016.jpg) |
+| Ho Chi Minh and Vo Nguyen Giap (1945).jpg | An Ninh Võ | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_and_Vo_Nguyen_Giap_(1945).jpg) |
+| Chỉ thị thành lập Đội Việt Nam Tuyên truyền Giải phóng quân.jpg | Hồ Chí Minh | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ch%E1%BB%89_th%E1%BB%8B_th%C3%A0nh_l%E1%BA%ADp_%C4%90%E1%BB%99i_Vi%E1%BB%87t_Nam_Tuy%C3%AAn_truy%E1%BB%81n_Gi%E1%BA%A3i_ph%C3%B3ng_qu%C3%A2n.jpg) |
+| French retreat to China.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:French_retreat_to_China.jpg) |
+| Hanoi, Vietnam, Ba Dinh Square.jpg | Vyacheslav Argenberg | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hanoi,_Vietnam,_Ba_Dinh_Square.jpg) |
+| Đình Tân Trào.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%C3%ACnh_T%C3%A2n_Tr%C3%A0o.jpg) |
+| Quốc hội VNDCCH khóa I.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qu%E1%BB%91c_h%E1%BB%99i_VNDCCH_kh%C3%B3a_I.jpg) |
+| Oct2025. Hanoi 1946 War Statue, Hanoi, Vietnam 04.jpg | Ridiculopathy | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oct2025._Hanoi_1946_War_Statue,_Hanoi,_Vietnam_04.jpg) |
+| TruongChinh1955.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TruongChinh1955.jpg) |
+| Mr. Vo Nguyen Giap.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mr._Vo_Nguyen_Giap.jpg) |
+| Ho Chi Minh in Dong Khe, 1950.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_in_Dong_Khe,_1950.jpg) |
+| The Victory Monument of Dien Bien Phu (far).jpg | Ioe2015 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Victory_Monument_of_Dien_Bien_Phu_(far).jpg) |
+| Pham Van Dong president van Noord Vietnam , kop, Bestanddeelnr 925-5159.jpg | Fotograaf Onbekend / Anefo | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pham_Van_Dong_president_van_Noord_Vietnam_,_kop,_Bestanddeelnr_925-5159.jpg) |
+| Đền Hùng, đền Hạ.jpg | Thang Nguyen from Nottingham, United Kingdom | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng,_%C4%91%E1%BB%81n_H%E1%BA%A1.jpg) |
+| Ho Chi Minh's Stilt House, Hanoi (2) (24622695398).jpg | Richard Mortel from Riyadh, Saudi Arabia | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_Stilt_House,_Hanoi_(2)_(24622695398).jpg) |
+| Bike used in the Ho Chi Minh Trail.jpg | Gabichan2020 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bike_used_in_the_Ho_Chi_Minh_Trail.jpg) |
+| Cầu Hiền Lương, Quảng Trị.jpeg | Linhcandng | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Hi%E1%BB%81n_L%C6%B0%C6%A1ng,_Qu%E1%BA%A3ng_Tr%E1%BB%8B.jpeg) |
+| Đền thờ Nguyễn Thị Định.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_th%E1%BB%9D_Nguy%E1%BB%85n_Th%E1%BB%8B_%C4%90%E1%BB%8Bnh.jpg) |
+| Đền Hùng.JPG | Hoangvantoanajc | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng.JPG) |
+| Ho Chi Minh's will 1969 handwriting version correcting the opening.png | Ho Chi Minh | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh%27s_will_1969_handwriting_version_correcting_the_opening.png) |
+| Tượng đài Tết Mậu Thân ở Mỹ Tho.jpg | Kwozyn | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:T%C6%B0%E1%BB%A3ng_%C4%91%C3%A0i_T%E1%BA%BFt_M%E1%BA%ADu_Th%C3%A2n_%E1%BB%9F_M%E1%BB%B9_Tho.jpg) |
+| Nga Ba Dong Loc.jpg | Khoitran1957 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nga_Ba_Dong_Loc.jpg) |
+| Lăng CT Hồ Chí Minh.jpg | Bùi Thụy Đào Nguyên | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:L%C4%83ng_CT_H%E1%BB%93_Ch%C3%AD_Minh.jpg) |
+| Vietnam peace agreement signing.jpg | Robert LeRoy Knudsen | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vietnam_peace_agreement_signing.jpg) |
+| Hoang Sa Exhibition House, Da Nang.jpeg | Linhcandng | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hoang_Sa_Exhibition_House,_Da_Nang.jpeg) |
+| Ba Đình Hall 1.jpg | Hector Garcia | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ba_%C4%90%C3%ACnh_Hall_1.jpg) |
+| Headquarters of the United Nations, New York City, 20231001 1103 1006.jpg | Jakub Hałun | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Headquarters_of_the_United_Nations,_New_York_City,_20231001_1103_1006.jpg) |
+| Tem phiếu thời bao cấp.jpg | Myra Siason | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tem_phi%E1%BA%BFu_th%E1%BB%9Di_bao_c%E1%BA%A5p.jpg) |
+| Grave of Nguyen Van Linh.jpg | Lee Gok Da | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Grave_of_Nguyen_Van_Linh.jpg) |
+| Gac Ma Fallen Soldiers Memorial, Front 01.jpg | Vinhtantran | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gac_Ma_Fallen_Soldiers_Memorial,_Front_01.jpg) |
+| Hue Vietnam Citadel-of-Huế-01.jpg | CEphoto, Uwe Aranas | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hue_Vietnam_Citadel-of-Hu%E1%BA%BF-01.jpg) |
+| Flags of ASEAN Nations fly by Saigon River.jpg | Nat4Eben | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flags_of_ASEAN_Nations_fly_by_Saigon_River.jpg) |
+| Những người nhạc công Nhã Nhạc An Nam mặc trang phục lễ hội.jpg | Unknown author | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nh%E1%BB%AFng_ng%C6%B0%E1%BB%9Di_nh%E1%BA%A1c_c%C3%B4ng_Nh%C3%A3_Nh%E1%BA%A1c_An_Nam_m%E1%BA%B7c_trang_ph%E1%BB%A5c_l%E1%BB%85_h%E1%BB%99i.jpg) |
+| Funeral of Vo Nguyen Giap 5.JPG | Hungda | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Funeral_of_Vo_Nguyen_Giap_5.JPG) |
 
 ## Bản đồ nền
 
