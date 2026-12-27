@@ -63,7 +63,7 @@ function find(value){
   for(const e of searchRecords){
    if(normalizeSearch(e.t).includes(q))titles.push(e)
    else if(normalizeSearch([stamp(e),names[e.r],e.record.work?.author,
-    ...(e.record.undatedWorks||[]).flatMap(w=>[w.title,w.author])].join(' ')).includes(q))other.push(e)
+    ...(e.record.undatedWorks||[]).flatMap(w=>[w.title,w.author]),...legendsOf(e).map(w=>w.title)].join(' ')).includes(q))other.push(e)
   }
   results.innerHTML=group('Theo tên',titles)+group('Liên quan',other)
  }

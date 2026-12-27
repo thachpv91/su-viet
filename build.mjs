@@ -42,6 +42,7 @@ for(const r of records){
  assert(r.image==null||[0,1,2,3,4,5].includes(r.image))
  assert(r.title&&r.summary)
  for(const source of r.sources??[])url(source.url)
+ for(const id of r.legends??[])assert(works[id]?.kind==='Truyền thuyết'&&works[id].meaning&&works[id].fact&&(works[id].story??[]).every(p=>p.text),id)
  for(const w of [r.work,...r.undatedWorks??[]].filter(Boolean)){
   assert(w.title&&w.author)
   if(w.url)url(w.url)

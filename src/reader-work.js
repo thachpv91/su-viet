@@ -72,3 +72,26 @@ function periodWorks(e,reader=false){
  return list.map(j=>j.record.work?workCard(j.record.work,{from:j.id,reader}):plain(j)).join('')+
   (undated.length?'<p>Chưa gắn năm sáng tác</p>'+undated.map(w=>workCard(w,{reader})).join(''):'')
 }
+// Truyền thuyết không có năm xác thực nên chỉ nằm trong trang thời kỳ, không đặt lên trục.
+const legendsOf=e=>(e.record.legends||[]).map(id=>pack.works[id]).filter(Boolean)
+function legendList(e){
+ const list=legendsOf(e)
+ if(!list.length)return ''
+ return '<p class="taleNote">Đây là chuyện kể dân gian, được chép vào sách nhiều thế kỷ sau. Truyện cho biết người xưa nghĩ gì về buổi đầu dựng nước, không phải là sự kiện đã được xác nhận, nên không đặt lên trục năm.</p>'+
+  list.map(w=>'<details class="work tale"><summary><b>'+safe(w.title)+'</b><small>'+safe(w.byline)+(w.status==='draft'?' · Chờ thẩm định':'')+'</small></summary>'+
+   '<div class="taleShort">'+(w.story?'<h4>Tóm tắt</h4>':'')+w.parts.map(p=>'<p>'+safe(p.text)+'</p>').join('')+'</div>'+
+   (w.story?'<details class="taleFull"><summary><span>Xem đầy đủ</span><span>Thu về tóm tắt</span></summary>'+w.story.map(p=>(p.title?'<h4>'+safe(p.title)+'</h4>':'')+'<p>'+safe(p.text)+'</p>').join('')+'</details>':'')+
+   (w.full?.length?'<p class="taleMore">Đọc thêm bản kể khác: '+w.full.map(s=>'<a href="'+safe(s.url)+'" target="_blank" rel="noopener">'+safe(s.label)+' ↗</a>').join(' · ')+'</p>':'')+
+   '<div class="taleInfo"><p><b>Ý nghĩa và dấu vết ngày nay.</b> '+safe(w.meaning)+'</p><p><b>Sách xưa chép thế nào.</b> '+safe(w.fact)+'</p>'+
+   (w.words?.length?'<p>'+w.words.map(x=>'<b>'+safe(x.word)+'</b>: '+safe(x.meaning)).join(' ')+'</p>':'')+
+   '<p class="credit">'+safe(w.credit)+'<br>Nguồn: '+w.sources.map(s=>'<a href="'+safe(s.url)+'" target="_blank" rel="noopener">'+safe(s.label)+' ↗</a>').join(' · ')+'</p></div></details>').join('')
+}
+function legendButton(e){
+ const n=legendsOf(e).length
+ return n?'<button class="box topicBtn toTales">Đọc '+n+' truyền thuyết thời này ↓</button>':''
+}
+function goTales(root){
+ const box=root.querySelector('.tale').parentElement.closest('details,section')
+ if(box.localName==='details')box.open=true
+ box.scrollIntoView({block:'start'})
+}

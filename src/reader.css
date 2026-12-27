@@ -84,3 +84,7 @@ article sup a{font-size:12px;text-decoration:none}
 .work .readWork{margin-top:6px}.work .readWork>summary{padding:8px 0;color:var(--red);cursor:pointer}
 .work .workText{margin:6px 0 0}.workText .fullText{display:inline-block;margin:4px 0 8px;font-weight:bold}
 .readWork .workText h3{display:none}
+.tale>summary{cursor:pointer;padding:4px 0;line-height:1.4}.tale>summary b{font-size:18px}.tale>summary small{display:block;color:#5d5340;margin-top:2px}
+.tale[open]>summary{margin-bottom:10px}.taleNote{color:#5d5340}.taleInfo{border-top:1px solid #ddd2bb;margin-top:16px;padding-top:12px}
+.taleNote,.taleInfo p{font:15px/1.55 Arial,sans-serif}.taleInfo .credit{font-size:13px;color:#5d5340}
+.toTales{padding:9px 16px;border:1px solid currentColor;border-radius:8px;background:none;color:#8f3322;font:bold 15px Arial,sans-serif;cursor:pointer}.taleFull>summary{display:inline-block;cursor:pointer;list-style:none;padding:9px 16px;margin:4px 0 10px;border:1px solid currentColor;border-radius:8px;color:#8f3322;font:bold 15px Arial,sans-serif}.taleFull>summary::-webkit-details-marker{display:none}.taleFull:not([open])>summary span+span,.taleFull[open]>summary span:first-child{display:none}.tale:has(.taleFull[open]) .taleShort{display:none}.tale h4{margin:16px 0 4px;font-size:17px;line-height:1.35}
