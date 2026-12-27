@@ -35,11 +35,13 @@ READER_RULER
 READER_GALLERY
 READER_MAP
 READER_WORK
+READER_VIDEO
 
 function openReader(id,story=false,section=-1){
  readerDialog.dataset.record=String(id)
  readerDialog.dataset.story=story?'1':'0'
  closeReader()
+ stopVideo()
  const e=db[id],r=e.record,c=r.campaign
  const periods=db.filter(x=>x.r===e.r&&x.type==='Giai đoạn').sort((a,b)=>a.a-b.a)
  const context=periodOf(e)
@@ -114,6 +116,7 @@ function openReader(id,story=false,section=-1){
  if(!story&&!article&&(e.type==='Giai đoạn'||e.type==='Vua')){
   for(const [title,group] of within(e))add(title,jumpList(group))
  }
+ add('Video',videoBox(e))
  add('Mục liên quan',readerLinks(e))
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
  const range=c?.span.match(/^(\d+)–(\d+)$/)

@@ -90,6 +90,26 @@ if(existsSync('data/articles')){
  }
 }
 linkRecords(data.records)
+// Video chỉ lấy từ kênh trong danh sách. Video nháp chỉ hiện ở draft.html.
+{
+ const {schemaVersion,channels,videos}=JSON.parse(readFileSync('data/videos.json','utf8'))
+ assert.equal(schemaVersion,1)
+ assert.equal(new Set(videos.map(v=>v.recordId+' '+v.id)).size,videos.length,'Video trùng')
+ for(const v of videos){
+  assert(/^[\w-]{11}$/.test(v.id)&&v.title,v.id)
+  assert(Object.hasOwn(channels,v.channelId),v.id+': kênh chưa được duyệt')
+  assert(ids.has(v.recordId),v.id)
+  assert(['Tư liệu','Phim tài liệu','Phóng sự','Bài giảng','Phim truyện'].includes(v.label),v.id)
+  assert(['draft','published'].includes(v.status),v.id)
+  assert(Number.isInteger(v.start)&&Number.isInteger(v.end)&&v.start>=0&&v.start<v.end&&v.end<=v.duration,v.id)
+  assert(/^\d{4}-\d\d-\d\d$/.test(v.checked),v.id)
+  if(v.status==='draft'&&!preview)continue
+  const record=data.records.find(r=>r.id===v.recordId)
+  if(!record)continue
+  const {id,title,start,end,label,note,status}=v
+  ;(record.videos??=[]).push({id,title,start,end,label,note,status,channel:channels[v.channelId].name})
+ }
+}
 data.works=works
 data.notes=JSON.parse(readFileSync('data/ghi-chu.json','utf8')).notes
 for(const n of data.notes){
@@ -153,6 +173,7 @@ const html=readFileSync('src/template.html','utf8')
    .replace('READER_GALLERY',()=>readFileSync('src/reader-gallery.js','utf8'))
    .replace('READER_MAP',()=>readFileSync('src/reader-map.js','utf8').trim())
    .replace('READER_WORK',()=>readFileSync('src/reader-work.js','utf8').trim())
+   .replace('READER_VIDEO',()=>readFileSync('src/reader-video.js','utf8').trim())
    .replace('READER_STYLE',()=>JSON.stringify(readFileSync('src/reader.css','utf8')+pageStyle))
    .replace('READER_RULER',()=>readFileSync('src/reader-ruler.js','utf8')))
  .replace('DEPTH_JS',()=>readFileSync('src/depth.js','utf8')
