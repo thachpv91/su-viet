@@ -824,7 +824,7 @@ function comparison(){
  const kindIcon=isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':/trận|chiến|thất bại|tấn công|sụp đổ/i.test(e.t)?'swords':/biển|Caribe/.test(e.t)?'ship':/chương|thư|Chiếu/.test(e.t)?'scroll':e.type==='Văn hóa'||e.type==='Nghệ thuật'?'vn':'flag')
  const image=thumb(e),active=e.a===year,offset=limit(p-l,12,cw-12)
  html+='<svg class="connector" style="top:'+lineY+'px;height:'+(top-lineY)+'px"><path d="M'+p+' 0 L'+(l+offset)+' '+(top-lineY)+'"/></svg><i class="pinpoint '+(active?'on':'')+'" style="left:'+p+'px;top:'+lineY+'px"></i>'
- html+='<button data-ids="'+e.id+'" onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+'" class="entry '+(tall?'tall ':'')+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px'+(tall?';height:'+cardHeight+'px':'')+'">'+(image||'<i>'+kindIcon+'</i>')+'<span><small>'+stamp(e)+'</small><b>'+e.t+'</b></span>'+(tall?'<em style="-webkit-line-clamp:'+Math.floor((cardHeight-82)/18)+'">'+e.d+'</em>':'')+'</button>'
+ html+='<button data-ids="'+e.id+'" onclick="pickEvent('+e.id+')" title="'+e.t+' · '+stamp(e)+(e.record.videos?' · Có video':'')+'" class="entry '+(tall?'tall ':'')+(active?'highlight ':'')+kind(e)+'" style="left:'+l+'px;top:'+top+'px;width:'+cw+'px'+(tall?';height:'+cardHeight+'px':'')+'">'+(image||'<i>'+kindIcon+'</i>')+'<span><small><span>'+stamp(e)+videoMark(e)+'</span></small><b>'+e.t+'</b></span>'+(tall?'<em style="-webkit-line-clamp:'+Math.floor((cardHeight-82)/18)+'">'+e.d+'</em>':'')+'</button>'
  })
  let activePhase=data.find(e=>e.type==='Giai đoạn'&&containsYear(e,year))
  const near=!chosen.length&&db.filter(e=>onLine(e,r)&&e.a===e.b&&!e.record.briefReign&&(cat?e.type===cat:r===6||r===5||r===giapLine||e.type==='Sự kiện')&&(e.a<start||e.a>end)).sort((a,b)=>Math.abs(a.a-year)-Math.abs(b.a-year))[0]
@@ -863,7 +863,7 @@ function moreLines(data,pts,chosen,w,span){
  if(span<=150&&extra.length&&(!compact||cat)){
  let additions=extra.sort((a,b)=>Number(linkMap().has(b.id))-Number(linkMap().has(a.id))||a.a-b.a)
  if(span>30)additions=additions.filter(e=>e.type==='Nhân vật'||e.type==='Sự kiện'||cat)
- if(additions.length)lines.push('<div class="stripList"><strong>Cùng thời</strong>'+additions.map(e=>'<button data-ids="'+e.id+'" onclick="pickEvent('+e.id+')" class="'+kind(e)+'">'+(isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':e.type==='Sự kiện'?'flag':'scroll'))+e.t+' <small>'+stamp(e)+'</small></button>').join('')+'</div>')
+ if(additions.length)lines.push('<div class="stripList"><strong>Cùng thời</strong>'+additions.map(e=>'<button data-ids="'+e.id+'" onclick="pickEvent('+e.id+')" class="'+kind(e)+'">'+(isBook(e)?bookMark:icon(e.type==='Nhân vật'?'person':e.type==='Sự kiện'?'flag':'scroll'))+e.t+' <small>'+stamp(e)+videoMark(e)+'</small></button>').join('')+'</div>')
  }
  if(span<=30&&!compact&&!cat){
  const ids=new Set(data.map(e=>e.id))
@@ -982,7 +982,7 @@ function relatedCards(e,period,events,other){
  if(linked.size)list=[e,...[...linked.keys()].map(id=>db[id]),...list.filter(j=>j!==e&&!linked.has(j.id))]
  $('dock').hidden=false
  $('caption').textContent=solo()&&rows[0]===giapLine&&isGiap(e)?names[giapLine]:solo()&&rows[0]===6&&onLine(e,6)?names[6]:solo()&&rows[0]===5&&faith(e)?'Phật giáo · 24 mốc':topic(e)?'Theravāda · 15 mốc':'Liên quan · '+focus.t
- deck.innerHTML=list.map(j=>`<button data-ids="${j.id}" class="${kind(j)} ${j===e?'selected':''} ${linked.has(j.id)?'linked '+linkTone(linked.get(j.id)):''}" onclick="jump(${j.id})">${chip(j)||'<span class="tile">'+icon(j.r?'world':j.type==='Giai đoạn'?'vn':'time')+'</span>'}<b><small>${stamp(j)} · ${linked.has(j.id)?'<em class="linkTag">'+linked.get(j.id)+'</em>':names[j.r]}</small>${j.t}</b></button>`).join('')
+ deck.innerHTML=list.map(j=>`<button data-ids="${j.id}" class="${kind(j)} ${j===e?'selected':''} ${linked.has(j.id)?'linked '+linkTone(linked.get(j.id)):''}" onclick="jump(${j.id})">${chip(j)||'<span class="tile">'+icon(j.r?'world':j.type==='Giai đoạn'?'vn':'time')+'</span>'}<b><small>${stamp(j)}${videoMark(j)} · ${linked.has(j.id)?'<em class="linkTag">'+linked.get(j.id)+'</em>':names[j.r]}</small>${j.t}</b></button>`).join('')
  let current=deck.querySelector('.selected')
  if(current)deck.scrollLeft=current.offsetLeft-deck.offsetLeft-(deck.clientWidth-current.offsetWidth)/2
  else deck.scrollLeft=0
@@ -1173,7 +1173,7 @@ function course(){
 }
 function dates(){show('Chọn thời kỳ','<button class="box primary" onclick="course()">Học theo chủ đề</button><p></p>'+eraButtons('preset')+`<form onsubmit="event.preventDefault();if(!+this.a.value||!+this.b.value){$('yearError').textContent='Không có năm 0.';return}gotoYears(+this.a.value,+this.b.value)"><p>Nhập số âm cho năm trước Công nguyên, ví dụ −208. Chọn ít nhất 5 năm.</p>Từ năm<input name="a" type="number" required min="${MIN}" max="${MAX-5}" value="${start}" oninput="this.form.b.min=+this.value+5">Đến năm<input name="b" type="number" required min="${start+5}" max="${MAX}" value="${end}"><span id="yearError"></span><button class="primary box">Áp dụng</button></form>`)}
 const stamp=e=>e.record.dateLabel?safe(e.record.dateLabel):(e.record.approximate?'≈ ':'')+fmt(e.a)+(e.a===e.b?'':'–'+(e.record.ongoing?'nay':fmt(e.b)))
-function items(a){return a.map(e=>`<button class="item ${kind(e)}" onclick="jump(${e.id})"><span>${isBook(e)?bookMark:""}${e.t}<br><small>${names[e.r]} · ${e.type}</small></span>${stamp(e)}</button>`).join('')||'<p>Chưa có mục nào.</p>'}
+function items(a){return a.map(e=>`<button class="item ${kind(e)}" onclick="jump(${e.id})"><span>${isBook(e)?bookMark:""}${e.t}<br><small>${names[e.r]} · ${e.type}${videoMark(e)}</small></span>${stamp(e)}</button>`).join('')||'<p>Chưa có mục nào.</p>'}
 function saved(){show('Đã lưu',items(marks.map(i=>db[i]).filter(Boolean)))}
 function save(i){marks=marks.includes(i)?marks.filter(j=>j!==i):marks.concat(i);try{localStorage.suviet=JSON.stringify(marks)}catch{}$('bookmark').innerHTML=icon('save')+(marks.includes(i)?'Đã lưu':'Lưu')}
 function locate(i){let e=db[i];if(!rows.includes(lineFor(e)))rows.push(e.r);year=e.a;cat='';modal.close();e.a===e.b?set(year-20,year+20):set(e.a,e.b);if(innerWidth<=800)side.style.height='145px';$('lanes').scrollTop=0}
@@ -1202,7 +1202,7 @@ let pick=types=>{let a=events.filter(j=>types.includes(j.type));return a.length?
 const short=shortArticle(e)?e.record.article:null
 let reading=(short||e.record).sources?.map(({label,url},n)=>`<a href="${safe(url)}" target="_blank" rel="noopener">${short?'['+(n+1)+'] ':''}${safe(label)} ↗<br><small>${safe(new URL(url).hostname)}</small></a>`).join('')
 article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[e.r]} · ${stamp(e)} · ${e.type}</small>${photoStrip(e)}<div class="actions"><button class="box primary" onclick="locate(${i})">${range?'Phóng vào giai đoạn':'Xem trên trục năm'}</button><button class="box" id="bookmark" onclick="save(${i})">${icon('save')}${marks.includes(i)?'Đã lưu':'Lưu'}</button><button class="suggest" onclick="openReader(${i},${e.type==='Giai đoạn'})">Đọc toàn trang</button><button class="suggest" onclick="feedbackFor(${i})">Góp ý bài này</button></div><div class="ruler"></div><div class="panelBody"><div class="panelMain">`+
-(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work&&!workInArticle(e.record)?workCard(e.record.work,{open:true}):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+
+(e.r===0&&houses.some(h=>h.id===i||h.ids.includes(i))?'<button class="box topicBtn" onclick="houseIndex()">Triều đại và các đời vua</button>':'')+linkSection(e)+hcmLinks(i)+giapLinks(e)+hoContext(i)+subject(e)+relatedMaps(e)+ties(e)+(e.record.work&&!workInArticle(e.record)?workCard(e.record.work,{open:true}):'')+(e.record.article?group('Tổng quan',articleLead(e)+profile(e),true)+(short?articleSections(short).map(({title,body})=>group(title,body,true)).join(''):''):group('Tổng quan',text(e.d)+profile(e)+(e.record.approximate?'<small>Niên đại gần đúng, dùng để định vị trên trục năm.</small>':''),true)+group('Diễn biến',campaignSteps(e),true))+group('Video',videoBox(e),true)+
 (e.type==='Giai đoạn'?
  group('Sự kiện chính',text(safe(info.events))+events.filter(major).map(j=>`<button class="chapter" onclick="jump(${j.id})"><strong>${stamp(j)} · ${j.t}</strong>${j.d}</button>`).join(''),true)+
  group('Chính trị và văn hóa',text(safe(info.politics))+pick(['Văn hóa','Nghệ thuật']))+

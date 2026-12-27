@@ -35,11 +35,13 @@ READER_RULER
 READER_GALLERY
 READER_MAP
 READER_WORK
+READER_VIDEO
 
 function openReader(id,story=false,section=-1){
  readerDialog.dataset.record=String(id)
  readerDialog.dataset.story=story?'1':'0'
  closeReader()
+ stopVideo()
  const e=db[id],r=e.record,c=r.campaign
  const periods=db.filter(x=>x.r===e.r&&x.type==='Giai đoạn').sort((a,b)=>a.a-b.a)
  const context=periodOf(e)
@@ -114,6 +116,7 @@ function openReader(id,story=false,section=-1){
  if(!story&&!article&&(e.type==='Giai đoạn'||e.type==='Vua')){
   for(const [title,group] of within(e))add(title,jumpList(group))
  }
+ add('Video',videoBox(e))
  add('Mục liên quan',readerLinks(e))
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
  const range=c?.span.match(/^(\d+)–(\d+)$/)
@@ -122,7 +125,7 @@ function openReader(id,story=false,section=-1){
  readerDialog.innerHTML=`<header><button autofocus class="back">‹ Quay lại</button><a target="_blank" rel="noopener" href="https://github.com/thachpv91/su-viet/blob/HEAD/CONTRIBUTING.md">Hướng dẫn góp bài qua PR ↗</a></header>
  <main><div class="ruler"></div>
  <div class="intro"><div class="label">${safe(names[e.r])} / ${e.type}${article?(article.status==='draft'?' · Bản nháp · Chờ thẩm định':''):r.status==='sample'?' · Dữ liệu mẫu':r.status==='draft'?' · Bản nháp':''}</div>
- <h1 id="readerTitle" class="pageTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}</div>
+ <h1 id="readerTitle" class="pageTitle">${article?.title?safe(article.title):e.t}</h1>${story&&!article?weave(r.summary):para(article?.intro||r.summary)}${videoInfo(e)}</div>
  ${periodPhotos(e)}
  <div class="layout"><article>${content.map(({title,body})=>`<section tabindex="-1"><h2>${title}</h2>${body}</section>`).join('')}</article>
  <details open class="toc"><summary>Mục lục</summary>${content.map(({title},i)=>`<button><small>${String(i+1).padStart(2,'0')}</small>${title}</button>`).join('')}</details></div></main>`

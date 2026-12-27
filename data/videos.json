@@ -1,0 +1,163 @@
+{
+ "schemaVersion": 1,
+ "channels": {
+  "UC7_mgS3z22z0WhR7COJ8E2w": {
+   "name": "HTV - Đài Hà Nội",
+   "verify": "Website chính thức của cơ quan dẫn tới kênh này"
+  },
+  "UCAv-ybqgkA88ph4SXFRALIQ": {
+   "name": "Quảng Ninh TV",
+   "verify": "Kênh tự giới thiệu là chính thức, chưa thấy website cơ quan dẫn ngược lại"
+  },
+  "UCqhVVGb6a5x_OrTVTDvVfHQ": {
+   "name": "Truyền hình Thanh Hóa",
+   "verify": "Website chính thức của cơ quan dẫn tới kênh này"
+  },
+  "UCJcPERudmipXzapmx0qQxww": {
+   "name": "Truyền hình Lạng Sơn - LSTV",
+   "verify": "Website chính thức của cơ quan dẫn tới kênh này"
+  },
+  "UCabsTV34JwALXKGMqHpvUiA": {
+   "name": "VTV24",
+   "verify": "Kênh tự giới thiệu là chính thức, chưa thấy website cơ quan dẫn ngược lại"
+  },
+  "UCevx3UR91JjIpjD6eYW_2MA": {
+   "name": "Ấn tượng VTV",
+   "verify": "Kênh tự giới thiệu là chính thức, chưa thấy website cơ quan dẫn ngược lại"
+  },
+  "UCnOk3kjev4rLlkC6_jzXUfw": {
+   "name": "QPVN - Truyền Hình Quốc Phòng Việt Nam",
+   "verify": "Kênh tự giới thiệu là chính thức, chưa thấy website cơ quan dẫn ngược lại"
+  },
+  "UCPJfjHrW3-zIeSaZTgmckmg": {
+   "name": "Báo Nhân Dân",
+   "verify": "Kênh tự giới thiệu là chính thức, chưa thấy website cơ quan dẫn ngược lại"
+  }
+ },
+ "videos": [
+  {
+   "recordId": 41,
+   "id": "z60dG5kbYQE",
+   "channelId": "UC7_mgS3z22z0WhR7COJ8E2w",
+   "title": "Dấu ấn lịch sử Hoàng thành Thăng Long",
+   "label": "Phim tài liệu",
+   "start": 525,
+   "end": 660,
+   "duration": 2681,
+   "checked": "2026-12-27",
+   "status": "draft",
+   "note": "Trích phim dài về di sản Hoàng thành Thăng Long."
+  },
+  {
+   "recordId": 43,
+   "id": "trdPyZnu6OE",
+   "channelId": "UCAv-ybqgkA88ph4SXFRALIQ",
+   "title": "Di tích Bãi cọc Bạch Đằng – Dấu ấn một triều đại rực rỡ",
+   "label": "Phim tài liệu",
+   "start": 212,
+   "end": 680,
+   "duration": 824,
+   "checked": "2026-12-27",
+   "status": "published"
+  },
+  {
+   "recordId": 55,
+   "id": "nlyOzxkA23M",
+   "channelId": "UCqhVVGb6a5x_OrTVTDvVfHQ",
+   "title": "Đất Lam Sơn dấy nghĩa (Phim tài liệu: Hào khí Lam Sơn – Tập 1)",
+   "label": "Phim tài liệu",
+   "start": 363,
+   "end": 480,
+   "duration": 1211,
+   "checked": "2026-12-27",
+   "status": "published"
+  },
+  {
+   "recordId": 88,
+   "id": "XAKs_NSfxFk",
+   "channelId": "UCJcPERudmipXzapmx0qQxww",
+   "title": "Tự hào chiến thắng Chi Lăng | Đất và người Xứ Lạng 2025",
+   "label": "Phóng sự",
+   "start": 155,
+   "end": 391,
+   "duration": 606,
+   "checked": "2026-12-27",
+   "status": "published"
+  },
+  {
+   "recordId": 188,
+   "id": "PU4nPPqsPpg",
+   "channelId": "UC7_mgS3z22z0WhR7COJ8E2w",
+   "title": "MÔN LỊCH SỬ - LỚP 10 | BÀI 23: PHONG TRÀO TÂY SƠN CUỐI THẾ KỶ XVIII",
+   "label": "Bài giảng",
+   "start": 810,
+   "end": 1142,
+   "duration": 1634,
+   "checked": "2026-12-27",
+   "status": "draft",
+   "note": "Trích bài giảng truyền hình lớp 10 năm 2020."
+  },
+  {
+   "recordId": 253,
+   "id": "fQb6hLWvl-c",
+   "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+   "title": "19/8/1945 - MÙA THU CÁCH MẠNG",
+   "label": "Phóng sự",
+   "start": 31,
+   "end": 440,
+   "duration": 608,
+   "checked": "2026-12-27",
+   "status": "published"
+  },
+  {
+   "recordId": 254,
+   "id": "xRKUB3fUTJM",
+   "channelId": "UCabsTV34JwALXKGMqHpvUiA",
+   "title": "Toàn văn: Bác Hồ đọc Tuyên ngôn độc lập",
+   "label": "Tư liệu",
+   "start": 0,
+   "end": 503,
+   "duration": 503,
+   "checked": "2026-12-27",
+   "status": "draft",
+   "note": "Chưa xác minh thời điểm thu âm."
+  },
+  {
+   "recordId": 260,
+   "id": "sCcNT-C-f9g",
+   "channelId": "UCevx3UR91JjIpjD6eYW_2MA",
+   "title": "\"Vòng vây lửa\" khiến quân Pháp khiếp sợ tại Điện Biên Phủ - Phim tài liệu VTV",
+   "label": "Phim tài liệu",
+   "start": 512,
+   "end": 925,
+   "duration": 1379,
+   "checked": "2026-12-27",
+   "status": "published",
+   "note": "Đoạn phim nói về giai đoạn chuẩn bị và mở màn trận Him Lam, không kể đến ngày 7/5."
+  },
+  {
+   "recordId": 265,
+   "id": "XKYIzBrTFIk",
+   "channelId": "UCnOk3kjev4rLlkC6_jzXUfw",
+   "title": "Giải Mã Điện Biên Phủ Trên Không: Trận Chiến Làm Thay Đổi Cục Diện Chiến Tranh",
+   "label": "Phim tài liệu",
+   "start": 541,
+   "end": 765,
+   "duration": 1588,
+   "checked": "2026-12-27",
+   "status": "published"
+  },
+  {
+   "recordId": 267,
+   "id": "K8d9YmE55tc",
+   "channelId": "UCPJfjHrW3-zIeSaZTgmckmg",
+   "title": "Đại thắng mùa Xuân 1975 (30/4/1975 - 30/4/2022)",
+   "label": "Phóng sự",
+   "start": 39,
+   "end": 380,
+   "duration": 637,
+   "checked": "2026-12-27",
+   "status": "published"
+  }
+ ]
+}

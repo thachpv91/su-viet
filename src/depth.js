@@ -31,8 +31,9 @@ function imageViewer(id,at=0,library=false){
 }
 function photoStrip(e){
  let ids=e.record.photos
- if(!ids?.length)return pic(e)+(e.img!=null?'<small>Tranh minh họa AI</small>':'')
- return `<div class="gallery g${Math.min(3,ids.length)}">${ids.slice(0,3).map((id,j)=>`<button onclick="imageViewer(${e.id},${j})"><img src="${photoURL(id,j!==0)}" alt="${safe(photos.get(id).caption)}">${j===2&&ids.length>3?'<b>+'+(ids.length-3)+'</b>':''}</button>`).join('')}</div><button class="photoInfo" onclick="imageViewer(${e.id})">${ids.length} ảnh · Xem chú thích và nguồn</button>`
+ if(!ids?.length)return pic(e)+(e.img!=null?'<small>Tranh minh họa AI</small>':'')+videoInfo(e)
+ const tile=videoTile(e),room=tile?2:3
+ return `<div class="gallery g${Math.min(room,ids.length)+(tile?1:0)}">${ids.slice(0,room).map((id,j)=>`<button onclick="imageViewer(${e.id},${j})"><img src="${photoURL(id,j!==0)}" alt="${safe(photos.get(id).caption)}">${j===room-1&&ids.length>room?'<b>+'+(ids.length-room)+'</b>':''}</button>`).join('')}${tile}</div><button class="photoInfo" onclick="imageViewer(${e.id})">${ids.length} ảnh · Xem chú thích và nguồn</button>${videoInfo(e)}`
 }
 function profile(e){return (e.record.notes||[]).map(p=>'<p>'+safe(p.text)+'</p>'+citations(p.sources)).join('')}
 function ties(e){
