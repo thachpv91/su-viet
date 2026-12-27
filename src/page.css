@@ -65,3 +65,12 @@ button.rMoment:hover{background:#f1ecdf;color:var(--red)}
 .video figcaption{margin-top:8px;font:15px/1.45 Arial,sans-serif}
 .video figcaption small{display:block;margin-top:3px;font-size:13px;color:#655c4e}
 .video figcaption small a{display:inline!important;font-size:inherit;margin:0}
+.videoMark{width:17px;height:12.4px;vertical-align:-1.5px;flex:none;color:var(--red,#a83724)}
+.gallery .videoTile,.periodPhotos .videoTile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#302c25;color:#fff;text-align:center}
+.videoTile:hover{background:#443d32!important;color:#fff!important}
+.videoTile svg{width:44px;height:32px;color:#a83724}
+.videoTile strong{font:600 14px/1.3 Arial,sans-serif}
+.videoTile:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.videoInfo{display:flex;align-items:center;justify-content:flex-start;gap:8px;min-height:36px;font:600 14px/1.4 Arial,sans-serif;color:var(--red);text-align:left}
+.videoInfo:hover{text-decoration:underline}
+@media(max-width:700px){.periodPhotos .videoTile{align-items:flex-start;padding-left:10px}}

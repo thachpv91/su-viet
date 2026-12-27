@@ -97,7 +97,7 @@ function updateStory(snapshot){
   const click=g.track===0?'openReader('+item.id+',true)':'detail('+item.id+')'
   const tools=g.track===0&&(wide||item.id===g.leadId)?'<div class="storyTools"><button onclick="gotoYears('+item.start+','+item.end+')">Phóng vào</button><button onclick="bandInfo('+item.id+',true)">Các mốc trong kỳ</button></div>':''
   const text=wide||item.id===highlight?'<p>'+safe(item.summary)+'</p>':''
-  return '<div data-story-id="'+item.id+'"><button class="storyLead" aria-current="'+(item.id===snapshot.selected)+'" onclick="'+click+'"><small>'+stamp(db[item.id])+'</small>'+safe(item.title)+'</button>'+text+tools+'</div>'
+  return '<div data-story-id="'+item.id+'"><button class="storyLead" aria-current="'+(item.id===snapshot.selected)+'" onclick="'+click+'"><small>'+stamp(db[item.id])+videoMark(db[item.id])+'</small>'+safe(item.title)+'</button>'+text+tools+'</div>'
  }
  container.replaceChildren()
  for(const g of groups){

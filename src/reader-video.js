@@ -31,6 +31,26 @@ addEventListener('message',event=>{
  try{data=JSON.parse(event.data)}catch{return}
  if((data.event==='onStateChange'?data.info:data.info?.playerState)===0)stopVideo()
 })
+// Dấu hiệu trên thẻ, ô trong dải ảnh và dòng báo ở đầu trang để biết mốc có video.
+const playShape='<rect width="22" height="16" rx="4.5" fill="currentColor"/><path d="M8.6 4.4v7.2l6-3.6Z" fill="#fff"/>'
+function videoMark(e){
+ return e.record.videos?' <svg class="videoMark" viewBox="0 0 22 16" role="img" aria-label="Có video">'+playShape+'</svg>':''
+}
+function videoTile(e){
+ const v=e.record.videos?.[0]
+ return v?'<button class="videoTile" onclick="showVideo(this)" aria-label="Xem video · '+safe(v.title)+'"><svg viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg><strong>Video · '+videoTime(v.end-v.start)+'</strong></button>':''
+}
+function videoInfo(e){
+ const list=e.record.videos
+ return list?'<button class="videoInfo" onclick="showVideo(this)"><svg class="videoMark" viewBox="0 0 22 16" aria-hidden="true">'+playShape+'</svg> Có '+list.length+' video · '+safe(list[0].label)+' của '+safe(list[0].channel)+'</button>':''
+}
+function showVideo(from){
+ const box=from.closest('dialog,#article').querySelector('.video')
+ const group=box.closest('details')
+ if(group)group.open=true
+ box.scrollIntoView({block:'center'})
+ box.querySelector('button').click()
+}
 function videoBox(e){
  return (e.record.videos||[]).map(v=>{
   const span=videoTime(v.start)+'–'+videoTime(v.end)
