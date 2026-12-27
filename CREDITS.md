@@ -103,6 +103,122 @@
 | Flags of ASEAN Nations fly by Saigon River.jpg | Nat4Eben | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flags_of_ASEAN_Nations_fly_by_Saigon_River.jpg) |
 | Những người nhạc công Nhã Nhạc An Nam mặc trang phục lễ hội.jpg | Unknown author | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nh%E1%BB%AFng_ng%C6%B0%E1%BB%9Di_nh%E1%BA%A1c_c%C3%B4ng_Nh%C3%A3_Nh%E1%BA%A1c_An_Nam_m%E1%BA%B7c_trang_ph%E1%BB%A5c_l%E1%BB%85_h%E1%BB%99i.jpg) |
 | Funeral of Vo Nguyen Giap 5.JPG | Hungda | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Funeral_of_Vo_Nguyen_Giap_5.JPG) |
+| Yangshao Painted Pottery Jars & Bowls.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Jars_%26_Bowls.jpg) |
+| Yangshao Painted Pottery Bowl.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Bowl.jpg) |
+| Xia Bronze Bell, Erlitou.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xia_Bronze_Bell,_Erlitou.jpg) |
+| Shang Bronze Tripod Ding 03.jpg | Gary Lee Todd, Ph.D. | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Tripod_Ding_03.jpg) |
+| Shang Bronze Ding with Bones.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Ding_with_Bones.jpg) |
+| Western Zhou Bronze Li.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Li.jpg) |
+| Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945).jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait,_Kongzi_(Confucius)_Family_Mansion,_Qufu_(13044335945).jpg) |
+| Warring States Bronze Eagle with Snake 01a.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Eagle_with_Snake_01a.jpg) |
+| Qu Yuan Jingzhou.jpg | Dreizung | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qu_Yuan_Jingzhou.jpg) |
+| Qin Terracotta Army, Pit 1 - Warrior & Horses.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_-_Warrior_%26_Horses.jpg) |
+| Qin Shi Huang.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang.jpg) |
+| Ban Liang (Western Han).jpg | Fred Cherrygarden | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ban_Liang_(Western_Han).jpg) |
+| Gold Seal with Dragon Knob 01.jpg | Shujianyang | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gold_Seal_with_Dragon_Knob_01.jpg) |
+| Xin (Wang Mang) Fresco Tomb 05.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xin_(Wang_Mang)_Fresco_Tomb_05.jpg) |
+| Eastern Han Bronze Cavalry & Chariots.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Cavalry_%26_Chariots.jpg) |
+| Gu Kaizhi 001.jpg | Gu Kaizhi | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gu_Kaizhi_001.jpg) |
+| Yungang Grottoes 03.2025. 2.jpg | Dudva | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_03.2025._2.jpg) |
+| Sui Dynasty Blue Glazed Pottery Equestrian.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sui_Dynasty_Blue_Glazed_Pottery_Equestrian.jpg) |
+| Tang Sancai Horse 1.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tang_Sancai_Horse_1.jpg) |
+| Statue of Xuanzang in the Giant Wild Goose Pagoda, Xi'an.jpg | John Hill | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Statue_of_Xuanzang_in_the_Giant_Wild_Goose_Pagoda,_Xi%27an.jpg) |
+| Drunken Li Bai by Hashimoto Kansetsu, c. 1920s, Honolulu Museum of Art.jpg | Hiart | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drunken_Li_Bai_by_Hashimoto_Kansetsu,_c._1920s,_Honolulu_Museum_of_Art.jpg) |
+| 安祿山.jpg | 混唐後傳 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%AE%89%E7%A5%BF%E5%B1%B1.jpg) |
+| Local machiya in Heian period.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Local_machiya_in_Heian_period.jpg) |
+| Gu Hongzhong's Night Revels 2.jpg | Anonymous Song Chinese artist after the original by Gu Hongzhong | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gu_Hongzhong%27s_Night_Revels_2.jpg) |
+| Along the River During the Qingming Festival (detail of original).jpg | Zhang Zeduan | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(detail_of_original).jpg) |
+| Song Taizu (cropped).jpg | Anonymous Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Song_Taizu_(cropped).jpg) |
+| Portrait of William the Conqueror (4673901).jpg | John Pye | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_William_the_Conqueror_(4673901).jpg) |
+| Bayeux Tapestry scene57 Harold death.jpg | Myrabella | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg) |
+| Ma Yuan mountain path in spring.jpg | Ma Yuan | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ma_Yuan_mountain_path_in_spring.jpg) |
+| The Great Buddha of Kōtoku-in (Kamakura Daibutsu).jpg | Dandy1022 | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Buddha_of_K%C5%8Dtoku-in_(Kamakura_Daibutsu).jpg) |
+| Minamoto no Yoritomo.jpg | Fujiwara no Takanobu | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg) |
+| Magna Carta (British Library Cotton MS Augustus II.106).jpg | Original authors were the barons and King John of England . Uploaded by Earthsound . | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg) |
+| YuanEmperorAlbumKhubilaiPortrait.jpg | Araniko | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg) |
+| YuanEmperorAlbumKhubilaiFull.jpg | Araniko | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiFull.jpg) |
+| Mōko Shūrai Ekotoba.jpg | Author unknown. Illustration rolls were ordered by Takezaki Suenaga himself. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M%C5%8Dko_Sh%C5%ABrai_Ekotoba.jpg) |
+| Emperor Godaigo by Monkan-bō Kōshin.jpg | Monkan-bō Kōshin | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emperor_Godaigo_by_Monkan-b%C5%8D_K%C5%8Dshin.jpg) |
+| Yoshimitsu Ashikaga cropped.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yoshimitsu_Ashikaga_cropped.jpg) |
+| Ming Dynasty Gold Crown.jpg | Thoslee | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ming_Dynasty_Gold_Crown.jpg) |
+| Zheng He's Treasure Ship 1.jpg | Photograph by Mike Peel. | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zheng_He%27s_Treasure_Ship_1.jpg) |
+| Beijing Forbidden City Hall of Central Harmony terraces-20071018-RM-143736.jpg | Reinhold Möller Ermell | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beijing_Forbidden_City_Hall_of_Central_Harmony_terraces-20071018-RM-143736.jpg) |
+| Le Loi statue.JPG | Nguyễn Thanh Quang | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Le_Loi_statue.JPG) |
+| Portrait of Henry VIII of England (Holbein).jpg | Hans Holbein the Younger | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_VIII_of_England_(Holbein).jpg) |
+| Tokugawa Ieyasu2.JPG | Kanō Tan'yū | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG) |
+| Qianlong and the Empress.jpg | Giuseppe Castiglione | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qianlong_and_the_Empress.jpg) |
+| Dorgon, the Prince Rui (17th century).jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dorgon,_the_Prince_Rui_(17th_century).jpg) |
+| Samuel Wale, The Bill of Rights Ratified at the Revolution by King William, and Queen Mary, Previous to their Coronation (1783).jpg | Samuel Wale | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Samuel_Wale,_The_Bill_of_Rights_Ratified_at_the_Revolution_by_King_William,_and_Queen_Mary,_Previous_to_their_Coronation_(1783).jpg) |
+| Treaty of Union.jpg | Scottish Parliament | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Treaty_of_Union.jpg) |
+| The Signing of the Treaty of Nanking.jpg | Painted by Captain John Platt, Bengal Volunteers. Engraved by John Burnet. | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Signing_of_the_Treaty_of_Nanking.jpg) |
+| Meiji Emperor.jpg | Uchida Kuichi | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meiji_Emperor.jpg) |
+| Beijing Castle Boxer Rebellion 1900 FINAL.jpg | Kasai Torajirō | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Beijing_Castle_Boxer_Rebellion_1900_FINAL.jpg) |
+| 20240621 Site of the Wuchang Uprising Military Government 05.jpg | Windmemories | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20240621_Site_of_the_Wuchang_Uprising_Military_Government_05.jpg) |
+| Sun Yat-sen 1924 Guangzhou.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_1924_Guangzhou.jpg) |
+| Mao Zedong in 1949.png | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mao_Zedong_in_1949.png) |
+| President Richard Nixon and Mao Zedong.jpg | Series: Nixon White House Photographs, 1/20/1969 - 8/9/1974 Collection: White House Photo Office Collection (Nixon Ad... | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_and_Mao_Zedong.jpg) |
+| Takeo Fukuda and Deng Xiaoping 19781025.jpg | 外務省 | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Takeo_Fukuda_and_Deng_Xiaoping_19781025.jpg) |
+| Expansion of farming in western Eurasia, 9600 - 4000 cal BC.jpg | D. Gronenborn, B. Horejs. M. Börner, M. Ober (LEIZA/ÖAI) | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Expansion_of_farming_in_western_Eurasia,_9600_-_4000_cal_BC.jpg) |
+| Model of the round tower in Jericho (2).JPG | Hanay | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Model_of_the_round_tower_in_Jericho_(2).JPG) |
+| Ziggarat of Ur 001.jpg | Tla2006 at English Wikipedia | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg) |
+| British Museum Middle east 14022019 Gypsum tablet with archaic numbers Late Uruk Period 3667.jpg | Vassil | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:British_Museum_Middle_east_14022019_Gypsum_tablet_with_archaic_numbers_Late_Uruk_Period_3667.jpg) |
+| Mohenjo-daro.jpg | Saqib Qayyum | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg) |
+| Pyramids of Giza and boat pit.jpg | kallerna | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pyramids_of_Giza_and_boat_pit.jpg) |
+| Lumbini Maya Devi Temple 1.jpg | Rangan Datta Wiki | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg) |
+| Bodhi Tree Maha Bodhi Temple Bodh Gaya India - panoramio (1).jpg | Hiroki Ogawa | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bodhi_Tree_Maha_Bodhi_Temple_Bodh_Gaya_India_-_panoramio_(1).jpg) |
+| The Dhamek Stupa , 500 CE ,Sarnath, Varanasi Uttar Pradesh.jpg | SpeakingArch | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dhamek_Stupa_,_500_CE_,Sarnath,_Varanasi_Uttar_Pradesh.jpg) |
+| Saptaparni Caves, Rajgir.jpg | RohitKrBiharSharif | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Saptaparni_Caves,_Rajgir.jpg) |
+| Lamenting the Parinirvana of the Buddha, Kizil Cave 223.jpg | Albert Grünwedel (July 31, 1856 – October 28, 1935) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lamenting_the_Parinirvana_of_the_Buddha,_Kizil_Cave_223.jpg) |
+| Persépolis, Irán, 2016-09-24, DD 15.jpg | Diego Delso | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pers%C3%A9polis,_Ir%C3%A1n,_2016-09-24,_DD_15.jpg) |
+| Stupa with Asokan Pillar at Archeological remains of Vaishali, Kolhua in Bihar, India 60.jpg | Amitabha Gupta | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stupa_with_Asokan_Pillar_at_Archeological_remains_of_Vaishali,_Kolhua_in_Bihar,_India_60.jpg) |
+| The Ashoka edict.JPG | Sudeep m | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Ashoka_edict.JPG) |
+| Mihintale Rock.jpg | Dennis Sylvester Hurd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mihintale_Rock.jpg) |
+| Sri Maha Bodhi, Anuradhapura.jpg | Hirushini Dematagoda | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sri_Maha_Bodhi,_Anuradhapura.jpg) |
+| Qin Shihuang Terracotta Army, Pit 1.jpg | Gary Todd | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Army,_Pit_1.jpg) |
+| 10th-century manuscript of 2nd-3rd century Prajnaparamita stotra, Mahayana Buddhism text, Sanskrit, Pala-Bengali-Nepali scripts.jpg | Ms Sarah Welch | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:10th-century_manuscript_of_2nd-3rd_century_Prajnaparamita_stotra,_Mahayana_Buddhism_text,_Sanskrit,_Pala-Bengali-Nepali_scripts.jpg) |
+| Augustus of Prima Porta.jpg | Justin Benttinen | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg) |
+| Temple of the Sun (left), Temple XIV and the Palace (right) from the top of Temple of the Cross - Palenque Maya Site, Feb 2020.jpg | Bernard DUPONT | CC BY-SA 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Temple_of_the_Sun_(left),_Temple_XIV_and_the_Palace_(right)_from_the_top_of_Temple_of_the_Cross_-_Palenque_Maya_Site,_Feb_2020.jpg) |
+| 법화경변상도 고려-妙法蓮華經卷第二變相圖 高麗-Illustrated Manuscript of the Lotus Sutra MET DP270186.jpg | Unknown author | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%EB%B2%95%ED%99%94%EA%B2%BD%EB%B3%80%EC%83%81%EB%8F%84_%EA%B3%A0%EB%A0%A4-%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93%E5%8D%B7%E7%AC%AC%E4%BA%8C%E8%AE%8A%E7%9B%B8%E5%9C%96_%E9%AB%98%E9%BA%97-Illustrated_Manuscript_of_the_Lotus_Sutra_MET_DP270186.jpg) |
+| 213 Buddhaghosa Writes the Visuddhimagga.jpg | Anandajoti | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:213_Buddhaghosa_Writes_the_Visuddhimagga.jpg) |
+| Romulus Augustulus and Odoacer.jpg | Bernhard Mörlins (B. Moerlins) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Romulus_Augustulus_and_Odoacer.jpg) |
+| Quba Mosque (2024).jpg | Kaliper1 | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg) |
+| Angkor Wat with its reflection (cropped).jpg | Satdeep Gill | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Angkor_Wat_with_its_reflection_(cropped).jpg) |
+| Great-zim-aerial-looking-West.JPG | Janice Bell | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG) |
+| YuanEmperorAlbumGenghisPortrait.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg) |
+| Catalan Atlas caravan drawing.jpg | w:Abraham Cresques | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_caravan_drawing.jpg) |
+| Catalan Atlas BNF Sheet 6 Mansa Musa.jpg | attributed to Abraham Cresques | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa.jpg) |
+| Machu Picchu, Perú, 2015-07-30, DD 47.JPG | Diego Delso | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG) |
+| Bellini, Gentile - Sultan Mehmet II.jpg | Gentile Bellini | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg) |
+| Gutenberg Bible, New York Public Library, USA. Pic 01.jpg | Joshua Keller | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg) |
+| Landing of Columbus (2).jpg | John Vanderlyn | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Landing_of_Columbus_(2).jpg) |
+| Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg | Lucas Cranach the Elder | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg) |
+| Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg | c.1650 | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg) |
+| Intramuros.jpg | P199 | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Intramuros.jpg) |
+| The Forbidden City - View from Coal Hill.jpg | Pixelflake | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg) |
+| Ironbridge 2014.jpg | Colin | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ironbridge_2014.jpg) |
+| James Eckford Lauder - James Watt and the Steam Engine- the Dawn of the Nineteenth Century - Google Art Project.jpg | James Eckford Lauder (1811 - 1869) (Scottish) Details on Google Art Project | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:James_Eckford_Lauder_-_James_Watt_and_the_Steam_Engine-_the_Dawn_of_the_Nineteenth_Century_-_Google_Art_Project.jpg) |
+| Declaration of Independence (1819), by John Trumbull.jpg | John Trumbull | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg) |
+| Prise de la Bastille clean.jpg | Jean-Pierre Houël | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Prise_de_la_Bastille_clean.jpg) |
+| Bolívar y Santander en la Batalla de Boyaca (1824) - Jose Maria Espinosa.jpg | José María Espinosa Prieto | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bol%C3%ADvar_y_Santander_en_la_Batalla_de_Boyaca_(1824)_-_Jose_Maria_Espinosa.jpg) |
+| Emperor-Meiji-British-Museum2018.jpg | Christelle Molinié | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emperor-Meiji-British-Museum2018.jpg) |
+| Kuthodaw Pagoda Mandalay 1.jpg | Philip Nalangan | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kuthodaw_Pagoda_Mandalay_1.jpg) |
+| Berlin Conference, 1884–85.jpg | anonymous | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Berlin_Conference,_1884%E2%80%9385.jpg) |
+| Cheshire Regiment trench Somme 1916.jpg | John Warwick Brooke | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg) |
+| DC-1914-27-d-Sarajevo-cropped.jpg | Achille Beltrame | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg) |
+| After the capture of the Winter Palace 26 October 1917.jpg | Pyotr Novitsky | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:After_the_capture_of_the_Winter_Palace_26_October_1917.jpg) |
+| Armistice - Armistice - Arrival of allied leaders in Compiegne Wood where Armistice was discussed. Photo shows the arrival of the Entente leaders in Compiegne Wood where they awaited the arrival of the German tra(...) - NARA - 20807008.jpg | Unknown author Unknown author or not provided | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Armistice_-_Armistice_-_Arrival_of_allied_leaders_in_Compiegne_Wood_where_Armistice_was_discussed._Photo_shows_the_arrival_of_the_Entente_leaders_in_Compiegne_Wood_where_they_awaited_the_arrival_of_the_German_tra(...)_-_NARA_-_20807008.jpg) |
+| Treaty of Versailles Signing, Hall of Mirrors.jpg | Helen Johns Kirtland (1890-1979) and Lucian Swift Kirtland (died 1965) | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg) |
+| Depression, Breadlines-long line of people waiting to be fed, New York City - NARA - 196499.tif | Unknown author Unknown author or not provided | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Depression,_Breadlines-long_line_of_people_waiting_to_be_fed,_New_York_City_-_NARA_-_196499.tif) |
+| Sukarno reading the proclamation, Bung Karno Penjambung Lidah Rakjat 233.jpg | Uncredited | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sukarno_reading_the_proclamation,_Bung_Karno_Penjambung_Lidah_Rakjat_233.jpg) |
+| Surrender of Japan - USS Missouri.jpg | Army Signal Corps | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Surrender_of_Japan_-_USS_Missouri.jpg) |
+| The World during the Conference of San Francisco, 1945.jpg | Organizing committee of the United Nations Conference of International Organization | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_World_during_the_Conference_of_San_Francisco,_1945.jpg) |
+| PM Nehru addresses the nation from the Red Fort on 15 August 1947.jpg | Unknown author | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PM_Nehru_addresses_the_nation_from_the_Red_Fort_on_15_August_1947.jpg) |
+| Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg | Harry S. Truman Library & Museum | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Special_Message_to_Congress_on_Greece_and_Turkey_The_Truman_Doctrine.jpg) |
+| Eleanor Roosevelt UDHR.jpg | FDR Presidential Library & Museum | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Eleanor_Roosevelt_UDHR.jpg) |
+| Kaba Aye Paya 2.JPG | C1815 | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kaba_Aye_Paya_2.JPG) |
+| Apollo 11 Crew.jpg | NASA | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Apollo_11_Crew.jpg) |
+| BerlinWall-BrandenburgGate.jpg | Sue Ream , photographer (San Francisco, California) | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg) |
+| Bust of Nelson Mandela, National Portrait Gallery, London.jpg | 14GTR | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bust_of_Nelson_Mandela,_National_Portrait_Gallery,_London.jpg) |
 
 ## Bản đồ nền
 

@@ -10,11 +10,13 @@ Rà soát ngày 26/12/2026 trên 493 mốc: 109 mốc có ảnh thật, 7 mốc 
 | Nhật Bản | 8 |
 | Anh | 8 |
 
-Danh sách từng mốc Việt Nam và ảnh ứng viên: `viet-nam.json`. Trạng thái `da-gan` hoặc `can-tim-them`. Trường `da_loai` ghi tệp đã xem và bỏ, để lần dò sau không chọn lại.
+Danh sách từng mốc và ảnh: `viet-nam.json`, `nuoc-ngoai.json`. Trạng thái `da-gan` hoặc `can-tim-them`. Trường `da_loai` ghi tệp đã xem và bỏ, để lần dò sau không chọn lại.
 
 ## Các đợt
 
 **Tiến độ 27/12/2026:** đợt 1 và 2 đã gắn ảnh cho 126 mốc Việt Nam, dùng 74 ảnh mới và ảnh có sẵn. 24 ảnh bị loại sau khi xem. Còn 86 mốc Việt Nam cho đợt 4.
+
+Đợt 3 đã gắn ảnh cho 131 trên 172 mốc nước ngoài. 41 mốc để trống vì chưa có ảnh khớp hoặc nguồn chưa chắc.
 
 | Đợt | Việc | Số mốc | Ai làm |
 |---|---|---|---|
