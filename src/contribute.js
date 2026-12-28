@@ -3,6 +3,8 @@ let contributionDialog
 function showContributions(){
  if(!contributionDialog)contributionDialog=createContributionDialog(pack.records,names,eraList)
  const page=contributionDialog
+ page.querySelector('#backToTimeline').textContent=tocOpen()?'← Mục lục':'← Dòng thời gian'
+ const tocTop=tocDialog.scrollTop
  const fit=()=>page.style.top=timelineHeader.getBoundingClientRect().bottom+'px'
  const resize=new ResizeObserver(fit)
  fit()
@@ -12,9 +14,12 @@ function showContributions(){
   resize.disconnect()
   timelineHeader.removeEventListener('click',leave,true)
   document.removeEventListener('keydown',escape,true)
-  $('workspace').inert=$('signature').inert=false
+  $('workspace').inert=$('signature').inert=tocOpen()
   page.close()
-  $('contribute').focus()
+  if(tocOpen()){
+   tocDialog.querySelector('.join').focus({preventScroll:true})
+   tocDialog.scrollTop=tocTop
+  }else $('contribute').focus()
  }
  function escape(e){
   if(e.key==='Escape'&&!modal.open){e.stopPropagation();leave()}
@@ -23,6 +28,17 @@ function showContributions(){
  timelineHeader.addEventListener('click',leave,true)
  document.addEventListener('keydown',escape,true)
  page.show()
+}
+// Xếp các mốc của một dòng vào thời kỳ. Mục lục và trang đóng góp dùng chung.
+function periodGroups(rows){
+ const periods=rows.filter(r=>r.type==='Giai đoạn').map(period=>({period,items:[period]}))
+ const rest=[]
+ for(const r of rows.filter(r=>r.type!=='Giai đoạn')){
+  const g=(r.closesPeriod&&periods.find(g=>g.period.end===r.start))||periods.findLast(g=>g.period.start<=r.start&&g.period.end>=r.start)
+  if(g)g.items.push(r);else rest.push(r)
+ }
+ if(rest.length)periods.push({period:{title:'Chưa xếp thời kỳ'},items:rest})
+ return periods
 }
 function createContributionDialog(input,labels,eras){
  const records=input.filter(r=>r.status!=='draft').sort((a,b)=>a.start-b.start)
@@ -117,13 +133,7 @@ function createContributionDialog(input,labels,eras){
   bar.append(copy,link);return bar
  }
  function group(country,rows,root){
-  const periods=rows.filter(r=>r.type==='Giai đoạn').map(period=>({period,items:[period]}))
-  const rest=[]
-  for(const r of rows.filter(r=>r.type!=='Giai đoạn')){
-   const g=(r.closesPeriod&&periods.find(g=>g.period.end===r.start))||periods.findLast(g=>g.period.start<=r.start&&g.period.end>=r.start)
-   if(g)g.items.push(r);else rest.push(r)
-  }
-  if(rest.length)periods.push({period:{title:'Chưa xếp thời kỳ'},items:rest})
+  const periods=periodGroups(rows)
   // Việt Nam gom theo đúng các nhóm trên thanh dòng thời gian; nhóm chỉ có một thời kỳ thì hiện thẳng thời kỳ đó.
   const eraOf=p=>p.id==null?-1:eras.findLastIndex(([,from])=>from<=p.start)
   const boxes=new Map()
