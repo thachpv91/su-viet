@@ -17,3 +17,5 @@ Bản ghi 1224–1226 khớp mốc nhường ngôi.
 AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng tự động, chưa xem lại ảnh trang. Toàn thư và Viện Sử học không hoàn toàn độc lập vì Viện Sử học dẫn Toàn thư. Chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so Toàn thư PDF 316–318, Viện Sử học tr. 355–356, SGK 7 tr. 62; không sửa bài.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Viện Sử học ghi việc truyền ngôi vào năm 1225.

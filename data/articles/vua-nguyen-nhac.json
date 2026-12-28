@@ -49,6 +49,9 @@
           "refs": [
             "d",
             "f"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -84,6 +87,15 @@
       "id": "f",
       "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 475 · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=147"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện chiếm thành theo Đại Nam thực lục, bộ sử của triều Nguyễn, do Viện Sử học dẫn lại.",
+      "refs": [
+        "f"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 327. Hồ sơ proposals/bai-doc/327-vua-nguyen-nhac.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

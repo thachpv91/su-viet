@@ -65,6 +65,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -94,6 +97,16 @@
       "id": "s3",
       "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 13, tr. 62 · tra 28/12/2026",
       "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bài kể theo Toàn thư. Viện Sử học ghi cha con Phạm Bỉnh Di bị hại trước, rồi Quách Bốc mới nổi loạn.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 69. Đánh giá xấu về vua gắn với sử đời sau. Hồ sơ proposals/bai-doc/69-vua-ly-cao-tong.md lưu căn cứ. Chưa công khai."

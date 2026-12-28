@@ -18,3 +18,5 @@ Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đ
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với Viện Sử học tập 7 (các trang trong nhãn s2), SGK 8 tr. 90, trang BTLSQG về Đông Du. Sửa: số trang trong nhãn s2.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Theo Viện Sử học, tên Hội Duy tân đến năm 1906 mới có. / Viện Sử học ghi hai ông bị trục xuất vào tháng 3, Bảo tàng Lịch sử Quốc gia ghi tháng 2.

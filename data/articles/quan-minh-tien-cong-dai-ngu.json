@@ -53,6 +53,9 @@
             "s5",
             "s2",
             "s6"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -156,6 +159,16 @@
       "id": "s9",
       "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển IX, tháng 4–5 năm 1407, trang PDF 631 · Tra ngày 28/12/2026",
       "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=631"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Con số 80 vạn mới thấy trong Toàn thư, chưa có nguồn khác để đối chiếu.",
+      "refs": [
+        "s1",
+        "s6"
+      ]
     }
   ],
   "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."

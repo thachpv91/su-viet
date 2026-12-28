@@ -16,3 +16,5 @@ Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đ
 AI đã soạn bài và đối chiếu từng nhận định với đoạn đã đọc. PDF đọc qua chữ nhận dạng, chưa xem lại trên ảnh trang. Trang Quê Hương là bản tóm lược phổ thông, không ghi tác giả. Chưa chạy `node build.mjs`, chưa xem draft.html. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 4 (tr. 352, 374, 391–398, 421, 475), Quê Hương Nhà Tây Sơn. Thêm tr. 374 (năm 1787 hai anh em đánh nhau) và 393 vào nhãn nguồn b; chữ bài giữ nguyên.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện chiếm thành theo Đại Nam thực lục, bộ sử của triều Nguyễn, do Viện Sử học dẫn lại.

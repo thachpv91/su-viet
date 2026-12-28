@@ -25,3 +25,5 @@ Duyệt lần hai: năm 1405 đắp thành Đa Bang được [Viện Sử học,
 Soát lần hai (28/12/2026, AI): so với Toàn thư trang PDF 608–613, 629–631, SGK 7 tr. 76, bài BTLSQG; thêm s6 (trang PDF 612, con số 80 vạn) vào refs của đoạn đầu phần hai đạo quân. Không soát lược đồ.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): giữ nguyên câu hiện tại.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Con số 80 vạn mới thấy trong Toàn thư, chưa có nguồn khác để đối chiếu.

@@ -18,3 +18,5 @@ Phần AI làm: tra nguồn, đọc đúng trang trong bản chữ nhận dạng
 Chưa kiểm chứng: không rõ số gia nô cụ thể của từng phẩm cấp vì nguồn không chép. Chữ trong bản số được nhận dạng tự động, chưa đối chiếu với bản in. Chưa build, chưa xem draft.html. Chưa có người chuyên môn duyệt.
 
 Soát lần hai (28/12/2026, AI): so với Toàn thư trang PDF 588, 597–598, SGK 7 tr. 75, bài BTLSQG; sửa một câu tối nghĩa ("Ý muốn ấy" thành "Ý muốn làm yếu quý tộc nhà Trần").
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "bị thích dấu lên trán, tức dùng kim xăm thành hình để phân biệt" đổi thành "bị đánh dấu trên trán để phân biệt".

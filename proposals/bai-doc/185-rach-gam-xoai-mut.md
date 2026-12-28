@@ -19,3 +19,5 @@ Lược đồ 185 (depth-late.json) không trái lời bài.
 AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng tự động, chưa xem ảnh trang gốc; số trang in của Viện Sử học suy từ số cuối trang trong bản chữ. Chưa chạy `node build.mjs` vì được dặn không build. Cần người duyệt. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 4 (tr. 356–365), SGK 8 tr. 37, bài Bảo tàng về di tích. Sửa chữ "Ông" dễ hiểu nhầm là Nguyễn Nhạc thành "Nguyễn Huệ".
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Đại Nam thực lục, do Viện Sử học dẫn, chỉ ghi 2 vạn quân thủy.

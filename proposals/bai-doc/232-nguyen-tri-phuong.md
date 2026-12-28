@@ -19,3 +19,5 @@ Trang Bảo tàng được bản ghi dẫn còn viết quân Pháp chiếm Hà N
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa so trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 6 tr. 39, 121, 163–167, SGK 8 tr. 78 và 80, hai bài Bảo tàng; chỉ thêm tr. 78 vào nhãn s1.
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "Ông xé băng và nhịn ăn cho đến chết" đổi thành "Ông không chịu chữa trị, nhịn ăn rồi mất".

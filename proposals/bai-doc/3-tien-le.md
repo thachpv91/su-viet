@@ -21,3 +21,5 @@ AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc
 Soát lần hai (28/12/2026, AI): đã so với SGK 7 tr. 48–50, Viện Sử học tập 2 (kênh đào, quan hệ Chiêm Thành, suy vong), Toàn thư PDF 138–139, 149. Không sửa.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện đánh Chiêm Thành năm 982 chủ yếu dựa vào Toàn thư. Sách của Viện Sử học cũng dẫn lại bộ sử này.

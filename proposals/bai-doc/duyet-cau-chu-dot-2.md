@@ -358,3 +358,16 @@ Câu đề xuất bên phải không được dùng.
 | Câu giữ lại | Câu đề xuất (không dùng) |
 |---|---|
 | Sau đó ông bị thắt cổ chết. | Sau đó ông bị sát hại. |
+
+## Đợt duyệt thứ hai (28/12/2026)
+
+Người dùng duyệt cả 6 câu.
+
+| ID | Bài | Câu cũ | Câu mới |
+|---|---|---|---|
+| 322 | Vua Lê Duy Phường | những người hầu trong phủ đã bị thiến | những người hầu nam trong phủ chúa |
+| 77 | Vua Lê Hiến Tông | mất năm 1504 vì bệnh, sử chép là do ham mê sắc đẹp | mất năm 1504 vì bệnh |
+| 232 | Nguyễn Tri Phương | Ông xé băng và nhịn ăn cho đến chết | Ông không chịu chữa trị, nhịn ăn rồi mất |
+| 1625 | Phép hạn nô | bị thích dấu lên trán, tức dùng kim xăm thành hình để phân biệt | bị đánh dấu trên trán để phân biệt |
+| 180 | Trịnh – Nguyễn ngừng giao chiến | quân Nguyễn bắn xuống và chĩa mác đâm | quân Nguyễn bắn xuống, dùng mác chống trả |
+| 223 | Đấu tranh giành chính quyền | nạn đói đang giết hại rất nhiều người | nạn đói đang cướp đi rất nhiều sinh mạng |

@@ -15,6 +15,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -78,7 +81,7 @@
     },
     {
       "id": "s2",
-      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, năm 1028, trang PDF 178–180 · tra 28/12/2026",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, năm 1028, trang PDF 167, 178–180 · tra 28/12/2026",
       "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=178"
     },
     {
@@ -95,6 +98,16 @@
       "id": "s5",
       "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 210–217 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=18"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Viện Sử học ghi cả ba đều là con Lý Thái Tổ. Một chú thích trong Toàn thư ngờ Dực Thánh Vương là em vua.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 64. Chùa Một Cột đã có mốc riêng nên chỉ nhắc một câu. Hồ sơ proposals/bai-doc/64-vua-ly-thai-tong.md lưu căn cứ. Chưa công khai."

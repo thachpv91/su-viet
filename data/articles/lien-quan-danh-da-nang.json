@@ -16,6 +16,9 @@
             "s1",
             "s2",
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -103,6 +106,15 @@
       "id": "s5",
       "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 122 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=123"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Đại Nam thực lục ghi 12 tàu, có sách ghi 14 tàu.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 228, theo SGK Lịch sử và Địa lí 8 bản 2026, Viện Sử học tập 6 và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/228-lien-quan-danh-da-nang.md lưu căn cứ. Chưa công khai."

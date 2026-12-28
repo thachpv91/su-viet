@@ -20,3 +20,5 @@ Bài Bảo tàng là bài đăng lại từ tuoitre.vn, không phải công trì
 AI đã soạn bài và đối chiếu từng nhận định. Sách PDF đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với SGK 8 tr. 44, tập 4 tr. 505, 512–513 và bài trên trang Bảo tàng; không sửa bài. Chưa đối chiếu bản chụp từ điển 1651.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Các ví dụ chữ trong bài lấy lại từ bài viết của Bảo tàng Lịch sử Quốc gia, chưa so với bản chụp cuốn từ điển năm 1651.

@@ -35,6 +35,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -90,6 +93,15 @@
       "id": "s2",
       "label": "Bảo tàng Lịch sử Quốc gia · Các văn hóa Tiền Đông Sơn: Phùng Nguyên, Đồng Đậu, Gò Mun · tra 27/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bảo tàng Lịch sử Quốc gia lại cho biết công cụ đá thời Đồng Đậu còn ít.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 102, theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 103, 105. Hồ sơ proposals/bai-doc/102-thoi-kim-khi-so-ky.md. Chưa công khai."

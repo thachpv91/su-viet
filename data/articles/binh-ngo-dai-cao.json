@@ -16,6 +16,9 @@
             "s1",
             "s2",
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -97,6 +100,16 @@
       "id": "s3",
       "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương VII, tr. 346 · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=6"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư xếp bài cáo vào cuối năm 1427. Viện Sử học ghi tháng Tư âm lịch năm 1428.",
+      "refs": [
+        "s2",
+        "s3"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 44. Văn bản đọc tại chỗ lấy từ data/works/binh-ngo-dai-cao.json. Hồ sơ proposals/bai-doc/44-binh-ngo-dai-cao.md. Chưa công khai."

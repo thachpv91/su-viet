@@ -21,3 +21,5 @@ AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc
 Soát lần hai (28/12/2026, AI): đã so Toàn thư PDF 298–299, 302, 309–311, Viện Sử học (đoạn thi cử, sung công, loạn 1209); không sửa bài.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Bài kể theo Toàn thư. Viện Sử học ghi cha con Phạm Bỉnh Di bị hại trước, rồi Quách Bốc mới nổi loạn.

@@ -19,3 +19,5 @@ AI đã soạn bài và đối chiếu từng nhận định với văn bản ng
 Soát lần hai (28/12/2026, AI): so với tập 4 tr. 25–28, 34–38, tập 3 tr. 507, SGK 8 tr. 25, hai bài Bảo tàng; thêm tr. 28 (cờ tiết, tháng Mười) vào nhãn nguồn, đổi "dư đảng" thành "tàn quân". Còn lệch: tập 3 ghi Trịnh Kiểm dâng biểu tháng 11/1558, tập 4 ghi tháng Mười âm lịch (11/1558); bài theo tập 4.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Số thuyền của Lập Bạo được chép khác nhau, có sách ghi hơn 60 chiếc, có sách ghi 70.

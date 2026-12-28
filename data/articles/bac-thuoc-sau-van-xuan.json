@@ -15,6 +15,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -103,6 +106,15 @@
       "id": "s3",
       "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, năm 687, trang PDF 90 · tra 28/12/2026",
       "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=90"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Sách giáo khoa có chỗ ghi Luy Lâu là nơi đặt chính quyền đô hộ đến đầu thế kỉ IX.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 124 theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc Mai Thúc Loan, Phùng Hưng, Từ họ Khúc đến Ngô Quyền. Hồ sơ proposals/bai-doc/124-bac-thuoc-sau-van-xuan.md. Chưa công khai."

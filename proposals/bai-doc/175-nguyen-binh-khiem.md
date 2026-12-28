@@ -17,3 +17,5 @@
 AI đã soạn bài và đối chiếu từng nhận định với văn bản nguồn.  PDF đọc qua chữ nhận dạng, chưa đối chiếu ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 3 tr. 475, 476, 597–599, tập 4 tr. 27, ba bài Bảo tàng; bỏ chữ "bên sông" ở câu dựng am vì nguồn chỉ nói dựng quán trên bến Tuyết Giang, không nói am ở bên sông.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Các nguồn ghi khác nhau về tuổi ông khi đỗ: có bài ghi 45, có bài ghi 50.

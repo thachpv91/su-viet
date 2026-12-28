@@ -54,6 +54,9 @@
           "text": "Sử sách cho rằng lúc này vua ngày càng ăn chơi phóng túng, chính sự đổ nát. Tướng thủy quân Bùi Văn Khuê quay sang chống lại ông và xin theo nhà Lê. Cuối năm ấy quân Lê đánh ra lần nữa, Mậu Hợp bỏ kinh thành chạy trốn.",
           "refs": [
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -81,6 +84,15 @@
       "id": "s3",
       "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1232 · tra 28/12/2026",
       "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1232"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Lời chê vua ở đoạn này có gốc từ sử của triều Lê, triều đối địch với nhà Mạc.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 309. Hồ sơ proposals/bai-doc/309-vua-mac-mau-hop.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."

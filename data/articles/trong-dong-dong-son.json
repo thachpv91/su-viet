@@ -42,6 +42,9 @@
           "text": "Để nấu đồng đúc trống, lò phải nóng khoảng 1.200 độ hoặc hơn. Theo sách của Viện Sử học, người ta chưa thấy khuôn đúc trống nguyên vẹn, mới có một mảnh khuôn ở Luy Lâu, Bắc Ninh. Vì vậy cách pha chế và đúc trống vẫn chưa được hiểu hết.",
           "refs": [
             "s1"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -97,6 +100,15 @@
       "id": "s3",
       "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 63–64 · tra 27/12/2026",
       "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện mới thấy một mảnh khuôn là theo sách in lại năm 2017. Có thể đã có phát hiện mới hơn.",
+      "refs": [
+        "s1"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 105, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 14, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/105-trong-dong-dong-son.md. Chưa công khai."

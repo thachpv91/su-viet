@@ -18,3 +18,5 @@ Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đ
 AI đã soạn bài và đối chiếu từng nhận định với đoạn đã đọc. PDF đọc qua chữ nhận dạng; khi soạn chưa xem lại trên ảnh trang. Trang Quê Hương là bản tóm lược phổ thông, không ghi tác giả. Chưa chạy `node build.mjs`, chưa xem draft.html. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với Toàn thư, tập 4 và Quê Hương. Sửa “xin phế” thành “dặn chúa Trịnh phế”, số trang thuốc lào tr. 180 thành 178 (đã xem ảnh trang). Còn lệch: Toàn thư ghi 25 năm và 13 năm ở ngôi, Quê Hương ghi tổng 37 năm; bài giữ 37.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện gả công chúa mới có một nguồn chép.

@@ -16,3 +16,5 @@
 AI đã soạn bài và đối chiếu từng nhận định với văn bản nguồn.  PDF đọc qua chữ nhận dạng, chưa đối chiếu ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 3 tr. 430, 502, 512–529, 598, Toàn thư (PDF 1232); sửa Mạc Kính Điển từ "người chú" thành "ông chú" (Toàn thư PDF 1232; ông là chú của Mạc Phúc Nguyên, cha Mậu Hợp), giải thích chữ "phụ chính", bỏ chữ "đều" ở việc cống vì tập 3 tr. 430 chép có những kỳ cống thiếu phải bù.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Lời chê vua ở đoạn này có gốc từ sử của triều Lê, triều đối địch với nhà Mạc.

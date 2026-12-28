@@ -22,6 +22,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -76,13 +79,22 @@
     },
     {
       "id": "s2",
-      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương VIII, tr. 492, 501–504 · tra 27/12/2026",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương VIII, tr. 470, 492, 501–504 · tra 27/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=494"
     },
     {
       "id": "s3",
       "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 19, tr. 89–90 · tra 27/12/2026",
       "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Cũng trong sách ấy, chỗ khác viết rằng đến đời vua Thần Thành (455–472), trung tâm ở Mỹ Sơn mới được xây.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 119. Theo Bảo tàng Lịch sử Quốc gia, Viện Sử học và sách giáo khoa Lịch sử và Địa lí 6 bản 2026. Hồ sơ proposals/bai-doc/119-den-thap-my-son.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

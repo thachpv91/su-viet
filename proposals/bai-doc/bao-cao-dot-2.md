@@ -74,4 +74,10 @@ Chi tiết nằm trong cột "Điểm chưa rõ" của từng hồ sơ.
 
 - Nhật ký trong tù (248), Võ Nguyên Giáp (251), Hồ Chí Minh (380), Nam Bộ kháng chiến (255), Bình dân học vụ (360).
 - Toàn bộ mốc từ 1945 đến nay và các mốc riêng về Bác Hồ, Đại tướng Võ Nguyên Giáp (ID 1700–1749).
-- Chưa commit, chưa đẩy lên GitHub.
+- Chưa bài nào được công khai.
+
+## Bổ sung ngày 28/12/2026
+
+- Thêm 43 chú thích cuối trang vào 39 bài: nguồn ghi khác nhau, chỗ mới có một nguồn, chỗ chưa đối chiếu được và nhận xét của người soạn. AI viết, chưa được duyệt từng câu.
+- Làm nhẹ thêm 6 câu, người dùng đã duyệt. Xem `duyet-cau-chu-dot-2.md`.
+- Đề nghị để sau 11 bài về chiến tranh, lãnh thổ, hiệp ước khi công khai: 3, 171, 176, 178, 185, 220, 228, 230, 310, 335, 1424.

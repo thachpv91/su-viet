@@ -20,3 +20,5 @@ AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua ch�
 Soát lần hai (28/12/2026, AI): so với Viện Sử học tập 5 tr. 619–620, 634; không sửa. Hai nguồn lệch năm khởi công (1804, 1805), bài đã nêu cả hai.
 
 Chú thích (28/12/2026, người dùng quyết định): chỗ nguồn lệch nhau chuyển xuống chú thích cuối trang; bài chính ưu tiên SGK, rồi Toàn thư.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Sách của Viện Sử học gọi lớp thành này là Cung thành.

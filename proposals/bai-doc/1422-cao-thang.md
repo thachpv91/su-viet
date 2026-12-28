@@ -19,3 +19,5 @@ Bản ghi lấy năm sinh 1864 làm mốc. Tóm tắt nói Cao Thắng cùng Pha
 AI đã đọc các nguồn, soạn bài và đối chiếu từng nhận định. Sách đọc qua chữ nhận dạng tự động, chưa so với ảnh trang. Chưa chạy `node build.mjs`, chưa xem draft.html. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 6 tr. 252–264, báo Quân đội và bài Bảo tàng về súng; bỏ tháng 6 ở trận Trường Lưu, mở số trang s2 thành 252–254. Ngày mất cụ thể chỉ có ở báo Quân đội, bài không nêu.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện thoát tù năm 1885 mới có một công trình chép.

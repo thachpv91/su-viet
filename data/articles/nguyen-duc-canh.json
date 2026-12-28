@@ -52,6 +52,9 @@
           "refs": [
             "s2",
             "s4"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -112,6 +115,15 @@
       "id": "s5",
       "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương II, tr. 260, 279 · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/198-385.pdf#page=63"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bảo tàng Lịch sử Quốc gia ghi Tổng Công hội đỏ Bắc Kỳ ra đời ngày 28 tháng 9 năm 1929.",
+      "refs": [
+        "s3"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 1424, theo Viện Sử học tập 8 và 9, Bảo tàng Lịch sử Quốc gia, Báo Nhân Dân và sách giáo khoa Lịch sử và Địa lí 9. Mốc trên trục thời gian là năm sinh 1908. Liên kết mốc 244. Hồ sơ proposals/bai-doc/1424-nguyen-duc-canh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

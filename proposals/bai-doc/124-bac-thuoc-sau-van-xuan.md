@@ -22,3 +22,5 @@ Liên kết nguồn của bản ghi trên trang là các bài Bảo tàng Lịch
 AI đã soạn bài và đối chiếu từng nhận định với nguồn. Sách đọc qua chữ nhận dạng tự động, chưa đối chiếu ảnh trang, nên tên riêng và con số cần người duyệt xem lại trên bản in. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): So từng câu với chữ nhận dạng của Viện Sử học tập 1 tr. 346–352, 362–368, 378–383, Toàn thư PDF 90, SGK 6; không sửa; chưa xem ảnh trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Sách giáo khoa có chỗ ghi Luy Lâu là nơi đặt chính quyền đô hộ đến đầu thế kỉ IX.

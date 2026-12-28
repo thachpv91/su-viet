@@ -15,3 +15,5 @@ AI đã soạn bài và đối chiếu từng nhận định với đoạn đã 
 
 Soát lần hai (28/12/2026, AI): so từng câu với tập 4 (tr. 266, 272, 591, 592) và trang Quê Hương mục 13–14; không sửa.
 Duyệt sau soát (28/12/2026, AI): sửa số trang tập 4 (266, 270) theo số in ở chân trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Viện Sử học chỉ ghi vua truyền ngôi, không nói bị ép. Bài theo bản tóm tắt sử của Ủy ban Nhà nước về người Việt Nam ở nước ngoài.
