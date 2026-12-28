@@ -1,0 +1,8 @@
+.leaveApp{width:min(420px,calc(100vw - 32px));border:0;border-radius:18px;padding:24px 20px;background:#fffdf7;color:#302c25;font-size:16px;line-height:1.5}
+.leaveApp::backdrop{background:#302c25b3}
+.leaveApp h2{margin:0 0 8px;font-size:22px;line-height:1.25}
+.leaveApp p{margin:0 0 16px}
+.leaveApp .leaveGo{width:100%;min-height:50px;border-radius:12px;font-weight:600}
+.leaveApp .leaveHow{margin:14px 0;background:#f8ede4;border-radius:10px;padding:10px 12px;font-size:15px}
+.leaveApp .leaveMore{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.leaveApp .leaveMore button{min-height:44px;border:1px solid var(--line);border-radius:10px;font-size:15px}

@@ -844,6 +844,15 @@ body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
  .helpTrips small{font-size:13px}
 }
 
+.leaveApp{width:min(420px,calc(100vw - 32px));border:0;border-radius:18px;padding:24px 20px;background:#fffdf7;color:#302c25;font-size:16px;line-height:1.5}
+.leaveApp::backdrop{background:#302c25b3}
+.leaveApp h2{margin:0 0 8px;font-size:22px;line-height:1.25}
+.leaveApp p{margin:0 0 16px}
+.leaveApp .leaveGo{width:100%;min-height:50px;border-radius:12px;font-weight:600}
+.leaveApp .leaveHow{margin:14px 0;background:#f8ede4;border-radius:10px;padding:10px 12px;font-size:15px}
+.leaveApp .leaveMore{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.leaveApp .leaveMore button{min-height:44px;border:1px solid var(--line);border-radius:10px;font-size:15px}
+
 </style>
 <header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
 <nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button aria-label="Mục lục" title="Mục lục đầy đủ" onclick="showToc()" data-i="list"><span>Mục lục</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
@@ -4253,8 +4262,68 @@ function help(notes=false){
 // Trình duyệt chặn lưu trữ thì thôi, kẻo lần nào vào cũng gặp.
 function welcome(){
  if(location.hash||modal.open)return
- try{if(localStorage.getItem('suviet-help'))return;localStorage.setItem('suviet-help','1')}catch{return}
+ try{if(['suviet-help','suviet','sv13-compact'].some(k=>localStorage.getItem(k)!==null))return;localStorage.setItem('suviet-help','1')}catch{return}
  help()
+}
+
+// Mở từ Facebook, Messenger, Instagram hay Zalo thì mời sang trình duyệt thật của máy.
+function inAppName(ua=navigator.userAgent){
+ if(/zalo/i.test(ua))return 'Zalo'
+ if(/Instagram/.test(ua))return 'Instagram'
+ if(/MessengerForiOS|MessengerLite|Orca-Android|FB_IAB\/(MESSENGER|Orca)/i.test(ua))return 'Messenger'
+ return /FBAN|FBAV|FB_IAB|FBIOS|FB4A/.test(ua)?'Facebook':''
+}
+function outsideURL(kind){
+ // Bỏ mã theo dõi như fbclid, giữ phần sau dấu # để mở đúng bài.
+ const page=location.host+location.pathname+location.hash
+ const scheme=location.protocol.slice(0,-1)
+ return kind==='android'
+  ?'intent://'+page+'#Intent;scheme='+scheme+';action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end'
+  :'x-safari-'+scheme+'://'+page
+}
+// Trả về true khi đã hiện lời mời.
+function leaveApp(){
+ const app=inAppName(),kind=deviceKind()
+ if(!app||kind==='desktop')return false
+ try{if(sessionStorage.getItem('suviet-stay'))return false}catch{}
+ const box=document.createElement('dialog')
+ box.className='leaveApp'
+ box.setAttribute('aria-labelledby','leaveTitle')
+ box.innerHTML='<h2 id="leaveTitle">Mở bằng trình duyệt của máy</h2>'
+  +'<p>Bạn đang xem trong '+app+'. Sang trình duyệt, trang rộng hơn và các mục bạn lưu còn đó cho lần sau.</p>'
+  +'<button class="primary leaveGo">'+(kind==='ios'?'Mở bằng Safari':'Mở trình duyệt')+'</button>'
+  +'<p class="leaveHow">Bấm mà chưa thấy chuyển? Bấm nút <b>'+(kind==='ios'?'⋯':'⋮ hoặc ⋯')+'</b> của '+app+' ở góc màn hình, rồi chọn mục <b>mở bằng trình duyệt</b>.</p>'
+  +'<div class="leaveMore"><button class="leaveCopy">Sao chép liên kết</button><button class="leaveStay">Vẫn xem ở đây</button></div>'
+ document.body.append(box)
+ const get=s=>box.querySelector(s)
+ get('.leaveGo').onclick=()=>{location.href=outsideURL(kind)}
+ get('.leaveCopy').onclick=async()=>{
+  const link=location.origin+location.pathname+location.hash
+  let done=true
+  try{await navigator.clipboard.writeText(link)}catch{
+   const field=document.createElement('textarea')
+   field.value=link
+   box.append(field)
+   field.select()
+   done=document.execCommand('copy')
+   field.remove()
+  }
+  get('.leaveCopy').textContent=done?'Đã sao chép':'Chưa sao chép được'
+ }
+ get('.leaveStay').onclick=()=>box.close()
+ box.onclose=()=>{try{sessionStorage.setItem('suviet-stay','1')}catch{}box.remove()}
+ box.showModal()
+ if(kind==='android')tryLeave()
+ return true
+}
+// Tự chuyển một lần. Gọi qua khung ẩn để ứng dụng nào không hiểu thì trang vẫn còn nguyên.
+function tryLeave(){
+ try{if(sessionStorage.getItem('suviet-left'))return;sessionStorage.setItem('suviet-left','1')}catch{return}
+ const frame=document.createElement('iframe')
+ frame.hidden=true
+ frame.src=outsideURL('android')
+ document.body.append(frame)
+ setTimeout(()=>frame.remove(),3000)
 }
 
 function initialLine(){
@@ -4375,5 +4444,5 @@ if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThe
 if(location.hash==='#muc-luc'&&!location.pathname.startsWith('/admin'))showToc()
 if(location.hash==='#cai-dat'&&!location.pathname.startsWith('/admin'))installGuide()
 if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
-if(!location.pathname.startsWith('/admin')){restoreSharedView();welcome()}
+if(!location.pathname.startsWith('/admin')){restoreSharedView();leaveApp()||welcome()}
 </script></html>

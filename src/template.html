@@ -321,6 +321,7 @@ LINKS_CSS
 FULL_CSS
 INSTALL_CSS
 HELP_CSS
+ESCAPE_CSS
 </style>
 <header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
 <nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button aria-label="Mục lục" title="Mục lục đầy đủ" onclick="showToc()" data-i="list"><span>Mục lục</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
@@ -1244,6 +1245,7 @@ FULL_JS
 DISCOVER_JS
 INSTALL_JS
 HELP_JS
+ESCAPE_JS
 function initialLine(){
  const hash=location.hash
  if(hash==='#ho-chi-minh'){rows=[6];start=1890;end=1969;year=1945;return true}
@@ -1279,5 +1281,5 @@ if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThe
 if(location.hash==='#muc-luc'&&!location.pathname.startsWith('/admin'))showToc()
 if(location.hash==='#cai-dat'&&!location.pathname.startsWith('/admin'))installGuide()
 if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
-if(!location.pathname.startsWith('/admin')){restoreSharedView();welcome()}
+if(!location.pathname.startsWith('/admin')){restoreSharedView();leaveApp()||welcome()}
 </script></html>
