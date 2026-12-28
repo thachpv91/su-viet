@@ -29,6 +29,7 @@ Mở [kho lược đồ](https://thachpv91.github.io/su-viet/#luoc-do), lọc th
 ### Tra cứu và ôn tập
 
 - **Nhớ tên nhưng quên năm?** Tìm theo tên nhân vật, sự kiện hoặc mở [danh sách triều đại](https://thachpv91.github.io/su-viet/#trieu-dai).
+- **Thích tra theo danh sách?** Mở [mục lục](https://thachpv91.github.io/su-viet/#muc-luc), xem theo thời kỳ hoặc A–Z, lọc theo loại hay chỉ những mục có bài đọc.
 - **Muốn xem đủ các mốc?** Bấm vào tên dòng để mở danh sách, kể cả những mục nằm quá sát nhau để hiện thành thẻ.
 - **Đang ôn bài?** Chọn **Ôn tập** để chuyển đến khoảng năm gợi ý cho từng chủ đề. Lưu các bài muốn đọc lại và mở chúng trong **Đã lưu**.
 

@@ -2,6 +2,7 @@
 function sharedViewURL(){
  const url=new URL(location.protocol==='file:'?'https://thachpv91.github.io/su-viet/':location.href)
  url.search=''
+ if(tocOpen()&&!readerOpen()){url.hash='muc-luc';return url.href}
  const p=new URLSearchParams({view:'1',rows:rows.join(','),from:start,to:end,year})
  if(cat)p.set('type',cat)
  if(compact)p.set('compact','1')
@@ -47,6 +48,7 @@ function restoreSharedView(){
  const a=number('from'),b=number('to'),y=number('year')
  if(!(MIN<=a&&a<b&&b<=MAX&&MIN<=y&&y<=MAX))return false
  closeReader()
+ closeToc()
  modal.close()
  $('dock').hidden=side.hidden=true
  selected=-1
