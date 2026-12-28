@@ -1,0 +1,21 @@
+# Yêu sách của nhân dân An Nam · ID 240
+
+Bản ghi mới có phần tóm tắt. Đề xuất bổ sung bài đọc, không sửa bản ghi. Danh mục nguồn khớp [yeu-sach-cua-nhan-dan-an-nam.json](../../data/articles/yeu-sach-cua-nhan-dan-an-nam.json), tra ngày 28/12/2026. Số trang Viện Sử học là số in trên sách; liên kết #page là trang của tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 240, Hội nghị Véc-xai, chương trình 14 điểm | [Viện Sử học tập 8, tr. 400](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=400), [Viện Sử học tập 8, tr. 401](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=401) | Khai mạc 18/1/1919, đề nghị của Wilson | [BTLSQG, Yêu sách](https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html) (đại diện các dân tộc bị áp bức) | Bảo tàng ghi hội nghị họp ngày 18/6/1919 và kể Nga trong nước thắng trận: sai, bài không theo |
+| 240, tổ chức người Việt ở Pháp, ngày gửi, tên ký | [Viện Sử học tập 8, tr. 401](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=401) | 18/6/1919, ký Nguyễn Ái Quốc | [SGK 9, tr. 27](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=27), [BTLSQG, Yêu sách](https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html) | Viện Sử học kể thêm Nguyễn An Ninh trong nhóm, Bảo tàng không kể. Bài không nêu tên này. Năm gia nhập Đảng Xã hội: Viện Sử học 1918, SGK đầu 1919 |
+| 240, tám điểm | [Viện Sử học tập 8, tr. 401](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=401), [Viện Sử học tập 8, tr. 402](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=402) | Trích từ Hồ Chí Minh Toàn tập | [BTLSQG, Yêu sách](https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html) | Bài tóm tắt, không chép nguyên văn |
+| 240, ai viết bản tiếng Pháp | [BTLSQG, Yêu sách](https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html) | Nguyễn Ái Quốc đề ra, Phan Văn Trường viết | Chỉ một nguồn, bài ghi rõ "theo Bảo tàng" | Cần chuyên gia |
+| 240, phát tán, báo đăng, báo cáo của Bộ Nội vụ Pháp | [Viện Sử học tập 8, tr. 401](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=401), [Viện Sử học tập 8, tr. 402](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=402) | Nêu trực tiếp | [BTLSQG, Đảng ra đời](https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html) (việc gửi yêu sách) |  |
+| 240, hội nghị không xem xét; nhận thức của Nguyễn Ái Quốc | [Viện Sử học tập 8, tr. 403](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=403) | Nêu trực tiếp | [SGK 9, tr. 27](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=27) (luận cương 7/1920) |  |
+
+**Kết luận. Chuyển chuyên gia.** Nội dung về Nguyễn Ái Quốc; có chỗ các nguồn lệch về người soạn và thành phần nhóm.
+
+Bản tiếng Việt, tiếng Trung được Viện Sử học nhắc tới; bài không đưa vào.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng tự động, chưa xem ảnh trang. Chưa chạy `node build.mjs` vì không được sửa tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): so với Viện Sử học tập 8 tr. 399–403, SGK 9 tr. 27, trang BTLSQG (s3); chưa mở lại s4. Sửa: bỏ câu giải nghĩa "An Nam" vì không thấy trong nguồn đã đọc.
+Duyệt sau soát (28/12/2026, AI): đã mở lại s4 (ghi tháng 6/1919, 8 điểm); thêm s3 cho ngày 18/6/1919.

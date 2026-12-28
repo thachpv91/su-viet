@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 301,
+  "title": "Dương Tam Kha",
+  "kind": "Vua",
+  "intro": "Ngô Quyền dặn Dương Tam Kha giúp đỡ con mình. Khi vua mất, người được tin cậy ấy lại tự lên ngôi.",
+  "sections": [
+    {
+      "title": "Từ người được gửi gắm thành vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Dương Tam Kha là người họ Dương, anh em với hoàng hậu của Ngô Quyền. Viện Sử học ghi ông là con trai Dương Đình Nghệ. Năm 945, ông xưng là Bình Vương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Con trưởng của Ngô Quyền là Xương Ngập sợ hãi, chạy sang vùng Nam Sách, nay thuộc Hải Phòng, nương nhờ nhà Phạm Lệnh Công. Tam Kha ba lần sai quân đến bắt mà không được. Ông nhận người con thứ, Xương Văn, làm con nuôi.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị chính con nuôi lật đổ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 950, Tam Kha sai Xương Văn cùng hai viên tướng đi đánh hai thôn Đường, Nguyễn. Đi đến Từ Liêm, Xương Văn bàn với hai tướng quay quân về đánh úp. Tam Kha mất ngôi.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều người muốn giết ông. Xương Văn nhớ ơn nuôi nấng nên chỉ giáng ông làm Chương Dương công và cấp cho đất ăn lộc.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngô Sĩ Liên gọi Tam Kha là kẻ gian thần cướp ngôi. Ông cũng chép rằng lúc ấy người trong nước đều coi Tam Kha là vua. Sử cũ hầu như không kể ông đã làm gì trong những năm cầm quyền.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Dương Tam Kha, trang PDF 106–107 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 67 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=66"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 107 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=107"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 301. Liên quan các bài: ngo-quyen-xung-vuong. Hồ sơ proposals/bai-doc/301-vua-duong-tam-kha.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

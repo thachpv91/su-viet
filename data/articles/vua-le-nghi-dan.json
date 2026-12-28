@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 75,
+  "title": "Lê Nghi Dân",
+  "kind": "Vua",
+  "intro": "Lê Nghi Dân là con cả của vua Lê Thái Tông. Ông từng được lập làm thái tử, nhưng khi mẹ là Dương Thị Bí bị tội, ngôi ấy chuyển sang người em là Bang Cơ. Nghi Dân chỉ còn là Lạng Sơn Vương.",
+  "sections": [
+    {
+      "title": "Giành ngôi trong đêm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 10 âm lịch năm 1459, Nghi Dân cùng thủ hạ trèo thành vào cung, sát hại vua Lê Nhân Tông và Thái hậu. Vài ngày sau, ông xưng hoàng đế, đặt niên hiệu Thiên Hưng và sai sứ sang nhà Minh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong mấy tháng cầm quyền, ông sắp xếp lại triều đình. Đầu triều Lê mới có ba bộ Lại, Lễ, Hộ. Nghi Dân đặt thêm Binh, Hình, Công cho đủ sáu bộ, cùng sáu khoa, để chia nhau gánh vác công việc.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị các đại thần lật đổ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 6 âm lịch năm 1460, khi ông ở ngôi mới được tám tháng, Nguyễn Xí, Đinh Liệt cùng nhiều đại thần trừ những kẻ thân tín của ông, rồi giáng ông làm Lệ Đức hầu. Người em là Tư Thành được đón lên ngôi, tức vua Lê Thánh Tông.",
+          "refs": [
+            "s1"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký toàn thư viết rằng ông tin dùng kẻ xu nịnh và hại bề tôi cũ. Bộ sử này được soạn dưới triều vua lên ngôi sau khi ông bị lật đổ, nên cần nhớ điều ấy khi đọc.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, trang PDF 817–818, 859–861, 876–877 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=859"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương III, tr. 146–147 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=146"
+    },
+    {
+      "id": "s3",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XVIII. Triều Lê sơ 99 năm (1428-1527), mục Lê Nhân Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xviii.-trieu-le-so-99-nam-1428-1527-quoc-hieu-dai-viet-kinh-do-dong-do-ha-noi-.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 350 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=10"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bản tóm tắt sử của Ủy ban Nhà nước về người Việt Nam ở nước ngoài chép rằng ông bị buộc phải chết.",
+      "refs": [
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 75. Theo Toàn thư và Viện Sử học tập 3; có lưu ý sử do triều kế sau soạn. Hồ sơ proposals/bai-doc/75-vua-le-nghi-dan.md. Chưa công khai."
+}

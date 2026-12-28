@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 239,
+  "title": "Hoàng Hoa Thám và khởi nghĩa Yên Thế",
+  "kind": "Nhân vật",
+  "intro": "Tháng 12 năm 1890, quân Pháp ba lần đánh vào Hố Chuối, một căn cứ trong vùng đồi rậm Yên Thế. Cả ba lần họ đều phải lui. Người chỉ huy ở đó là Đề Thám, về sau được gọi là Hùm thiêng Yên Thế.",
+  "sections": [
+    {
+      "title": "Người nông dân cầm súng giữ làng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hoàng Hoa Thám sinh năm 1858, quê gốc ở làng Dị Chế, huyện Tiên Lữ, tỉnh Hưng Yên. Gia đình ông chuyển lên Sơn Tây, rồi đến Yên Thế. Ông theo các đội quân chống Pháp từ khi còn trẻ, trong đó có đội quân của Cai Kinh ở Lạng Giang.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vùng Yên Thế, nay thuộc tỉnh Bắc Ninh, có nhiều đồi và cây cối um tùm. Từ đây có đường thông sang Tam Đảo và Thái Nguyên. Năm 1884, nông dân trong vùng nổi dậy để giữ đất, giữ làng. Lúc đầu có nhiều toán quân, mỗi toán theo một thủ lĩnh. Người có uy tín nhất là Đề Nắm. Tháng 4 năm 1892, Đề Nắm bị giết. Đề Thám đứng ra tổ chức lại nghĩa quân và trở thành thủ lĩnh cao nhất.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh du kích rồi giảng hòa",
+      "mapId": 239,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghĩa quân ít người nên thường đánh trận nhỏ. Họ dựa vào địa hình và công sự, đánh gần, đánh nhanh rồi rút để giữ lực lượng. Trước khi Đề Thám làm thủ lĩnh cao nhất, họ đã thắng ở Cao Thượng và Hố Chuối, làm chủ cả vùng Yên Thế.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Pháp đánh mãi không dẹp được, phải giảng hòa hai lần. Lần thứ nhất bắt đầu tháng 10 năm 1894. Trước đó, nghĩa quân đã đánh úp một đoàn tàu hỏa gần Kép và bắt hai người Pháp, trong đó có một người vừa làm thầu khoán vừa làm chủ bút một tờ báo. Pháp phải trả tiền chuộc. Theo thỏa thuận, quân Pháp rút đi, nghĩa quân được kiểm soát bốn tổng. Tổng là đơn vị gồm nhiều xã. Cuộc hòa hoãn không bền. Cuối năm 1895, Pháp đánh úp đồn Phồn Xương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lần thứ hai bắt đầu tháng 12 năm 1897, khi nghĩa quân đã yếu đi và phải nhận điều kiện ngặt nghèo hơn. Đề Thám bề ngoài chịu yên, bên trong vẫn chuẩn bị đánh tiếp. Ở Phồn Xương, người của ông vừa cày cấy, tích trữ thóc, vừa luyện tập và sắm vũ khí. Phan Bội Châu, Phan Châu Trinh từng tìm đến gặp ông.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm cuối cùng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1909, nhằm dịp Tết, lúc nhiều nghĩa quân về quê, Pháp bất ngờ đánh Yên Thế, mở đầu một cuộc vây ráp lớn. Nghĩa quân đánh trả quanh Yên Thế, Phúc Yên, Thái Nguyên, Tam Đảo, nhưng quân địch quá đông. Nhiều người hi sinh hoặc bị bắt. Bà Ba Cẩn, người vợ cùng chỉ huy nghĩa quân của Đề Thám, cũng bị bắt. Đến cuối năm 1909, phong trào gần như tan vỡ. Đề Thám cùng vài người thân tín lánh trong rừng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 2 năm 1913, thủ lĩnh Đề Thám bị tay sai của Pháp giết hại. Khởi nghĩa tan rã.",
+          "refs": [
+            "s1"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc khởi nghĩa kéo dài gần 30 năm. Sách giáo khoa đánh giá: trong các phong trào nông dân chống ngoại xâm ở nước ta thời cận đại, Yên Thế là cuộc nổi dậy lớn nhất. Khác với nhiều cuộc khởi nghĩa cùng thời theo lời gọi giúp vua Hàm Nghi, nghĩa quân Yên Thế trước hết chiến đấu để bảo vệ cuộc sống của chính làng xóm mình.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 86–87 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017 · tr. 328–335 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=106"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 414–432 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/332-487.pdf#page=83"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tướng quân Hoàng Hoa Thám, linh hồn của cuộc khởi nghĩa Yên Thế · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/15307/tuong-quan-hoang-hoa-tham-linh-hon-cua-cuoc-khoi-nghia-yen-the.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Viện Sử học ghi việc xảy ra vào đêm ngày 9, do ba tên tay sai được cài vào đội quân còn lại của ông. Về cái chết của ông, đến nay vẫn còn những giả thuyết khác nhau.",
+      "refs": [
+        "s3",
+        "s4"
+      ]
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

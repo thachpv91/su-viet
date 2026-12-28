@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 316,
+  "title": "Lê Chân Tông",
+  "kind": "Vua",
+  "intro": "Năm 13 tuổi, Lê Duy Hựu được cha nhường ngôi. Vua cha vẫn còn sống và giữ danh hiệu Thái thượng hoàng.",
+  "sections": [
+    {
+      "title": "Vị vua trẻ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Chân Tông là con trưởng của Lê Thần Tông, lên ngôi tháng 10 âm lịch năm 1643. Quyền điều hành nằm trong tay chúa Trịnh Tráng. Năm 1645, chúa giao việc nước và binh quyền cho con là Trịnh Tạc. Hai người họ Trịnh khác bất mãn, nổi quân làm loạn. Trịnh Tạc tâu lên vua rồi đem quân dẹp.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bảy năm ngắn ngủi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách Toàn thư khen vua trầm tĩnh, khoan dung, và ghi rằng mấy năm liền được mùa. Tháng 8 âm lịch năm 1649, vua mắc bệnh mất khi mới 20 tuổi. Vua chưa có con nối ngôi, nên triều đình và chúa Trịnh mời Thái thượng hoàng lên làm vua lần nữa.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 7 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1370, 1371, 1373, 1374 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1370"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590, 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 316. Hồ sơ proposals/bai-doc/316-vua-le-chan-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

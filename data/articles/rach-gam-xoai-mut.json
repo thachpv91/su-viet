@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 185,
+  "title": "Rạch Gầm – Xoài Mút",
+  "kind": "Sự kiện",
+  "intro": "Trước khi trời sáng ngày 19 tháng 1 năm 1785, đoàn chiến thuyền Xiêm xuôi sông Tiền về phía Mỹ Tho. Họ định đánh úp quân Tây Sơn. Nhưng trong các nhánh rạch và sau cù lao, quân của Nguyễn Huệ đã chờ sẵn.",
+  "sections": [
+    {
+      "title": "Vì sao quân Xiêm vào nước ta",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bị quân Tây Sơn đánh thua nhiều lần, Nguyễn Ánh, người thuộc dòng chúa Nguyễn, chạy sang Xiêm (nay là Thái Lan) cầu cứu. Vua Xiêm lúc ấy đang muốn mở rộng đất đai nên nhận lời.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giữa năm 1784, khoảng 5 vạn quân Xiêm kéo sang theo cả đường thủy và đường bộ. Cuối năm, họ đã chiếm gần hết miền Tây Gia Định. Đi đến đâu, họ cướp phá đến đó, khiến người dân căm giận.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn khúc sông để mai phục",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghe tin cấp báo, Nguyễn Nhạc sai Nguyễn Huệ đem quân vào. Nguyễn Huệ đóng đại bản doanh ở Mỹ Tho. Hai bên đánh nhau vài trận nhưng quân Tây Sơn chưa thắng được.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyễn Huệ chọn đoạn sông Tiền giữa hai cửa Rạch Gầm và Xoài Mút, nay thuộc tỉnh Đồng Tháp. Đoạn này dài khoảng 6 đến 7 km, có chỗ rộng gần 2 km. Giữa sông là cù lao Thới Sơn, tức một dải đất nổi. Hai bờ cây cối um tùm, nhiều kênh rạch nhỏ để giấu thuyền và giấu quân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trận đánh ngày 19 tháng 1",
+      "mapId": 185,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Tây Sơn cho một toán quân ra nhử, dẫn thuyền địch đi vào trận địa. Khi cả đoàn đã lọt vào, thủy quân từ Rạch Gầm và Xoài Mút lao ra chặn đầu, khóa đuôi. Đại bác trên hai bờ và trên cù lao bắn xuống.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thuyền địch dồn ứ giữa sông. Quân Tây Sơn thả bè lửa và thuyền chở đồ dễ cháy đâm vào. Nhiều chiến thuyền bốc cháy hoặc chìm. Chỉ trong một ngày, quân Xiêm bị diệt gần hết.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai tướng Xiêm là Chiêu Tăng và Chiêu Sương chạy theo đường bộ qua đất Chân Lạp về nước. Nguyễn Ánh cũng bỏ trốn, sau lại sang Xiêm.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau chiến thắng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Tây Sơn làm chủ lại Gia Định. Tháng 4 năm 1785, Nguyễn Huệ rút về Quy Nhơn. Sử của triều Nguyễn, vốn đứng về phía đối địch, cũng chép rằng từ sau trận này người Xiêm ngoài miệng nói khoác nhưng trong bụng rất sợ quân Tây Sơn.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc khởi nghĩa ban đầu nhằm chống quan lại và chúa Nguyễn. Từ trận này, nghĩa quân còn gánh thêm việc đánh giặc ngoài để giữ đất nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, tr. 356–364 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=28"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Di tích lịch sử Rạch Gầm - Xoài Mút · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 185, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/185-rach-gam-xoai-mut.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

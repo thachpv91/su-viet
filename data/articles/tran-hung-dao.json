@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 52,
+  "title": "Trần Hưng Đạo",
+  "kind": "Nhân vật",
+  "intro": "Đầu năm 1285, quân Nguyên tràn vào quá mạnh, quân Trần phải lùi. Sử cũ kể Thượng hoàng Trần Thánh Tông dò ý Trần Quốc Tuấn xem có nên hàng. Ông đáp rằng muốn hàng thì xin chém đầu ông trước.",
+  "sections": [
+    {
+      "title": "Lời cha dặn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Quốc Tuấn là con của Yên Sinh Vương, một người trong họ nhà vua. Tước của ông là Hưng Đạo Vương. Sử cũ tả ông thông minh, đọc nhiều sách, giỏi cả văn lẫn võ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư kể Yên Sinh Vương có mối hiềm khích với vua Trần Thái Tông. Trước khi mất, ông dặn con phải lấy cho được ngôi vua. Quốc Tuấn ghi nhớ nhưng không cho là phải. Về sau, khi nắm quyền quân trong tay, ông đem chuyện ấy hỏi người thân. Hai gia nô Dã Tượng, Yết Kiêu can ông, con ông là Hưng Vũ Vương cũng không tán thành. Người con thứ tỏ ý muốn giành ngôi thì bị ông rút gươm kể tội.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người đứng đầu quân đội",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1283, trước nguy cơ chiến tranh, vua giao cho ông chức Quốc công Tiết chế, tức tổng chỉ huy toàn quân. Ông được chọn người tài làm tướng. Ông viết Hịch tướng sĩ, bài kêu gọi những người cầm quân gắng luyện tập để đánh giặc. Năm 1284, ông cho quân các vương hầu tập hợp ở Đông Bộ Đầu để duyệt, sau đó cử đi đóng ở những chỗ quan trọng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1285, quân ta thua ở ải Nội Bàng. Trần Quốc Tuấn cho lui về Vạn Kiếp. Ở đó, con ông và quân các vùng kéo về, lực lượng lên tới 20 vạn người. Giặc đánh tiếp, ông lại cho rút để giữ quân, chờ lúc đánh trả. Khi phản công, ông để các tướng đánh dọc sông Hồng, còn mình dẫn đại quân chặn đường giặc chạy.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hiểu quân mình, hiểu quân giặc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1287, quân Nguyên lại sang. Vua hỏi tình thế, ông trả lời rằng năm nay đánh giặc dễ. Ông cho rằng quân ta đã quen trận mạc, còn quân Nguyên ngại đi xa và vẫn sợ sau lần thua trước. Năm 1288, ông chỉ huy trận Bạch Đằng, đánh tan đoàn thuyền chiến của giặc.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông còn chú ý tìm người giỏi. Phạm Ngũ Lão, Trương Hán Siêu và nhiều người nổi tiếng từng là môn khách, tức người tài được ông nuôi trong nhà. Ông cũng soạn sách binh pháp để dạy các tướng dưới quyền.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lời dặn cuối đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1300, ông ốm nặng. Vua Trần Anh Tông đến thăm và hỏi nếu giặc phương Bắc lại sang thì làm thế nào. Ông nhắc lại kinh nghiệm chống giặc của các đời trước. Ông nói quân tướng phải một lòng như cha con. Điều quan trọng nhất để giữ nước là bớt gánh nặng cho dân, nuôi sức dân lâu dài.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 20 tháng 8 âm lịch năm ấy, ông mất tại phủ ở Vạn Kiếp. Triều đình tặng ông tước Hưng Đạo Đại Vương. Sử cũ chép rằng sau này nhiều người đến đền cầu ông che chở.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, các đoạn về Hưng Đạo Vương năm 1300, trang PDF 432–436 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=432"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 69–72 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 527–536 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=24"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 540–546 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=37"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 52 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, Lịch sử Việt Nam tập 2 và Đại Việt sử ký toàn thư. Diễn biến trận Bạch Đằng để ở bài ID 43. Hồ sơ proposals/bai-doc/52-tran-hung-dao.md. Chưa công khai."
+}

@@ -1,0 +1,121 @@
+{
+ "schemaVersion": 1,
+ "status": "draft",
+ "recordId": 1625,
+ "title": "Nhà Hồ ban hành phép hạn nô",
+ "kind": "Sự kiện",
+ "intro": "Năm 1401, người nhà quyền thế muốn giữ gia nô phải đưa ra giấy tờ. Ai có nhiều hơn mức được phép thì phải giao số thừa cho nhà nước.",
+ "sections": [
+  {
+   "title": "Gia nô là ai",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Gia nô là người phải phục dịch cho một gia đình chủ, thân phận lệ thuộc vào chủ. Dưới thời Trần, các nhà tôn thất từng sai nô tì đắp đê, khai hoang, lập nên nhiều ruộng đất riêng.",
+     "refs": [
+      "s1"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Năm 1400, nhà Hồ lên thay nhà Trần. Trước đó, năm 1397, triều đình đã hạn chế ruộng tư. Đến năm 1401, dưới đời Hồ Hán Thương, lại thêm phép hạn chế gia nô. Sách giáo khoa cho biết hai phép này nhằm làm giảm quyền lực của quý tộc nhà Trần.",
+     "refs": [
+      "s2",
+      "s3",
+      "s4"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phép mới quy định gì",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Mỗi người được giữ một số gia nô tùy theo phẩm cấp, tức thứ bậc quan tước. Phần vượt mức phải dâng lên. Cứ mỗi người giao đi, chủ được trả 5 quan tiền.",
+     "refs": [
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Muốn được giữ gia nô, chủ phải trình chúc thư, tức giấy dặn lại việc thừa kế, qua ba đời. Gia nô là người nước ngoài không nằm trong lệ này.",
+     "refs": [
+      "s2"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Gia nô còn bị thích dấu lên trán, tức dùng kim xăm thành hình để phân biệt. Nô của nhà nước mang hình viên ngọc có lửa. Nô của công chúa mang hình cây. Nô của đại vương mang hai khuyên đỏ. Nô của quan thì mang khuyên đen, nhiều ít tùy phẩm cấp của chủ.",
+     "refs": [
+      "s2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đổi chủ, chưa được tự do",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Những người bị giao nộp trở thành quan nô, nghĩa là nô tì của nhà nước. Sử cũ chép có khi họ được bổ sung vào đội quân ở trước điện. Họ đổi người cai quản, nhưng vẫn không được giải phóng.",
+     "refs": [
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Phép hạn nô làm các nhà quý tộc mất bớt người phục dịch, còn triều đình có thêm người trong tay. Cùng với hạn điền, nó làm thế lực quý tộc cũ suy sụp.",
+     "refs": [
+      "s4"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Ý muốn làm yếu quý tộc nhà Trần cũng hiện ra trong sử cũ. Toàn thư chép rằng bấy giờ có người dâng thư khuyên giảm bớt ruộng và nô của con cháu nhà Trần để kìm sức họ lại.",
+     "refs": [
+      "s2",
+      "s5"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Sách giáo khoa nêu chính phép hạn nô làm ví dụ cho thấy cuộc cải cách chưa triệt để, nghĩa là chưa giải quyết đến nơi đến chốn.",
+     "refs": [
+      "s3"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, việc tôn thất sai nô tì khai hoang, trang PDF 588 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=588"
+  },
+  {
+   "id": "s2",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm Tân Tỵ (1401), trang PDF 597 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=597"
+  },
+  {
+   "id": "s3",
+   "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 15, tr. 75 · Tra ngày 28/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+  },
+  {
+   "id": "s4",
+   "label": "Lê Khiêm (tổng hợp) · Bảo tàng Lịch sử Quốc gia · Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV, đoạn tài chính, ruộng đất và xã hội · Tra ngày 28/12/2026",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+  },
+  {
+   "id": "s5",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, thư khuyên giảm ruộng và nô, trang PDF 598 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=598"
+  }
+ ],
+ "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."
+}

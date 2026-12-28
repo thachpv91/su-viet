@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 112,
+  "title": "Óc Eo và vương quốc Phù Nam",
+  "kind": "Văn hóa",
+  "intro": "Ở di chỉ Óc Eo, các nhà khảo cổ tìm thấy dấu vết nhiều cọc nhà sàn đứng san sát trên một vùng rộng. Nơi ấy từng có đông người sống giữa sông rạch. Họ đi lại bằng ghe thuyền và buôn bán với những xứ rất xa.",
+  "sections": [
+    {
+      "title": "Văn hóa Óc Eo và nước Phù Nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Văn hóa Óc Eo là tên các nhà khảo cổ đặt cho những di tích, đồ vật cổ tìm thấy nhiều ở đồng bằng Nam Bộ. Phù Nam là tên một vương quốc được sử sách Trung Quốc chép lại. Hai tên này gắn với nhau nhưng không trùng hẳn. Văn hóa Óc Eo lan rộng hơn lãnh thổ nước Phù Nam.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vương quốc Phù Nam ra đời vào khoảng thế kỉ I, đất chính là Nam Bộ ngày nay. Từ thế kỉ III đến thế kỉ V, nước này mạnh lên và mở rộng, có thể gồm cả nhiều vùng đất khác ở Đông Nam Á. Óc Eo, nay thuộc An Giang, là một trung tâm lớn. Một trung tâm khác là Ăng-co Bo-rây, thuộc Cam-pu-chia ngày nay.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sống bằng ruộng nước và buôn bán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Phù Nam trồng lúa nước, chăn nuôi, đánh cá. Thợ của họ làm gốm, đồ thủy tinh, đồ trang sức và luyện đồng, sắt. Họ đóng được cả thuyền lớn đi biển.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Óc Eo là một cảng thị, tức thành phố có bến cảng để buôn bán. Thương nhân từ Trung Quốc, Ấn Độ, Chăm-pa, Mã Lai qua lại đây. Ở di tích Nền Chùa, người ta còn tìm được huy chương La Mã.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua, dân và đền thờ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đứng đầu nước là vua, dưới vua có quan lại nhiều cấp. Xã hội gồm tăng lữ là người lo việc tôn giáo, quý tộc, dân thường và nô lệ. Người Phù Nam thờ nhiều thần, nhất là thần Mặt Trời. Họ cũng đón nhận đạo Phật và đạo Bà La Môn từ Ấn Độ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ tạc tượng thần và tượng Phật bằng đá, bằng gỗ. Đền thờ ở Nền Chùa dài hơn 25 mét, rộng hơn 16 mét.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Suy yếu và được tìm lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu thế kỉ VI, Phù Nam yếu dần. Đến đầu thế kỉ VII, nước này bị người Chân Lạp đánh chiếm. Những đồ vật và nền nhà vẫn nằm lại dưới đất. Sau năm 1975, các nhà khảo cổ Việt Nam khai quật, nghiên cứu nhiều nơi. Đến nay đã biết hơn 500 địa điểm có liên quan.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 20, tr. 91–94 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương IX, tr. 507–525 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=511"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vương quốc Phù Nam: Lật giở từng 'trang sử đất' · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/73300/vuong-quoc-phu-nam-lat-gio-tung-trang-su-djat.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 112, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 20, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Năm 1 là mốc minh họa. Liên kết mốc 107. Hồ sơ proposals/bai-doc/112-oc-eo-phu-nam.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

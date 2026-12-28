@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 64,
+  "title": "Lý Thái Tông",
+  "kind": "Vua",
+  "intro": "Năm 1028, vua Lý Thái Tổ vừa mất thì ba vị vương trong họ đem quân phục trong hoàng thành. Họ chờ thái tử Phật Mã tới để đánh úp và giành ngôi.",
+  "sections": [
+    {
+      "title": "Một ngày dẹp loạn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba vị vương là Đông Chinh, Dực Thánh và Vũ Đức. Sử cũ kể thái tử không muốn anh em hại nhau, nhưng quân của ba vương ép ngày càng gấp. Ông đành giao cho các tướng mở cửa ra đánh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Phụng Hiểu rút gươm xông tới, hạ được Vũ Đức vương. Quân của ba vương tan chạy. Thái tử lên ngôi, tức vua Lý Thái Tông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm ruộng, dệt gấm, đặt luật",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1038, vua ra Bố Hải Khẩu (nay thuộc Hưng Yên) để cày ruộng tịch điền, thửa ruộng vua tự cày nhằm khuyến khích nghề nông. Có quan can rằng đó là việc của nhà nông. Vua vẫn cầm cày. Năm 1040, khi cung nữ đã dệt được gấm, ông đem hết gấm của nước Tống trong kho ra may áo cho các quan, tỏ ý từ nay dùng hàng trong nước.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trước đó việc kiện tụng rắc rối, nhiều người bị oan. Vua sai sửa lại luật lệnh, xếp thành từng điều cho dễ hiểu. Năm 1042, bộ Hình thư ra đời. Theo sách giáo khoa, trước đó nước ta chưa có bộ luật nào được viết thành văn. Năm 1052, vua còn cho đặt một quả chuông lớn ở Long Trì, tức sân rồng, để người dân có oan ức đến đánh chuông kêu lên.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cầm quân và những năm cuối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua nhiều lần tự đem quân đi xa. Năm 1039, ông đánh Nùng Tồn Phúc, thủ lĩnh ở Quảng Nguyên (vùng Cao Bằng) tự xưng hoàng đế. Năm 1044, ông đem quân đánh Chiêm Thành.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1049, vua cho dựng chùa Diên Hựu, nay quen gọi là chùa Một Cột. Ông mất năm 1054, sau 27 năm ở ngôi theo cách tính của sử cũ.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương V, tr. 236 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=44"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, năm 1028, trang PDF 178–180 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=178"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 11, tr. 54–56 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, Lý Thái Tông, trang PDF 184–207 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=193"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 210–217 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=18"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 64. Chùa Một Cột đã có mốc riêng nên chỉ nhắc một câu. Hồ sơ proposals/bai-doc/64-vua-ly-thai-tong.md lưu căn cứ. Chưa công khai."
+}

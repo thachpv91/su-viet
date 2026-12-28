@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 221,
+  "title": "Phong trào yêu nước thời thuộc địa",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1884, triều đình Huế kí Hiệp ước Pa-tơ-nốt, chấp nhận để Pháp bảo hộ. Người dân nhiều nơi không chịu. Trong hơn ba mươi năm sau đó, họ tìm hết cách này đến cách khác để lấy lại nước.",
+  "sections": [
+    {
+      "title": "Cầm vũ khí theo lời gọi Cần Vương",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 7 năm 1885, quan đại thần Tôn Thất Thuyết đánh úp quân Pháp ở Huế nhưng thất bại. Ông đưa vua Hàm Nghi ra Tân Sở, thuộc Quảng Trị, rồi nhân danh vua ra Dụ Cần Vương, lời kêu gọi giúp vua cứu nước. Văn thân, sĩ phu và nông dân nhiều nơi nổi dậy. Có các cuộc khởi nghĩa lớn như Bãi Sậy, Hương Khê. Đến năm 1896, phong trào Cần Vương chấm dứt.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở vùng Yên Thế, nông dân nổi dậy từ năm 1884 để giữ đất, giữ làng. Dưới sự chỉ huy của Đề Thám, họ cầm cự gần 30 năm, đến năm 1913 mới tan rã.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một xã hội đã đổi khác",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 1897, Pháp bắt tay khai thác thuộc địa. Đường sắt, hầm mỏ, đồn điền mọc lên, thuế khóa nặng thêm. Đô thị lớn dần, công nhân đông lên, học sinh và sinh viên xuất hiện. Cùng lúc, sách báo mang tư tưởng dân chủ từ châu Âu và gương đổi mới của Nhật Bản đến với giới trí thức Nho học.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những con đường mới đầu thế kỉ XX",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phan Bội Châu lập Hội Duy tân, muốn dùng vũ lực đánh Pháp. Ông đưa thanh niên sang Nhật học trong phong trào Đông Du. Phan Châu Trinh chọn cách vận động Duy tân: mở trường, lập hội buôn, bỏ hủ tục. Ở Hà Nội, trường Đông Kinh Nghĩa thục dạy theo lối mới. Năm 1908, dân Trung Kì nổi lên đòi giảm sưu thuế. Pháp đàn áp nặng nề.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc châu Âu lao vào Thế chiến, người Việt vẫn nổi dậy. Tháng 5 năm 1916, Thái Phiên, Trần Cao Vân và vua Duy Tân định khởi nghĩa ở Trung Kì. Việc bị lộ, hai ông bị xử tử, nhà vua bị đày. Đêm 30 tháng 8 năm 1917, binh lính người Việt cùng tù chính trị nổi dậy ở Thái Nguyên, có Đội Cấn và Lương Ngọc Quyến lãnh đạo. Họ làm chủ tỉnh lị trong ít ngày.",
+          "refs": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Câu hỏi còn để ngỏ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các phong trào ấy đều không giành được độc lập. Năm 1911, một thanh niên tên là Nguyễn Tất Thành đã xuống tàu sang phương Tây. Anh khâm phục những người đi trước nhưng muốn tìm một con đường khác.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 82–92 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Dụ Cần Vương: Đỉnh cao của truyền thống yêu nước · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 250, 272, 277–293, 556–579 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/488-664.pdf#page=69"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chí sĩ yêu nước Trần Cao Vân và phương tiện truyền bá tư tưởng chống Pháp độc đáo · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/15495/chi-si-yeu-nuoc-tran-cao-van-va-phuong-tien-truyen-ba-tu-tuong-chong-phap-djoc-djao.html"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cả gia đình hi sinh cho sự nghiệp canh tân đất nước · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/18575/ca-gia-djinh-hi-sinh-cho-su-nghiep-canh-tan-djat-nuoc.html"
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

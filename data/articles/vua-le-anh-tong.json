@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 312,
+  "title": "Lê Anh Tông",
+  "kind": "Vua",
+  "intro": "Một đêm cuối năm 1572, vua Lê Anh Tông đem bốn hoàng tử rời hành cung, chạy vào Nghệ An. Người ông muốn tránh là Trịnh Tùng, vị tướng đang cầm toàn bộ quân đội của mình.",
+  "sections": [
+    {
+      "title": "Được đưa lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anh Tông tên là Duy Bang, thuộc dòng Lê Trừ, anh vua Lê Thái Tổ. Năm 1556, vua trước mất không con, Trịnh Kiểm và các đại thần đón ông về lập. Trịnh Kiểm tiếp tục nắm quân và nhiều lần đem quân ra bắc đánh nhà Mạc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kẹt giữa các tướng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1570, Trịnh Kiểm mất. Hai con là Trịnh Cối và Trịnh Tùng tranh quyền rồi đem quân đánh nhau. Vua khuyên giải nhưng không ai nghe. Trịnh Cối sau đó đầu hàng nhà Mạc. Vua phong Trịnh Tùng làm tướng tổng chỉ huy.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Mạc thừa dịp đánh rất dữ vào Yên Trường, nơi vua đóng. Quân Lê phải dựa vào hào lũy để cố thủ rồi mới đẩy lui được.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cái chết của nhà vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1572, tướng Lê Cập Đệ mưu trừ Trịnh Tùng nhưng bị Trịnh Tùng ra tay trước. Vua nghi sợ nên bỏ chạy. Trịnh Tùng lập con thứ năm của vua là Duy Đàm, rồi sai quân đi đón Anh Tông về.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo Toàn thư, trên đường về, vua bị sát hại theo lệnh ngầm của Trịnh Tùng. Lời bình trong sách lại trách vua đã nghe lời gièm pha mà bỏ đi.",
+          "refs": [
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 507, 508, 511, 512, 513, 514, 515 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=7"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1225, 1226, 1260, 1261 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1225"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chép rằng bên ngoài, người ta loan tin vua tự kết liễu.",
+      "refs": [
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 312. Hồ sơ proposals/bai-doc/312-vua-le-anh-tong.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

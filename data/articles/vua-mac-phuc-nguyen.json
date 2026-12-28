@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 308,
+  "title": "Mạc Phúc Nguyên",
+  "kind": "Vua",
+  "intro": "Mới lên ngôi, vị vua nhỏ của nhà Mạc đã phải nửa đêm vượt sông chạy khỏi kinh thành. Người nổi binh lại chính là một tướng của triều đình.",
+  "sections": [
+    {
+      "title": "Vua nhỏ và cuộc tranh ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mạc Phúc Nguyên nối ngôi năm 1546 khi còn ít tuổi. Việc triều chính giao cho chú là Mạc Kính Điển. Tướng Phạm Tử Nghi đòi lập một người lớn tuổi hơn là Mạc Chính Trung, một người con khác của Mạc Đăng Dung. Việc không thành, ông ta đem quân chiếm kinh thành. Vua phải chạy về miền đông rồi mới đánh lấy lại được.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phạm Tử Nghi còn đánh phá nhiều năm, khiến dân miền đông bắc phải bỏ nhà đi. Đến năm 1551 ông ta mới bị bắt và bị giết.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tướng giỏi bỏ sang nhà Lê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chưa yên được bao lâu, trong triều lại có người vu cho gia đình lão tướng Lê Bá Ly mưu phản. Quân hai bên đánh nhau ngay ở kinh thành. Lê Bá Ly cùng nhiều tướng đem khoảng một vạn tư quân vào Thanh Hóa theo vua Lê. Thế lực nhà Mạc yếu hẳn đi.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1551, quân nhà Lê tiến ra chiếm được Thăng Long, Phúc Nguyên phải rời thành. Sau đó quân Lê rút về Thanh Hóa và ông trở lại.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giằng co với phía nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phúc Nguyên giao phần lớn quân đội cho Mạc Kính Điển. Kính Điển nhiều lần đánh vào Thanh Hóa, có lần thua to, có lần phải bơi qua sông trốn. Năm 1559, Trịnh Kiểm lại đem quân ra bắc. Vua Mạc phải dời ra ngoài thành, dựng điện lợp tranh để họp triều.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dù đánh nhau liên miên, triều đình vẫn đều đặn mở khoa thi. Mạc Phúc Nguyên mất cuối năm 1561, con là Mạc Mậu Hợp lên thay.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 482, 485 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=142"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 502, 503, 504, 505, 506, 508 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=2"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1221, 1222, 1232 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1221"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 308. Hồ sơ proposals/bai-doc/308-vua-mac-phuc-nguyen.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

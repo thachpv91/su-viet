@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 95,
+  "title": "Dựng bia tiến sĩ",
+  "kind": "Văn hóa",
+  "intro": "Năm 1442, có 33 người thi đỗ tiến sĩ. Hơn bốn mươi năm sau, tên họ của họ mới được khắc lên đá. Người ra lệnh làm việc đó là vua Lê Thánh Tông.",
+  "sections": [
+    {
+      "title": "Thi đỗ rồi, còn lưu tên thế nào?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tiến sĩ là người đỗ kì thi cao nhất do triều đình tổ chức. Nhà Lê mở khoa thi đều để chọn người làm quan. Khoa năm 1442 có Nguyễn Trực đỗ đầu, và trong số người đỗ có Ngô Sĩ Liên, sau này viết sử. Toàn thư ghi rằng ngay năm ấy đã có lệnh soạn bài văn để dựng bia.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thế nhưng việc dựng bia cho các khoa mãi chưa làm xong. Đến năm 1484, Lê Thánh Tông thấy nhiều khoa thi đã qua mà tên người đỗ chưa được khắc.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mười khoa thi trên đá",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua sai Thượng thư bộ Lễ Quách Đình Bảo ghi lại đầy đủ họ tên, thứ bậc người đỗ của mười khoa, từ năm 1442 đến năm 1484. Bộ Công lo tạc bia. Nhiều quan giỏi văn chia nhau viết bài ký, tức bài văn ghi lại sự việc, trong đó có Thân Nhân Trung và Lương Thế Vinh. Người khác lo viết chữ để thợ khắc. Ngày rằm tháng 8 âm lịch năm 1484, bia được dựng.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cùng dịp đó, danh hiệu người đỗ cũng được đổi cho thống nhất. Người đỗ hạng cao nhất gọi là tiến sĩ cập đệ. Hai hạng sau thêm chữ “xuất thân” vào tên gọi.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc được gì trên bia?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bên cạnh tên và quê người đỗ, bia còn có bài văn nói vì sao nước cần người tài. Bia khoa 1442 có câu nhiều người thuộc: “Hiền tài là nguyên khí của quốc gia”. Hai chữ “nguyên khí” chỉ sức sống gốc. Ý câu văn là người tài đức nhiều thì nước mạnh, thiếu họ thì nước yếu.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Một bài văn bia khác, của Đỗ Nhuận, giải thích rằng khắc tên lên đá là để ghi việc có thật và khuyến khích người đi học.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vườn bia ngày nay",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các triều sau tiếp tục dựng bia. Hiện Văn Miếu – Quốc Tử Giám ở Hà Nội còn 82 tấm, ghi tên 1.304 tiến sĩ của các khoa thi từ 1442 đến 1779. Phần lớn thuộc thời Lê, có một tấm thời Mạc. Năm 1994, người ta làm thêm nhà che để giữ bia khỏi mưa nắng. Đến đó, em có thể tìm tên khoa thi và đọc xem người đỗ quê ở đâu.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 17, tr. 87–88 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · các năm 1442 và 1484, trang PDF 818, 1012–1013 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1012"
+    },
+    {
+      "id": "s3",
+      "label": "Trung tâm Hoạt động Văn hóa Khoa học Văn Miếu – Quốc Tử Giám · Khu Vườn Bia Tiến sĩ · tra 28/12/2026",
+      "url": "https://vanmieu.gov.vn/vi/doctoral-stelae-garden"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Văn Miếu – Quốc Tử Giám, biểu tượng văn hóa Việt Nam, đoạn Hệ thống bia tiến sĩ · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/17507/van-mieu-quoc-tu-giam-bieu-tuong-van-hoa-viet-nam.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 95. Dựa trên Toàn thư, SGK 7 bài 17 và đơn vị quản lý di tích. Hồ sơ proposals/bai-doc/95-dung-bia-tien-si.md. Chưa công khai."
+}

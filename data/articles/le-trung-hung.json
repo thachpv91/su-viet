@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 161,
+  "title": "Lê Trung hưng",
+  "kind": "Giai đoạn",
+  "intro": "Ở Thăng Long thời ấy có một ông vua họ Lê ngồi trên ngai. Ngay bên cạnh triều đình lại có phủ của một vị chúa họ Trịnh, và chúa mới là người quyết định mọi việc. Vì sao một nước lại có cả vua lẫn chúa?",
+  "sections": [
+    {
+      "title": "Nhà Lê dựng lại và trở về Thăng Long",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1527, Mạc Đăng Dung, một quan võ, ép vua Lê nhường ngôi và lập ra nhà Mạc. Nhiều quan vẫn theo nhà Lê. Năm 1533, quan võ Nguyễn Kim vào Thanh Hóa, đưa một người con vua Lê lên ngôi. Chữ “trung hưng” chỉ việc một triều đại được dựng lại sau khi đã mất ngôi.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai bên đánh nhau gần 60 năm, sử cũ gọi là Nam triều và Bắc triều. Từ năm 1545, khi Nguyễn Kim mất, người con rể Trịnh Kiểm cầm quân. Đến năm 1592, quân Lê – Trịnh thắng, lấy lại Thăng Long, rồi rước vua Lê về kinh. Con cháu nhà Mạc còn chạy lên Cao Bằng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua Lê, chúa Trịnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trịnh Tùng cho dựng vương phủ cạnh triều đình. Họ Trịnh nắm quyền thật nhưng vẫn cần danh nghĩa vua Lê. Người đời sau gọi cảnh này là “vua Lê – chúa Trịnh”.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các chúa Trịnh dần lập bộ máy riêng ở phủ chúa. Năm 1718, chúa Trịnh Cương đặt đủ sáu phiên, tức sáu cơ quan lo các mảng việc giống như sáu bộ của triều đình. Từ đó, việc tiền thuế, binh lính, dân đinh chủ yếu do phủ chúa giải quyết. Triều đình vua Lê chỉ còn ít quan lo nghi lễ.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đất nước chia hai miền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở phía nam, con cháu Nguyễn Kim là các chúa Nguyễn nối nhau cai quản. Từ năm 1627 đến năm 1672, quân Trịnh và quân Nguyễn đánh nhau bảy lần mà không bên nào thắng hẳn. Sau đó sông Gianh thành ranh giới. Phía bắc gọi là Đàng Ngoài, phía nam gọi là Đàng Trong.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong thời gian đó, nhiều đợt người từ Đàng Ngoài vào phía nam làm ăn. Các chúa Nguyễn cho khai hoang, lập thêm làng xóm và đơn vị hành chính đến tận Nam Bộ.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khởi nghĩa nông dân và đoạn kết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến giữa thế kỉ 18, ở Đàng Ngoài, vua Lê chỉ còn là cái bóng, phủ chúa thì ăn chơi tốn kém. Ruộng bị lấn chiếm, đê vỡ, mất mùa, thuế nặng. Nông dân nổi dậy ở nhiều nơi, như các cuộc khởi nghĩa của Hoàng Công Chất, Nguyễn Hữu Cầu, Nguyễn Danh Phương.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Đàng Trong, khởi nghĩa Tây Sơn bùng nổ năm 1771. Năm 1786, Nguyễn Huệ đem quân ra Thăng Long, lật đổ chúa Trịnh và trao lại chính quyền cho vua Lê. Quân Tây Sơn rút đi thì Bắc Hà lại rối. Giữa năm 1788, Nguyễn Huệ ra bắc lần nữa. Vua Lê Chiêu Thống đã bỏ trốn trước đó, và chính quyền Lê – Trịnh sụp đổ hẳn.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bảo tàng Lịch sử Quốc gia tính thời Lê Trung hưng từ năm 1533 đến năm 1788. Đường thời gian ở trang này vẽ từ năm 1592, khi vua Lê đã về lại Thăng Long.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 5–8, tr. 23–38 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, tr. 38, 61–64 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=39"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, chương II, tr. 78–83 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=79"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Lê - Mạc - Lê Trung Hưng (1428 - 1788) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4049/trieu-le-mac-le-trung-hung-1428-1788"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 161 theo SGK Lịch sử và Địa lí 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/161-le-trung-hung.md. Chưa công khai."
+}

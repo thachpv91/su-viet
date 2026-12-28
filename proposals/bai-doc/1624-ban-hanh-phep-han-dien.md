@@ -1,0 +1,19 @@
+# Hồ sơ căn cứ · 1624 · Ban hành phép hạn điền
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 1624: tôn thất sai nô tì đắp đê, lập điền trang; lệnh tháng 6/1397 | [TT, PDF 588](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=588), [TT, PDF 587](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=587) | TT nêu đó là lý do có lệnh | [Viện Sử học, tập 2, tr. 466](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=110) | Tháng âm lịch |
+| 1624: điền trang không nộp thuế, ruộng công thu hẹp, quốc khố trống | [Viện Sử học, tập 2, tr. 466](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=110) | Nêu trực tiếp  | [TT, PDF 588](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=588) | Nhận định của công trình. Ý hoa lợi 'hưởng trọn' diễn từ việc nhà nước không thu tô (tr. 466), tr. 391 cũng chép nhưng không khai làm nguồn |
+| 1624: Hồ Quý Ly khởi xướng, nhằm bớt quyền quý tộc Trần | [Viện Sử học, tập 2, tr. 466](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=110); [SGK7](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) tr. 75 | Nêu trực tiếp | Hai nguồn | Không |
+| 1624: đại vương, trưởng công chúa không hạn chế; thứ dân 10 mẫu | [TT, PDF 587](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=587) | Chép trực tiếp | [BTLSQG, Những cải cách](https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html) | BTLSQG hiểu mức 10 mẫu áp cho mọi người còn lại, kể cả quý tộc. Bản dịch TT chỉ nói 'đến thứ dân'. Bài theo TT; cần chuyên gia xem |
+| 1624: nộp phần thừa, chuộc tội | [TT, PDF 587](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=587) | Chép trực tiếp | [BTLSQG, Những cải cách](https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html) | Không |
+| 1624: khai ruộng 1398, Hà Đức Lân, cắm thẻ, 5 năm | [TT, PDF 590](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=590) | Chép trực tiếp | [BTLSQG, Những cải cách](https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html) (đo đạc lại) | Năm 1398 suy từ mục Mậu Dần ở trang 588-590 |
+| 1624: quý tộc cũ suy yếu; đánh giá chung | [BTLSQG, Những cải cách](https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html); [SGK7](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) tr. 75 | Nêu trực tiếp | Hai nguồn | Là đánh giá |
+
+**Kết luận: Đủ căn cứ để trình duyệt; riêng phạm vi mức 10 mẫu nên chuyển chuyên gia**
+
+Phần AI làm: tra nguồn, đọc đúng trang trong bản chữ nhận dạng và trang web ngày 28/12/2026, viết bản nháp và lập bảng này.
+
+Chưa kiểm chứng: chưa đọc công trình chuyên đề về hạn điền. Chữ trong bản số được nhận dạng tự động, chưa đối chiếu với bản in. Chưa build, chưa xem draft.html. Chưa có người chuyên môn duyệt.
+
+Soát lần hai (28/12/2026, AI): so với Toàn thư trang PDF 587–590, tập 2 tr. 466, SGK 7 tr. 75, bài BTLSQG; không sửa. BTLSQG nói quý tộc và thứ dân đều bị giới hạn 10 mẫu, Toàn thư chỉ nêu mức cho thứ dân; bài giữ theo Toàn thư.

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 103,
+  "title": "Gốm và đồ đá Phùng Nguyên",
+  "kind": "Văn hóa",
+  "intro": "Người Phùng Nguyên cưa, mài, khoan đá thành những chiếc vòng tay tinh xảo. Họ cũng biết dùng bàn xoay để làm gốm. Những đồ vật ấy giúp ta hiểu tay nghề của người thợ cách đây khoảng bốn nghìn năm.",
+  "sections": [
+    {
+      "title": "Đỉnh cao của nghề làm đá",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Phùng Nguyên sống ở trung du và đồng bằng Bắc Bộ, quanh chỗ các sông Hồng, Đà, Lô, Đáy gặp nhau. Họ thành thạo cưa, mài, khoan và tiện đá. Nhờ vậy họ làm ra đồ có hình dáng rất chuẩn mà vẫn tiết kiệm được đá.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ có rìu và bôn. Bôn là loại rìu lưỡi ngang để đẽo gỗ. Có chiếc nhỏ nhắn, dùng được như con dao sắc. Đồ trang sức phổ biến được làm bằng đá, trong đó có đá ngọc. Một tượng người đàn ông bằng đá ngọc đã được tìm thấy ở Văn Điển, Hà Nội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người ta còn gặp những bàn đá có sáu bảy rãnh song song. Đến nay chưa ai biết chắc chúng dùng để làm gì.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm gốm và vẽ hoa văn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thợ gốm Phùng Nguyên nặn, ghép đất bằng tay, và biết dùng bàn xoay. Họ phủ thêm một lớp mỏng bên ngoài rồi mới đem nung. Gốm được nung ngoài trời trong hố, nóng khoảng 600 đến 800 độ. Đồ gốm nung xong có nhiều màu khác nhau.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đồ gốm nhiều nhất là đồ dùng trong nhà: nồi, bình, bát có chân đế. Có loại đồ đựng miệng rộng, thành mỏng, được coi là nét riêng của gốm Phùng Nguyên. Ở vài nơi còn có những viên bi gốm, có thể là đồ chơi của trẻ em.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để trang trí, người thợ khắc vạch, in, lăn lên mặt đất còn mềm, hoặc chấm thành từng dải. Các hình được xếp cân đối, có chỗ là những hình chữ S nối nhau liên tiếp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đá vẫn là chính khi đồng mới đến",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Phùng Nguyên đã biết đến đồng, nhưng đồ đá vẫn chiếm số nhiều nhất. Nhiều dọi xe sợi, tức vật nặng nhỏ giúp xoay cho sợi săn lại, cho thấy họ biết xe sợi. Hạt gạo cháy và đồ đựng gợi ý rằng họ trồng lúa nước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các lớp cư dân sau tiếp nối nghề làm đá và làm gốm của họ. Nghề gốm ngày càng tiến bộ, còn nghề làm đá dần thu hẹp, chủ yếu để làm đồ trang sức. Từ Phùng Nguyên qua Đồng Đậu, Gò Mun đến Đông Sơn là một dòng nối tiếp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, Từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, mục II.1 và III, tr. 88–93, 114 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=90"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Các văn hóa Tiền Đông Sơn: Phùng Nguyên, Đồng Đậu, Gò Mun · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 103, theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 102. Hồ sơ proposals/bai-doc/103-gom-va-do-da-phung-nguyen.md. Chưa công khai."
+}

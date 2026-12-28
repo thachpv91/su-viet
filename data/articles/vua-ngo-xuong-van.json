@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 302,
+  "title": "Ngô Xương Văn",
+  "kind": "Vua",
+  "intro": "Năm 950, một người trẻ được lệnh đem quân đi đánh hai thôn. Giữa đường, ông quay quân lại và giành về ngôi vua của cha. Đó là Ngô Xương Văn, con thứ của Ngô Quyền.",
+  "sections": [
+    {
+      "title": "Giành lại ngôi của cha",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi Dương Tam Kha cướp ngôi, Xương Văn phải làm con nuôi ông ta. Năm 950, nhân được cử đi đánh dẹp, Xương Văn cùng các tướng quay về đánh úp Tam Kha.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông không giết người đã nuôi mình, chỉ giáng xuống làm công. Ông xưng là Nam Tấn Vương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai vua trong một nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Xương Văn cho đón anh là Xương Ngập về cùng trị nước. Xương Ngập xưng là Thiên Sách Vương rồi nắm hết quyền, không cho em dự việc triều đình. Hai anh em sinh hiềm khích.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong thời gian ấy, hai vua đem quân đánh Đinh Bộ Lĩnh ở Hoa Lư nhưng không hạ được.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 954, Xương Ngập mất. Xương Văn một mình cầm quyền, sai sứ sang Nam Hán xin nhận chức Tiết độ sứ. Viện Sử học chê đây là việc làm yếu hèn.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mũi tên ở hai thôn Đường, Nguyễn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 965, ông đem quân đi đánh hai thôn Đường, Nguyễn lần nữa. Vừa lên bộ, ông trúng tên của quân phục kích và chết. Nhà Ngô tan rã, các hào trưởng nổi lên giữ từng vùng, sử gọi là 12 sứ quân.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu khen ông có lòng nhân và biết nhường nhịn anh, nhưng tiếc ông ở ngôi ngắn, không để lại việc gì đáng kể. Ngô Sĩ Liên cho rằng tha Tam Kha và đem quân đánh dẹp bừa bãi là hai điều sai.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 107–108 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=107"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 68–69 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=67"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Hậu Ngô Vương, trang PDF 108–109 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=108"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 109–110 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=109"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 46 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 302. Liên quan các bài: ngo-quyen-xung-vuong, dinh-bo-linh-thong-nhat. Hồ sơ proposals/bai-doc/302-vua-ngo-xuong-van.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

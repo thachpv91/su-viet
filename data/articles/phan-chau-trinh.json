@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 237,
+  "title": "Phan Châu Trinh",
+  "kind": "Nhân vật",
+  "intro": "Ở Quảng Nam đầu thế kỉ XX, nhiều người rủ nhau cắt tóc ngắn, mở lớp học chữ Quốc ngữ, góp vốn lập hội buôn. Một trong những người khơi lên phong trào ấy là Phan Châu Trinh, một Phó bảng đã bỏ chức quan.",
+  "sections": [
+    {
+      "title": "Đỗ đạt rồi từ quan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phan Châu Trinh sinh năm 1872, quê ở làng Tây Lộc thuộc Quảng Nam, nơi nay là xã Tây Hồ, thành phố Đà Nẵng. Cha ông là một võ quan từng tham gia phong trào Cần Vương. Năm 1901, ông đỗ Phó bảng, một học vị của kì thi Hội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông làm việc ở bộ Lễ tại Huế và thấy rõ cảnh quan lại hư hỏng. Ở đây, ông đọc \"Tân thư\", những sách báo mang tư tưởng mới. Sau một thời gian ngắn, ông xin từ quan, về quê tìm đường cứu nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mở mang dân trí trước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phan Châu Trinh cho rằng dân còn nghèo và lạc hậu, đánh Pháp bằng vũ khí sẽ thất bại và tốn thêm xương máu. Ông cũng không tán thành việc cầu viện nước ngoài. Ông đặt ra ba việc: \"khai dân trí\" là mở mang hiểu biết, \"chấn dân khí\" là khơi dậy chí khí, \"hậu dân sinh\" là làm cho đời sống khá lên. Trước mắt, ông muốn dựa vào Pháp để cải cách, xóa bỏ chế độ vua quan chuyên quyền.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở điểm này ông khác Phan Bội Châu, người chủ trương bạo động. Hai ông vẫn quý lòng yêu nước của nhau. Phan Châu Trinh từng sang Nhật gặp Phan Bội Châu, tán thành việc đưa học sinh đi du học nhưng phản đối cầu viện.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc vận động Duy tân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 1906, ông cùng Huỳnh Thúc Kháng, Trần Quý Cáp và nhiều sĩ phu mở cuộc vận động Duy tân, tức đổi mới, ở Trung Kì. Họ mở trường dạy chữ Quốc ngữ và khoa học, tổ chức diễn thuyết, lập hội buôn, chê hủ tục, hô hào ăn mặc gọn gàng. Ông cũng gửi thư cho viên Toàn quyền Pháp, đòi đổi cách cai trị và chỉnh đốn quan lại. Năm 1907, ông ra Hà Nội diễn thuyết ở Đông Kinh Nghĩa thục, một trường học kiểu mới.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tù đày và những năm ở Pháp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1908, dân Trung Kì nổi dậy đòi giảm sưu thuế. Sưu là việc đi làm không công cho chính quyền. Pháp đàn áp dữ dội, cho rằng Phan Châu Trinh xúi giục. Ông bị kết án nặng và đày ra Côn Đảo. Nhờ có người ở Pháp can thiệp, ông được giảm án. Năm 1911, ông sang Pháp và tiếp tục đòi ân xá cho những người bị tù, đòi cải cách cho dân mình.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1925, ông trở về Sài Gòn. Ngày 24 tháng 3 năm 1926, ông qua đời. Nhiều nơi để tang và truy điệu ông.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 90–91 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 263–274 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/152-331-da-nen.pdf#page=112"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Phan Châu Trinh, đại diện trí thức Việt Nam đầu thế kỷ XX · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66932/phan-chau-trinh-djai-dien-tri-thuc-viet-nam-djau-the-ky-xx.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017 · tr. 444, 448 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=444"
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

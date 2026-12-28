@@ -1,0 +1,24 @@
+# Lý Anh Tông · ID 68
+
+Bản ghi mới có tên và năm trị vì. Đề xuất bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [vua-ly-anh-tong.json](../../data/articles/vua-ly-anh-tong.json), tra ngày 28/12/2026. Viện Sử học là *Lịch sử Việt Nam*, tập 2 (Trần Thị Vinh chủ biên), số trang là số in; Toàn thư ghi số trang tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 68, Lên ngôi khi khoảng ba tuổi | [Viện Sử học, tr. 334](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=142) | Lên ngôi năm 3 tuổi | [Toàn thư, trang PDF 280](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=280) |  |
+| 68, Đỗ Anh Vũ chuyên quyền, bị bắt rồi phục chức | [Viện Sử học, tr. 335](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=143), [Viện Sử học, tr. 336](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=144) | Kể vụ Vũ Đái | [Toàn thư, trang PDF 288](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=288) | Cả hai sách ghi quan hệ riêng với thái hậu; bài bỏ |
+| 68, Thân Lợi nổi dậy | [Toàn thư, trang PDF 281](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=281), [Toàn thư, trang PDF 282](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=282) | Tự xưng con Nhân Tông, bị bắt | [Viện Sử học, tr. 334](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=142) | Toàn thư ghi bắt đầu 1140, dẹp 1141 |
+| 68, Vân Đồn 1149 | [Viện Sử học, tr. 258](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=66) | Lập trang Vân Đồn | Viện Sử học dẫn Toàn thư | Một gốc |
+| 68, Tô Hiến Thành đánh dẹp, tuyển quân | [Toàn thư, trang PDF 294](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=294), [Toàn thư, trang PDF 296](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=296) | Chép theo năm | [Viện Sử học, tr. 338](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=146) |  |
+| 68, Đi tuần hải đảo, vẽ bản đồ 1171–1172 | [Toàn thư, trang PDF 297](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=297) | Hai năm liền | [Toàn thư, trang PDF 298](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=298) | **Chủ quyền biển, một nguồn**, cần hai nguồn độc lập và người duyệt |
+| 68, Phế Long Xưởng, lập Long Trát | [Toàn thư, trang PDF 297](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=297), [Toàn thư, trang PDF 298](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=298) | Di chiếu | [Viện Sử học, tr. 338](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=146) | Viện Sử học theo Việt sử lược ghi Long Trát con thứ hai, Toàn thư ghi con thứ sáu; bài không nêu |
+| 68, Lời khen chê | [Toàn thư, trang PDF 298](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=298), [Toàn thư, trang PDF 299](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=299), [Toàn thư, trang PDF 280](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=280) | Ngô Sĩ Liên khen; phần đầu kỷ chê |  |  |
+
+**Kết luận. Chuyển chuyên gia cho đoạn đi tuần hải đảo, vẽ bản đồ.**
+
+Năm trị vì 1138–1175 khớp Toàn thư.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng tự động, chưa xem lại ảnh trang. Toàn thư và Viện Sử học không hoàn toàn độc lập vì Viện Sử học dẫn Toàn thư. Chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): đã so Toàn thư PDF 280–281, 287, 296–299, Viện Sử học tr. 258, 333–338; không sửa bài.
+
+Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 177,
+  "title": "Quân Lê – Trịnh chiếm lại Thăng Long",
+  "kind": "Sự kiện",
+  "intro": "Đầu năm 1592, khói lửa bốc kín kinh thành. Người già, trẻ nhỏ chen nhau xuống thuyền qua sông, có người chết đuối. Sau mấy chục năm, quân nhà Lê đã đánh tới sát Thăng Long.",
+  "sections": [
+    {
+      "title": "Nhà Lê dồn quân đánh ra",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chiến tranh giữa nhà Lê và nhà Mạc đã kéo dài hàng chục năm. Đến những năm 1580, quân Mạc yếu đi và phải lo phòng thủ. Vua Mạc Mậu Hợp cho đắp nhiều lớp lũy đất, đào hào, trồng tre quanh Thăng Long. Ở bên kia, quân nhà Lê từ thế giữ đất đã chuyển sang liên tiếp đánh ra bắc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm Tân Mão, tức khoảng đầu năm 1592 theo lịch dương, Trịnh Tùng đem sáu vạn quân ra bắc, chia làm năm đạo. Họ đi men đường núi phía tây, qua sông, xuyên rừng, hơn mười ngày thì tới địa giới Sơn Tây.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai trận đánh quyết định",
+      "mapId": 177,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mạc Mậu Hợp gom hơn mười vạn quân ra đón. Hai bên giao chiến ở xã Phấn Thượng. Hai tướng đi đầu của quân Mạc tử trận. Trịnh Tùng thúc các đạo quân cùng tiến, quân Mạc rối loạn và tan vỡ. Vua Mạc xuống thuyền chạy về kinh.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày mồng 6 tháng Giêng năm Nhâm Thìn, quân Lê vượt sông Tô Lịch, chia đường đánh vào các cửa phía tây và phía nam. Hai bên đánh nhau nhiều giờ chưa phân thắng bại. Cuối cùng lũy bị phá, tướng Mạc là Nguyễn Quyện bị bắt. Trịnh Tùng cởi trói cho ông và đãi như khách.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trước đó, khi đóng quân bên sông Ninh Giang, Trịnh Tùng ra lệnh cấm quân lính cướp của, phá hoa màu và làm hại phụ nữ. Ai phạm thì bị xử tử.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chiếm được rồi lại rút",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trịnh Tùng chưa ở lại. Ông cho san phẳng lũy ngoài thành, lấp hào, rồi đưa quân về Thanh Hóa. Cuối năm, quân Lê đánh ra lần nữa. Tướng Mạc là Bùi Văn Khuê đã theo về và đi tiên phong. Mạc Mậu Hợp bỏ Thăng Long chạy trốn.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1593, ông bị bắt và bị xử tử. Tháng 4 năm đó, vua Lê Thế Tông lên chính điện ở Thăng Long cho trăm quan chầu mừng. Họ Trịnh nắm binh quyền. Con cháu nhà Mạc vẫn còn chống lại, về sau giữ đất Cao Bằng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 519, 520, 522, 523, 524, 525, 526, 527, 528, 529, 530, 598 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=19"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1279, 1280, 1281, 1282, 1283, 1284 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1279"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 177. Hồ sơ proposals/bai-doc/177-quan-le-trinh-chiem-lai-thang-long.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

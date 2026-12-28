@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 222,
+  "title": "Những con đường giành độc lập",
+  "kind": "Giai đoạn",
+  "intro": "Tháng 6 năm 1919, một bản đề nghị 8 điểm của người Việt Nam ở Pháp được gửi tới hội nghị các nước thắng trận. Đến đầu năm 1930, một đảng cộng sản thống nhất được lập ở Hương Cảng. Trong khoảng hơn mười năm giữa hai việc ấy, người Việt Nam đã thử nhiều cách để giành quyền cho mình.",
+  "sections": [
+    {
+      "title": "Đòi quyền bằng báo chí, đám tang và bãi công",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau Chiến tranh thế giới thứ nhất, Pháp đẩy mạnh khai thác Đông Dương để thu lợi. Xã hội Việt Nam đổi khác nhanh. Cùng lúc ấy, Cách mạng tháng Mười Nga năm 1917 và Quốc tế Cộng sản, tổ chức liên kết những người cộng sản nhiều nước, gợi ra những hướng đi mới.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều nhà tư sản và địa chủ lớn chống sự chèn ép trong buôn bán. Năm 1919, họ tẩy chay hàng của tư sản người Hoa và vận động dùng hàng Việt. Năm 1923, họ phản đối tư bản Pháp độc quyền cảng Sài Gòn. Trí thức, học sinh thì mở nhà xuất bản, ra báo. Họ đòi thả Phan Bội Châu năm 1925 và để tang Phan Châu Trinh năm 1926.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Công nhân chọn cách bãi công, tức cùng nghỉ việc để ép chủ. Tháng 8 năm 1925, hơn 1.000 thợ xưởng đóng tàu Ba Son ở Sài Gòn bãi công, do Tôn Đức Thắng và tổ chức Công hội dẫn dắt. Cuộc đấu tranh thắng lợi và làm chậm tàu chiến Pháp đưa lính sang đàn áp cách mạng Trung Quốc.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con đường khởi nghĩa của Việt Nam Quốc dân đảng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1927, Nguyễn Thái Học, Phó Đức Chính và các bạn lập Việt Nam Quốc dân đảng. Đảng muốn đánh đuổi Pháp bằng bạo động và ám sát từng kẻ thù. Tháng 2 năm 1929, sau vụ đảng này giết một tên trùm mộ phu người Pháp, chính quyền thuộc địa vây bắt khắp nơi. Nhiều cơ sở tan vỡ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đêm 9 tháng 2 năm 1930, khởi nghĩa nổ ra ở Yên Bái, rồi ở một số nơi thuộc Phú Thọ, Hải Dương, Thái Bình. Quân Pháp đàn áp rất dã man. Đảng tan rã nhanh chóng.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Con đường của Nguyễn Ái Quốc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Ái Quốc bắt đầu bằng việc gửi bản yêu sách năm 1919. Yêu sách không được các nước thắng trận xem xét. Năm 1920, ông đọc bản luận cương của Lê-nin về dân tộc và thuộc địa. Ông chọn con đường cách mạng vô sản, con đường lấy công nhân và nông dân làm lực lượng chính.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ năm 1925, ở Quảng Châu (Trung Quốc), ông lập Hội Việt Nam Cách mạng Thanh niên, ra báo và dạy cán bộ. Hội đưa người về nước, vào đồn điền, hầm mỏ cùng làm việc với công nhân, gọi là phong trào “vô sản hóa”. Trong nước còn có Tân Việt Cách mạng đảng, dần dần cũng ngả theo hướng này.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đến một đảng duy nhất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong năm 1929, trong nước xuất hiện tới ba tổ chức cộng sản. Các tổ chức này hoạt động riêng và tranh giành ảnh hưởng. Đầu năm 1930, Nguyễn Ái Quốc triệu tập hội nghị hợp nhất, lập Đảng Cộng sản Việt Nam.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, sự ra đời của Đảng chấm dứt tình trạng bế tắc về đường lối cứu nước. Sách cũng cho rằng từ đây cách mạng Việt Nam gắn chặt với cách mạng thế giới.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 5 và 6, tr. 22–29 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương VII–IX, tr. 399–403, 565–571 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=403"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 222, theo sách giáo khoa Lịch sử và Địa lí 9, bài 5 và 6, đối chiếu Viện Sử học tập 8. Liên kết các mốc 240–244. Hồ sơ proposals/bai-doc/222-nhung-con-duong-gianh-doc-lap.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

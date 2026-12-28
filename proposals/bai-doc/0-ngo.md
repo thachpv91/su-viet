@@ -1,0 +1,21 @@
+# Ngô · ID 0
+
+Bài tổng quan 939–965. Đề xuất bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [ngo.json](../../data/articles/ngo.json), tra ngày 28/12/2026. Số trang là số in trên sách, riêng Toàn thư ghi trang PDF. Liên kết dùng #page của tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 0, 939 xưng vương, Cổ Loa, bộ máy, giữ các châu | [SGK Lịch sử và Địa lí 7, tr. 45](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) | Nêu trực tiếp | [Viện Sử học, tập 2, tr. 65](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=64), data/articles/ngo-quyen-xung-vuong.json |  |
+| 0, chính quyền còn sơ khai, dòng họ lớn | [Viện Sử học, tập 2, tr. 65](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=64), [Viện Sử học, tập 2, tr. 66](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=65) | Nêu trực tiếp | Chưa có nguồn thứ hai ngoài Viện Sử học | Là nhận định của nhà nghiên cứu |
+| 0, 944, Tam Kha chiếm ngôi, Xương Ngập trốn | [Viện Sử học, tập 2, tr. 67](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=66) | Dẫn Toàn thư | [Toàn thư, trang PDF 106](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106), [Toàn thư, trang PDF 107](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=107) | Toàn thư ghi Tam Kha là anh (có sách chép là em) của Dương hậu. Viện Sử học có chỗ viết “em vợ”. Toàn thư tính năm thứ nhất của Tam Kha là 945 |
+| 0, 950 Xương Văn đánh úp, giành ngôi | [Toàn thư, trang PDF 107](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=107) | Kể diễn biến | [Viện Sử học, tập 2, tr. 68](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=67) |  |
+| 0, hai vương, đánh Hoa Lư không hạ | [Viện Sử học, tập 2, tr. 68](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=67) | Nêu hai vương, hiềm khích | [Toàn thư, trang PDF 108](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=108), data/articles/dinh-bo-linh-thong-nhat.json | Không ghi năm đánh Hoa Lư |
+| 0, 954, xin Nam Hán chức Tiết độ sứ | [Toàn thư, trang PDF 109](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=109) | Nêu trực tiếp | [Viện Sử học, tập 2, tr. 69](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=68) | Viện Sử học đánh giá đây là sự bạc nhược; bài chỉ nêu sự việc |
+| 0, 965 Xương Văn chết, tan rã | [Toàn thư, trang PDF 109](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=109) | Trúng nỏ phục binh | [Viện Sử học, tập 2, tr. 69](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=68), [SGK Lịch sử và Địa lí 7, tr. 46](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) | Toàn thư xếp việc các sứ quân nổi lên vào mục năm 966 |
+
+**Kết luận. Đủ căn cứ để trình duyệt.** Diễn biến có ở Toàn thư và Viện Sử học, khung niên đại khớp SGK.
+
+Tóm tắt bản ghi phù hợp. Liên kết nguồn đầu tiên của bản ghi viết “chienthang-bach-dang”, khác địa chỉ ở bản ghi 127 nhưng vẫn mở được (mã 200). Lược đồ: không.
+
+AI đã soạn bài và đối chiếu từng nhận định với nguồn. Sách đọc qua chữ nhận dạng tự động, chưa đối chiếu ảnh trang, nên tên riêng và con số cần người duyệt xem lại trên bản in. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): đã so với SGK 7 tr. 45–46, Viện Sử học tập 2, Toàn thư PDF 106–109. Sửa nhãn s2 thêm tr. 60 (căn cứ cho ý Cổ Loa là kinh đô Âu Lạc).

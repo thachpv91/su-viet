@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 73,
+  "title": "Lê Thái Tông",
+  "kind": "Vua",
+  "intro": "Năm 1433, Nguyên Long lên nối ngôi Lê Thái Tổ khi mới 11 tuổi. Sử cũ kể rằng không có bà thái hậu nào buông rèm coi việc thay, vua tự mình quyết định việc nước.",
+  "sections": [
+    {
+      "title": "Vị vua trẻ và các đại thần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quyền lớn trong triều lúc đầu nằm ở các công thần như Lê Sát, Lê Ngân, những người từng theo vua cha đánh giặc. Các quan ngự sử, người có việc can vua và tố cáo quan làm sai, nhiều lần dâng sớ tố cáo việc làm sai của Lê Sát và nhiều quan khác.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1437, vua khép Lê Sát vào tội mưu hại người trung và xử ông tội chết. Vợ con, ruộng đất và của cải của ông bị tịch thu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xử kiện và thi cử",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngay năm đầu, triều đình quy định việc kiện phải đi từ thấp lên cao. Chuyện nhỏ do xã quan xử. Xã không xử được mới đưa lên huyện, rồi dần lên đến triều đình. Quan xử án phải theo đúng luật và không được ăn đút lót.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử còn chép một việc năm 1435. Bảy người còn trẻ phạm tội trộm lần nữa, theo luật phải chém. Vua hỏi Nguyễn Trãi. Ông khuyên vua lấy nhân nghĩa, tức lòng thương người và lẽ phải, mà cân nhắc, vì giết một lúc bảy người không phải là đức tốt.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1434, triều đình bàn lệ mở khoa thi tiến sĩ. Đến năm 1442 có khoa thi lớn, Nguyễn Trực, Nguyễn Như Đổ, Lương Như Hộc đứng đầu. Ngô Sĩ Liên, người sau này soạn sử, cũng đỗ khoa ấy.",
+          "refs": [
+            "s3",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đêm ở Vườn Vải",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối tháng 7 âm lịch năm 1442, vua đi duyệt quân ở miền đông, Nguyễn Trãi mời vua ghé chùa Côn Sơn. Đầu tháng 8, trên đường về đến Vườn Vải, vua mắc bệnh đột ngột và mất. Lúc ấy Nguyễn Thị Lộ, vợ Nguyễn Trãi, đang hầu bên vua.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình buộc tội vợ chồng Nguyễn Trãi và xử tử hai người. Nhiều người thân cũng bị liên lụy. Đời sau, Lê Thánh Tông ca ngợi tấm lòng của Nguyễn Trãi sáng như sao Khuê.",
+          "refs": [
+            "s1",
+            "s5"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký toàn thư khen Thái Tông trọng Nho học, xử tù thường khoan hồng, nhưng chê ông ham mê rượu và sắc đẹp.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Thái Tông, trang PDF 759–760, 805, 818–820 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=818"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 185–186, 248–251 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=16"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 331 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=161"
+    },
+    {
+      "id": "s4",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XVIII. Triều Lê sơ 99 năm (1428-1527), mục Lê Thái Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xviii.-trieu-le-so-99-nam-1428-1527-quoc-hieu-dai-viet-kinh-do-dong-do-ha-noi-.html"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 17, tr. 87 (số trang in) · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Án này lan tới ba họ nhà Nguyễn Trãi. Sử cũ viết khi ấy mọi người đều nói bà Nguyễn Thị Lộ hại vua.",
+      "refs": [
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 73. Theo Toàn thư và Viện Sử học tập 3. Vụ án Vườn Vải chỉ kể theo lời sử cũ, không kết luận ai có lỗi. Hồ sơ proposals/bai-doc/73-vua-le-thai-tong.md. Chưa công khai."
+}

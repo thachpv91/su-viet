@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 229,
+  "title": "Văn tế nghĩa sĩ Cần Giuộc",
+  "kind": "Văn học",
+  "intro": "Đêm 16 tháng 12 năm 1861, một toán nghĩa quân xông vào đồn Pháp ở Cần Giuộc. Phần đông họ vốn là người làm ruộng. Nhiều người không trở về, và một nhà thơ mù đã viết bài văn để khóc họ.",
+  "sections": [
+    {
+      "title": "Trận đánh đêm ấy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1859, quân Pháp chiếm thành Gia Định rồi lấn dần ra các vùng quanh. Ở Cần Giuộc, giặc đóng đồn trên bộ, dưới sông có tàu chiến. Đốc binh Bùi Quang Diệu, một người chỉ huy nghĩa quân, dẫn quân đánh đồn. Nghĩa quân đốt nhà dạy đạo, làm tên quan người Pháp ở đó bị thương và diệt một số lính giặc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trận này diễn ra sáu ngày sau khi Nguyễn Trung Trực đốt tàu chiến Pháp trên sông Nhật Tảo. Lúc đó ở nhiều nơi, người dân tự đứng ra lập đội ngũ đánh giặc.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nghĩa quân cũng mất nhiều người. Sách vở ghi con số khác nhau, từ 15 đến gần 30. Tên của họ hầu như không còn ai nhớ. Ở chùa Tôn Thạnh ngày nay vẫn có nơi thờ các nghĩa sĩ, với tấm bia đá nhỏ đặt bên hiên chùa.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người viết bài văn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Đình Chiểu (1822–1888) bị mù, thường được gọi là Đồ Chiểu. Khi giặc đánh Gia Định, ông về quê vợ ở Cần Giuộc. Ông dạy học, bốc thuốc và bàn việc đánh giặc với các thủ lĩnh nghĩa quân. Người ta kể ông viết bài này khi ở chùa Tôn Thạnh.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Văn tế là bài văn đọc khi cúng người đã mất. Bài mở bằng tiếng than “Hỡi ơi!”. Ở bài này, nhân vật chính không phải quan tướng mà là những người dân cày, vốn chỉ quen việc ruộng đồng. Họ mặc áo vải, tay cầm gậy tầm vông mà dám xông vào đồn giặc có súng đạn.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc một đoạn",
+      "blocks": [
+        {
+          "type": "work",
+          "workId": "van-te-nghia-si-can-giuoc",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi đọc, em hãy để ý cách tác giả đặt hai vế đối nhau, một bên là vũ khí của nghĩa quân, một bên là súng đạn của Tây. Nguyễn Đình Chiểu còn viết nhiều thơ văn khác để lên án giặc và ca ngợi người đánh giặc.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Đi tìm nghĩa sĩ Cần Giuộc · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/12153/dji-tim-nghia-si-can-giuoc.html"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Theo dấu người xưa - Kỳ 8: Từ ngọn bút đến cây đàn · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66322/theo-dau-nguoi-xua-ky-8-tu-ngon-but-djen-cay-djan.html"
+    },
+    {
+      "id": "s3",
+      "label": "Trang thông tin xã Mỹ Lộc, tỉnh Tây Ninh · Di tích lịch sử văn hóa cấp Quốc gia Chùa Tôn Thạnh · tra 28/12/2026",
+      "url": "https://myloc.tayninh.gov.vn/di-tich-danh-thang/di-tich-lich-su-van-hoa-cap-quoc-gia-chua-ton-thanh-1013645"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 78–79 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 153 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=154"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 229, theo Bảo tàng Lịch sử Quốc gia, trang di tích chùa Tôn Thạnh, SGK 8 bản 2026 và Viện Sử học tập 6. Văn bản tác phẩm ở data/works chưa đối chiếu sách in. Hồ sơ proposals/bai-doc/229-van-te-nghia-si-can-giuoc.md lưu căn cứ. Chưa công khai."
+}

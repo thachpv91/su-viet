@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 87,
+  "title": "Lê Long Đĩnh",
+  "kind": "Vua",
+  "intro": "Sử gọi ông là Ngọa Triều, nghĩa là vua nằm mà coi chầu. Toàn thư chép ông mắc bệnh trĩ nên không ngồi được.",
+  "sections": [
+    {
+      "title": "Giành ngôi bằng máu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Long Đĩnh sinh năm 986, là con thứ năm của Lê Đại Hành, được giữ đất Đằng Châu, nay thuộc Hưng Yên. Ông từng xin làm thái tử mà không được.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1005, anh ông là Trung Tông mới làm vua ba ngày thì bị ông sát hại. Mấy người anh em khác giữ trại Phù Lan và Phong Châu chống lại. Long Đĩnh đem quân vây đánh, buộc họ hàng phục.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những việc ông làm khi ở ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1006, ông đổi quan chế và áo triều của các quan theo lối nhà Tống. Năm 1007, ông sai em sang Tống xin bộ kinh Đại Tạng, tức toàn bộ kinh Phật. Cùng năm, vua Tống phong ông làm Giao Chỉ Quận Vương.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1009, ông cho quân và dân đào kênh, đắp đường ở châu Ái, nay là Thanh Hóa. Sông Vũ Lung khó qua, ông cho đóng thuyền để đưa người sang sông. Ông cũng xin vua Tống cho buôn bán ở Ung Châu, nhưng chỉ được mở ở Liêm Châu và trấn Như Hồng.",
+          "refs": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gần như năm nào ông cũng cầm quân dẹp những nơi chống đối.",
+          "refs": [
+            "s8"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lời chê của sử cũ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách giáo khoa viết ông thi hành nhiều chính sách tàn bạo. Toàn thư cũng chê ông độc ác, coi đó là lý do nhà Lê mất nước.",
+          "refs": [
+            "s9",
+            "s10"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Viện Sử học cho rằng lời nhận xét ấy chưa thật khách quan, vì sử cũng cho thấy trong thời gian ngắn ấy ông làm được nhiều việc cho đất nước. Ông mất cuối năm 1009, mới 24 tuổi. Triều thần tôn Lý Công Uẩn lên làm vua.",
+          "refs": [
+            "s8",
+            "s10"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Ngọa Triều, trang PDF 151 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=151"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 112, 115 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=111"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 152 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=152"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 120 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=119"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 152–153 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=152"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 154 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=154"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 135–137 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=134"
+    },
+    {
+      "id": "s8",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 120–121 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=119"
+    },
+    {
+      "id": "s9",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 155–156 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=155"
+    },
+    {
+      "id": "s10",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 52 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư kể nhiều chuyện về sự độc ác của ông, trong đó có chuyện ông đùa ác làm một nhà sư bị thương.",
+      "refs": [
+        "s9"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 87. Liên quan các bài: le-hoan. Hồ sơ proposals/bai-doc/87-vua-le-long-dinh.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

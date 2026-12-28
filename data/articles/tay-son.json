@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 162,
+  "title": "Tây Sơn",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1788, ở Phú Xuân, Nguyễn Huệ lên ngôi và đặt niên hiệu Quang Trung. Nhà Tây Sơn khi đó đã có một hoàng đế khác là Nguyễn Nhạc ở Quy Nhơn. Còn ở Gia Định, Nguyễn Ánh đang gây dựng lại lực lượng.",
+  "sections": [
+    {
+      "title": "Một đất nước chưa liền một mối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phong trào Tây Sơn bắt đầu năm 1771. Trong chưa đầy hai mươi năm, nghĩa quân lật đổ chúa Nguyễn, chúa Trịnh và triều Lê, đánh tan quân Xiêm. Ranh giới chia cắt Đàng Trong và Đàng Ngoài không còn nữa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhưng ba anh em đã chia nhau cai quản từng vùng và có lúc đánh lẫn nhau. Giai đoạn này được tính từ năm 1788, khi Quang Trung lên ngôi để chống quân Thanh. Đầu năm 1789, ông đánh thắng quân Thanh ở Thăng Long.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều Tây Sơn thường được tính qua ba đời vua là Nguyễn Nhạc, Quang Trung và Quang Toản, từ năm 1778 đến năm 1802.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dựng lại đất nước sau chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Quang Trung đóng đô ở Phú Xuân. Nhiều năm loạn lạc và mất mùa khiến ruộng bỏ hoang, dân phiêu bạt. Năm 1789, ông ra Chiếu khuyến nông, gọi dân về quê khai khẩn. Ruộng để hoang quá hạn thì bị đánh thuế gấp đôi hoặc thu làm ruộng công.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình lập lại sổ đinh để biết số dân và tuyển lính. Người dân được cấp thẻ tín bài ghi họ tên, quê quán. Thuế được bớt, việc buôn bán và nghề thủ công dần hồi phục.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiếu lập học yêu cầu các xã mở trường. Chữ Nôm, chữ ghi tiếng Việt, được dùng trong giấy tờ của triều đình và trong thi cử. Triều đình cũng không cấm đạo Thiên Chúa như các chính quyền trước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Với nhà Thanh, Tây Sơn chủ động giảng hòa để giữ yên biên giới phía bắc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mười năm sau khi Quang Trung mất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quang Trung mất năm 1792. Vua mới còn bé, các đại thần tranh quyền và hại lẫn nhau. Nhiều dự định, trong đó có việc dịch sách, bị bỏ dở.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong lúc đó, Nguyễn Ánh mạnh lên ở Gia Định, mỗi mùa gió thuận lại đem quân ra đánh. Ông lấy Phú Xuân năm 1801 và Thăng Long năm 1802. Nhà Tây Sơn chấm dứt, nhà Nguyễn bắt đầu.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 36–40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, IX và X, tr. 390–488 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=62"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Tây Sơn (1778 - 1802) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thăng Long - Hà Nội thời Tây Sơn (1788 - 1802) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65379/thang-long-ha-noi-thoi-tay-son1788-1802.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 162, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/162-tay-son.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

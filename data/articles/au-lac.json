@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 108,
+  "title": "Âu Lạc",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1959, một kho mũi tên đồng lộ ra ở Cầu Vực, xã Cổ Loa. Số tên lên tới hàng vạn chiếc, nặng 93 kg. Chúng được tìm thấy ngay cạnh tòa thành gắn với vua An Dương Vương và nước Âu Lạc.",
+  "sections": [
+    {
+      "title": "Cùng nhau đánh quân Tần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối thế kỉ III trước Công nguyên, nhà Tần ở phương Bắc đem quân đánh xuống phía nam. Người Âu Việt, còn gọi là Tây Âu, và người Lạc Việt đứng cùng nhau chống lại. Họ rút vào rừng, cử người tài giỏi làm tướng, ban đêm bất ngờ ra đánh. Tướng Tần là Đồ Thư bị giết. Năm 208 trước Công nguyên, vua Tần phải ra lệnh bãi binh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người lãnh đạo cuộc kháng chiến là Thục Phán. Đánh xong giặc, ông làm vua, hiệu An Dương Vương, đặt tên nước là Âu Lạc. Năm 208 trước Công nguyên chỉ là mốc ước chừng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kinh đô Cổ Loa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "An Dương Vương dời đô từ vùng đồi Phong Châu xuống đồng bằng, đóng ở Cổ Loa, nay thuộc xã Đông Anh, Hà Nội. Thành có ba vòng khép kín, đắp xoáy như hình trôn ốc, tổng chiều dài khoảng 16 km. Hào nước quanh thành thông với sông Hoàng Giang, thuyền bè có thể qua lại.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tổ chức nhà nước không khác Văn Lang nhiều, nhưng vua nắm nhiều quyền hơn. Lãnh thổ rộng hơn, quân đội mạnh, vũ khí tốt. Vũ khí đồng của thời này tăng nhiều, có mũi tên ba cạnh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truyện nỏ thần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Truyền thuyết kể rằng Rùa Vàng giúp vua xây thành rồi cho một chiếc móng làm lẫy nỏ. Tướng Cao Lỗ chế ra nỏ thần. Triệu Đà đánh không được, bèn cầu hôn cho con trai là Trọng Thủy lấy công chúa Mỵ Châu. Trọng Thủy lén tráo lẫy nỏ. Quân Triệu kéo đến, vua thua chạy.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Rùa nói tiếng người hay móng rùa làm lẫy là chuyện kể, không phải việc có thật đã được chứng minh. Kho mũi tên đồng thì có thật. Viện Sử học xem đó là dấu hiệu cho thấy bên trong truyền thuyết có một phần sự thật về vũ khí và tài bắn nỏ của người Âu Lạc.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Âu Lạc mất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Âu Lạc rơi vào tay Triệu Đà năm 179 trước Công nguyên. Sau đó, các triều đại phương Bắc nối nhau cai trị nước ta. Lịch sử gọi đó là thời Bắc thuộc, kéo dài hơn một nghìn năm.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 61–62, và bài 15, tr. 65, 68 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, tr. 126, và chương III, tr. 161–179 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=175"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Ngoại kỷ, kỷ nhà Thục, trang PDF 16–20 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=17"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bài theo sách giáo khoa. Đại Việt sử ký toàn thư chép nước Âu Lạc có từ năm 257 trước Công nguyên. Viện Sử học cho rằng sử cũ đã nhầm, vì Âu Lạc phải ra đời sau khi đánh thắng quân Tần.",
+      "refs": [
+        "s1",
+        "s3",
+        "s2"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Toàn thư ghi việc mất nước vào năm 208 trước Công nguyên. Sách giáo khoa và Viện Sử học đều dùng năm 179.",
+      "refs": [
+        "s3",
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 108, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 14, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Năm 208 TCN là mốc quy ước. Liên kết mốc 104. Hồ sơ proposals/bai-doc/108-au-lac.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

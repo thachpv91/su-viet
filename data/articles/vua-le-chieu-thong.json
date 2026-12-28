@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 326,
+  "title": "Lê Chiêu Thống",
+  "kind": "Vua",
+  "intro": "Chúa Trịnh Bồng vừa bị đuổi khỏi Thăng Long thì phủ chúa bốc cháy. Người ngầm sai đốt là vị vua trẻ Lê Chiêu Thống.",
+  "sections": [
+    {
+      "title": "Nối ngôi giữa cơn biến động",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Kỳ, sinh năm 1765, cháu đích tôn của Lê Hiển Tông. Cha ông là thái tử Duy Vĩ, người bị chúa Trịnh Sâm hại. Tháng 7 âm lịch năm 1786, ông lên ngôi khi quân Tây Sơn đang ở Thăng Long. Ít lâu sau, Tây Sơn rút về Nam và Bắc Hà rối loạn.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trịnh Bồng, người họ chúa, đem quân ép vua phong vương cho mình. Vua bất đắc dĩ phải nhận, rồi gọi tướng Nguyễn Hữu Chỉnh ra giúp. Chỉnh đánh đuổi Trịnh Bồng, và vua sai đốt phủ chúa. Nhưng Chỉnh lại thâu tóm quyền hành, chẳng khác gì chúa trước kia.",
+          "refs": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chạy trốn và cầu viện",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1787, quân Tây Sơn do Vũ Văn Nhậm chỉ huy đánh ra, vua bỏ kinh thành đi lánh nhiều nơi. Mẹ và con vua chạy sang đất nhà Thanh xin cứu. Lê Chiêu Thống cũng sai người sang đón quân. Nhà Thanh nhân đó đem 29 vạn quân sang xâm lược.",
+          "refs": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua theo quân Thanh trở lại Thăng Long và được nhà Thanh phong làm An Nam quốc vương. Ông trả thù rất tàn bạo những người đã theo Tây Sơn. Ông còn bắt dân nộp lương cho quân Thanh giữa lúc đang đói. Lòng người càng rời bỏ nhà Lê.",
+          "refs": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kết cục của nhà Lê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1789, vua Quang Trung đánh tan quân Thanh. Lê Chiêu Thống chạy theo sang Trung Quốc. Ông mất ở Yên Kinh, kinh đô nhà Thanh, năm 1793. Triều Lê chấm dứt.",
+          "refs": [
+            "a",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 16 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 372, 373, 374, 376, 378, 382 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=44"
+    },
+    {
+      "id": "c",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 38, 39 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=103"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 326. Hồ sơ proposals/bai-doc/326-vua-le-chieu-thong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,23 @@
+# Tôn Thất Thuyết · ID 1420
+
+Đề xuất bổ sung bài đọc, không sửa bản ghi. Danh mục nguồn đầy đủ trong [ton-that-thuyet.json](../../data/articles/ton-that-thuyet.json), tra ngày 28/12/2026. "Viện Sử học, tập 6" là *Lịch sử Việt Nam*, tập 6 (Võ Kim Cương chủ biên, 2017); số trang là số in trên sách.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 1420, năm sinh, quê, dòng họ | [Viện Sử học, tập 6, tr. 225](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=3) | Chú thích: sinh 12/5/1839 | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html) | **Lệch:** SGK 8, hình 18.3, ghi 1835–1913 |
+| 1420, binh nghiệp, Cầu Giấy 1873, Thượng thư Bộ Binh | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html) | Nêu các chức vụ và trận đánh | [Viện Sử học, tập 6, tr. 173](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=174), [Viện Sử học, tập 6, tr. 174](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=175) (trận Cầu Giấy, Hoàng Tá Viêm) | Vai trò của Thuyết ở Cầu Giấy mới thấy ở Bảo tàng; Viện Sử học tr. 173 dẫn sử cũ ghi quân Lưu Vĩnh Phúc đánh, bài nêu cả hai. Năm làm Thượng thư: Bảo tàng 1874, báo QĐND 1881, bài không ghi năm |
+| 1420, phụ chính, phế lập, trừ phe chủ hòa | [Viện Sử học, tập 6, tr. 225](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=3) | Nêu ba phụ chính và việc thủ tiêu, đày | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html) | Đánh giá về trách nhiệm cá nhân, cần chuyên gia |
+| 1420, Hàm Nghi lên ngôi, xây Tân Sở | [Viện Sử học, tập 6, tr. 224](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=2), [Viện Sử học, tập 6, tr. 236](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=14) | Không xin phép Pháp; dân phu, khí giới | [SGK Lịch sử và Địa lí 8, tr. 84](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637) |  |
+| 1420, đêm 4–5/7/1885 | [Viện Sử học, tập 6, tr. 230](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=8), [Viện Sử học, tập 6, tr. 231](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=9) | Hai mục tiêu, Pháp phản công buổi sáng | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3097/14612/cuoc-tan-cong-vao-toa-kham-su-phap-5-7-1885-tai-kinh-thanh-hue-su-vung-day-cuoi-cung-cua-vuong-trieu-nguyen.html) | Số thương vong không đưa vào bài |
+| 1420, dụ Cần Vương, giao Phan Đình Phùng | [Viện Sử học, tập 6, tr. 239](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=17), [Viện Sử học, tập 6, tr. 287](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=65) | Thuyết dâng tờ chiếu; ủy thác | [SGK Lịch sử và Địa lí 8, tr. 84](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637) |  |
+| 1420, sang Trung Quốc 1886, hai con, quản thúc, mất 1913 | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html) | Nêu mốc và nơi mất | [Viện Sử học, tập 6, tr. 287](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=65), [Viện Sử học, tập 6, tr. 225](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=3) | **Lệch:** Bảo tàng ghi hai con đều tuẫn tiết. Viện Sử học tr. 244 ghi Tôn Thất Thiệp bị đâm chết khi vua bị bắt. Bài chỉ ghi đều mất năm 1888 |
+
+**Kết luận. Chuyển chuyên gia.** Năm sinh lệch giữa SGK và hai nguồn khác; việc phế lập là nội dung nhạy cảm.
+
+Bản ghi lấy 1839 làm mốc, khớp Viện Sử học và Bảo tàng. Nguồn hiện dẫn trên trang (bài về Dụ Cần Vương) không nói năm sinh.
+
+AI đã đọc các nguồn, soạn bài và đối chiếu từng nhận định. Sách đọc qua chữ nhận dạng tự động, chưa so với ảnh trang. Chưa chạy `node build.mjs`, chưa xem draft.html. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): so với Viện Sử học tập 6 tr. 173–174, 223–238, 287, SGK 8 tr. 84 và hai bài Bảo tàng; ghi rõ việc ông dự trận Cầu Giấy là theo Bảo tàng, nêu thêm cách chép của Viện Sử học (quân Cờ Đen). Năm sinh vẫn lệch với SGK.
+
+Chú thích (28/12/2026, người dùng quyết định): chỗ nguồn lệch nhau chuyển xuống chú thích cuối trang; bài chính ưu tiên SGK, rồi Toàn thư.

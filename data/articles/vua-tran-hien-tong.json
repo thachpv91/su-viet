@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 33,
+  "title": "Trần Hiến Tông",
+  "kind": "Vua",
+  "intro": "Năm 1329, hoàng tử Vượng lên ngôi khi mới khoảng mười tuổi. Cha vua là Thượng hoàng Minh Tông vẫn còn trẻ.",
+  "sections": [
+    {
+      "title": "Vua trẻ bên cạnh Thượng hoàng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong suốt đời Trần Hiến Tông, việc nước chủ yếu do Thượng hoàng quyết định. Năm 1333, nước lũ lớn, dân đói to.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Biên giới phía tây không yên. Năm 1334, Thượng hoàng tự cầm quân đánh Ai Lao. Năm sau ông lại đi nhưng thua trận, tướng Đoàn Nhữ Hài bị chết đuối. Triều đình cũng cho quân dẹp người Ngưu Hống ở miền núi phía tây bắc.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ở ngôi mà chưa kịp làm gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hiến Tông mất năm 1341, khi mới 23 tuổi. Em ông là Hạo được Thượng hoàng đón lên ngôi. Sử thần Ngô Sĩ Liên viết rằng vua có tư chất tốt, nhưng lên ngôi còn nhỏ, việc nước đều ở tay cha, nên khó bàn ông hay dở ra sao.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 6. Trần Hiến Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1329–1341, trang PDF 492–504 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=492"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 33. Hồ sơ proposals/bai-doc/33-vua-tran-hien-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

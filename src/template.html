@@ -1213,7 +1213,7 @@ article.innerHTML=`<h2 class="pageTitle">${e.t}</h2><small class="meta">${names[
  group('Truyền thuyết',legendList(e),true)+group('Văn học và thơ ca',periodWorks(e),true):
  (e.type==='Vua'?within(e).map(([title,list])=>group(title,items(list),title==='Mốc sự kiện')).join(''):'')+
  group('Truyền thuyết',legendList(e),true)+group('Bối cảnh lịch sử',contextLead(context)+(around.length?items(around):''),true))+
- group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
+ group('Nguồn và bài đọc',reading||'<p>Chưa có nguồn riêng cho mục này.</p>',true)+(short?group('Chú thích',articleFootnotes(short),true):'')+`<button class="item" onclick="downloadRecord(${i})">Xuất bài JSON ↓ <small>#${i} · Bản ${e.record.revision}</small></button></div></div>`
 mountPanelRuler(e)
 const tales=article.querySelector('.toTales')
 if(tales)tales.onclick=()=>goTales(article)

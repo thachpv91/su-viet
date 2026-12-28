@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 305,
+  "title": "Mạc Đăng Dung",
+  "kind": "Vua",
+  "intro": "Một chàng trai làng chài ven biển thi đỗ môn đánh vật và được vào đội lính hầu vua. Khoảng hai mươi năm sau, chính ông buộc vua Lê nhường ngôi cho mình.",
+  "sections": [
+    {
+      "title": "Từ lính hầu vua đến người nắm binh quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quê của Mạc Đăng Dung là làng Cổ Trai ở Hải Phòng ngày nay. Nhờ khỏe mạnh và giỏi võ, ông đỗ kỳ thi chọn lực sĩ thời vua Lê Uy Mục, rồi được tuyển vào đội quân túc vệ, đội bảo vệ nhà vua. Ông được thăng chức dần qua mấy đời vua. Năm 1518, ông được cử ra trấn giữ Hải Dương. Ở đó ông chiêu tập thêm binh lính, lực lượng ngày một đông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc ấy triều Lê rất rối. Các phe quan tướng đánh lẫn nhau, nông dân nổi dậy nhiều nơi. Mạc Đăng Dung đem quân đánh dẹp, loại dần những người chống lại mình. Đến năm 1521, ông đã một mình quyết định mọi việc trong triều.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giành ngôi nhà Lê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1522, vua Lê Chiêu Tông bỏ kinh thành để tìm cách đánh đuổi ông. Mạc Đăng Dung đưa em vua là Xuân lên ngôi, tức Cung Hoàng. Về sau ông bắt được Chiêu Tông. Nhà vua bị sát hại theo lệnh của ông.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 6 năm 1527, ông ép Cung Hoàng nhường ngôi, lập ra nhà Mạc, đặt niên hiệu là Minh Đức. Vài tháng sau, vua cũ và thái hậu bị bức hại. Quan lại nhà Lê chọn những đường khác nhau. Có người chống lại và mất mạng, có người bỏ về ở ẩn, còn phần đông ở lại làm quan cho triều mới.",
+          "refs": [
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba năm làm vua và lúc cuối đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Làm vua, Mạc Đăng Dung giữ gần như nguyên cách tổ chức triều đình và địa phương của nhà Lê. Ông đặt thêm bốn vệ quân và mở khoa thi chọn người tài. Cuối năm 1529, ông nhường ngôi cho con là Mạc Đăng Doanh, lên làm Thái thượng hoàng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hơn mười năm sau, nhà Minh đem quân áp sát biên giới. Năm 1540, ông già yếu nhưng vẫn lên cửa ải xin hàng, nhận để một số động ở vùng biên nhập vào đất Minh. Nhà Minh chỉ phong ông chức Đô thống sứ, thấp hơn tước vua. Việc cắt đất này bị nhiều sử gia đời sau phê phán nặng. Ông mất năm 1541.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 23 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 397, 399, 401, 402, 403, 404, 407, 408, 409, 410, 412, 413, 425, 426, 427, 431 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=57"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1190, 1191, 1217, 1218 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1190"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Viện Sử học chép vua cũ và thái hậu bị buộc phải tự kết liễu.",
+      "refs": [
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 305. Hồ sơ proposals/bai-doc/305-vua-mac-dang-dung.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

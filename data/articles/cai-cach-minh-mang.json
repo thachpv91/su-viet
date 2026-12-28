@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 194,
+  "title": "Cải cách hành chính của Minh Mạng",
+  "kind": "Sự kiện",
+  "intro": "Đầu năm 1831, cả một vùng rộng lớn ở miền Bắc còn nằm dưới quyền một quan Tổng trấn. Chỉ trong hai năm, vua Minh Mạng xóa cách chia cũ. Cả nước được chia lại thành các tỉnh.",
+  "sections": [
+    {
+      "title": "Vì sao phải sửa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu triều Nguyễn, cách chia đất vẫn theo nếp cũ. Miền Bắc gồm nhiều trấn, do Tổng trấn Bắc thành đứng đầu. Miền Nam có Tổng trấn Gia Định. Miền giữa chia thành dinh và trấn. Trấn và dinh là những đơn vị hành chính lớn dưới triều đình.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bộ máy như vậy chưa thống nhất, mang tính tạm thời. Vua Minh Mạng còn lo quyền của Tổng trấn quá lớn, dễ gây phiền nhiễu cho quan dưới và dân. Khi cải cách, ông tham khảo cách tổ chức của nhà Thanh. Ông cũng muốn noi theo vua Lê Thánh Tông, xây một nước thống nhất và vững mạnh.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai đợt trong hai năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 10 năm 1831, vua ra lệnh bỏ Tổng trấn và các trấn từ Quảng Trị trở ra bắc, chia thành 18 tỉnh. Tháng 10 năm 1832, đến lượt Gia Định và miền từ Quảng Nam trở vào, chia thêm 12 tỉnh.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau hai đợt, cả nước có 30 tỉnh và phủ Thừa Thiên, nơi có kinh đô Huế.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ai cai quản tỉnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tỉnh do Tổng đốc hoặc Tuần phủ đứng đầu. Do thiếu quan lớn, nhiều khi một Tổng đốc trông coi hai, ba tỉnh. Giúp việc có ty Bố chính lo dân sự, thuế khóa và ty Án sát lo pháp luật, an ninh. Lãnh binh lo quân đội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dưới tỉnh là phủ, huyện, châu, rồi tổng và xã. Quan do triều đình bổ nhiệm xuống tới huyện. Cai tổng và lí trưởng do người địa phương cử ra.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau cải cách",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở một số vùng miền núi phía Bắc, triều đình dần thay chức tù trưởng cha truyền con nối bằng quan do triều đình cử đến. Việc này không dễ làm và chỉ thực hiện được từng bước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhờ cải cách, triều đình nắm địa phương chặt hơn. Tuy vậy, bộ máy vẫn khá cồng kềnh, khó xoay xở nhanh khi có biến cố. Nhiều tên tỉnh đặt thời ấy, như Hà Nội, Hưng Yên, Hà Tĩnh, đến nay vẫn quen thuộc.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 37–39, 110–124 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=111"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tổ chức chính quyền địa phương thời Minh Mệnh, toàn bài · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/11163/to-chuc-chinh-quyen-djia-phuong-thoi-minh-menh.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 112–116 (danh sách các tỉnh) · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=113"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 72 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 194. Theo Viện Sử học, đối chiếu Bảo tàng Lịch sử Quốc gia và SGK Lịch sử và Địa lí 8. Hồ sơ proposals/bai-doc/194-cai-cach-minh-mang.md lưu căn cứ. Chưa công khai."
+}

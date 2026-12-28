@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 241,
+  "title": "Nguyễn Ái Quốc tại Đại hội Tours",
+  "kind": "Sự kiện",
+  "intro": "Cuối tháng 12 năm 1920, Đảng Xã hội Pháp họp đại hội ở thành phố Tua. Giữa các đại biểu có một người Việt Nam, đại diện cho Đông Dương. Khi ông được giới thiệu, cả hội trường đứng dậy vỗ tay. Đại hội ấy phải trả lời một câu hỏi lớn: đảng sẽ đi theo đường nào?",
+  "sections": [
+    {
+      "title": "Vì sao ông chọn phe",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau chiến tranh, Đảng Xã hội Pháp chia rẽ. Một phái muốn ở lại Quốc tế thứ hai với đường lối cải cách dần dần. Một phái muốn gia nhập Quốc tế thứ ba, tức Quốc tế Cộng sản do Lê-nin lập. Lại có người đứng giữa.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 7 năm 1920, báo Nhân đạo đăng bản sơ thảo luận cương của Lê-nin về vấn đề dân tộc và thuộc địa. Nguyễn Ái Quốc đọc và hiểu rằng Quốc tế Cộng sản chủ trương giúp các dân tộc thuộc địa. Ông xúc động đến rơi nước mắt. Từ đó ông đứng hẳn về phía những người muốn gia nhập Quốc tế thứ ba.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trên diễn đàn đại hội",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đại hội lần thứ 18 của Đảng Xã hội Pháp khai mạc ngày 25 tháng 12 năm 1920 tại Tua. Chiều ngày hôm sau, Nguyễn Ái Quốc phát biểu. Ông kể tội ác của thực dân Pháp ở Đông Dương và nói rằng đảng phải làm việc thiết thực để ủng hộ người bản xứ bị áp bức.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo biên bản tốc ký, có lúc ông bị ngắt lời. Một đại biểu nói mình đã từng lên tiếng bảo vệ người bản xứ. Ông đề nghị đảng cử người sang Đông Dương tìm hiểu tại chỗ. Cuối bài, ông kêu gọi đại hội: “Hãy cứu lấy chúng tôi!” Cả hội trường vỗ tay.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lá phiếu và bước ngoặt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tối 29 tháng 12, đại hội bỏ phiếu. Nguyễn Ái Quốc bỏ phiếu tán thành gia nhập Quốc tế Cộng sản. Hôm sau, những người chủ trương gia nhập tuyên bố lập phân bộ Pháp của Quốc tế Cộng sản, tức Đảng Cộng sản Pháp. Nguyễn Ái Quốc là một trong những người sáng lập.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách giáo khoa coi đây là bước ngoặt: người yêu nước Nguyễn Ái Quốc đã trở thành người theo chủ nghĩa Mác – Lê-nin. Ông chọn cách mạng vô sản, tức cuộc cách mạng do công nhân và nông dân làm lực lượng chính.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông không dừng ở lá phiếu. Năm 1921, ông cùng một số nhà cách mạng ở các thuộc địa Pháp lập Hội Liên hiệp thuộc địa. Năm sau, ông làm chủ nhiệm kiêm chủ bút tờ báo Người cùng khổ.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 6, tr. 26–27 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương VII, tr. 404–407 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=405"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · 25/12/1920, Nguyễn Ái Quốc tham dự Đại hội lần thứ XVIII Đảng Xã hội Pháp · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/15553/25-12-1920-nguyen-ai-quoc-tham-du-djai-hoi-lan-thu-xviii-djang-xa-hoi-phap.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 241, theo sách giáo khoa Lịch sử và Địa lí 9, Viện Sử học tập 8 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 240, 242. Hồ sơ proposals/bai-doc/241-nguyen-ai-quoc-tai-dai-hoi-tours.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

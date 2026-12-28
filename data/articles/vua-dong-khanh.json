@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 336,
+  "title": "Đồng Khánh",
+  "kind": "Vua",
+  "intro": "Tháng 9 năm 1885, vua Hàm Nghi đang ở ngoài rừng kháng chiến thì ở Huế đã có một vua khác. Người Pháp đưa anh của ông lên ngôi, đặt niên hiệu Đồng Khánh.",
+  "sections": [
+    {
+      "title": "Ngai vàng do Pháp sắp đặt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đồng Khánh là anh của vua Hàm Nghi và từng được vua Tự Đức nhận làm con nuôi. Muốn lên ngôi, ông phải đích thân sang toà Khâm sứ Pháp làm lễ nhận phong.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách của Viện Sử học, triều đình của ông cộng tác chặt chẽ với quân Pháp để đánh dẹp nghĩa quân Cần vương.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quyền của triều đình co lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1886, dưới sức ép của Pháp, Đồng Khánh ra dụ đặt chức Kinh lược để thay mặt triều đình cai quản Bắc Kỳ. Nhưng viên quan này phải làm việc dưới sự chỉ đạo của Thống sứ người Pháp.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đồng Khánh ở ngôi khoảng ba năm thì bị bệnh, mất vào tháng 1 năm 1889. Một người con của Dục Đức được chọn nối ngôi, tức vua Thành Thái.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương V, tr. 341 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=119"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương V, tr. 359–360, và chương IV, tr. 307 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=138"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 336. Hồ sơ proposals/bai-doc/336-vua-dong-khanh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

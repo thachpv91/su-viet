@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 236,
+  "title": "Phan Bội Châu và phong trào Đông Du",
+  "kind": "Nhân vật",
+  "intro": "Đầu năm 1905, một người đỗ đầu khoa thi Hương ở Nghệ An lên tàu rời Hải Phòng. Ông không đi nhận chức quan. Ông sang Nhật Bản để xin súng và tiền đánh Pháp. Người ấy là Phan Bội Châu.",
+  "sections": [
+    {
+      "title": "Ông đồ Nghệ tìm đường",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phan Bội Châu sinh năm 1867, quê làng Đan Nhiễm, huyện Nam Đàn, nay thuộc xã Vạn An, tỉnh Nghệ An. Ông học giỏi từ nhỏ. Năm 1885, hưởng ứng chiếu Cần Vương, ông cùng bạn lập một đội học trò để đánh Pháp, nhưng đội vừa lập đã phải giải tán. Năm 1900, ông đỗ giải nguyên, tức đỗ đầu kì thi Hương. Ông không dùng danh ấy để làm quan mà để dễ tập hợp người cùng chí hướng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1904, ông cùng khoảng 20 người yêu nước lập Hội Duy tân. Kì Ngoại hầu Cường Để, một người trong hoàng tộc nhà Nguyễn, được tôn làm người đứng đầu. Hội muốn đánh đuổi Pháp bằng vũ lực, đồng thời lo mở mang dân trí và kinh tế.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ xin quân sang cầu học",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phan Bội Châu mong Nhật Bản, một nước châu Á vừa đánh thắng Nga, sẽ giúp. Tại Nhật, ông gặp Lương Khải Siêu, một nhà cải cách Trung Quốc đang lánh nạn. Lương khuyên ông nên lo gây dựng sức mạnh trong nước và đưa thanh niên ra ngoài học. Việc xin viện trợ quân sự không thành. Ông đổi hướng, từ cầu viện sang cầu học.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phong trào đưa thanh niên sang Nhật học được gọi là Đông Du, nghĩa là đi về phương đông. Giữa năm 1905, ba thanh niên đầu tiên lên đường cùng ông. Du học sinh nghèo, thiếu tiền, nên Phan Bội Châu viết bài kêu gọi đồng bào góp quỹ giúp đỡ. Đến năm 1908, số người Việt học ở Nhật đã lên tới khoảng 200. Họ học tiếng Nhật, kiến thức phổ thông và cả quân sự.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị đuổi khỏi Nhật",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Pháp lần ra đầu mối, bắt người liên lạc và ép gia đình có con đi học phải gọi con về. Pháp còn thỏa thuận với chính quyền Nhật. Tháng 9 năm 1908, Nhật giải tán tổ chức của học sinh Việt Nam. Đầu năm 1909, Phan Bội Châu và Cường Để cũng bị trục xuất. Phong trào Đông Du chấm dứt.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phan Bội Châu chưa bỏ cuộc. Năm 1912, tại Quảng Đông, Trung Quốc, ông lập Việt Nam Quang phục hội, đổi mục tiêu sang dựng một nước cộng hòa. Hội đưa người về nước ám sát một số quan cai trị và tay sai nhưng không đạt được mục đích. Sau đó ông bị chính quyền Quảng Đông bắt giam. Ông qua đời năm 1940.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 90 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 251–253, 277–279, 283–287, 292–293, 297, 306–309 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/152-331-da-nen.pdf#page=100"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Phong trào Đông Du (1905–1908), một hình thức xây dựng lực lượng cách mạng · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/14624/phong-trao-djong-du-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-nam-djau-the-ky-xx.html"
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

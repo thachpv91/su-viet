@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1410,
+  "title": "Trưng Nhị",
+  "kind": "Nhân vật",
+  "intro": "Nhắc đến Trưng Nhị, người ta thường nhắc cùng lúc hai chữ Hai Bà. Sử cũ chép về riêng bà rất ít, gần như lần nào cũng đi cạnh tên người chị. Vậy ta biết được những gì về bà?",
+  "sections": [
+    {
+      "title": "Người em ở Mê Linh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trưng Nhị là em gái Trưng Trắc. Hai chị em là con gái lạc tướng huyện Mê Linh, tức con nhà thủ lĩnh người Việt ở vùng ấy. Bảo tàng Lịch sử Quốc gia cho biết hai bà là chị em sinh đôi.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo truyền thuyết và sự tích ở đền làng, mẹ của hai bà là bà Man Thiện. Bảo tàng kể rằng bà góa chồng sớm, một mình nuôi con, dạy nghề trồng dâu nuôi tằm và cho các con rèn võ nghệ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách của Viện Sử học cũng viết rằng hai chị em giỏi võ từ nhỏ. Thần tích ở vùng Quốc Oai còn kể hai bà học võ với thầy Đỗ Năng Tế. Về sau, ông trở thành một tướng của nghĩa quân.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cùng chị dấy binh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 40, Trưng Nhị cùng chị nổi dậy chống thái thú Tô Định của nhà Đông Hán. Nghĩa quân đánh chiếm trị sở của quân đô hộ, và nhiều quận hưởng ứng. Chị bà lên làm vua.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tương truyền Trưng Nhị cùng chồng là Hùng Nguyên từng đóng đồn ở An Duyên, thuộc vùng Thường Tín, Hà Nội. Đây là chuyện kể ở địa phương, chính sử không chép.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đến cùng với chị",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 42, Mã Viện đem quân Hán sang. Trưng Nhị cùng chị ra trận ở Lãng Bạc. Năm 43, hai chị em thua trận và mất. Toàn thư chép rằng khi ấy quân hai bà đã ở thế cô.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử thần đời Trần là Lê Văn Hưu khen hai chị em là phụ nữ mà hô một tiếng, nhiều quận đã theo. Ngày nay, nhiều nơi có đền thờ chung cả hai bà.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, kỷ Trưng Nữ Vương, trang PDF 46–47 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=47"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 216–229 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=218"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên) · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 70–72 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1410. Tư liệu riêng về Trưng Nhị ít nên bài ngắn. Theo Đại Việt sử ký toàn thư, Viện Sử học, Bảo tàng Lịch sử Quốc gia và SGK Lịch sử và Địa lí 6 bản 2026. Liên kết các mốc 115, 113. Chưa công khai."
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 53,
+  "title": "Đại Việt sử ký",
+  "kind": "Văn hóa",
+  "intro": "Tháng giêng năm 1272 theo âm lịch, một vị quan ở viện chép sử dâng lên vua Trần một bộ sách 30 quyển. Người viết là Lê Văn Hưu. Đó là Đại Việt sử ký, được xem là bộ quốc sử, tức sử chung của cả nước, ra đời sớm nhất ở ta.",
+  "sections": [
+    {
+      "title": "Người viết sử",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu sinh năm 1230, quê ở Thanh Hóa. Năm 1247, ông mới 18 tuổi đã đỗ Bảng nhãn, tức đỗ thứ hai trong khoa thi lớn của triều đình. Về sau ông làm Hàn lâm viện học sĩ kiêm trông coi Quốc sử viện, nơi lo việc chép sử. Ông mất năm 1322.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trong sách có gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Theo Toàn thư, sách chép từ Triệu Vũ đế đến Lý Chiêu Hoàng, người khép lại triều Lý. Triệu Vũ đế là Triệu Đà. Sách giáo khoa ngày nay cho biết Triệu Đà đã chiếm nước Âu Lạc năm 179 trước Công nguyên, mở đầu thời kì phương Bắc đô hộ. Như vậy, người xưa và người nay có thể nhìn một nhân vật khác nhau.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách dâng lên, vua Trần Thánh Tông xuống chiếu khen ngợi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sách mất, lời bàn còn lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký ngày nay không còn. May là đến thời Lê, khi soạn Đại Việt sử ký toàn thư, sử quan Ngô Sĩ Liên đã dựa vào sách cũ. Ông chép lại nhiều lời bàn của Lê Văn Hưu, có ghi rõ tên người nói. Theo Viện Sử học, còn khoảng 30 đoạn như thế.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Qua những đoạn ấy, ta biết ông vừa ghi việc vừa khen chê. Ông khen Đinh Tiên Hoàng tài giỏi, chỉ một lần cất quân mà dẹp được mười hai sứ quân. Ông cũng coi Ngô Quyền là người nối lại nền chính thống của nước Việt, tức dòng vua chính đáng của nước mình.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vì sao nên nhớ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bộ sách của Lê Văn Hưu chép chuyện các đời theo thời gian, và các sử quan đời sau dùng nó làm nền để viết tiếp. Muốn biết người thời Trần nghĩ gì về lịch sử, những lời bàn còn sót lại là nơi nên đọc.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, tr. 567 và tr. 591 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=64"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1272, trang PDF 375 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=375"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bài Đại cương của Phan Huy Lê và lời tựa, trang PDF 8–11 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=8"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 45 và 47, và bài 13, tr. 66 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, mục chính sách cai trị của phương Bắc, tr. 65 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 53 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Hồ sơ proposals/bai-doc/53-dai-viet-su-ky.md. Chưa công khai."
+}

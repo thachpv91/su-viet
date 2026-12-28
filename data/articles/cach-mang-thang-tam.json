@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 253,
+  "title": "Cách mạng tháng Tám",
+  "kind": "Sự kiện",
+  "intro": "Trưa ngày 19 tháng 8 năm 1945, người dân Hà Nội dự mít tinh ở quảng trường Nhà hát Lớn rồi chia nhau đi chiếm các công sở. Chiều tối, thành phố đã về tay cách mạng. Đó là một chặng của cuộc Tổng khởi nghĩa diễn ra khắp cả nước trong khoảng hai tuần.",
+  "sections": [
+    {
+      "title": "Thời cơ đến",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Giữa tháng 8 năm 1945, Nhật đầu hàng Đồng minh. Lính Nhật đóng tại đây mất tinh thần. Chính phủ Trần Trọng Kim do Nhật dựng lên thì lúng túng. Sách giáo khoa gọi đây là thời cơ “ngàn năm có một”.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đêm 13 tháng 8, Ủy ban Khởi nghĩa toàn quốc ra Quân lệnh số 1, phát lệnh tổng khởi nghĩa. Trong hai ngày 14 và 15, đại biểu Đảng từ nhiều miền gặp nhau tại Tân Trào để bàn kế hoạch. Ngày 16 và 17, Đại hội Quốc dân tán thành chủ trương ấy và cử ra Ủy ban Dân tộc giải phóng Việt Nam. Hồ Chí Minh đứng đầu Ủy ban này.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Thái Nguyên đến Sài Gòn",
+      "mapId": 253,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều xã, huyện không chờ lâu. Họ căn cứ vào chỉ thị từ tháng 3 và tình hình tại chỗ mà nổi dậy. Võ Nguyên Giáp đưa một đơn vị Giải phóng quân từ Tân Trào về đánh Thái Nguyên, mở đường về Hà Nội. Trong các tỉnh, bốn nơi giành được tỉnh lị trước hết là Bắc Giang, Hải Dương, Hà Tĩnh và Quảng Nam.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Hà Nội, ngày 17 tháng 8, Việt Minh giành lấy diễn đàn của một cuộc mít tinh do phía chính quyền cũ tổ chức. Ngày 19, quần chúng cùng các đội tự vệ chiếm Phủ Khâm sai, Sở Cảnh sát, trại Bảo an binh. Ở trại Bảo an, quân Nhật đưa xe tăng ra chặn. Đoàn biểu tình chặn xe, đại diện cách mạng đến thương lượng, và quân Nhật phải rút.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 23 tháng 8, hàng vạn người ở Huế và vùng quanh kéo về chiếm các công sở. Tại Sài Gòn, khởi nghĩa cơ bản thắng lợi trong đêm 24. Sáng 25, rất đông người dự mít tinh mừng chính quyền cách mạng.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua thoái vị",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến ngày 28 tháng 8, về cơ bản cả nước đã giành được chính quyền. Theo sách giáo khoa, hai tỉnh về đích sau cùng là Đồng Nai Thượng và Hà Tiên. Ở vài tỉnh miền Bắc như Lai Châu, Lào Cai, Hà Giang, quân Tưởng Giới Thạch kéo vào cùng các nhóm chống cách mạng, nên chính quyền chỉ lập được sau đó.",
+          "refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiều 30 tháng 8, trước Ngọ Môn ở Huế, vua Bảo Đại đọc chiếu thoái vị, trao ấn và kiếm cho đại diện Chính phủ cách mạng. Chế độ vua quan kết thúc.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vì sao thắng nhanh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người dân đã được chuẩn bị qua nhiều năm: các hội cứu quốc, căn cứ địa, lực lượng vũ trang, phong trào phá kho thóc. Đảng và Việt Minh ra lệnh đúng lúc. Việc Nhật thua trận trong chiến tranh thế giới tạo ra thời cơ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc cách mạng chấm dứt ách cai trị của Pháp và Nhật cùng chế độ quân chủ. Vài ngày sau, ngày 2 tháng 9, Chủ tịch Hồ Chí Minh tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 8, tr. 37–40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 692 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=95"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 697–701 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=102"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 712–713 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=116"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 718 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=121"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 253. Theo SGK Lịch sử và Địa lí 9, bài 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 247, 252, 254 và lược đồ 253. Hồ sơ proposals/bai-doc/253-cach-mang-thang-tam.md lưu căn cứ. Chưa công khai."
+}

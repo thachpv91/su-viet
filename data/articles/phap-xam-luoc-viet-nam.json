@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 220,
+  "title": "Pháp xâm lược Việt Nam",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1858, đại bác Pháp nổ ở cửa biển Đà Nẵng. Hai mươi sáu năm sau, triều Nguyễn ký giấy nhận quyền bảo hộ của Pháp, tức để Pháp nắm quyền trên đất nước mình. Chuyện gì đã xảy ra trong quãng thời gian ấy?",
+  "sections": [
+    {
+      "title": "Từ Đà Nẵng vào Gia Định (1858–1862)",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Pháp muốn có thị trường và nguyên liệu nên tìm cách chiếm Việt Nam, lấy cớ bảo vệ đạo Công giáo. Tháng 9 năm 1858, quân Pháp cùng quân Tây Ban Nha đánh Đà Nẵng. Quân dân ta do Nguyễn Tri Phương chỉ huy chặn họ lại. Đầu năm 1859, giặc quay vào chiếm thành Gia Định.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1861, đại đồn Chí Hòa, phòng tuyến lớn của quân ta, thất thủ. Giặc lấn ra các tỉnh xung quanh. Ngày 5 tháng 6 năm 1862, triều đình ký Hiệp ước Nhâm Tuất, nhường ba tỉnh miền Đông Nam Kì cho Pháp.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất cả Nam Kì, giặc ra Bắc (1862–1874)",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều người dân và sĩ phu, tức người có học, không chịu buông vũ khí. Trương Định lập căn cứ ở Gò Công. Nguyễn Trung Trực đốt tàu chiến Pháp trên sông Nhật Tảo. Năm 1867, Pháp lấy nốt ba tỉnh miền Tây, gồm Vĩnh Long, An Giang và Hà Tiên. Cuộc chiến đấu của nhân dân vẫn tiếp tục.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1873, Gác-ni-ê đem quân ra đánh thành Hà Nội. Nguyễn Tri Phương chống cự, bị thương rồi mất. Ít lâu sau, quân triều đình và đội quân Cờ đen do Lưu Vĩnh Phúc cầm đầu đón đánh ở Cầu Giấy. Gác-ni-ê bị giết tại đây. Thế nhưng năm 1874, triều đình lại ký Hiệp ước Giáp Tuất. Pháp trả lại thành Hà Nội, còn triều đình thừa nhận Pháp làm chủ cả sáu tỉnh Nam Kì.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hà Nội lần nữa và hai bản hiệp ước (1882–1884)",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 4 năm 1882, quân Pháp do Ri-vi-e cầm đầu lại đánh Hà Nội. Thành mất, Tổng đốc Hoàng Diệu tự vẫn chứ không hàng. Ngày 19 tháng 5 năm 1883, Ri-vi-e bị phục kích và chết ở Cầu Giấy.",
+          "refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 8 năm 1883, Pháp đánh Thuận An, cửa biển sát kinh đô. Ngày 25, triều đình ký Hiệp ước Hác-măng, nhận sự bảo hộ của Pháp. Các việc đối ngoại đều do Pháp nắm. Đến ngày 6 tháng 6 năm 1884, Hiệp ước Pa-tơ-nốt thay thế. Nội dung cơ bản vẫn vậy, chỉ chỉnh lại ranh giới, trả Bình Thuận, Thanh Hóa, Nghệ An và Hà Tĩnh về Trung Kì.",
+          "refs": [
+            "s1",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dân vẫn đánh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi triều đình ra lệnh bãi binh, tức ngừng đánh, ở Bắc Kì nhiều quan lại và nghĩa quân không nghe. Họ ở lại mộ thêm người, chặn thuyền, đánh đồn. Sau năm 1884, nhân dân nhiều nơi còn tiếp tục đứng lên chống Pháp.",
+          "refs": [
+            "s1",
+            "s7"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 77–82 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 97–111 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=98"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 114–135 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=115"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 125–150 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=126"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 163–176 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=164"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 189–204 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=190"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 211–218 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=212"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 220, bài tổng quan 1858–1884 theo SGK Lịch sử và Địa lí 8 bản 2026 và Viện Sử học tập 6. Hồ sơ proposals/bai-doc/220-phap-xam-luoc-viet-nam.md lưu căn cứ. Chưa công khai."
+}

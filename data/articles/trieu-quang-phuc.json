@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 123,
+  "title": "Triệu Quang Phục",
+  "kind": "Nhân vật",
+  "intro": "Giữa một đầm lầy rộng bên sông Hồng, cỏ cây che kín lối vào. Ban ngày ở đó không thấy một làn khói. Đến đêm, những chiếc thuyền độc mộc lặng lẽ rời đầm đi đánh giặc.",
+  "sections": [
+    {
+      "title": "Vị tướng trẻ đất Chu Diên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triệu Quang Phục là con Triệu Túc, một thủ lĩnh ở Chu Diên. Khi Lý Bí nổi dậy chống nhà Lương, hai cha con đem quân theo từ sớm. Ông đánh trận có công, được phong chức Tả tướng quân và được vua tin dùng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 545, quân Lương sang đánh nước Vạn Xuân. Sau nhiều trận thua, Lý Nam Đế phải lui vào động Khuất Lão. Sức yếu dần, vua giao việc quân cho Triệu Quang Phục.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh giặc từ đầm Dạ Trạch",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Lương đông, khó đối đầu trực diện. Ông đem hơn hai vạn người vào đầm Dạ Trạch, thuộc Hưng Yên ngày nay. Đầm bùn lầy, người ngựa khó đi. Chỉ thuyền độc mộc, tức thuyền nhỏ khoét từ một thân cây, chống sào lướt trên cỏ nước mới vào được. Giữa đầm có bãi đất cao để đóng quân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ban ngày, nghĩa quân giấu kín dấu vết. Ban đêm, họ ra đánh trại giặc, lấy lương thực để cầm cự lâu dài. Trần Bá Tiên muốn đánh vào mà không được. Người trong nước gọi ông là Dạ Trạch Vương.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó nhà Lương rối loạn và Trần Bá Tiên về nước. Toàn thư chép rằng năm 550, Triệu Quang Phục tung quân ra đánh, tướng Lương là Dương Sàn thua chết. Ông lấy lại thành Long Biên và làm vua, sử gọi là Triệu Việt Vương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truyền thuyết và đoạn kết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tương truyền, khi ở trong đầm, ông thắp hương cầu khấn. Thần Chử Đồng Tử cưỡi rồng xuống, trao một chiếc móng rồng để gắn lên mũ đâu mâu, loại mũ trụ đội khi ra trận. Từ đó ông đánh đâu thắng đó. Đây là truyền thuyết.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về sau, Lý Phật Tử, người họ Lý, đem quân tranh quyền rồi giảng hòa. Truyện kể Triệu Việt Vương gả con gái là Cảo Nương cho Nhã Lang, con trai Phật Tử. Nhã Lang lừa vợ để tráo mất móng rồng. Họ Lý đánh úp, ông cùng con gái chạy đến cửa biển Đại Nha và gieo mình xuống biển. Chuyện móng rồng cũng là truyền thuyết, nhưng các sách đều chép rằng ông thua Lý Phật Tử.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 74–75 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 282–283, 289–292 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=291"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, kỷ Tiền Lý và kỷ Triệu Việt Vương, trang PDF 75–79 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=75"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 123. Theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học và Toàn thư. Chuyện móng rồng, Cảo Nương được ghi là truyền thuyết. Hồ sơ proposals/bai-doc/123-trieu-quang-phuc.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

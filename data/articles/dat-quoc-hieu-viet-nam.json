@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 191,
+  "title": "Đặt quốc hiệu Việt Nam",
+  "kind": "Sự kiện",
+  "intro": "Tháng 2 âm lịch năm 1804, vua Gia Long cho làm lễ cáo ở Thái miếu, nơi thờ tổ tiên nhà vua. Sau đó một tờ chiếu được công bố trong và ngoài nước. Từ nay, tên nước là Việt Nam.",
+  "sections": [
+    {
+      "title": "Đi xin đổi tên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1802, vừa làm vua, Gia Long đã cử Lê Quang Định dẫn đầu một đoàn sứ sang nhà Thanh. Đoàn có hai việc: xin phong và xin đổi quốc hiệu, tức tên chính thức của nước, thành Nam Việt. Năm 1803, đoàn tới Yên Kinh, kinh đô nhà Thanh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua Thanh không muốn dùng chữ Nam Việt vì dễ lẫn với tên vùng đất ở Trung Quốc. Hai bên đi đến tên Việt Nam: chữ Việt đặt trước để nối tiếp nền cũ, chữ Nam đặt sau để chỉ cõi phương nam.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tờ chiếu năm 1804",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong tờ chiếu, vua viết rằng dựng nước thì trước hết phải coi trọng quốc hiệu. Từ đó, công việc của nước và thư từ gửi nước ngoài đều dùng tên Việt Nam. Người ta không được quen miệng dùng tên cũ An Nam nữa.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình còn gửi thông báo đến Xiêm La (Thái Lan), Lữ Tống (ở Philippines), Chân Lạp và Vạn Tượng để các nước này biết.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cái tên đã có từ trước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hai chữ Việt Nam không phải đến năm 1804 mới xuất hiện. Sách Dư địa chí của Nguyễn Trãi đã nhắc đến, một số tấm bia thế kỉ XVI, XVII cũng khắc hai chữ này. Năm 1804 là lúc nó trở thành quốc hiệu chính thức.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến năm 1838, vua Minh Mạng đổi quốc hiệu thành Đại Nam. Đầu thế kỉ XX, các nhà yêu nước dùng lại tên Việt Nam trong sách vở và tên các tổ chức. Ngày 2 tháng 9 năm 1945, Chủ tịch Hồ Chí Minh tuyên bố thành lập nước Việt Nam Dân chủ Cộng hòa.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sự kiện còn lưu trên mộc bản",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mộc bản triều Nguyễn là những tấm gỗ khắc chữ ngược để in sách. Việc đặt quốc hiệu còn được khắc trên hai trang thuộc bộ Đại Nam thực lục, bộ sử do triều Nguyễn biên soạn. Kho mộc bản này đã được UNESCO đưa vào chương trình Ký ức thế giới năm 2009.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 434–435 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=52"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Quốc hiệu Việt Nam qua góc độ từ Mộc bản triều Nguyễn, bản dịch tờ chiếu và phần giới thiệu · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/13392/quoc-hieu-viet-nam-qua-goc-djo-tu-moc-ban-trieu-nguyen.html"
+    },
+    {
+      "id": "s3",
+      "label": "Trung tâm Lưu trữ quốc gia (Cục Văn thư và Lưu trữ Nhà nước) · Quốc hiệu Việt Nam qua các thời kỳ lịch sử, các mục Việt Nam và Đại Nam · tra 28/12/2026",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/quoc-hieu-viet-nam-quan-cac-thoi-ki-lich-su.htm"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 191. Theo Viện Sử học, Bảo tàng Lịch sử Quốc gia và cơ quan lưu trữ. SGK 8 không nêu riêng sự kiện này. Hồ sơ proposals/bai-doc/191-dat-quoc-hieu-viet-nam.md lưu căn cứ. Chưa công khai."
+}

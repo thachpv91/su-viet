@@ -89,9 +89,14 @@ if(existsSync('data/articles')){
    for(const b of section.blocks){
     assert(b.type==='text'&&b.text||b.type==='step'&&b.paragraphs?.length||b.type==='work'&&works[b.workId]&&b.refs?.length,file)
     for(const key of b.refs||[])assert(sourceIds.has(key),file+' '+key)
+    assert(!b.notes||b.type==='text',file)
    }
   }
-  record.article={status:a.status,title:a.title,photos:a.photos,photoNote:a.photoNote,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources}
+  // Số chú thích phải tăng dần theo thứ tự đọc và mỗi chú thích được gọi đúng một lần.
+  const marks=a.sections.flatMap(s=>s.blocks.flatMap(b=>b.notes||[]))
+  assert.deepEqual(marks,(a.footnotes||[]).map(n=>n.id),file+': chú thích sai thứ tự')
+  for(const n of a.footnotes||[])assert(n.text&&n.refs?.length&&n.refs.every(key=>sourceIds.has(key)),file+' '+n.id)
+  record.article={status:a.status,title:a.title,photos:a.photos,photoNote:a.photoNote,intro:a.intro,period:a.period,sections:a.sections,sources:a.sources,footnotes:a.footnotes}
  }
 }
 linkRecords(data.records)

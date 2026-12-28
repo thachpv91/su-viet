@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 74,
+  "title": "Lê Nhân Tông",
+  "kind": "Vua",
+  "intro": "Năm 1442, Bang Cơ được đưa lên ngôi khi mới hai tuổi. Một đứa trẻ chưa thể coi việc nước, nên mẹ vua là Thái hậu Nguyễn Thị Anh buông rèm quyết định thay.",
+  "sections": [
+    {
+      "title": "Những năm Thái hậu coi việc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong các năm này, triều đình cho đào kênh ở nhiều nơi. Năm 1449, quân và dân đào lại sông Bình Lỗ, nối từ vùng Thái Nguyên xuống Bình Than.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phía nam, quân Chiêm Thành đánh vào châu Hóa. Năm 1446, triều Lê đem quân vây thành Đồ Bàn, kinh đô Chiêm Thành, và bắt vua nước này đưa về.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Việc xử kiện thì trì trệ. Từ năm 1444 đến năm 1447, cơ quan xét án để đọng 125 vụ, các quan phụ trách bị giáng chức và đánh roi.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua tự coi chính sự",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1453, Lê Nhân Tông bắt đầu tự mình coi việc nước, đại xá và đổi niên hiệu là Diên Ninh. Năm 1455, ông sai Phan Phu Tiên viết tiếp bộ Đại Việt sử ký, từ đời vua Trần Thái Tông đến khi quân Minh rút về.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thời ông, triều đình cũng thêm 14 điều luật về ruộng đất, bổ sung cho bộ luật đã có từ đời Thái Tổ.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một đêm tháng 10",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người anh khác mẹ của vua là Lạng Sơn Vương Nghi Dân từng làm thái tử rồi bị bỏ. Đêm mồng 3 tháng 10 âm lịch năm 1459, ông cho người bắc thang trèo thành vào cung. Nhà vua và Thái hậu đều bị sát hại.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ đánh giá thời này theo hai cách trái nhau. Phan Phu Tiên khen rằng nhờ mẹ con vua và đại thần, thiên hạ thái bình. Một bài ký viết dưới đời Lê Thánh Tông lại chê Thái hậu để họ ngoại lộng quyền, hối lộ công khai, người tài bị hại.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Nhân Tông, trang PDF 822–861 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=860"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 304 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=134"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 286 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=116"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 252–253 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=83"
+    },
+    {
+      "id": "s5",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XVIII. Triều Lê sơ 99 năm (1428-1527), mục Lê Nhân Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xviii.-trieu-le-so-99-nam-1428-1527-quoc-hieu-dai-viet-kinh-do-dong-do-ha-noi-.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 74. Theo Toàn thư và Viện Sử học tập 3; nêu cả hai cách đánh giá trong sử cũ. Hồ sơ proposals/bai-doc/74-vua-le-nhan-tong.md. Chưa công khai."
+}

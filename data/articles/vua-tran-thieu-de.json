@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 40,
+  "title": "Trần Thiếu Đế",
+  "kind": "Vua",
+  "intro": "Năm 1398, hoàng tử An lên ngôi khi mới ba tuổi. Sử cũ kể cậu bé chưa biết lạy lúc nhận ngôi, Thái hậu phải lạy trước cho con làm theo.",
+  "sections": [
+    {
+      "title": "Ông vua không có quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người nắm việc nước là ông ngoại của vua, Lê Quý Ly. Quý Ly tự xưng là đại vương và ra mệnh lệnh như một ông vua. Năm 1399, tướng Trần Khát Chân cùng một số người trong họ Trần mưu trừ Quý Ly nhưng không thành. Hàng trăm người bị xử tử. Cũng trong năm ấy, cha của vua là Thuận Tông bị sát hại.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhà Trần chấm dứt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1400, Quý Ly ép cháu nhường ngôi, lập ra nhà Hồ. Thiếu Đế bị giáng làm Bảo Ninh đại vương. Sử cũ chép Quý Ly tha mạng vì vua là cháu ngoại của mình. Triều Trần kết thúc sau 175 năm.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 12. Trần Thiếu Đế · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VIII, các năm 1398–1400, trang PDF 589–595 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=589"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 40. Hồ sơ proposals/bai-doc/40-vua-tran-thieu-de.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

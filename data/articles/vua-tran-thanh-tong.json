@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 29,
+  "title": "Trần Thánh Tông",
+  "kind": "Vua",
+  "intro": "Vua Trần Thánh Tông từng nói với họ hàng: thiên hạ là của tổ tông, anh em trong họ phải cùng hưởng vui, cùng chia lo. Sử cũ kể rằng bãi triều xong, vua thường ăn uống cùng các vương hầu.",
+  "sections": [
+    {
+      "title": "Khai hoang, lập điền trang",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thái tử Hoảng là con trưởng của Trần Thái Tông, lên ngôi đầu năm 1258. Vua cha làm Thượng hoàng và vẫn cùng coi việc nước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1266, vua cho vương hầu, công chúa, phò mã chiêu tập người phiêu tán, không có ruộng đất, đi khai hoang. Từ đó nhiều điền trang ra đời. Điền trang là vùng ruộng đất lớn do quý tộc lập và làm chủ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trọng người học",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua mở khoa thi chọn người tài. Từ năm 1267, triều đình chọn người học giỏi, viết hay vào các cơ quan trong triều. Trước đó, một số chức quan trọng chỉ dành cho hoạn quan.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1272, nhà sử học Lê Văn Hưu dâng lên vua bộ Đại Việt sử ký gồm 30 quyển do ông biên soạn. Bộ sử chép từ Triệu Vũ Đế đến hết nhà Lý.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng năm ấy, vua xuống chiếu tìm người đức hạnh, hiểu kinh sách để trông coi việc học ở Quốc tử giám, trường học lớn ở kinh đô, và người giảng sách cho vua nghe.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cũng quan tâm dạy con. Ông làm thơ và soạn tập Di hậu lục, nghĩa là những lời để lại cho đời sau, để dạy hoàng tử.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ mình trước nhà Nguyên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bấy giờ nhà Nguyên đã mạnh lên và liên tiếp đòi hỏi Đại Việt cống nạp người giỏi và của quý. Chúng còn muốn đặt quan sang giám sát. Vua đối đáp mềm mỏng nhưng không chịu để mất quyền tự chủ. Ở trong nước, triều đình lo luyện quân, tích lương thực và vũ khí.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1278, vua nhường ngôi cho thái tử Khâm và lên làm Thượng hoàng. Ông mất năm 1290.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 2. Trần Thánh Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1266–1278, trang PDF 371–375, 381 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=371"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, tr. 378 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=22"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 29. Hồ sơ proposals/bai-doc/29-vua-tran-thanh-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

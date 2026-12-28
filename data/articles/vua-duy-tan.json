@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 338,
+  "title": "Duy Tân",
+  "kind": "Vua",
+  "intro": "Khoảng 11 giờ đêm ngày 2 tháng 5 năm 1916, một thanh niên mặc đồ dân thường rời Hoàng thành Huế. Đó là vua Duy Tân. Ông đi theo những người đang chuẩn bị khởi nghĩa chống Pháp.",
+  "sections": [
+    {
+      "title": "Người Pháp chọn một vua nhỏ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1907, sau khi ép vua Thành Thái rời ngôi, người Pháp đưa hoàng tử Vĩnh San lên thay, đặt niên hiệu Duy Tân. Cậu bé mới chừng 7, 8 tuổi, nên họ tưởng sẽ dễ sai khiến.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lớn lên, vua tỏ ra không chịu nghe theo. Năm 1913, ông cho rằng Pháp không giữ đúng hiệp ước kí năm 1884 và muốn cử người sang Pháp đòi xem lại. Không quan nào dám đi.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc khởi nghĩa năm 1916",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúc ấy Pháp đang bận đánh nhau trong Chiến tranh thế giới thứ nhất. Thái Phiên và Trần Cao Vân của Việt Nam Quang phục hội tìm cách gặp vua. Hai ông giả làm người đi câu, ngồi đợi vua bên hồ. Sau buổi gặp ấy, Duy Tân nhận tham gia.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giờ nổi dậy được hẹn là 1 giờ sáng ngày 3 tháng 5. Nhưng tin lộ từ Quảng Ngãi, và một kẻ phản bội đến báo với toà Khâm sứ. Lính Pháp đóng chặt đồn trại, hiệu lệnh ở kinh thành không phát ra được. Vua cùng Thái Phiên, Trần Cao Vân lánh đi nhưng bị bao vây ở một ngôi chùa.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Duy Tân không chịu quay về làm vua. Thái Phiên, Trần Cao Vân nhận hết tội về mình để cứu ông. Hai ông cùng Tôn Thất Đề, Nguyễn Quang Siêu bị xử tử. Vua bị đày sang đảo Rê-uy-ni-ông trên Ấn Độ Dương.",
+          "refs": [
+            "s2",
+            "s3",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm xa nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong Chiến tranh thế giới thứ hai, Duy Tân xin vào quân đội Đồng minh chống phát xít. Cuối năm 1945, ông mất vì tai nạn máy bay. Năm 1987, hài cốt ông được đưa về Huế, an táng cạnh lăng vua Thành Thái.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Những vị “hoàng đế con nít” nổi danh trong sử Việt (3) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14161/nhung-vi-hoang-dje-con-nit-noi-danh-trong-su-viet-3.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7, chương VIII, tr. 548–559 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/488-664.pdf#page=61"
+    },
+    {
+      "id": "s3",
+      "label": "Báo Nhân Dân · Kỷ niệm 100 năm Ngày Thái Phiên hy sinh vì đại nghĩa · tra 28/12/2026",
+      "url": "https://nhandan.vn/ky-niem-100-nam-ngay-thai-phien-hy-sinh-vi-dai-nghia-post263088.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 338. Hồ sơ proposals/bai-doc/338-vua-duy-tan.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

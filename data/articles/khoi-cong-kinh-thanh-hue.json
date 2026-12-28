@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 192,
+  "title": "Khởi công Kinh thành Huế",
+  "kind": "Nghệ thuật",
+  "intro": "Bên bờ bắc sông Hương, người ta chở đá, gỗ, gạch từ nhiều nơi về một công trường rộng. Vua Gia Long muốn có một tòa thành lớn hơn hẳn thành Phú Xuân cũ. Việc xây dựng kéo dài sang cả đời vua sau.",
+  "sections": [
+    {
+      "title": "Chọn đất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi đặt đô ở Huế, vua Gia Long chọn một vùng đất nằm trên địa phận tám xã ở bờ bắc sông Hương. Phía trước có sông Hương và núi Ngự. Hai bên có hai cù lao là cồn Hến và cồn Giã Viên, được ví như tay rồng, tay hổ che chở hai bên.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Công việc khởi công từ đầu thời Gia Long và kéo dài mấy chục năm.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công trường của cả nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triều đình sai các địa phương chở vật liệu về. Nghệ An góp gỗ lim, Gia Định góp ván gỗ, Thanh Hóa góp đá lát, Quảng Nam góp gạch ngói, Bắc thành góp sơn và vàng quỳ, tức vàng dát mỏng. Riêng năm 1805, có đến một vạn rưỡi quân và dân được huy động.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba lớp thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lớp ngoài cùng là Kinh thành, gần vuông, chu vi gần 10 ki-lô-mét, có 10 cửa. Thành xây theo kiểu Vauban, một kiểu thành quân sự của châu Âu. Lúc đầu thành đắp bằng đất, đến năm 1818 mới xây gạch.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lớp giữa là Hoàng thành, còn gọi là Đại Nội, chu vi gần 2.500 mét, là nơi vua làm việc, ở và thờ cúng. Cửa chính là Ngọ Môn, quay về hướng nam, dành riêng cho vua. Trong cùng là Tử cấm thành.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Kiến trúc sư và thợ người Việt thiết kế, thi công công trình. Vua Minh Mạng theo dõi sát tiến độ. Năm 1833, thấy lầu Ngũ Phượng trên Ngọ Môn đẹp và khéo, vua thưởng tiền cho thợ.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dấu xưa còn lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trải qua thời gian, nhiều phần thành bị hư hại, có công trình chỉ còn dấu tích. Câu chuyện xây thành còn ghi trong châu bản, là văn bản hành chính có bút tích phê của vua.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quần thể di tích Cố đô Huế được UNESCO đưa vào danh sách Di sản thế giới năm 1993. Ngày nay, người đến Huế vẫn thấy cửa Ngọ Môn, tường thành và nhiều cung điện của khu Đại Nội.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 619–620, 634 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=59"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Khai mạc triển lãm \"Kinh thành Huế - Dấu xưa còn lại\", đoạn về việc xây Kinh thành và châu bản · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/74435/khai-mac-trien-lam-kinh-thanh-hue-dau-xua-con-lai.html"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 71, 74 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bảo tàng Lịch sử Quốc gia ghi thời gian xây là 1805 đến 1832. Viện Sử học ghi khởi công năm 1804 và làm liên tục gần 40 năm.",
+      "refs": [
+        "s2",
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 192. Theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Năm khởi công hai nguồn lệch nhau, bài nêu cả hai. Hồ sơ proposals/bai-doc/192-khoi-cong-kinh-thanh-hue.md lưu căn cứ. Chưa công khai."
+}

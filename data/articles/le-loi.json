@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 173,
+  "title": "Lê Lợi",
+  "kind": "Nhân vật",
+  "intro": "Có năm Lê Lợi cùng quân lính phải giết cả voi và ngựa để ăn. Người đứng đầu toán quân đói rét ấy, chưa đầy mười năm sau, ngồi trên ngai vua ở Thăng Long.",
+  "sections": [
+    {
+      "title": "Hào trưởng đất Lam Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Lợi sinh năm 1385 ở Thanh Hóa, là hào trưởng, tức người có thế lực và uy tín trong vùng. Quân Minh đem quan tước ra dụ ông. Ông không nhận. Năm 1416, ông cùng 18 người thân tín thề ở Lũng Nhai. Đầu năm 1418, ông xưng Bình Định Vương và kêu gọi mọi người đánh giặc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ quân qua những năm khó",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Những năm đầu, nghĩa quân bị vây liên tiếp, ba lần phải rút lên núi Chí Linh. Có lần Lê Lai đóng giả chủ tướng để nhử giặc và hy sinh, nhờ vậy Lê Lợi thoát. Ông cũng biết tạm hòa để có thời gian dưỡng quân.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi Nguyễn Chích đề nghị đánh vào Nghệ An lấy chỗ đứng chân, ông nghe theo. Từ đó nghĩa quân lớn mạnh, tiến ra Bắc, thắng ở Tốt Động – Chúc Động rồi Chi Lăng – Xương Giang. Cuối năm 1427, ông nhận cho quân Minh giảng hòa và về nước.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sáu năm làm vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 4 năm 1428, Lê Lợi lên ngôi, đặt tên nước là Đại Việt. Đời sau gọi ông là Lê Thái Tổ. Ông nói với các quan rằng trị nước phải có pháp luật và sai bàn định luật lệ cho quân và dân.",
+          "refs": [
+            "s1",
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiến tranh làm nhiều ruộng bỏ hoang, nhiều người phiêu bạt. Triều đình gọi dân về quê, lập sổ ruộng, rồi bàn việc chia ruộng cho quân và dân. Ông cũng cho dựng lại Quốc Tử Giám, trường học ở kinh đô, và mở khoa thi chọn người làm quan.",
+          "refs": [
+            "s1",
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ khen ông mở nền cho triều đại mới, nhưng cũng nêu chỗ chưa hay của ông.",
+          "refs": [
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Về lại Lam Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Lợi mất năm 1433. Ông được đưa về chôn ở Lam Sơn, lăng gọi là Vĩnh Lăng. Nguyễn Trãi soạn bài văn khắc trên bia ở lăng, kể lại đời ông. Con ông là Nguyên Long, mới 11 tuổi theo cách tính tuổi xưa, lên nối ngôi.",
+          "refs": [
+            "s3",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16–17, tr. 78–83, 87 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương II, tr. 98 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=98"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Thái Tổ, trang PDF 660–661, 705, 739, 757–759 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=660"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương V, tr. 247 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=77"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương IV, tr. 226 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=56"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tài trí của vua Lê Thái Tổ trong mười năm kháng chiến chống quân Minh (1418–1427) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chê ông đa nghi và trừng phạt quá nặng tay. Chuyện hai công thần Trần Nguyên Hãn và Phạm Văn Xảo được ghi ở chú thích của bài Lê Thái Tổ.",
+      "refs": [
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 173. Dựa trên SGK 7, Viện Sử học và Toàn thư. Hồ sơ proposals/bai-doc/173-le-loi.md. Chưa công khai."
+}

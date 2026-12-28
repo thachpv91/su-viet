@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 178,
+  "title": "Chiến tranh Trịnh – Nguyễn bùng nổ",
+  "kind": "Sự kiện",
+  "intro": "Tháng 3 năm 1627, chúa Trịnh Tráng đưa vua Lê đi về phía nam, nói là đi xem xét địa phương. Đi cùng là quân thủy và quân bộ. Ở cửa sông Nhật Lệ, quân chúa Nguyễn đã chờ sẵn.",
+  "sections": [
+    {
+      "title": "Hai họ từng là thông gia",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 1545, Trịnh Kiểm nắm hết quân đội của nhà Lê. Theo sách của Viện Sử học, ông ám hại người con cả của Nguyễn Kim. Người em là Nguyễn Hoàng lo sợ, xin vào trấn giữ Thuận Hóa rồi gây dựng lực lượng ở đó. Hai họ có làm thông gia, nhưng đều mượn danh vua Lê để chèn ép nhau.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Con trai Nguyễn Hoàng là Nguyễn Phúc Nguyên lên thay và thôi nộp thuế cho triều đình do họ Trịnh nắm. Năm 1620, quân Trịnh đã kéo vào một lần nhưng không thành. Đầu năm 1627, họ Trịnh sai sứ đòi chúa Nguyễn cho con vào chầu và nộp voi, thuyền. Chúa Nguyễn không nghe.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách giáo khoa nói họ Trịnh lấy cớ chuyện không nộp thuế để đánh. Sách của Viện Sử học cho rằng gốc rễ sâu hơn là hai họ tranh nhau quyền lực.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trận đầu bên sông Nhật Lệ",
+      "mapId": 178,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Trịnh lập trại ở bờ bắc sông Nhật Lệ, nay thuộc tỉnh Quảng Trị. Quân Nguyễn giữ bờ nam và bắn đại bác. Đêm đến, họ lợi dụng nước triều dâng để tiến gần, bắn vào trại Trịnh. Khi đại quân Trịnh Tráng kéo tới, quân Nguyễn yếu thế. Họ liền tung đội voi ra đánh, làm quân phía trước của Trịnh phải lùi.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai bên giao chiến mấy lần, quân Trịnh không giành được lợi thế nên rút về.",
+          "refs": [
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dựng lũy, chờ những trận sau",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chúa Nguyễn biết lực lượng quân Trịnh vẫn mạnh hơn mình. Theo kế của Đào Duy Từ, năm 1630 ông cho đắp lũy Trường Dục. Năm sau lại đắp lũy Nhật Lệ, trên lũy đặt súng, ngoài cửa biển chăng xích sắt. Người đời quen gọi hệ thống này là Lũy Thầy.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trận năm 1627 chỉ là mở đầu. Đến năm 1672, hai bên còn đánh nhau nhiều lần, tính chung là bảy lần. Vùng Quảng Bình (nay thuộc tỉnh Quảng Trị) và Hà Tĩnh thành chiến trường, người dân hai miền chịu cảnh chết chóc, ruộng đồng bị tàn phá.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 5, tr. 25–27 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, mục Nội chiến Trịnh – Nguyễn, tr. 42–46 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=43"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, năm 1627, trang PDF 1358, 1480–1482 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1480"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, tr. 47–48 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=48"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bài theo một bản của Toàn thư. Bản khác chép quân Trịnh thắng rồi bị voi đẩy lùi. Viện Sử học kể thêm rằng tướng Nguyễn cho người phao tin anh em chúa Trịnh sắp nổi loạn, nên Trịnh Tráng vội rút về Thăng Long. Sử của triều Lê – Trịnh không nhắc chuyện tin đồn này.",
+      "refs": [
+        "s3",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 178 theo SGK Lịch sử và Địa lí 8, bài 5, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Liên kết mốc 180. Hồ sơ proposals/bai-doc/178-chien-tranh-trinh-nguyen-bung-no.md. Chưa công khai."
+}

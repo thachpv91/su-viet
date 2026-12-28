@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 238,
+  "title": "Nguyễn Tất Thành ra đi tìm đường cứu nước",
+  "kind": "Nhân vật",
+  "intro": "Trưa ngày 5 tháng 6 năm 1911, một chiếc tàu buôn Pháp rời bến Nhà Rồng ở Sài Gòn. Trong bếp tàu có một anh phụ bếp mới tên là Văn Ba. Tên thật của anh là Nguyễn Tất Thành, và anh vừa tròn 21 tuổi.",
+  "sections": [
+    {
+      "title": "Vì sao anh muốn ra đi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Tất Thành chào đời ngày 19 tháng 5 năm 1890. Quê anh là Kim Liên, thuộc tỉnh Nghệ An, trong một gia đình nho học giàu lòng yêu nước. Anh lớn lên khi nước đã mất. Nhiều cuộc đấu tranh nổ ra rồi đều thất bại.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Anh rất khâm phục Phan Bội Châu, Phan Châu Trinh và những người đi trước, nhưng không tán thành con đường của các cụ. Anh muốn tìm một lối cứu nước khác.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trên đường vào Nam, anh từng dừng chân dạy học một thời gian ở trường Dục Thanh, một trường kiểu mới tại Phan Thiết.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau này, Người kể rằng từ khoảng 13 tuổi đã nghe ba chữ Pháp \"Tự do, Bình đẳng, Bác ái\" và muốn biết điều gì ẩn sau những chữ ấy. Người cũng kể rằng mình thấy phải ra nước ngoài xem cho rõ họ làm ăn ra sao, rồi trở về giúp đồng bào.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người phụ bếp trên tàu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Con tàu có tên Đô đốc Latouche-Tréville, vừa chở hàng vừa chở khách giữa Đông Dương và Pháp. Ngày 3 tháng 6 năm 1911, anh xuống tàu làm phụ bếp với tên mới, lương 45 đồng franc, tiền Pháp, một tháng. Hai ngày sau, ngày 5 tháng 6, tàu rời bến.",
+          "refs": [
+            "s2",
+            "s1"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Công việc kéo từ 4 giờ sáng đến 9 giờ tối. Anh quét bếp, đốt lò, khuân than, xuống hầm lấy rau, thịt, cá, rồi cọ những chiếc nồi đồng to và nặng. Bếp phải lo ăn cho bảy, tám trăm người. Hết việc, anh còn đọc và viết đến khuya.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tàu ghé Singapore, qua Sri Lanka, Ai Cập rồi đến cảng Mác-xây của Pháp ngày 6 tháng 7 năm 1911.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đi nhiều nơi để tìm hiểu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chuyến tàu ấy mới là chặng đầu. Trong những năm sau, Nguyễn Tất Thành đặt chân tới nhiều nước thuộc ba châu: Âu, Phi, Mỹ. Anh làm nhiều việc để sống, sống gần người lao động và tìm hiểu cuộc sống ở cả nước đi cai trị lẫn các xứ thuộc địa.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1917, anh trở lại Pháp. Anh tham gia tích cực Hội những người Việt Nam yêu nước, đồng thời góp mặt trong phong trào của thợ thuyền Pháp. Cũng năm đó, Cách mạng tháng Mười Nga thắng lợi và tác động mạnh đến suy nghĩ của anh. Những năm tháng này giúp anh từng bước xác định con đường cứu nước cho dân tộc.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 91–92 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Hồ Chí Minh · Hành trình của con tàu Amiral Latouche Tréville đưa Nguyễn Tất Thành ra đi tìm đường cứu nước · tra ngày 28/12/2026",
+      "url": "https://baotanghochiminh.vn/hanh-trinh-cua-con-tau-amiral-latouche-treville-dua-nguyen-tat-thanh-ra-di-tim-duong-cuu-nuoc.htm"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 323 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/152-331-da-nen.pdf#page=172"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Hồ Chí Minh · Động lực tinh thần đi tìm đường cứu nước của Chủ tịch Hồ Chí Minh · tra ngày 28/12/2026",
+      "url": "https://baotanghochiminh.vn/dong-luc-tinh-than-di-tim-duong-cuu-nuoc-cua-chu-tich-ho-chi-minh.htm"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các ngày trong đoạn này theo Bảo tàng Hồ Chí Minh. Sách giáo khoa lớp 8 ghi gọn rằng ngày 5 tháng 6, tại cảng Nhà Rồng, anh xin làm phụ bếp.",
+      "refs": [
+        "s2",
+        "s1"
+      ]
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

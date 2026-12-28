@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 187,
+  "title": "Quang Trung – Nguyễn Huệ",
+  "kind": "Nhân vật",
+  "intro": "“Mắt sáng như chớp, tiếng vang như chuông”, sử cũ tả Nguyễn Huệ như vậy. Người con của vùng Tây Sơn ấy cầm quân từ khi còn trẻ. Ông lên ngôi hoàng đế năm 1788 và chỉ có khoảng bốn năm để trị nước.",
+  "sections": [
+    {
+      "title": "Từ người em trong nghĩa quân đến vị tướng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Huệ sinh ra và lớn lên ở vùng Tây Sơn, được học với thầy Giáo Hiến. Khi anh là Nguyễn Nhạc dựng cờ khởi nghĩa, ông theo anh cầm quân và sớm tỏ ra giỏi đánh trận.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông nhiều lần vào đánh chúa Nguyễn ở Gia Định, phá quân Xiêm năm 1785, rồi đưa quân ra Bắc lật đổ chúa Trịnh năm 1786. Sau đó ông được phong làm Bắc Bình vương, đóng ở Phú Xuân.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lên ngôi giữa lúc có giặc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1788, quân Thanh kéo vào Thăng Long. Ngày 22 tháng 12, Nguyễn Huệ lên ngôi ở Phú Xuân, lấy niên hiệu Quang Trung. Ông muốn có danh nghĩa chính đáng để người trong Nam ngoài Bắc cùng theo, rồi lập tức đem quân đi.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trên đường, ông dừng ở Nghệ An tuyển thêm lính và hỏi kế La Sơn phu tử Nguyễn Thiếp, một nhà nho có tiếng đang ở ẩn. Đầu năm 1789, ông đại phá quân Thanh ở Ngọc Hồi, Đống Đa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vị vua biết dùng người",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quang Trung mời nhiều người học rộng ở Bắc Hà ra giúp nước, như Ngô Thì Nhậm và Phan Huy Ích. Sau chiến thắng, ông giao cho họ lo việc giao thiệp với nhà Thanh. Mùa thu năm 1789, vua Thanh phong ông làm An Nam quốc vương.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông viết nhiều thư mời Nguyễn Thiếp và giao cho cụ đứng đầu Viện Sùng chính, nơi dịch sách chữ Hán ra chữ Nôm. Ông cũng ra chiếu khuyến nông và chiếu lập học để dân trở về cày ruộng, trẻ em có chỗ học.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông còn muốn dời đô ra Nghệ An, quê gốc của tổ tiên, vì nơi đó nằm giữa hai miền. Việc này chưa kịp xong.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ra đi khi việc còn dang dở",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1792, Quang Trung đột ngột qua đời, con là Quang Toản còn nhỏ. Công chúa Ngọc Hân, vợ ông, viết những câu thơ tiếc thương chồng. Trong đó có hình ảnh người anh hùng áo vải cờ đào đã giúp dân dựng nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 36–40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, IX, tr. 331–332, 381–383, 402–438 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=53"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thăng Long - Hà Nội thời Tây Sơn (1788 - 1802) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65379/thang-long-ha-noi-thoi-tay-son1788-1802.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 187, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/187-quang-trung-nguyen-hue.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

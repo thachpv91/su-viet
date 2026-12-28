@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 3,
+  "title": "Tiền Lê",
+  "kind": "Giai đoạn",
+  "intro": "Tháng 7 năm 980 theo âm lịch, vị tướng đứng đầu quân đội là Lê Hoàn lên làm vua khi quân Tống sắp sang. Ông đặt niên hiệu Thiên Phúc và giữ kinh đô ở Hoa Lư. Triều đại của ông, sử gọi là Tiền Lê, phải đánh giặc trước rồi mới yên tâm dựng nước.",
+  "sections": [
+    {
+      "title": "Giữ nước ở hai phía",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 981, quân Tống kéo vào theo đường bộ và đường thủy. Lê Hoàn trực tiếp chỉ huy, buộc giặc rút về. Trận chiến này có bài riêng ở mốc năm 981.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở phía nam, vua Chiêm Thành đã bắt giữ sứ giả của Đại Cồ Việt. Năm 982, Lê Hoàn tự cầm quân đi đánh. Sau đó quan hệ hai nước vẫn còn căng thẳng.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sắp xếp việc nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua đứng đầu triều đình và quyết định mọi việc. Giúp vua có Thái sư, chức quan đứng đầu triều, và Đại sư, một nhà sư có tiếng. Các hoàng tử được phong vương và cử đi giữ những vùng quan trọng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc đầu cả nước chia thành 10 đạo. Năm 1002, vua đổi đạo thành lộ, phủ, châu. Quân đội gồm cấm quân, đội quân bảo vệ vua và kinh thành, cùng quân đóng ở các địa phương. Cũng trong năm 1002, triều đình định ra luật lệnh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống và đường đi lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phần đông dân là nông dân, cày ruộng công của làng xã. Việc học chưa phát triển. Đạo Phật lan rộng, chùa mọc lên nhiều nơi, các nhà sư giỏi chữ Hán được triều đình và dân chúng quý trọng. Người dân vẫn ca hát, nhảy múa, đua thuyền, đấu vật.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi đi đánh Chiêm Thành, quân lính thấy đường núi hiểm, đường biển nhiều sóng. Vua cho đào một con kênh ở Thanh Hóa, nối vùng núi Đồng Cổ với sông Bà Hòa. Kênh xong năm 983, cả quan quân lẫn dân đều được nhờ.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngôi vua đổi chủ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Hoàn mất năm 1005. Các con ông tranh ngôi suốt nhiều tháng. Long Việt lên làm vua được 3 ngày thì bị em là Long Đĩnh sát hại. Long Đĩnh ở ngôi đến năm 1009 rồi mất. Triều thần và giới sư tăng ủng hộ Lý Công Uẩn lên ngôi, mở đầu nhà Lý.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 10, tr. 48–50 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương III, tr. 98–136 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=97"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương III, mục Nhà Tiền Lê suy vong, tr. 145 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=144"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương III, tr. 146–147 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=145"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Đại Hành, năm 982–983, trang PDF 138–139 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=138"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 3 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 10, đối chiếu Viện Sử học. Liên quan các mốc 980, 981, 1009. Hồ sơ proposals/bai-doc/3-tien-le.md. Chưa công khai."
+}

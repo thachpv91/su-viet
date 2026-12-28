@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 317,
+  "title": "Lê Thần Tông",
+  "kind": "Vua",
+  "intro": "Năm 1649, con trai đang làm vua thì mất. Người cha đã nhường ngôi sáu năm lại bước lên ngai vàng.",
+  "sections": [
+    {
+      "title": "Trở lại ngôi vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Lê Chân Tông mất mà chưa có con nối. Trịnh Tạc cùng các quan xin Thái thượng hoàng trở lại ngôi. Ông đổi niên hiệu là Khánh Đức. Quyền thực tế vẫn ở phủ chúa, trước là Trịnh Tráng, từ năm 1657 là Trịnh Tạc. Năm 1661, chúa Trịnh Tạc đưa vua theo đại quân vào Nam đánh chúa Nguyễn. Năm sau quân Trịnh thiếu lương phải rút, chúa đưa vua về kinh.",
+          "refs": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống thời ấy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1660, người Lào mang giống thuốc lào sang và dân ta bắt đầu trồng. Nhiều người hút đến nghiện. Sách của Viện Sử học còn chép rằng vua Lê Thần Tông gả công chúa cho vua Lan Xang, tức nước Lào ngày nay, để hai nước thêm thân. Sách không ghi việc này xảy ra vào năm nào.",
+          "refs": [
+            "e",
+            "f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn người nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúc chưa có con nối, vua từng lấy một người khác họ tên là Duy Tào lập làm thái tử. Tháng 9 âm lịch năm 1662, vua ốm nặng. Ông dặn chúa Trịnh phế Duy Tào vì không dám trao ngôi cho người ngoài dòng họ. Hoàng tử Duy Vũ, mới 9 tuổi, được lập thay. Ngày 22 tháng ấy vua mất, thọ 56 tuổi.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử thần khen ông thông minh, học rộng, giỏi văn chương. Họ cũng chê ông mê đạo Phật và việc trong cung không có phép tắc. Tính cả hai lần, ông làm vua 37 năm.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 6 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1353, 1374, 1394, 1395 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1353"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 58, 59 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=59"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=103"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 178 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=13"
+    },
+    {
+      "id": "f",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 106 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=107"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 317. Hồ sơ proposals/bai-doc/317-vua-le-than-tong-1649.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

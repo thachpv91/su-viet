@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 111,
+  "title": "Nhà Hán thôn tính Nam Việt",
+  "kind": "Sự kiện",
+  "intro": "Mùa đông năm 111 trước Công nguyên, quân Hán phóng lửa đốt thành Phiên Ngung, kinh đô nước Nam Việt. Lúc ấy Âu Lạc đang là một phần của Nam Việt. Thành mất, số phận người Âu Lạc cũng đổi theo.",
+  "sections": [
+    {
+      "title": "Nam Việt và nhà Hán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nam Việt do Triệu Đà dựng lên. Triều đình Hán nhiều lần muốn nước này thần phục, khi thì cử sứ giả sang dỗ dành, khi thì cấm bán đồ sắt hoặc đem quân đánh. Triệu Đà vẫn giữ được nước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau khi ông mất, các vua nối ngôi yếu dần. Nhà Hán có dịp xen vào việc trong triều. Đến đời vua Triệu Hưng, thái hậu họ Cù, vốn là người Hán, muốn đem nước theo nhà Hán. Lữ Gia, một đại thần lâu năm có uy tín, phản đối.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc chiến ở Phiên Ngung",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 112 trước Công nguyên, Lữ Gia trừ vua, thái hậu và sứ giả nhà Hán, rồi lập Kiến Đức lên ngôi. Nhà Hán cử tướng Lộ Bác Đức và Dương Bộc đem nhiều đạo quân kéo sang.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Nam Việt chất đá xuống sông để chặn thuyền, nhưng không giữ nổi. Dương Bộc đánh vào thành và phóng lửa. Lộ Bác Đức đóng quân ở phía bên kia, cho người chiêu hàng. Đến sáng, trong thành đầu hàng. Vua và Lữ Gia chạy ra biển rồi đều bị bắt.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ở đất Âu Lạc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các quan sứ nhà Triệu trông coi Âu Lạc không chống lại quân Hán. Họ đem trâu, rượu và sổ ghi các hộ dân đến xin hàng. Nhà Hán cho họ làm thái thú để cai trị như cũ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách của Viện Sử học còn cho biết khi Nam Việt đang nguy ngập, một thủ lĩnh ở huyện Tây Vu, vùng Cổ Loa, đã nổi dậy chống quan lại nhà Triệu. Người này được cho là con cháu An Dương Vương. Cuộc nổi dậy nhanh chóng bị dập tắt.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi Nam Việt mất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Hán chia đất Nam Việt cũ thành chín quận. Ba quận Giao Chỉ, Cửu Chân, Nhật Nam nằm trên đất nước ta ngày nay. Từ đây Âu Lạc chịu ách cai trị của một triều đại lớn hơn nhiều, có thứ sử và thái thú do triều đình Hán đặt ra.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách giáo khoa xếp thời gian từ năm 179 trước Công nguyên về sau vào thời Bắc thuộc, thời các triều đại phương Bắc đô hộ nước ta. Việc nhà Hán thay nhà Triệu không làm thời kỳ ấy chấm dứt.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương III, tr. 186, và chương IV, tr. 204–208 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=206"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, kỷ nhà Triệu và kỷ thuộc Tây Hán, trang PDF 37–41 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=40"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, tr. 65 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Giờ học lịch sử với chủ đề 10 thế kỷ đầu công nguyên, thời kỳ chống Bắc thuộc · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 111, theo Viện Sử học và Đại Việt sử ký toàn thư, đối chiếu SGK Lịch sử và Địa lí 6 bản 2026 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 110, 115. Chưa công khai."
+}

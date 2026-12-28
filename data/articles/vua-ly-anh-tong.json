@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 68,
+  "title": "Lý Anh Tông",
+  "kind": "Vua",
+  "intro": "Năm 1138, một cậu bé mới khoảng ba tuổi ngồi lên ngai vàng. Đó là Lý Anh Tông. Khi vua còn quá nhỏ, ai là người thật sự cầm quyền?",
+  "sections": [
+    {
+      "title": "Vua nhỏ, quyền thần lớn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người nổi lên là Đỗ Anh Vũ, em của Đỗ Thái hậu. Nhờ được Lê Thái hậu, mẹ vua, tin dùng, ông ta nắm quyền lớn và lấn át các quan. Một số tướng và hoàng thân bắt giam được Anh Vũ, nhưng ông ta lại được tha và trở về làm quan phụ chính. Sau đó ông ta trả thù những người chống mình, nhiều người bị hại hoặc bị đày đi xa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở miền núi, năm 1140 có thầy bói Thân Lợi tự xưng là con vua Lý Nhân Tông, tụ tập quân chúng nổi dậy. Quân triều đình lúc đầu thua, sau đánh dẹp được và bắt Lợi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Buôn bán, võ bị và biển đảo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1149, thuyền buôn từ nhiều nước phương nam đến xin buôn bán. Triều đình cho lập trang Vân Đồn ở vùng biển đông bắc làm nơi giao thương.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua dùng tướng Tô Hiến Thành đi đánh dẹp, tuyển lính và luyện quân. Năm 1167, Hiến Thành đem quân đánh Chiêm Thành, nước này sai sứ sang xin hòa. Khi đã lớn, vua còn đi xem các hải đảo, núi sông để biết đời sống của dân và đường đi xa gần. Năm 1172, ông cho vẽ bản đồ và ghi chép sản vật những nơi đã qua.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn người nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1174, thái tử Long Xưởng phạm tội và bị phế. Vua chọn Long Trát, còn rất bé, làm thái tử. Ông giao cho Tô Hiến Thành giúp đỡ con. Khi vua ốm, hoàng hậu muốn đưa Long Xưởng trở lại ngôi thái tử. Vua từ chối vì cho rằng người con bất hiếu khó trị dân.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua mất năm 1175. Sử thần Ngô Sĩ Liên khen ông biết gửi con cho người hiền tài. Phần mở đầu về ông trong Toàn thư lại chê ông không phân biệt được kẻ gian, để giặc cướp nổi lên.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 333–338 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=143"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển IV, Lý Anh Tông, trang PDF 280–299 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=281"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương V, tr. 258 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=66"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 68. Không kể chi tiết đời tư cung đình vì không hợp lứa tuổi. Hồ sơ proposals/bai-doc/68-vua-ly-anh-tong.md lưu căn cứ. Chưa công khai."
+}

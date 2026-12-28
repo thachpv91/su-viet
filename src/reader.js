@@ -120,6 +120,7 @@ function openReader(id,story=false,section=-1){
  add('Video',videoBox(e))
  add('Mục liên quan',readerLinks(e))
  add('Nguồn tham khảo','<div class="sources">'+Array.from(refs,([url,title])=>`<a href="${safe(url)}" target="_blank" rel="noopener">${title} ↗</a>`).join('')+'</div>')
+ if(article)add('Chú thích',articleFootnotes(article))
  const range=c?.span.match(/^(\d+)–(\d+)$/)
  const timeline={title:article?.title||r.title,start:range?Number(range[1]):e.a,end:range?Number(range[2]):e.b,...article?.period}
  if(!range&&!article?.period)timeline.label=r.dateLabel||((r.approximate?'≈ ':'')+fmt(e.a)+(e.a===e.b?'':' – '+(r.ongoing?'nay':fmt(e.b))))

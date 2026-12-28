@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 193,
+  "title": "Nguyễn Du",
+  "kind": "Nhân vật",
+  "intro": "Tháng 8 âm lịch năm 1820, vua Minh Mạng vừa lên ngôi và định cử một vị quan dẫn đầu đoàn sứ sang Trung Quốc. Người được chọn chưa kịp đi thì mắc bệnh và mất ở Huế. Đó là Nguyễn Du, tác giả Truyện Kiều.",
+  "sections": [
+    {
+      "title": "Tuổi trẻ nhiều biến động",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Du tên chữ là Tố Như, hiệu là Thanh Hiên. Ông sinh năm 1765 ở Thăng Long, trong một gia đình quan lớn. Cha là Nguyễn Nghiễm, từng làm tể tướng. Quê cha ở Tiên Điền, Hà Tĩnh. Ông mồ côi cả cha lẫn mẹ khi mới hơn mười tuổi.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi quân Tây Sơn ra bắc, triều Lê sụp đổ, ông phải sống nhờ quê vợ ở Thái Bình rồi trở về Tiên Điền. Đó là quãng đời nghèo túng, đói rét. Ông gọi chung là mười năm gió bụi. Lúc nhàn rỗi, ông đi săn trên núi Hồng Lĩnh.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm quan với triều Nguyễn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1802, vua Gia Long ra Bắc, Nguyễn Du được gọi ra làm quan, lần đầu giữ chức tri huyện. Về sau ông làm Cai bạ, một chức quan quan trọng của địa phương, ở Quảng Bình trong bốn năm.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1813, ông được cử làm chánh sứ, tức người đứng đầu đoàn sứ, sang nhà Thanh. Chuyến đi giúp ông viết tập thơ chữ Hán Bắc hành tạp lục, ghi lại điều thấy và nghĩ trên đường.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những tác phẩm để lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông viết cả thơ chữ Hán và chữ Nôm. Chữ Nôm là chữ người Việt dựa trên chữ Hán để ghi tiếng mình. Thơ chữ Hán có các tập Thanh Hiên thi tập, Nam trung tạp ngâm, Bắc hành tạp lục. Chữ Nôm có Truyện Kiều và Văn tế thập loại chúng sinh, bài văn thương xót những người chết bơ vơ.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Truyện Kiều dựa vào cốt truyện Kim Vân Kiều truyện của Trung Quốc. Nguyễn Du viết lại bằng thơ lục bát, qua đó tố cáo cái xã hội đã vùi dập phẩm giá và hạnh phúc của con người. Các nhà nghiên cứu cho rằng ông đã đưa ngôn ngữ văn học dân tộc lên đỉnh cao.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngày nay",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trên trục thời gian, năm 1820 là năm ông mất, không phải năm ông viết Truyện Kiều. Năm 2015, nhân 250 năm ngày sinh, Hà Tĩnh tổ chức lễ kỉ niệm Nguyễn Du. Sách giáo khoa vẫn nhắc Truyện Kiều như tác phẩm tiêu biểu của văn học nửa đầu thế kỉ XIX.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thân thế và sự nghiệp của Đại thi hào Nguyễn Du (1765–1820), toàn bài · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/18842/than-the-va-su-nghiep-cua-djai-thi-hao-nguyen-du-1765-1820.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 442 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=60"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 586, 592–593 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=32"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 74 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 193. Theo Bảo tàng Lịch sử Quốc gia, Viện Sử học và SGK Lịch sử và Địa lí 8. Không đăng nguyên văn tác phẩm. Hồ sơ proposals/bai-doc/193-nguyen-du.md lưu căn cứ. Chưa công khai."
+}

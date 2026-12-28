@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 232,
+  "title": "Nguyễn Tri Phương",
+  "kind": "Nhân vật",
+  "intro": "Cuối năm 1873, ở thành Hà Nội, một viên tổng đốc hơn bảy mươi tuổi bị thương nặng và rơi vào tay giặc. Người Pháp tìm cách cứu chữa để dụ ông theo họ. Ông xé băng và nhịn ăn cho đến chết.",
+  "sections": [
+    {
+      "title": "Vị quan của ba đời vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Tri Phương sinh năm 1800 ở làng Chí Long, nay thuộc thành phố Huế. Ông không đỗ đạt qua các kì thi, nhưng làm việc giỏi nên được giao nhiều chức lớn dưới ba đời vua Minh Mạng, Thiệu Trị và Tự Đức. Trong Nam, ông lo mở đồn điền, đưa dân khai phá đất hoang.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đà Nẵng và Gia Định",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1858, liên quân Pháp – Tây Ban Nha đánh Đà Nẵng, vua cử ông làm tổng chỉ huy. Ông đắp lũy, đào hố chông, bảo dân dọn đi để giặc không lấy được gì. Giặc không tiến sâu vào được.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1860, ông vào Gia Định. Ông dựng đại đồn Chí Hòa, một hệ thống thành đất, hào và rào tre lớn. Tháng 2 năm 1861, quân Pháp dùng lực lượng và đại bác mạnh hơn đánh đồn. Hai ngày giao chiến ác liệt, đồn mất, ông phải cho quân rút.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1862, triều đình lại giao ông chức Thượng thư bộ Binh, đứng đầu việc quân, và cử vào lo mặt trận Biên Hòa. Đi tới Bình Thuận thì Biên Hòa đã mất. Sau đó ông được cử ra Bắc.",
+          "refs": [
+            "s2",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ thành Hà Nội",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1873, ông giữ thành Hà Nội. Đầu tháng 11, Gác-ni-ê đem quân Pháp đến, đòi đóng trong thành và đòi mở sông Hồng cho tàu buôn. Ông bác bỏ, cho tăng phòng thủ và kêu gọi quân dân Hà Nội đánh giặc. Ngày 19, Gác-ni-ê gửi tối hậu thư đòi quân ta nộp vũ khí. Sáng ngày 20 tháng 11, giặc nổ súng không đợi trả lời.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông lên cửa thành phía nam chỉ huy. Đại bác từ tàu chiến bắn vào, ông trúng đạn ở bụng. Con trai ông là Nguyễn Lâm cũng lên mặt thành đánh và hy sinh. Chỉ khoảng một giờ, thành mất. Ngày 20 tháng 12 năm 1873, ông qua đời.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 78 và 80 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 39 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=40"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 98–116 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=99"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 163–167 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=164"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 121 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=122"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 232, theo SGK 8 bản 2026, Viện Sử học tập 6 và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/232-nguyen-tri-phuong.md lưu căn cứ. Chưa công khai."
+}

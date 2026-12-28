@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 66,
+  "title": "Lý Nhân Tông",
+  "kind": "Vua",
+  "intro": "Năm 1072, Lý Càn Đức lên ngôi khi còn là một cậu bé. Ông ở ngôi tới năm 1127, hơn nửa thế kỷ.",
+  "sections": [
+    {
+      "title": "Lên ngôi khi còn nhỏ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua mới còn thơ ấu nên chưa thể tự quyết việc nước. Mẹ ruột vua là Linh Nhân Thái hậu, người thường được gọi là Ỷ Lan, có vai trò lớn trong triều. Thái sư Lý Đạo Thành cũng giúp vua. Có lúc ông bị chuyển ra coi châu Nghệ An, đến năm 1074 lại được giao việc lớn trong triều.",
+          "refs": [
+            "s1"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong những năm đầu, quân nhà Tống sang xâm lược. Lý Thường Kiệt chỉ huy kháng chiến và chặn được giặc ở sông Như Nguyệt.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mở khoa thi, đắp đê, giữ trâu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1075, triều đình mở khoa thi đầu tiên để chọn người làm quan. Người đỗ đầu là Lê Văn Thịnh. Năm 1076, Quốc Tử Giám được lập, ban đầu cho con em quý tộc học, sau mở rộng thêm.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1108, vua cho đắp đê ở phường Cơ Xá, dọc sông Hồng, để ngăn nước lũ cho kinh thành. Năm 1117, Thái hậu tâu rằng nạn trộm trâu làm nhiều nhà phải cày chung một con. Vua ra lệnh phạt nặng kẻ mổ trộm trâu.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn người nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua không có con trai. Ông chọn Dương Hoán, con của người em là Sùng Hiền hầu, nuôi trong cung và lập làm thái tử.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1127, vua ốm nặng. Trong lời dặn lại, ông xin đừng làm tang lễ tốn kém, chỉ để tang ba ngày và không xây lăng riêng. Toàn thư đánh giá ông là vị vua giỏi của triều Lý, nhưng tiếc rằng ông mê đạo Phật và thích điềm lành.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, Lý Nhân Tông, trang PDF 227–252 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=227"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 11, tr. 57, và bài 12, tr. 58–61 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương V, tr. 245 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=53"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chép rằng năm 1073, Dương Thái hậu, vợ cả của vua cha Lý Thánh Tông, bị giam cùng những người hầu rồi bị ép chết. Khi ấy vua còn là một cậu bé. Sử thần Ngô Sĩ Liên chê trách việc này.",
+      "refs": [
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 66. Kháng chiến chống Tống và phòng tuyến Như Nguyệt đã có bài riêng. Hồ sơ proposals/bai-doc/66-vua-ly-nhan-tong.md lưu căn cứ. Chưa công khai."
+}

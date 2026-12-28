@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 92,
+  "title": "Trần Nhân Tông",
+  "kind": "Nhân vật",
+  "intro": "Cuối năm 1278, thái tử Trần Khâm lên ngôi khi mới khoảng hai mươi tuổi. Bên kia biên giới, nhà Nguyên của người Mông Cổ sắp chiếm trọn Trung Quốc. Sứ giả nhà Nguyên sớm sang trách ông tự lên ngôi và đòi ông sang chầu.",
+  "sections": [
+    {
+      "title": "Vị vua trẻ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Khâm sinh năm 1258, là con trưởng của vua Trần Thánh Tông. Lên ngôi, ông được gọi là Trần Nhân Tông. Vua cha làm Thái thượng hoàng, tức vua đã nhường ngôi, và vẫn cùng con lo việc nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua không chịu sang chầu. Triều đình cử sứ đi lại nhiều lần để kéo dài thời gian hòa hoãn, đồng thời lo chuẩn bị đánh giặc.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lần kháng chiến năm 1285",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1282, vua ra Bình Than, gọi vương hầu và quan lại đến bàn cách giữ nước. Trần Quốc Tuấn sau đó được giao làm Quốc công tiết chế, tức tổng chỉ huy quân đội. Trước khi giặc tràn vào, triều đình mời các bô lão đến điện Diên Hồng hỏi ý, và mọi người đồng lòng xin đánh.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1285, quân Nguyên chiếm được Thăng Long. Hai vua rút về vùng Thiên Trường, tình thế rất nguy. Đến mùa hè, quân ta phản công, thắng ở Tây Kết, Hàm Tử, Chương Dương. Hai vua trở về kinh đô.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lần kháng chiến 1287–1288",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1287, quân Nguyên lại sang. Vua hỏi Trần Quốc Tuấn thế giặc ra sao. Vị tướng đáp rằng năm nay đánh giặc dễ. Đầu năm 1288, giặc vào được Thăng Long nhưng gặp kế “vườn không nhà trống”, nghĩa là dân cất giấu lương thực rồi rời đi. Tháng 4, đoàn thuyền giặc bị đánh tan trên sông Bạch Đằng.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thắng trận, hai vua đem tù binh về làm lễ trước lăng vua Trần Thái Tông, người đã đánh thắng quân Mông Cổ lần đầu. Nhà vua làm thơ, ý nói non sông đã hai phen vất vả mà vẫn vững bền muôn thuở.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trở lại kinh đô với nhiều cung điện bị đốt, vua ra lệnh đại xá, tức tha tội rộng rãi, và miễn thuế, miễn phu dịch cho những nơi bị giặc tàn phá. Ông tiếp tục cử sứ sang Nguyên để giữ hòa khí, nhưng vẫn từ chối sang chầu.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1293, ông nhường ngôi cho con là Trần Anh Tông. Chuyện ông đi tu được kể ở mốc Trần Nhân Tông lên Yên Tử.",
+          "refs": [
+            "s7"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1278 và phần mở đầu kỷ Nhân Tông, trang PDF 381 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=381"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương X, tr. 525 và chương XI, tr. 605 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=22"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương X, tr. 527–537 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=24"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 69–72 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương X, tr. 540–547 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=37"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, tr. 424–425 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=68"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1293, trang PDF 410 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=410"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 92 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 14, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Liên quan các mốc 54 và ba lần kháng chiến. Hồ sơ proposals/bai-doc/92-tran-nhan-tong.md. Chưa công khai."
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 117,
+  "title": "Lâm Ấp và buổi đầu Champa",
+  "kind": "Sự kiện",
+  "intro": "Tượng Lâm là một huyện ở phía nam quận Nhật Nam do nhà Hán đặt ra. Cuối thế kỉ II, Trung Quốc loạn lạc và chính quyền đô hộ lỏng lẻo. Người dân ở đây chớp lấy thời cơ.",
+  "sections": [
+    {
+      "title": "Người Tượng Lâm nổi dậy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách giáo khoa cho biết Tượng Lâm nằm trên vùng đất nay gồm Đà Nẵng và ven biển các tỉnh Quảng Ngãi, Gia Lai. Người ở đây đã nhiều lần chống lại quan quân nhà Hán. Sử cũ chép rằng năm 137, nhóm người do Khu Liên đứng đầu đánh phá huyện, giết quan lại. Quan Thứ sử đem hơn một vạn quân đến cứu, nhưng binh lính ngại đi xa và quay sang làm loạn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến năm 192, dân Tượng Lâm lại nổi dậy dưới sự lãnh đạo của Khu Liên. Họ lật đổ ách cai trị của nhà Hán và lập nước Lâm Ấp. Vương quốc Chăm-pa bắt đầu từ đó, với tên đầu tiên là Lâm Ấp. Có nhà nghiên cứu cho rằng “Khu Liên” là tước hiệu của người đứng đầu, không phải tên riêng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gốc rễ từ văn hóa Sa Huỳnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trước khi có nước Lâm Ấp, trên dải đất miền Trung đã có cư dân của văn hóa Sa Huỳnh. Họ biết dùng đồ sắt và sống ở đây từ hơn 2 000 năm trước. Con cháu họ sau này hòa vào cộng đồng người Chăm-pa. Viện Sử học cho rằng văn hóa Chăm-pa nảy sinh từ nền văn hóa này.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cư dân nơi đây cũng tiếp xúc với văn minh Ấn Độ qua giao lưu. Họ du nhập đạo Bà La Môn và đạo Phật. Từ thế kỉ IV, họ dựa vào chữ viết của người Ấn Độ để tạo ra chữ Chăm cổ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vương quốc lớn dần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong những thế kỉ đầu, trung tâm của vương quốc nằm bên sông Thu Bồn. Kinh đô tên là Sin-ha-pu-ra, thuộc xã Duy Xuyên, Đà Nẵng ngày nay. Lãnh thổ dần mở rộng dọc bờ biển. Người Chăm trồng lúa, làm đồ thủ công và giỏi đi biển. Họ đem trầm hương, ngọc trai, ngà voi đổi lấy hàng từ nhiều nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tên nước thay đổi theo thời gian: Lâm Ấp, rồi Hoàn Vương từ giữa thế kỉ VIII, sau đó là Chiêm Thành. Các di tích như thánh địa Mỹ Sơn còn giữ lại nhiều dấu vết của nền văn hóa ấy.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 19, tr. 86–90 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương VIII, tr. 454–461, 473 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=456"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, các năm 137–138, trang PDF 48 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=48"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 117. Theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 19, đối chiếu Viện Sử học và Toàn thư. Hồ sơ proposals/bai-doc/117-lam-ap-va-buoi-dau-champa.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 245,
+  "title": "Xô viết Nghệ – Tĩnh",
+  "kind": "Sự kiện",
+  "intro": "Sáng 12 tháng 9 năm 1930, hàng nghìn nông dân Hưng Nguyên và Nam Đàn xếp hàng kéo về phía Vinh, giương cờ đỏ búa liềm. Máy bay Pháp bay sát đầu đoàn người rồi ném bom xuống.",
+  "sections": [
+    {
+      "title": "Từ đòi quyền lợi đến đấu tranh quyết liệt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việt Nam là thuộc địa nên chịu cả cơn khủng hoảng kinh tế thế giới 1929–1933. Đời sống ngày càng khó. Người dân oán thực dân Pháp, nông dân còn oán địa chủ. Đảng mới thành lập liền đứng ra lãnh đạo người dân đấu tranh ở nhiều nơi.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Vinh – Bến Thủy, khu công nghiệp của Nghệ An, công nhân nhiều nhà máy bãi công từ tháng 3 năm 1930. Ngày 1 tháng 5, công nông nơi đây cùng đấu tranh kỷ niệm ngày Quốc tế Lao động. Nhiều huyện treo cờ, mít tinh hưởng ứng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những cuộc biểu tình lớn",
+      "mapId": 245,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến cuối tháng 8, cách đấu tranh đổi khác. Nông dân mang theo gậy gộc, có đội tự vệ đi kèm. Ngày 30 tháng 8, khoảng 3.000 người Nam Đàn phá nhà giam và buộc tri huyện ký vào bản yêu sách. Ngày 1 tháng 9, khoảng 20.000 người Thanh Chương tràn vào huyện đường, tức nơi quan huyện làm việc.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 12 tháng 9, cuộc biểu tình ở Hưng Nguyên bị đàn áp bằng bom và súng. Hàng trăm người chết và bị thương.",
+          "refs": [
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người dân không lùi. Ngay đêm ấy, nông dân Nam Đàn lại kéo lên huyện đường. Công nhân Bến Thủy bãi công ủng hộ. Phong trào lan mạnh ở cả Nghệ An và Hà Tĩnh.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chính quyền Xô viết làm gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều nơi, quan lại bỏ trốn, nhiều hào lý trả con dấu, xin thôi việc. Các chi bộ Đảng và nông hội đứng ra lo việc làng xã. Đó là chính quyền Xô viết, theo cách gọi học từ nước Nga.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chính quyền mới cho dân tự do hội họp, ngôn luận, nam nữ bình quyền. Thuế vô lý bị bãi bỏ. Ruộng đất công được chia cho dân nghèo, nợ được hoãn hoặc xóa. Dân được học chữ Quốc ngữ. Cờ bạc, rượu chè, mê tín bị bài trừ. Các đội tự vệ đỏ giữ trật tự và chống khủng bố.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị đàn áp và để lại gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chính quyền thực dân đưa thêm lính, lập nhiều đồn, đốt làng, bắn giết và bắt bớ. Đầu năm 1931, chúng dồn sức đàn áp. Cơ sở Đảng tan vỡ nhiều nơi. Hàng vạn cán bộ và người dân bị giam. Các Xô viết tồn tại đến khoảng giữa năm 1931, rồi phong trào dần lắng xuống.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, phong trào cho thấy Đảng có thể lãnh đạo cách mạng. Công nhân và nông dân đã liên kết với nhau. Đó là bài học cho các cuộc đấu tranh sau này. Ngày 12 tháng 9 hằng năm trở thành ngày tưởng niệm các liệt sĩ Xô viết Nghệ Tĩnh.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 7, tr. 30–31 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương II, tr. 223–224, 231–244 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/198-385.pdf#page=37"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Trưng bày chuyên đề “Nghệ Tĩnh đỏ trong trái tim Người” · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/74161/trung-bay-chuyen-dje-nghe-tinh-djo-trong-trai-tim-nguoi.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Tư liệu của Bảo tàng Xô viết Nghệ Tĩnh ghi 217 người chết, 125 người bị thương. Viện Sử học ghi 250 người chết và 800 người bị thương.",
+      "refs": [
+        "s3",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 245, theo sách giáo khoa Lịch sử và Địa lí 9, bài 7, Viện Sử học tập 9 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 244, 1424. Hồ sơ proposals/bai-doc/245-xo-viet-nghe-tinh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

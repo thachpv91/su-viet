@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 339,
+  "title": "Khải Định",
+  "kind": "Vua",
+  "intro": "Ngày 21 tháng 6 năm 1922, vua Khải Định đặt chân đến cảng Mác-xây của Pháp. Theo sách của Viện Sử học, đây là lần đầu một vua triều Nguyễn đi ra nước ngoài.",
+  "sections": [
+    {
+      "title": "Lên ngôi sau khi Duy Tân bị bắt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bửu Đảo là con trưởng của vua Đồng Khánh. Tháng 5 năm 1916, sau khi vua Duy Tân bị bắt vì mưu khởi nghĩa, người Pháp lập ông làm vua. Ông đặt niên hiệu Khải Định, lúc đó khoảng 32 tuổi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những việc dưới thời ông",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1917, vua ra dụ ban hành các bộ luật về xét xử ở Bắc Kỳ. Năm 1919, khoa thi Hội cuối cùng được tổ chức. Cùng năm, Khải Định ra dụ bãi bỏ hệ thống trường học chữ Hán, chỉ giữ lại trường Hậu bổ và Quốc tử giám. Cách học và thi đã có từ nhiều đời khép lại.",
+          "refs": [
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc này quyền thật nằm trong tay người Pháp. Ở Trung Kỳ vẫn còn triều đình Huế, nhưng quyền của triều đình ngày càng bị thu hẹp.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chuyến đi Pháp và lời phê phán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1922, vua sang Pháp dự hội chợ thuộc địa ở Mác-xây. Ông gửi con trai là Vĩnh Thụy ở lại để người Pháp dạy dỗ. Người Việt ở Pháp bất bình và tổ chức biểu tình phản đối.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phan Châu Trinh viết Thất điều trần, một bức thư kể bảy tội của vua. Ông chê vua đề cao quyền nhà vua quá đáng, thưởng phạt tuỳ tiện, sống xa hoa. Ông còn khuyên vua thoái vị. Sách của Viện Sử học đánh giá bức thư có tiếng vang lớn, và cũng chỉ ra chỗ hạn chế trong cách nghĩ của Phan Châu Trinh về người Pháp.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 6 tháng 11 năm 1925, Khải Định mất. Ngay sau đó, Pháp và triều đình kí một thoả ước mới, trao thêm quyền cho Khâm sứ người Pháp. Vua chỉ còn giữ quyền ân xá và các việc nghi lễ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Giai thoại buồn về vua Khải Định · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65794/giai-thoai-buon-ve-vua-khai-djinh.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8, tái bản 2017, chương II, tr. 80 và 87, chương IV, tr. 219, và chương VII, tr. 418–420 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=418"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7, chương I, tr. 67 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-151.pdf#page=67"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 339. Hồ sơ proposals/bai-doc/339-vua-khai-dinh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

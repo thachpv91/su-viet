@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 196,
+  "title": "Hoàn thành Cửu đỉnh",
+  "kind": "Nghệ thuật",
+  "intro": "Đầu năm 1837, chín chiếc đỉnh đồng được đặt ở sân Thế Miếu trong Hoàng thành Huế. Vua Minh Mạng đích thân làm lễ. Trên thân đỉnh là sông núi, cây lúa, con vật, thuyền bè của cả nước.",
+  "sections": [
+    {
+      "title": "Đúc suốt hơn một năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đỉnh là loại vạc lớn bằng đồng. Cuối năm 1835, vua Minh Mạng sai đúc chín đỉnh để đặt ở nhà thờ tổ tiên và truyền lại đời sau. Mỗi đỉnh mang một tên riêng, như Cao đỉnh, Nhân đỉnh, Chương đỉnh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến tháng 5 âm lịch năm 1836, phần thân thô đúc xong. Thợ giỏi được chọn để làm các hình chạm nổi. Công đoạn này mất thêm nhiều tháng. Triều đình còn mời thợ giỏi đến dạy thợ đúc cách luyện đồng đỏ. Đến đầu năm 1837, cả bộ hoàn thành. Một số tài liệu ghi tháng khác trong năm 1837.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mỗi đỉnh nặng hơn 3.000 cân ta, có chiếc hơn 4.000 cân. Cả chín chiếc đều có bầu tròn, cổ thắt, miệng loe, hai quai và ba chân. Tương truyền thợ phường đúc Dương Xuân ở Huế làm ra chúng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một bộ sách bằng đồng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hình rồng, phượng vốn quen thuộc trong cung đình. Vua Minh Mạng lại muốn khắc những thứ có thật trong nước: chim cá, thú, cây cỏ, binh khí, xe thuyền, trời đất. Hạt thóc, củ hành, hoa dâm bụt đứng cạnh sông Hương, núi Ngự, núi Tản Viên.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mỗi đỉnh có 18 ô chạm, trong đó một ô khắc tên đỉnh. Cả bộ có 162 ô. Người xem coi đây như một cuốn sách địa lí bằng hình.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biển đảo trên đỉnh đồng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba đỉnh khắc ba vùng biển. Cao đỉnh có biển Đông, Nhân đỉnh có biển Nam, Chương đỉnh có biển Tây. Nhiều cửa biển quan trọng như Thuận An cũng có mặt. Các nhà nghiên cứu coi đây là tư liệu quý về chủ quyền biển đảo.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Được UNESCO ghi danh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cao đỉnh đặt giữa hàng, nhích lên trước, ứng với gian thờ vua Gia Long. Các đỉnh còn lại đứng hai bên, đối diện Thế Miếu.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 2024, các hình đúc nổi trên chín đỉnh được UNESCO ghi vào Danh mục Di sản tư liệu khu vực châu Á - Thái Bình Dương.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Trung tâm Bảo tồn Di tích Cố đô Huế · Cửu đỉnh, các đoạn về quá trình đúc 1835–1837 và hình chạm · tra 28/12/2026",
+      "url": "https://hueworldheritage.org.vn/Di-san/Chi-tiet/tid/Cuu-Dinh-%E2%80%93-Hoang-cung-Hue/pid/E57B872B-6FC1-49B2-8EA3-AE6A00FB4259/cid/EC011130-B2C1-47C9-BCAD-AE660087B097"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 629, 633 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=73"
+    },
+    {
+      "id": "s3",
+      "label": "Báo Nhân Dân · Cửu đỉnh, \"Bách khoa thư Việt Nam\" triều Nguyễn, các đoạn về hình biển và UNESCO · tra 28/12/2026",
+      "url": "https://special.nhandan.vn/cuu-dinh-bach-khoa-thu-viet-nam-trieu-nguyen/index.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tầm nhìn chiến lược về biển đảo của vua Minh Mạng qua hình ảnh trên Cửu đỉnh, toàn bài · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/17715/tam-nhin-chien-luoc-ve-bien-djao-cua-vua-minh-mang-qua-hinh-anh-tren-cuu-djinh.html"
+    },
+    {
+      "id": "s5",
+      "label": "VietnamPlus (Thông tấn xã Việt Nam) · Những bản đúc nổi trên 9 đỉnh đồng ở Hoàng cung Huế là Di sản tư liệu thế giới · tra 28/12/2026",
+      "url": "https://www.vietnamplus.vn/nhung-ban-duc-noi-tren-9-dinh-dong-o-hoang-cung-hue-la-di-san-tu-lieu-the-gioi-post995197.vnp"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 196. Theo Trung tâm Bảo tồn Di tích Cố đô Huế, Viện Sử học, Bảo tàng Lịch sử Quốc gia và báo chính thống. Hồ sơ proposals/bai-doc/196-cuu-dinh.md lưu căn cứ. Chưa công khai."
+}

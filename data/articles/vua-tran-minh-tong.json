@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 32,
+  "title": "Trần Minh Tông",
+  "kind": "Vua",
+  "intro": "Năm ấy nước sông lên to, vua Trần Minh Tông tự mình đi xem đắp đê. Một viên quan can rằng vua nên lo sửa đức, việc đắp đê là việc nhỏ. Quan Hành khiển Trần Khắc Chung cãi lại: dân gặp lụt thì cứu dân chính là việc đức lớn nhất.",
+  "sections": [
+    {
+      "title": "Phép nước và người tài",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Minh Tông là con của Anh Tông, lên ngôi năm 1314. Đầu đời ông, triều đình cấm cha con, vợ chồng và gia nô, tức người hầu trong nhà, tố cáo lẫn nhau.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bộ máy triều đình cũng rõ ràng hơn. Đời ông bắt đầu thấy các quan Thượng thư đứng đầu từng bộ, như bộ Lại lo việc quan chức, bộ Binh lo việc quân.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình khi ấy có nhiều người giỏi, như Trương Hán Siêu, Nguyễn Trung Ngạn, Đoàn Nhữ Hài và Phạm Sư Mạnh. Vua cũng mời thầy giáo Chu Văn An dạy thái tử.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở phía nam, năm 1318 vua sai Trần Quốc Chẩn và Phạm Ngũ Lão đem quân đánh Chiêm Thành, vua Chiêm thua phải chạy.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình cũng lo việc tiền tệ. Sau lệnh hủy tiền kẽm, nhà Trần đúc đồng tiền mang niên hiệu Khai Thái, sớm nhất vào năm 1325.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một vụ án oan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua ở ngôi đã lâu mà chưa lập thái tử. Cha hoàng hậu là Trần Quốc Chẩn muốn đợi con gái sinh con trai. Một phe muốn lập hoàng tử Vượng nên đút vàng cho người nhà Quốc Chẩn, xúi người ấy vu cáo ông làm phản. Vua tin là thật. Năm 1328, Quốc Chẩn chết oan. Vài năm sau, việc vu cáo lộ ra. Sử sách đều coi đây là lỗi lớn của vua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm Thượng hoàng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1329, Minh Tông nhường ngôi cho hoàng tử Vượng. Ông làm Thượng hoàng rất lâu, đến khi mất năm 1357, và vẫn quyết nhiều việc nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 5. Trần Minh Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1315–1357, trang PDF 460–479, 515–517, 532 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=460"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, tr. 361, 436; chương IX, tr. 486 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=5"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 32. Hồ sơ proposals/bai-doc/32-vua-tran-minh-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

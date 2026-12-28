@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 350,
+  "title": "Dục Đức",
+  "kind": "Nhân vật",
+  "intro": "Theo lời vua Tự Đức để lại, Ưng Chân được nối ngôi. Ông chỉ làm vua ba ngày, chưa kịp đặt niên hiệu.",
+  "sections": [
+    {
+      "title": "Con nuôi được nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông sinh năm 1853, là cháu gọi vua Tự Đức bằng bác. Vua không có con nên nhận ông làm con nuôi năm 1869 và đổi tên là Ưng Chân. Cái tên Dục Đức vốn là tên ngôi nhà nơi ông ở và học.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tự Đức mất năm 1883. Tờ di chiếu, tức lời vua dặn lại, truyền ngôi cho ông nhưng có một đoạn chê ông. Trong lễ lên ngôi, đoạn ấy bị đọc lướt qua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị phế và giam trong ngục",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba ngày sau, hai phụ chính là Tôn Thất Thuyết và Nguyễn Văn Tường phế ông, theo lệnh của Thái hoàng Thái hậu Từ Dũ. Ông bị giam cho đến khi mất.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người được đưa lên thay là Hồng Dật, em út của Tự Đức, tức vua Hiệp Hòa. Nhiều năm sau, con của Dục Đức lên ngôi, là vua Thành Thái, và truy tôn cha làm hoàng đế.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Trung tâm Bảo tồn Di tích Cố đô Huế · Hoàng đế Dục Đức (1883, 3 ngày) · tra 28/12/2026",
+      "url": "https://hueworldheritage.org.vn/Di-san/Chi-tiet/pid/143/cid/149?tid=5-Hoang-de-Duc-Duc-1883-3-ngay.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · Tóm tắt biên niên sử Việt Nam, phần Nhà Nguyễn (phần 2) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Trung tâm Bảo tồn Di tích Cố đô Huế ghi ngày mất là 24 tháng 10 năm 1884. Bản tóm tắt sử của Ủy ban Nhà nước về người Việt Nam ở nước ngoài kể ông mất sớm hơn, gần một tháng sau khi bị giam.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 350. Vua ở ngôi ba ngày, sử liệu ít nên bài ngắn. Hồ sơ: proposals/bai-doc/350-duc-duc.md. Chưa công khai."
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 84,
+  "title": "Đinh Phế Đế",
+  "kind": "Vua",
+  "intro": "Đinh Toàn lên ngôi khi mới 6 tuổi, ngay sau khi cha và anh cả bị sát hại. Ông làm vua chưa đầy một năm.",
+  "sections": [
+    {
+      "title": "Ông vua 6 tuổi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đinh Toàn sinh năm 974, là con Đinh Tiên Hoàng và bà họ Dương. Cuối năm 979, các đại thần đưa cậu lên ngôi. Lê Hoàn làm phụ chính, tức trông coi việc nước thay vua nhỏ, tự xưng là Phó Vương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giữa năm 980, quân Tống sắp sang. Tướng sĩ đòi tôn Lê Hoàn làm vua. Thái hậu họ Dương khoác áo vua cho Lê Hoàn, còn Đinh Toàn bị giáng làm Vệ Vương.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi mất ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Hoàn từng cho người mang sang nhà Tống một bức thư đứng tên Đinh Toàn, xin được nối ngôi cha, cốt để hoãn binh. Vua Tống trả lời bằng hai đường để chọn. Một là Toàn đứng đầu, Lê Hoàn làm phó. Hai là, nếu Toàn còn trẻ con, không có tài cầm quân, thì hai mẹ con sang chầu, rồi nhà Tống sẽ trao cờ tiết, vật làm tin để giữ chức, cho Lê Hoàn. Lê Hoàn không nghe theo.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn vẫn giữ tước Vệ Vương dưới triều mới. Toàn thư chép năm 1001, ông theo quân đi đánh giặc Cử Long ở vùng Thanh Hóa rồi tử trận.",
+          "refs": [
+            "s2",
+            "s5",
+            "s6",
+            "s7"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 125–126 và 128–129 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=125"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Phế Đế, trang PDF 126 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=126"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 48 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 131 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=131"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 112 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=111"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 148 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=148"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 119, các cuộc dẹp loạn · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=118"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Cũng bộ Toàn thư, ở chỗ khác, lại ghi ông mất khi 18 tuổi, tức khoảng năm 991.",
+      "refs": [
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 84. Liên quan các bài: le-hoan, khang-chien-chong-tong-981. Hồ sơ proposals/bai-doc/84-vua-dinh-phe-de.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

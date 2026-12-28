@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1,
+  "title": "12 sứ quân",
+  "kind": "Giai đoạn",
+  "intro": "Năm 965, vua Ngô Xương Văn chết trận. Ở Cổ Loa không còn ai đủ sức cầm quyền cả nước. Nhiều thủ lĩnh địa phương có quân, có đất, ai lo giữ vùng của người nấy.",
+  "sections": [
+    {
+      "title": "Vì sao đất nước bị chia",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sứ quân là người đứng đầu một đạo quân, tự chiếm giữ một vùng và không theo triều đình. Mầm mống chia cắt có từ trước. Ngay sau khi Ngô Quyền mất năm 944, các thế lực ở địa phương đã nổi lên. Ngôi vua bị giành qua giành lại, rồi hai anh em họ Ngô bất hòa. Triều đình ngày một yếu. Đến năm 965, nhà Ngô tan rã hẳn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mười hai người, mười hai vùng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngô Xương Xí giữ Bình Kiều ở Thanh Hóa. Ngô Nhật Khánh giữ Đường Lâm, thuộc Sơn Tây, Hà Nội. Đỗ Cảnh Thạc giữ Đỗ Động Giang và Nguyễn Siêu giữ Tây Phù Liệt, đều thuộc Hà Nội ngày nay.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở vùng Phú Thọ ngày nay có Kiều Công Hãn tại Phong Châu, Kiều Thuận tại Hồi Hồ và Nguyễn Khoan tại Tam Đái. Vùng Bắc Ninh có Nguyễn Thủ Tiệp ở Tiên Du và Lý Khuê ở Siêu Loại. Vùng Hưng Yên có Lã Đường ở Tế Giang, Phạm Bạch Hổ ở Đằng Châu và Trần Lãm ở Bố Hải Khẩu.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Họ là ai",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phần lớn sứ quân từng là quan hoặc tướng của nhà Ngô. Có người thuộc chính dòng họ Ngô. Một số người gốc phương Bắc sang tránh loạn. Họ nhận của cống nộp từ dân trong vùng, nhờ đó có của cải, và chiêu mộ trai tráng làm quân. Đất của họ rộng hẹp khác nhau, có nơi chỉ bằng một huyện ngày nay.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đinh Bộ Lĩnh dẹp yên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ Hoa Lư, Đinh Bộ Lĩnh liên kết với sứ quân Trần Lãm. Khi Trần Lãm mất, ông nắm lấy lực lượng ấy. Trong hai năm 966 và 967, ông vừa thuyết phục, vừa đem quân đánh. Một số sứ quân về theo, số khác bị đánh bại. Người đương thời tôn ông là Vạn Thắng Vương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế ở Hoa Lư, đặt tên nước là Đại Cồ Việt. Thời chia cắt kết thúc. Vì vậy, 12 sứ quân không phải tên một triều đại. Đó là tên gọi quãng thời gian đất nước bị chia nhỏ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9 và bài 10, tr. 45–48 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV), chương II, tr. 69–77 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=68"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, năm 966 và phần các sứ quân, trang PDF 110–111 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=110"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1, bài tổng quan thời 12 sứ quân, theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 9, đối chiếu Viện Sử học và Toàn thư. Diễn biến dẹp loạn xem bài Đinh Bộ Lĩnh thống nhất đất nước. Hồ sơ proposals/bai-doc/1-muoi-hai-su-quan.md. Chưa công khai."
+}

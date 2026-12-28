@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 186,
+  "title": "Tây Sơn lật đổ chính quyền chúa Trịnh",
+  "kind": "Sự kiện",
+  "intro": "Mùa hè năm 1786, quân Tây Sơn vừa lấy xong Phú Xuân, tức Huế ngày nay. Nguyễn Huệ còn phân vân có nên đi tiếp ra Bắc hay không. Nguyễn Hữu Chỉnh, một tướng đi cùng ông, khuyên ông chớ bỏ lỡ thời cơ.",
+  "sections": [
+    {
+      "title": "Lấy Phú Xuân rồi tiến ra Bắc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phú Xuân lúc ấy do quân Trịnh đóng giữ. Hai tướng Phạm Ngô Cầu và Hoàng Đình Thể vốn ghen ghét nhau. Quân Tây Sơn khoét sâu mối bất hòa đó và nhanh chóng hạ thành. Họ tiếp tục lấy hết vùng đất phía nam sông Gianh.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Thăng Long, chúa Trịnh khó sai khiến được quân lính của mình. Đám lính bảo vệ kinh thành, gọi là kiêu binh, cậy công đòi thưởng và gây rối. Dân chúng thì đói kém.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyễn Huệ nêu khẩu hiệu “phù Lê diệt Trịnh”, nghĩa là giúp vua Lê, đánh đổ chúa Trịnh. Khẩu hiệu ấy được nhiều người Đàng Ngoài ủng hộ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những trận đánh quyết định",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thủy quân đi trước, chiếm kho thóc lớn ở Vị Hoàng thuộc vùng Nam Định. Tại cửa sông Luộc, quân Tây Sơn lợi dụng đêm có gió, cho thuyền không người lao lên. Quân Trịnh bắn đến hết đạn mới biết mình bị lừa.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối tháng sáu âm lịch, thuyền Tây Sơn nhân gió đông nam đánh úp quân Trịnh ở bến Thúy Ái, rồi tiến vào bến Tây Luông sát kinh thành. Chúa Trịnh Khải mặc đồ trận cầm cờ chỉ huy, nhưng quân lính không ai chịu tiến lên.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 21 tháng 7 năm 1786, Thăng Long về tay quân Tây Sơn. Trịnh Khải chạy lên phía Sơn Tây, bị vây bắt giữa đường rồi tự sát. Ngôi chúa Trịnh, vốn lấn át vua Lê từ lâu, đến đây sụp đổ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trả quyền cho vua Lê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Huệ vào chầu vua Lê Hiển Tông và trao lại quyền cai trị. Nhà vua phong tước cho ông và gả công chúa Ngọc Hân. Ít ngày sau vua mất, cháu là Lê Chiêu Thống lên nối ngôi.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Tây Sơn không ở lại mà rút về Nam. Bắc Hà lại rối loạn: con cháu họ Trịnh quay ra giành quyền, rồi Nguyễn Hữu Chỉnh thâu tóm mọi việc. Nguyễn Huệ còn phải hai lần cho quân ra Bắc. Đến năm 1788, triều Lê mới thật sự sụp đổ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 38 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, tr. 365–377 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=37"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vài nét về khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thăng Long - Hà Nội thời Tây Sơn · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 186, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/186-tay-son-lat-do-chua-trinh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

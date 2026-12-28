@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 36,
+  "title": "Trần Nghệ Tông",
+  "kind": "Vua",
+  "intro": "Khi trốn khỏi kinh thành, Trần Phủ vốn không muốn làm vua. Sử cũ kể em gái ông là công chúa Thiên Ninh giục rằng thiên hạ của tổ tông không thể bỏ cho người khác.",
+  "sections": [
+    {
+      "title": "Giành lại ngôi cho họ Trần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1370, Trần Phủ về kinh và lên ngôi, tức Trần Nghệ Tông, con của Minh Tông. Ông cho làm theo phép cũ của các đời trước, không muốn đổi theo lối phương Bắc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1371, quân Chiêm Thành do Chế Bồng Nga dẫn đầu đánh thẳng vào Thăng Long. Sử cũ chép mẹ của Nhật Lễ đã sang Chiêm xúi giục. Vua phải lánh sang Đông Ngàn. Cung điện và sổ sách bị đốt sạch.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm Thượng hoàng hơn hai mươi năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1372, Nghệ Tông nhường ngôi cho em là Kính. Ông làm Thượng hoàng đến khi mất năm 1394 và vẫn có quyền quyết định lớn. Ông tin dùng Lê Quý Ly, sau đổi là Hồ Quý Ly. Sử cũ khen vua dẹp được loạn trong triều, nhưng chê ông thiếu cương quyết, để quyền rơi vào tay người khác.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 8. Trần Nghệ Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1370–1372, trang PDF 529–537 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=529"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, mục V, tr. 438 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=82"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 36. Hồ sơ proposals/bai-doc/36-vua-tran-nghe-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

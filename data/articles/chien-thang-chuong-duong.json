@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 90,
+  "title": "Chiến thắng Chương Dương",
+  "kind": "Sự kiện",
+  "intro": "Giữa năm 1285, một người trốn khỏi vùng giặc đến nơi hai vua Trần đóng quân. Người ấy báo tin Thượng tướng Trần Quang Khải cùng các tướng đã đánh tan quân Nguyên ở Chương Dương và vùng kinh thành.",
+  "sections": [
+    {
+      "title": "Khi giặc đang giữ Thăng Long",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1285, Thoát Hoan đem quân Nguyên đánh sang Đại Việt. Đạo quân ấy có hơn 50 vạn người. Triều đình rút khỏi Thăng Long, để lại kinh thành trống.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giặc chiếm được thành nhưng gặp khó. Dân ta giấu lương, rút đi, thường gọi là kế vườn không nhà trống. Quân Nguyên phải chia ra đóng nhiều đồn. Họ thiếu ăn, nhiều người ốm vì nắng mưa. Tháng 5 năm 1285, quân Trần theo đường thủy tiến ra bắc và bắt đầu phản công.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh từ bến sông lên kinh thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Quốc Tuấn chia việc. Trần Quang Khải và Trần Nhật Duật đánh các đồn giặc dọc sông Hồng rồi tiến lên Thăng Long. Còn Trần Quốc Tuấn tự dẫn đại quân lên phía Bắc Giang để chặn đường giặc chạy. Các đồn ở A Lỗ, Tây Kết lần lượt bị đánh.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chương Dương là một bến ở hữu ngạn sông Hồng, đối diện Hàm Tử, nay thuộc Hà Nội. Giặc lập một căn cứ ở đây. Trần Quang Khải dẫn quân đến đánh. Cùng đánh có Hoài Văn hầu Trần Quốc Toản. Dân binh, tức người dân cầm vũ khí đánh giặc, từ nhiều lộ cũng góp sức. Chỉ huy họ là Trần Thông, Nguyễn Khả Lạp và Nguyễn Truyền.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đồn giặc vỡ nhanh, tàn quân chạy về Thăng Long. Quân Trần đuổi theo, vây và đánh mạnh vào thành. Giặc cố giữ. Cuối cùng Thoát Hoan phải bỏ kinh thành, chạy sang bờ bắc sông Hồng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đường về kinh mở ra",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau đó Thoát Hoan rút về nước. Trên đường, quân Trần mai phục đánh nhiều trận nữa. Ở phía nam, tướng Toa Đô tử trận ở Tây Kết. Đến cuối tháng 6, quân Nguyên không còn trên đất Đại Việt. Ngày 9 tháng 7 năm 1285, hai vua trở về Thăng Long.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về riêng trận Chương Dương, Toàn thư chỉ chép vài dòng, không ghi số quân hai bên hay số người chết. Bảo tàng Lịch sử Quốc gia cho rằng đây là cứ điểm quan trọng cuối cùng của giặc trên sông Hồng, nên trận thắng mở đường lấy lại kinh thành.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 69–71 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 528–538 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=25"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1285, trang PDF 394–396 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=394"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chiêu Minh Vương Trần Quang Khải, các mục về ngoại giao, cầm quân và thơ · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Số quân theo sách giáo khoa. Viện Sử học ghi khoảng 50 vạn.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 90 theo sách giáo khoa, Lịch sử Việt Nam tập 2, Toàn thư và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 93, 98. Hồ sơ proposals/bai-doc/90-chien-thang-chuong-duong.md. Chưa công khai."
+}

@@ -1,0 +1,118 @@
+{
+ "schemaVersion": 1,
+ "status": "draft",
+ "recordId": 169,
+ "title": "Xây thành Tây Đô",
+ "kind": "Nghệ thuật",
+ "intro": "Mùa xuân năm 1397, một viên quan được cử vào Thanh Hóa xem đất và đo đạc ở động An Tôn. Chỉ sang đến tháng 3 âm lịch, nơi đó đã có thành, hào, nhà tông miếu và đường phố.",
+ "sections": [
+  {
+   "title": "Chọn đất dựng kinh đô mới",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Lúc này triều Trần đã suy yếu, quyền lớn nằm trong tay Hồ Quý Ly. Ông muốn dời đô khỏi Thăng Long vào Thanh Hóa. Người được cử đi đo đất là Lại bộ thượng thư Đỗ Tỉnh.",
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Không phải ai cũng đồng tình. Phạm Cự Luận, một đại thần giữ chức hành khiển, can rằng đừng dời. Quý Ly đáp rằng ý ông đã quyết. Một viên quan khác là Nguyễn Nhữ Thuyết dâng thư can. Ông cho rằng vùng An Tôn chật hẹp, hẻo lánh, và giữ nước cốt ở đức chứ không ở địa thế hiểm.",
+     "refs": [
+      "s1",
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Xây thành và dời đô",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Theo sách giáo khoa, thành chỉ xây trong ba tháng là xong. Tường thành ghép bằng đá. Tháng 11 âm lịch năm 1397, Quý Ly ép vua Trần dời về Thanh Hóa. Gạch, ngói, gỗ ở một số cung điện tại Thăng Long bị dỡ ra, chở vào kinh đô mới. Đi đường gặp bão, quá nửa bị chìm.",
+     "refs": [
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Công việc chưa dừng ở đó. Đá tải về xây, ít lâu sau có chỗ bị sụp. Năm 1401, Hồ Hán Thương, lúc này đã làm vua, sai các lộ nung gạch. Thành được xây lại với đá ở dưới và gạch ở trên.",
+     "refs": [
+      "s5"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tòa thành còn lại đến nay",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Năm 1400, nhà Hồ thay nhà Trần. Kinh đô mới được gọi là Tây Đô để phân biệt với Đông Đô, tên mới của Thăng Long. Ngày nay người ta quen gọi là Thành Nhà Hồ. Di tích nằm ở vùng đất mà trước đây là huyện Vĩnh Lộc.",
+     "refs": [
+      "s6",
+      "s7"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Thành gần vuông, mỗi cạnh chừng 800 mét, mở bốn cửa theo bốn hướng. Mặt ngoài xây đá, phía trong là đất nện chặt. Nhiều khối đá nặng trên 10 tấn, có khối tới 26 tấn. Thợ thời ấy làm thủ công, từ khai thác, đẽo gọt, chở đá đến nâng đá lên cao hơn 10 mét.",
+     "refs": [
+      "s7",
+      "s6"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Năm 2011, UNESCO, tổ chức về giáo dục, khoa học và văn hóa của Liên Hợp Quốc, ghi Thành Nhà Hồ vào danh sách Di sản Văn hóa thế giới. Theo sách giáo khoa, trong cả vùng Đông Nam Á không có tòa thành đá nào lớn hơn.",
+     "refs": [
+      "s2",
+      "s6"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm Đinh Sửu (1397), trang PDF 585 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=585"
+  },
+  {
+   "id": "s2",
+   "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 15, tr. 74–75 · Tra ngày 28/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+  },
+  {
+   "id": "s3",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, thư can của Nguyễn Nhữ Thuyết, trang PDF 586 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=586"
+  },
+  {
+   "id": "s4",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, tháng 11 năm 1397, trang PDF 588 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=588"
+  },
+  {
+   "id": "s5",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm 1401, trang PDF 598 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=598"
+  },
+  {
+   "id": "s6",
+   "label": "Cục Di sản văn hóa · Di tích Thành Nhà Hồ · Tra ngày 28/12/2026",
+   "url": "https://dsvh.gov.vn/di-tich-thanh-nha-ho-481"
+  },
+  {
+   "id": "s7",
+   "label": "Bảo tàng Lịch sử Quốc gia · Từ thành Tây Đô đến di sản thành nhà Hồ, đoạn về quy mô và kỹ thuật (bài đăng lại) · Tra ngày 28/12/2026",
+   "url": "https://baotanglichsu.vn/vi/Articles/3096/12972/tu-thanh-tay-djo-djen-di-san-thanh-nha-ho.html"
+  }
+ ],
+ "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."
+}

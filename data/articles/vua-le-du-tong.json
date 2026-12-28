@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 321,
+  "title": "Lê Dụ Tông",
+  "kind": "Vua",
+  "intro": "Thời Lê Dụ Tông, phủ chúa Trịnh lập thêm các cơ quan cho đủ sáu phiên, ngang với sáu bộ của triều đình. Ai thật sự điều hành đất nước đã thấy khá rõ.",
+  "sections": [
+    {
+      "title": "Vua ở cung, chúa nắm việc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Đường, con trưởng của Lê Hy Tông, được cha nhường ngôi năm 1705. Ông dùng hai niên hiệu Vĩnh Thịnh và Bảo Thái. Từ năm 1709, người đứng đầu phủ chúa là Trịnh Cương. Theo Viện Sử học, đến lúc này triều đình nhà vua chỉ còn một ít chức quan lo nghi lễ, mọi quyết định đều từ chúa đưa ra dưới danh nghĩa vua.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những thay đổi thời Trịnh Cương",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1718, chúa lập đủ sáu phiên bên phủ chúa. Năm 1721, chúa định phép học và thi võ để chọn quan võ. Cũng năm ấy, vì thiếu tiền, ai nộp thóc thì được cho chức tước.",
+          "refs": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1722, cách thu thuế được đổi. Ruộng công giảm thuế nhiều, nhưng ruộng tư trước đây không phải nộp thì nay cũng phải đóng. Nông dân không có ruộng, đi cấy thuê, vẫn chịu tô rất nặng.",
+          "refs": [
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trao ngôi cho con",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1729, vua nhường ngôi cho Duy Phường, người con là cháu ngoại chúa Trịnh Cương. Ông làm Thái thượng hoàng và mất năm 1731.",
+          "refs": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 11 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 83, 78 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=84"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590, 592 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 90 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=91"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 181–182 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=16"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 321. Hồ sơ proposals/bai-doc/321-vua-le-du-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 98,
+  "title": "Phò giá về kinh",
+  "kind": "Văn học",
+  "intro": "Tháng 7 năm 1285, hai vua Trần và triều đình trở về Thăng Long sau nhiều tháng phải rời kinh thành. Thượng tướng Trần Quang Khải đi trong đoàn và làm một bài thơ ngắn.",
+  "sections": [
+    {
+      "title": "Làm thơ trên đường về",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Toàn thư chép hai vua về đến kinh sư ngày 6 tháng 6 âm lịch, tức ngày 9 tháng 7 năm 1285. Bài thơ chữ Hán có tên Tụng giá hoàn kinh sư, nghĩa là theo xe vua trở về kinh đô. Phò giá cũng là đi theo hộ tống vua.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "work",
+          "workId": "pho-gia-ve-kinh",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai bến sông trong hai câu đầu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bài thơ có bốn câu, mỗi câu năm chữ. Hai câu đầu chỉ nêu hai việc và hai nơi. Ở Chương Dương, quân ta cướp được giáo của giặc. Ở Hàm Tử, quân ta bắt giặc. Chữ Hồ trong câu thứ hai ở đây chỉ quân Nguyên. Một câu nói chuyện thu vũ khí, câu kia nói chuyện bắt người, đi với nhau thành một cặp. Tác giả không kể dài, chỉ chọn hành động để người đọc hình dung trận thắng.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thơ nhắc Chương Dương trước, nhưng theo Toàn thư thì trận Hàm Tử diễn ra sớm hơn. Trong trận Hàm Tử, đội quân của Trần Nhật Duật có cả người nhà Tống chạy sang theo ta. Quân Nguyên thấy áo Tống, tưởng người Tống đến giúp Đại Việt nên hoảng sợ và thua chạy. Còn ở Chương Dương, chính Trần Quang Khải cầm quân.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vui thắng trận mà vẫn lo việc sau",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến câu thứ ba, bài thơ chuyển từ chuyện đánh giặc sang ngày hòa bình. Tác giả nhắc rằng khi đã yên ổn, mọi người vẫn phải dốc sức. Câu cuối nói đến điều ông mong: non sông này còn mãi đến muôn đời. Theo Bảo tàng Lịch sử Quốc gia, bài thơ vừa thể hiện niềm tự hào về chiến công, vừa nhắc nhở con cháu về sau.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc ấy kinh thành vừa trải qua chiến tranh. Hơn hai năm sau, quân Nguyên lại sang, và các cung điện ở Thăng Long bị đốt. Đọc bài thơ, ta thấy người viết vừa mừng chiến thắng, vừa nghĩ đến công việc còn ở phía trước.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1285, trang PDF 396 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=396"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 537–538, 547 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=34"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chiêu Minh Vương Trần Quang Khải, các mục về ngoại giao, cầm quân và thơ · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1285, trang PDF 394 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=394"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 535–536 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=32"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 98. Văn bản bài thơ ở data/works/pho-gia-ve-kinh.json. Liên kết các mốc 90, 93. Hồ sơ proposals/bai-doc/98-pho-gia-ve-kinh.md. Chưa công khai."
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1424,
+  "title": "Nguyễn Đức Cảnh",
+  "kind": "Nhân vật",
+  "intro": "Tháng 3 năm 1929, bảy người trẻ họp ở số nhà 5D phố Hàm Long, Hà Nội, và lập nhóm cộng sản đầu tiên ở Việt Nam. Một người trong số họ là thanh niên 21 tuổi quê Thái Bình, từng bị đuổi học. Đó là Nguyễn Đức Cảnh.",
+  "sections": [
+    {
+      "title": "Người học trò bị đuổi học",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Đức Cảnh sinh ngày 2 tháng 2 năm 1908 ở làng Diêm Điền, huyện Thụy Anh, tỉnh Thái Bình, nay thuộc tỉnh Hưng Yên. Ông học tiểu học rồi vào trường Thành Chung ở Nam Định.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở trường, ông cùng bạn bè tham gia đòi ân xá Phan Bội Châu năm 1925 và để tang Phan Châu Trinh năm 1926. Vì vậy ông bị đuổi học. Ông lên Hà Nội kiếm sống, có lúc làm thợ sắp chữ ở nhà in.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1927, ông vào Hội Việt Nam Cách mạng Thanh niên do Nguyễn Ái Quốc sáng lập. Ông dự lớp huấn luyện của Hội và học cuốn Đường Kách mệnh. Đầu năm 1928, ông làm Bí thư Tỉnh bộ Hải Phòng.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người tổ chức công nhân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối tháng 3 năm 1929, tại đại hội của Hội ở Bắc Kỳ, ông được giao cùng một số người soạn văn bản để chuẩn bị lập Đảng. Tháng 6 năm 1929, ông dự hội nghị lập Đông Dương Cộng sản đảng và được cử vào Ban Chấp hành Trung ương lâm thời.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông được giao việc vận động công nhân. Tháng 7 năm 1929, Tổng Công hội đỏ Bắc Kỳ ra đời ở Hà Nội. Công hội đỏ là tổ chức của công nhân do những người cộng sản lãnh đạo. Ông đứng đầu Ban Chấp hành lâm thời. Tổ chức này là tiền thân của công đoàn Việt Nam ngày nay. Tổng Công hội ra báo Lao động và tờ Công hội đỏ.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Hội nghị hợp nhất đến nhà tù",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1930, ông dự cuộc họp ở Hương Cảng gộp các tổ chức thành Đảng Cộng sản Việt Nam. Từ tháng 5 năm 1930, ông làm Bí thư Xứ ủy Bắc Kỳ. Cuối tháng 10, ông được cử vào Nghệ Tĩnh, giúp lãnh đạo phong trào đang lên rất mạnh.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 4 năm 1931, ông bị bắt. Trong nhà tù Hỏa Lò, ông cùng Nguyễn Lương Bằng mở lớp dạy cách vận động công nhân, nông dân, binh lính cho các bạn tù, nhất là người sắp ra tù. Theo tư liệu ở khu lưu niệm, ông còn viết cuốn Công nhân vận động khi bị giam trong xà lim án tử hình.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 31 tháng 7 năm 1932, thực dân Pháp xử tử ông. Ông mới 24 tuổi. Ở quê ông nay có khu lưu niệm để mọi người đến dâng hương.",
+          "refs": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 5, mục “Em có biết?”, tr. 23, và tr. 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương IX, tr. 545–546, 553–554 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=554"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thăm khu lưu niệm đồng chí Nguyễn Đức Cảnh · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/16789/tham-khu-luu-niem-djong-chi-nguyen-djuc-canh.html"
+    },
+    {
+      "id": "s4",
+      "label": "Báo Nhân Dân · Đồng chí Nguyễn Đức Cảnh, nhà lãnh đạo tiền bối xuất sắc của Đảng và cách mạng Việt Nam (tin tọa đàm khoa học, 2023) · tra 28/12/2026",
+      "url": "https://nhandan.vn/dong-chi-nguyen-duc-canh-nha-lanh-dao-tien-boi-xuat-sac-cua-dang-va-cach-mang-viet-nam-post736828.html"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương II, tr. 260, 279 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/198-385.pdf#page=63"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1424, theo Viện Sử học tập 8 và 9, Bảo tàng Lịch sử Quốc gia, Báo Nhân Dân và sách giáo khoa Lịch sử và Địa lí 9. Mốc trên trục thời gian là năm sinh 1908. Liên kết mốc 244. Hồ sơ proposals/bai-doc/1424-nguyen-duc-canh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

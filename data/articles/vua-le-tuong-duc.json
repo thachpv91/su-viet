@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 80,
+  "title": "Lê Tương Dực",
+  "kind": "Vua",
+  "intro": "Sau khi lật đổ Uy Mục, Lê Oanh lên ngôi cuối năm Kỷ Tỵ 1509, đặt niên hiệu Hồng Thuận. Nhiều người mong triều đình sẽ được sửa sang lại.",
+  "sections": [
+    {
+      "title": "Lời khuyên và những phép tắc trên giấy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1510, quan Lương Đắc Bằng dâng 14 điều, khuyên vua chọn quan công bằng, cấm hối lộ, tiêu dùng tiết kiệm, bớt sức dân. Vua khen nhưng không làm theo.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1511, vua ban một tập răn dạy gồm 50 điều, cấm người quyền thế cướp ruộng, ức hiếp dân. Thế nhưng trước đó, năm 1510, chính ông đã ra lệnh tìm ruộng đất chưa vào sổ quan để cấp cho các công, hầu, bá, khiến ruộng công của làng xã hẹp đi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xây cất lớn giữa lúc đói kém",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1512, trời đại hạn, nhiều nơi đói. Vua vẫn nghe người thợ Vũ Như Tô, cho khởi công điện lớn hơn trăm nóc, rồi dựng đài chín tầng, gọi là Cửu Trùng đài, đào hồ để đi thuyền chơi. Quân và dân phải làm lụng nặng nhọc, nhiều người bệnh chết.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nông dân nổi dậy ở nhiều nơi. Trong đó có Trần Tuân ở vùng Sơn Tây, quân đông đến hàng vạn, và Trần Cảo ở vùng đông bắc.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị chính tướng của mình giết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trịnh Duy Sản là viên tướng có công đánh dẹp, nhiều lần can ngăn vua và bị đánh roi. Ông sinh oán. Đêm mồng 6 tháng 4 âm lịch năm 1516, Duy Sản đem quân vào cửa cung. Tương Dực chạy ra ngoài thì bị sát hại. Triều đình rơi vào tay các phe tướng tranh nhau.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 367–373, 378–379, 385–386 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=33"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Tương Dực, trang PDF 1126, 1128, 1133, 1149–1151 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1150"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 80. Theo Viện Sử học tập 3 và Toàn thư. Hồ sơ proposals/bai-doc/80-vua-le-tuong-duc.md. Chưa công khai."
+}

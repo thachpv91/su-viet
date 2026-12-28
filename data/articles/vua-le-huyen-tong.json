@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 318,
+  "title": "Lê Huyền Tông",
+  "kind": "Vua",
+  "intro": "Vua mới 9 tuổi. Đầu năm 1663, chúa Trịnh cử bốn viên đô đốc vào coi quân canh giữ cho vua.",
+  "sections": [
+    {
+      "title": "Lên ngôi khi còn nhỏ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Vũ, con của Lê Thần Tông, sinh năm 1654. Ông lên ngôi tháng 11 âm lịch năm 1662, từ năm sau dùng niên hiệu Cảnh Trị. Người lo việc nước là chúa Trịnh Tạc.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những lệnh được ban ra",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1663, triều đình cấm quan và dân đánh bạc. Cùng năm ấy, 47 điều dạy bảo được nhắc lại, khuyên người ta trung với vua, hiếu với cha mẹ, anh em hòa thuận, không cậy mạnh lấn át kẻ yếu.",
+          "refs": [
+            "b"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1664, chúa Trịnh cho định rõ lại lệ thi Hội, kỳ thi lớn chọn người làm quan. Thể lệ này được giữ lâu dài về sau. Cũng năm đó, thuế được quy định lại. Ruộng khẩu phần của binh lính, ruộng thờ cúng được miễn thuế.",
+          "refs": [
+            "d",
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bang giao và biên giới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1667, sứ nhà Thanh đến, mang tờ sách phong công nhận vua là An Nam quốc vương. Cũng trong năm ấy, triều đình đem đại quân lên đánh Cao Bằng, nơi con cháu họ Mạc còn chiếm giữ.",
+          "refs": [
+            "b",
+            "f"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 10 âm lịch năm 1671, vua mất khi 18 tuổi và chưa có con. Sách Toàn thư khen vua nhân hậu, những năm ông ở ngôi thì trong nước yên, mùa màng tốt. Em vua là Duy Cối được chúa Trịnh đưa lên thay.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 8 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1395, 1403, 1404, 1416, 1418, 1428, 1429 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1395"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590, 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 516 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=28"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 180 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=15"
+    },
+    {
+      "id": "f",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 103 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=104"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 318. Hồ sơ proposals/bai-doc/318-vua-le-huyen-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 79,
+  "title": "Lê Uy Mục",
+  "kind": "Vua",
+  "intro": "Đầu năm 1505, Lê Tuấn lên ngôi, hiệu là Uy Mục. Bà Thái hoàng thái hậu không đồng ý vì mẹ ông vốn là người hầu trong cung. Nhiều tôn thất, công thần, tức người trong họ vua và các gia đình có công, cũng không muốn lập ông.",
+  "sections": [
+    {
+      "title": "Trả thù và để họ ngoại lộng quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lên ngôi rồi, Uy Mục tin dùng hoạn quan và họ hàng bên mẹ. Thái hoàng thái hậu bị sát hại theo lệnh ngầm của ông. Những quan từng phản đối ông bị hại hoặc bị đẩy đi xa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các sách chép rằng họ ngoại cậy thế cướp của, ức hiếp người dân, còn nhà vua thích uống rượu và rất độc ác. Đó là lời sử quan và các người lật đổ ông để lại, nên đọc cần nhớ ai viết.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thời này cũng có một việc đáng kể: năm 1506, triều đình mở kỳ thi toán ở sân điện Giảng Võ, khoảng 3 vạn người dự thi.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc nổi binh từ Thanh Hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1509, Uy Mục đuổi nhiều công thần về quê Thanh Hóa. Họ tụ quân ở đó. Giản Tu công Lê Oanh, người bị giam trong ngục, đút lót cho lính canh trốn đi và được tôn làm người đứng đầu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân của Lê Oanh tiến ra Thăng Long. Quân triều đình thua và bỏ trốn. Uy Mục bị bắt khi đang chạy, rồi tự vẫn. Lê Oanh lên ngôi, tức vua Lê Tương Dực.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 374–378 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=34"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, trang PDF 1098–1112 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1112"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 364 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=24"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 79. Theo Viện Sử học tập 3 và Toàn thư; nói rõ lời chê đến từ sử triều sau và phe lật đổ. Hồ sơ proposals/bai-doc/79-vua-le-uy-muc.md. Chưa công khai."
+}

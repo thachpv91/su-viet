@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 100,
+  "title": "Thời tiền sử",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1964 và 1965, các nhà khảo cổ tìm thấy mấy chiếc răng hàm trong hai hang đá ở Lạng Sơn. Đó là răng của người vượn, sống cách ngày nay hàng trăm nghìn năm. Từ những người ấy đến lúc biết đúc đồng là một chặng đường rất dài.",
+  "sections": [
+    {
+      "title": "Những dấu vết xưa nhất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hai hang ấy tên là Thẩm Khuyên và Thẩm Hai, thuộc Bình Gia, Lạng Sơn. Cùng lớp đất với răng người vượn còn có răng và xương của hổ, gấu, voi, lợn rừng. Các nhà khoa học đo được răng có từ khoảng 400 đến hơn 500 nghìn năm trước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngoài xương răng, người xưa còn để lại công cụ. Ở núi Đọ, Thanh Hóa, người ta nhặt được rất nhiều mảnh đá ghè. Phần đông nhà nghiên cứu cho là của người thời đá cũ. Vì chúng nằm trên sườn núi, không có lớp đất để định tuổi, nên vẫn còn ý kiến khác.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách của Viện Sử học, người vượn sống thành từng bầy vài chục người. Họ hái quả, săn thú và đã biết dùng lửa để sưởi, nướng thức ăn, đuổi thú dữ.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người tinh khôn và những công cụ đá",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Về sau, trên đất nước ta có người tinh khôn, tức người có hình dáng gần như chúng ta ngày nay. Răng của họ được tìm thấy ở nhiều hang động, như hang Kéo Lèng ở Lạng Sơn, có niên đại khoảng 30 nghìn năm.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tiếp đó là cư dân văn hóa Sơn Vi, gọi theo tên xã Sơn Vi ở Phú Thọ. “Văn hóa” ở đây là cách các nhà khảo cổ gọi một nhóm di tích có đồ vật giống nhau. Người Sơn Vi chọn hòn cuội ở sông suối, ghè một phần rìa cho sắc rồi dùng để chặt tre, chặt thịt.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau Sơn Vi là văn hóa Hòa Bình, rồi văn hóa Bắc Sơn. Người Bắc Sơn đã biết mài lưỡi rìu cho sắc. Nhờ đó họ chặt cây, chẻ gỗ, đào đất dễ hơn trước.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ núi đến biển",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Dấu tích thời đá có ở nhiều vùng. Bảo tàng Lịch sử Quốc gia giới thiệu di vật từ miền núi, trung du, đồng bằng, ven biển và cả hải đảo. Các nhóm cư dân còn giao lưu với những văn hóa trong khu vực.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối thời đá mới, có những người thợ đã làm đá rất giỏi và bắt đầu biết đến đồng. Đó là cư dân văn hóa Phùng Nguyên. Từ đây, người Việt cổ bước dần vào thời kim khí, rồi đến thời dựng nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, Từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương I, mục I–IV và chương II, tr. 25–40, 88 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=27"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Việt Nam thời tiền sử · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4009/viet-nam-thoi-tien-su"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 100, theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 101, 102, 103. Hồ sơ proposals/bai-doc/100-thoi-tien-su.md. Chưa công khai."
+}

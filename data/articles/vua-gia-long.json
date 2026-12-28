@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 330,
+  "title": "Gia Long",
+  "kind": "Vua",
+  "intro": "Giữa năm 1802, Nguyễn Ánh đặt niên hiệu Gia Long ở Phú Xuân. Ông đã trải qua nhiều năm chạy trốn và đánh nhau. Giờ ông phải cai quản một đất nước dài từ Lạng Sơn đến Hà Tiên.",
+  "sections": [
+    {
+      "title": "Giữ đất nước liền một dải",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Gia Long đóng đô ở Phú Xuân, nay thuộc thành phố Huế. Ông nắm trong tay mọi quyền lớn. Triều đình có sáu bộ, mỗi bộ lo một loại việc như quan lại, thuế khóa hay quân đội. Vua không đặt chức Tể tướng, là chức quan đứng đầu trăm quan.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đất nước rộng mà đường xa. Vì vậy ở miền Bắc và miền Nam, vua đặt Bắc Thành và Gia Định Thành để thay triều đình trông coi cả một vùng. Các trấn ở miền giữa do triều đình quản lí.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tên nước, luật và thi cử",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1802, vua cử Lê Quang Định sang nhà Thanh, xin đặt tên nước là Nam Việt. Vua nhà Thanh không chịu vì tên ấy dễ lẫn với tên cũ của vùng đất khác. Hai bên đi đến tên Việt Nam. Năm 1804, tên nước mới được công bố.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua sai các quan soạn một bộ luật chung cho cả nước. Họ tham khảo luật thời Hồng Đức và luật nhà Thanh. Bộ Hoàng Việt luật lệ, thường gọi là Luật Gia Long, có 398 điều. Luật bảo vệ quyền của nhà vua và trật tự xã hội lúc ấy.",
+          "refs": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để chọn người làm quan, năm 1807 vua mở khoa thi Hương đầu tiên của triều mình. Thi Hương là kì thi tổ chức theo từng vùng.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biển đảo và người nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua cho lập lại đội Hoàng Sa và đội Bắc Hải. Hai đội nằm trong quân đội, làm nhiệm vụ trên quần đảo Hoàng Sa và Trường Sa. Năm 1805, ông cũng cho khởi công Kinh thành Huế.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Con trai được lập làm Thái tử là Hoàng tử Cảnh, nhưng ông này mất sớm năm 1801. Sau đó Hoàng tử Nguyễn Phúc Đảm được chọn. Đầu năm 1820, Gia Long qua đời và Đảm lên ngôi, tức vua Minh Mạng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bài 16, tr. 71–75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 1 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ với nhà Thanh, tr. 435 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=53"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, chương I, tr. 41 và 79 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=80"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Khai mạc triển lãm \"Kinh thành Huế - Dấu xưa còn lại\", đoạn về việc xây Kinh thành · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/74435/khai-mac-trien-lam-kinh-thanh-hue-dau-xua-con-lai.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 330. Hồ sơ proposals/bai-doc/330-vua-gia-long.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

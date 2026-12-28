@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 116,
+  "title": "Từ Đông Hán đến nhà Lương",
+  "kind": "Giai đoạn",
+  "intro": "Cuộc nổi dậy của Hai Bà Trưng thất bại vào năm 43. Từ đó đến khi Lý Bí lập nước Vạn Xuân năm 544 là khoảng năm trăm năm. Trong thời gian dài ấy, người Việt sống ra sao dưới ách đô hộ?",
+  "sections": [
+    {
+      "title": "Bộ máy cai trị đổi khác",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các triều đại phương Bắc lần lượt nắm vùng đất này: Đông Hán, rồi Ngô, Tấn, Tống, Tề và Lương. Đông Hán sai tướng Mã Viện sắp đặt lại việc cai trị. Ông bỏ chức Lạc tướng, là chức của các thủ lĩnh người Việt truyền từ cha sang con. Một số huyện lớn bị chia nhỏ để dễ quản lý dân.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đứng đầu châu là Thứ sử, đứng đầu quận là Thái thú. Sách giáo khoa cho biết từ cấp huyện trở lên, các chức vụ đều do người Hán nắm. Ở làng xã, hào trưởng người Việt, tức những người có thế lực tại địa phương, vẫn giữ vai trò. Chính quyền đô hộ đắp thành lớn, như thành Luy Lâu ở Bắc Ninh ngày nay, và đóng quân để giữ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gánh nặng đè lên người dân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quan cai trị lấy ruộng của người Việt để lập ấp trại riêng, rồi bắt dân làm lụng trên đó. Họ nắm riêng việc buôn bán sắt và muối. Dân còn phải nộp vải vóc, hương liệu và của quý để chở về phương Bắc.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ cũng muốn biến người Việt thành người Hán. Người Hán được đưa sang ở lẫn với dân ta. Người Việt bị buộc theo phong tục và luật pháp của người Hán. Đến thời Lương, thuế má nặng tới mức có người phải bán vợ đợ con để nộp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống vẫn đổi thay",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúa nước vẫn là cây trồng chính. Người dân đắp đê, làm thủy lợi và rèn công cụ tốt hơn trước. Dân ta còn biết thêm nghề làm giấy và nghề làm thủy tinh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong nhà và trong làng, người Việt vẫn nói tiếng mẹ đẻ và thờ cúng tổ tiên. Tục ăn trầu, nhuộm răng đen, làm bánh chưng được truyền từ đời này sang đời khác. Người Việt cũng học thêm điều mới. Chữ Hán được tiếp nhận, nhiều lễ tết được sửa lại cho hợp nếp sống của mình.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những lần vùng lên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người dân không chịu yên. Cuối thế kỉ II, dân huyện Tượng Lâm ở phía nam nổi dậy dưới sự lãnh đạo của Khu Liên rồi lập nước Lâm Ấp. Năm 248, Bà Triệu khởi nghĩa ở Thanh Hóa chống nhà Ngô. Cuộc khởi nghĩa bị đàn áp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 542, Lý Bí nổi dậy chống nhà Lương. Hai năm sau, ông xưng là Lý Nam Đế và đặt tên nước là Vạn Xuân.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, tr. 65–69; bài 16, tr. 72–75; bài 17, tr. 78–79; bài 19, tr. 87 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 232–233, 278–279; chương VIII, tr. 454 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=234"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 116. Theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, đối chiếu Viện Sử học. Bà Triệu và Lý Bí có bài riêng nên chỉ nhắc ngắn. Hồ sơ proposals/bai-doc/116-tu-dong-han-den-nha-luong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

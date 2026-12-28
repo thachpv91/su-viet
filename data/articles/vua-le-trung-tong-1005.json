@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 86,
+  "title": "Lê Trung Tông",
+  "kind": "Vua",
+  "intro": "Lê Long Việt làm vua đúng ba ngày. Ông bị sát hại trong cuộc tranh ngôi giữa các con Lê Đại Hành.",
+  "sections": [
+    {
+      "title": "Người được chọn nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Long Việt sinh năm 983, là con thứ ba của Lê Đại Hành. Vua cha từng muốn chọn người con thứ năm là Long Đĩnh, nhưng các quan can rằng bỏ anh lập em là trái lễ. Năm 1004, Long Việt được lập làm thái tử.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 3 năm 1005, vua cha mất. Các hoàng tử đem quân tranh nhau, suốt tám tháng nước không có chủ. Người anh là Đông Thành Vương thua chạy, rồi mất ở cửa biển.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba ngày trên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Long Việt ngồi trên ngai mới ba ngày, người em cùng mẹ là Long Đĩnh đã sát hại ông. Một sách dã sử được Ngô Sĩ Liên dẫn kể rằng Long Đĩnh sai bọn trộm đêm trèo tường vào cung. Các quan sợ, chạy trốn cả. Chỉ có Lý Công Uẩn ôm vua mà khóc.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Long Đĩnh lên thay, truy tặng anh tên thờ Trung Tông. Toàn thư nhận xét ông là người nhân hậu nhưng không biết làm vua, không đề phòng từ sớm.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 149 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=149"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Trung Tông, trang PDF 150 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=150"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 151 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=151"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 120 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=119"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 150–151 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=150"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 86. Liên quan các bài: le-hoan. Hồ sơ proposals/bai-doc/86-vua-le-trung-tong.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

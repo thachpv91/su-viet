@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 113,
+  "title": "Chính quyền Trưng Vương",
+  "kind": "Giai đoạn",
+  "intro": "Đuổi được Tô Định, Trưng Trắc làm vua ở Mê Linh. Chính quyền mới chỉ đứng được khoảng ba năm. Trong thời gian ấy, bà làm được gì và đã chống quân Hán ra sao?",
+  "sections": [
+    {
+      "title": "Những việc làm ở Mê Linh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trưng Vương đóng đô ở Mê Linh, nay thuộc Hà Nội. Một việc còn được ghi lại là bà tha thuế hai năm cho dân. Sách của Viện Sử học nói rõ đó là dân hai quận Giao Chỉ và Cửu Chân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngoài việc ấy, sử cũ hầu như không cho biết bà tổ chức đất nước thế nào. Có nhà nghiên cứu đoán rằng bộ máy cũ vẫn được giữ, chỉ thay người Việt vào trông coi. Đây mới là phỏng đoán.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mã Viện kéo sang",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Hán sai Mã Viện, một viên tướng già dạn trận mạc, chuẩn bị đánh. Nhiều quận phải đóng xe, đóng thuyền, sửa cầu đường và trữ lương. Năm 42, quân Hán men theo bờ biển tiến vào.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai Bà đem quân từ Mê Linh đến đánh ở Lãng Bạc, vùng đồi thuộc Bắc Ninh ngày nay. Trận đánh diễn ra ác liệt. Quân Hán đông hơn, vũ khí tốt hơn, nghĩa quân thua và phải lui. Sách của Viện Sử học cho rằng dốc sức đánh thẳng vào mũi quân mạnh nhất của địch là một sai lầm.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cấm Khê và những người đánh tiếp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quân Hai Bà lui về giữ Cấm Khê, còn Mã Viện đuổi theo. Vị trí Cấm Khê còn được xác định khác nhau, Viện Sử học nghiêng về vùng chân núi Ba Vì. Hai bên đánh nhau nhiều lần. Năm 43, nghĩa quân tan vỡ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư chép rằng năm đó hai chị em thua trận và mất.",
+          "refs": [
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc kháng chiến chưa dừng ngay. Một số tướng như Đô Dương đưa quân vào Cửu Chân đánh tiếp. Cuối năm 43, Mã Viện đem quân thủy bộ đuổi theo và đàn áp rất nặng nề.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau ba năm tự chủ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đánh xong, Mã Viện bỏ danh hiệu lạc tướng, đưa quan người Hán xuống nắm đến tận huyện, và chia nhỏ những huyện đông dân. Hàng trăm thủ lĩnh người Việt bị đày sang đất Hán.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Hán lại đô hộ nước ta. Dù vậy, nhân dân vẫn nhớ công Hai Bà và lập đền thờ ở nhiều nơi.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, tr. 65, và bài 16, tr. 71–72 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 223–233 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=225"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên) · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, kỷ Trưng Nữ Vương, trang PDF 46–47 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=47"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách kể không giống nhau. Theo truyền thuyết, Hai Bà hi sinh ở sông Hát, không để rơi vào tay giặc. Sử nhà Hán thì chép Hai Bà mất dưới tay quân Mã Viện.",
+      "refs": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 113, theo SGK Lịch sử và Địa lí 6 bản 2026, đối chiếu Viện Sử học, Bảo tàng Lịch sử Quốc gia và Đại Việt sử ký toàn thư. Liên kết các mốc 115, 1410. Chưa công khai."
+}

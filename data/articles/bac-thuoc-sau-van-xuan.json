@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 124,
+  "title": "Bắc thuộc sau Vạn Xuân",
+  "kind": "Giai đoạn",
+  "intro": "Năm 602, nước Vạn Xuân chấm dứt. Người Việt lại sống dưới quyền cai trị của phương Bắc, trước là nhà Tùy, sau là nhà Đường. Ba trăm năm sau, một hào trưởng người Việt mới giành lại được quyền tự cai quản.",
+  "sections": [
+    {
+      "title": "Một bộ máy cai trị chặt hơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Tùy giữ vùng đất này không lâu. Năm 618, nhà Đường lên thay và dần sắp đặt lại mọi việc. Năm 679, họ lập An Nam đô hộ phủ, cơ quan đứng đầu việc cai trị nước ta. Tên gọi An Nam có từ đó. Đô hộ là viên quan đứng đầu phủ. Trụ sở đặt ở Tống Bình, thuộc Hà Nội ngày nay.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đất nước bị chia thành các châu, dưới châu là huyện. Nhà Đường còn đưa bộ máy xuống thấp hơn, chia huyện thành hương và xã. Ở miền núi, họ lập các châu ki mi, nghĩa là ràng buộc lỏng lẻo. Thủ lĩnh địa phương vẫn đứng đầu nhưng phải nộp cống. Ở những nơi quan trọng, quân đội đồn trú đóng giữ.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thuế nặng và của quý chở đi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người dân phải nộp thuế ruộng, chịu lao dịch, tức đi làm không công cho quan, và nộp thêm vải lụa tính theo hộ. Muối và sắt bị chính quyền đô hộ giữ chặt. Hằng năm các châu còn phải cống ngà voi, đồi mồi, trầm hương, vàng bạc. Nhiều viên đô hộ tự ý tăng thuế để vơ vét.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người Hán còn muốn đồng hóa người Việt, tức làm cho người Việt giống người Hán. Nhưng trong làng xã, người dân vẫn nói tiếng mẹ đẻ, thờ cúng tổ tiên, giữ tục ăn trầu, làm bánh chưng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhiều lần nổi dậy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 687, đô hộ Lưu Diên Hựu bắt người Lý, một nhóm cư dân trong vùng, nộp thuế gấp đôi lệ cũ. Lý Tự Tiên đứng ra chống lại và bị giết. Người của ông là Đinh Kiến đem quân vây phủ thành rồi giết Diên Hựu. Sau đó quân Đường kéo sang dẹp.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu thế kỉ VIII, Mai Thúc Loan khởi nghĩa ở Hoan Châu, vùng Nghệ An và Hà Tĩnh. Cuối thế kỉ ấy, Phùng Hưng nổi dậy ở Đường Lâm và chiếm được Tống Bình. Năm 819, Dương Thanh, một thủ lĩnh người Việt đang làm quan cho nhà Đường, đem quân đánh úp phủ thành và giết đô hộ Lý Tượng Cổ. Quan đô hộ mới chia rẽ được lực lượng của ông rồi đàn áp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhà Đường yếu đi, họ Khúc đứng lên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 863, quân Nam Chiếu, một nước ở phía tây nam Trung Quốc, đánh mạnh, nhà Đường phải bỏ An Nam. Cao Biền được cử sang, đánh lui Nam Chiếu và cho đắp lại thành lũy. Nhà Đường giữ lại được đất nhưng không còn vững. Từ năm 868 đến năm 905, họ phải thay tới bảy người đứng đầu nơi này.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 905, Khúc Thừa Dụ, hào trưởng đất Hồng Châu, giành lấy quyền cai quản. Hào trưởng là người có thế lực trong một vùng. Ông tự xưng Tiết độ sứ, chức quan của nhà Đường, nhưng người nắm quyền giờ đã là người Việt.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X (tái bản 2017), chương VI, tr. 346–384 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=353"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, 16, 17, 18, tr. 65–81 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, năm 687, trang PDF 90 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=90"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 124 theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Liên kết các mốc Mai Thúc Loan, Phùng Hưng, Từ họ Khúc đến Ngô Quyền. Hồ sơ proposals/bai-doc/124-bac-thuoc-sau-van-xuan.md. Chưa công khai."
+}

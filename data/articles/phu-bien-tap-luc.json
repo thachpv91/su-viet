@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 183,
+  "title": "Phủ biên tạp lục",
+  "kind": "Văn hóa",
+  "intro": "Năm 1776, nhà bác học Lê Quý Đôn được cử vào làm quan ở Thuận Hóa. Đó là vùng đất mà triều đình Lê – Trịnh vừa lấy được từ tay chúa Nguyễn. Đến nơi, ông ghi chép lại những gì tìm hiểu được, thành một bộ sách.",
+  "sections": [
+    {
+      "title": "Người viết sách",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Quý Đôn sinh năm 1726, quê ở làng Diên Hà, vùng Thái Bình cũ. Năm 1752 ông đỗ Bảng nhãn, một bậc đỗ rất cao trong kì thi Đình, và đứng đầu khoa thi ấy. Ông viết nhiều sách về sử, địa lí và văn chương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1776, ông giữ chức Hiệp trấn, cùng quản hai xứ Thuận Hóa và Quảng Nam.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sáu quyển, nhiều loại việc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bộ sách gồm 6 quyển. Quyển đầu kể lịch sử khai phá Thuận Quảng và chép tên các phủ, huyện, xã. Các quyển tiếp theo nói về núi sông, thành lũy, đường sá, bến đò, rồi ruộng đất, quân đội, các loại thuế. Hai quyển cuối viết về nhân tài, thơ văn, sản vật và phong tục.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách tả cả đồng ruộng Gia Định. Ông chép rằng từ cửa biển vào phải đi nhiều ngày giữa đồng bằng phẳng, lúa gạo dồi dào, kênh rạch chằng chịt, người đi buôn thường mang theo xuồng nhỏ.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ghi chép về Hoàng Sa và Trường Sa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Quý Đôn cho biết ngoài khơi phủ Quảng Ngãi có đảo mà sách gọi là Đại Trường Sa, và chúa Nguyễn lập đội Hoàng Sa ra đó làm việc. Đội có 70 người, lấy từ xã An Vĩnh. Tháng 2 hằng năm họ nhận lệnh đi, mang lương đủ 6 tháng, chèo 5 thuyền câu nhỏ. Họ thu nhặt hàng từ tàu bị đắm và đánh bắt hải sản, đến tháng 8 về nộp tại Phú Xuân.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách còn chép về đội Bắc Hải, được phái xuống vùng biển phía nam, gồm cả khu vực Côn Lôn và các đảo ở Hà Tiên.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày nay, đây là một trong những tư liệu quan trọng cho thấy chính quyền chúa Nguyễn đã tổ chức khai thác và quản lí hai quần đảo Hoàng Sa, Trường Sa từ sớm. Sách sử của triều Nguyễn cũng chép về đội Hoàng Sa.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, chương XII, tr. 558, 582–583 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=94"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà bác học Lê Quý Ðôn (1726 -1784) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/19442/nha-bac-hoc-le-quy-djon-1726-1784.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, chương III, tr. 152–153, 160–163 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=161"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 6, tr. 29–30 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 183 theo SGK Lịch sử và Địa lí 8, bài 6, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/183-phu-bien-tap-luc.md. Chưa công khai."
+}

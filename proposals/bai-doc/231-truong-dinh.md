@@ -1,0 +1,21 @@
+# Trương Định · ID 231
+
+Bản ghi ghi năm 1862, bài kể cả đời hoạt động. Bài đọc: [truong-dinh.json](../../data/articles/truong-dinh.json), tra ngày 28/12/2026. Số trang là số in trên sách, liên kết `#page` là trang của tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 231, quê, năm sinh, khai hoang, quản cơ | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) | Sinh 1820 ở Quảng Ngãi, lập ấp ở Gò Công | [SGK Lịch sử và Địa lí 8, tr. 79](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637) (1820–1864); [Viện Sử học tập 6, tr. 126](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=127) (Phó quản cơ) | Tiểu sử đầu đời chỉ có Bảo tàng. Tập 6 trích sử cũ gọi là phó quản cơ |
+| 231, 1859–1861, rút về Gò Công, Nguyễn Đình Chiểu làm quân sư | [Viện Sử học tập 6, tr. 125](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=126) | Nêu nơi đóng quân, phát triển lực lượng | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) | Việc Nguyễn Đình Chiểu làm quân sư chỉ theo tập 6 |
+| 231, không bãi binh, được suy tôn | [SGK Lịch sử và Địa lí 8, tr. 79](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637) | Bình Tây Đại Nguyên soái | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html), [Viện Sử học tập 6, tr. 127](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=128), [Viện Sử học tập 6, tr. 130](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=131) |  |
+| 231, thư dụ, câu trả lời | [Viện Sử học tập 6, tr. 127](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=128), [Viện Sử học tập 6, tr. 128](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=129) | Phan Thanh Giản và Bonard gửi thư | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) (dụ nhiều lần) | Triều đình đổi ông đi An Giang hay Phú Yên: các sách ghi khác, bài ghi "tỉnh khác" |
+| 231, 16/12/1862, đồn lũy | [Viện Sử học tập 6, tr. 128](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=129), [Viện Sử học tập 6, tr. 129](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=130) | Đánh đồng loạt | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) |  |
+| 231, Tân Hòa, 28/2/1863 | [Viện Sử học tập 6, tr. 129](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=130) | Chống giữ ba ngày | [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) |  |
+| 231, 20/8/1864, tự sát; Trương Quyền | [Viện Sử học tập 6, tr. 130](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=131), [Viện Sử học tập 6, tr. 131](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=132) | Huỳnh Công Tấn dẫn đường | [SGK Lịch sử và Địa lí 8, tr. 79](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [BTLSQG, Trương Định](https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html) |  |
+
+**Kết luận. Đủ căn cứ để trình duyệt.** Các mốc chính khớp giữa SGK, Viện Sử học và Bảo tàng.
+
+
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa so trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): so với tập 6 tr. 125–131, bài Bảo tàng và SGK 8 tr. 79; thêm nguồn s2 cho đoạn năm sinh, quê, quản cơ.

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 306,
+  "title": "Mạc Đăng Doanh",
+  "kind": "Vua",
+  "intro": "Đêm không còn trộm cướp, trâu bò thả ngoài đồng không cần lùa về. Sử cũ chép như vậy về mấy năm dưới thời Mạc Đăng Doanh, một ông vua mà chính sử nhà Lê vẫn coi là kẻ cướp ngôi.",
+  "sections": [
+    {
+      "title": "Lên ngôi giữa lúc chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mạc Đăng Doanh là con trưởng của Mạc Đăng Dung. Đầu năm 1530, cha truyền ngôi cho ông, còn mình làm Thái thượng hoàng. Ông đặt niên hiệu là Đại Chính.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay năm đó, Lê Ý, một cháu ngoại nhà Lê, nổi quân ở Thanh Hóa. Vua mới đích thân đem quân vào đánh và thua lớn. Đến cuối năm, tướng Mạc Quốc Trinh đánh úp, bắt được Lê Ý. Sau đó những người theo nhà Lê vẫn còn tụ họp ở bên Lào quanh Nguyễn Kim.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mấy năm yên ổn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1532, triều Mạc ra lệnh cấm mang giáo mác, dao nhọn đi ngoài đường. Theo Toàn thư, từ đó người đi buôn chỉ cần đi tay không. Người đi đường không nhặt của rơi, nhà không phải đóng cổng, mấy năm liền được mùa.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đăng Doanh cũng chăm lo việc học. Năm 1536 ông cho sửa trường Quốc Tử Giám, năm sau đến nhà Thái học làm lễ tế Khổng Tử. Khoa thi năm 1535 lấy đỗ Trạng nguyên Nguyễn Bỉnh Khiêm.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mối lo từ phương Bắc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Minh lấy cớ nhà Mạc cướp ngôi để bàn việc đem quân sang. Nghe tin, Đăng Doanh cho sửa đồn trại, tập thủy quân và mời các tướng già đến bàn. Phía bắc bị đe dọa, phía nam lại có quân nhà Lê, hai cha con cuối cùng chọn cách xin hàng.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mạc Đăng Doanh mất năm 1540, trước cả cha mình. Con trưởng của ông là Mạc Phúc Hải lên nối ngôi.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 422, 423, 426, 480, 496, 497 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=82"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1191, 1192, 1193 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1191"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Mạc: Được mùa thi cử (bài đăng lại), đoạn về khoa thi năm 1535 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/6367/nha-mac-djuoc-mua-thi-cu.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 306. Hồ sơ proposals/bai-doc/306-vua-mac-dang-doanh.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

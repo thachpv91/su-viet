@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 39,
+  "title": "Trần Thuận Tông",
+  "kind": "Vua",
+  "intro": "Vua Trần Thuận Tông là con út của Thượng hoàng Nghệ Tông. Đầu năm 1389, vua lấy con gái lớn của Lê Quý Ly làm hoàng hậu. Sử cũ nói vua chỉ ngồi giữ ngôi, còn việc nước ở trong tay người khác.",
+  "sections": [
+    {
+      "title": "Giặc ngoài, loạn trong",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1389, Phạm Sư Ôn nổi dậy, đánh vào Thăng Long và ở đó ba ngày. Hai vua phải lánh sang Bắc Giang.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1390, tướng Trần Khát Chân đón đánh quân Chiêm Thành ở Hải Triều. Nhờ một người Chiêm chạy sang chỉ thuyền của vua Chiêm, quân ta bắn trúng và giết được Chế Bồng Nga.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quyền về tay Quý Ly",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1394, Nghệ Tông mất, Quý Ly làm phụ chính, tức người giúp vua cai trị. Nhiều việc đổi mới được ban ra: in tiền giấy năm 1396, đặt học quan ở các châu huyện và hạn chế ruộng tư năm 1397.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm 1397, Quý Ly ép vua dời đô vào Thanh Hóa. Tháng 3 âm lịch năm 1398, vua bị ép nhường ngôi cho con mới lên ba rồi đi tu theo Đạo giáo. Năm 1399, ông bị sát hại theo lệnh của Quý Ly.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 11. Trần Thuận Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VIII, các năm 1388–1399, trang PDF 570–591 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=570"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, mục 1–2, tr. 74–75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, mục I, tr. 562 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=59"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 39. Hồ sơ proposals/bai-doc/39-vua-tran-thuan-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

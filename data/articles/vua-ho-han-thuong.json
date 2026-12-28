@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 304,
+  "title": "Hồ Hán Thương",
+  "kind": "Vua",
+  "intro": "Hồ Hán Thương là con thứ của Hồ Quý Ly và là cháu ngoại vua Trần Minh Tông. Ông nhận ngôi từ cha, nhưng cha vẫn làm Thượng hoàng và quyết mọi việc.",
+  "sections": [
+    {
+      "title": "Nắm dân số, sửa phép nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1401, triều đình sai làm sổ hộ tịch cả nước, ghi mọi người từ hai tuổi trở lên. Mục đích là có nhiều lính để phòng giặc phương Bắc. Cũng năm đó, nhà Hồ giới hạn số gia nô mỗi người được có, người thừa ra phải nộp lại và được trả tiền.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1402, đường từ thành Tây Đô đến Hóa Châu được sửa đắp, dọc đường có trạm chuyển thư, gọi là đường thiên lý.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng năm 1402, quân Hồ đánh Chiêm Thành. Vua Chiêm xin dâng đất Chiêm Động và bị ép dâng thêm Cổ Lũy để quân Hồ rút. Nhà Hồ chia đất ấy làm bốn châu Thăng, Hoa, Tư, Nghĩa.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Minh lấy cớ họ Hồ cướp ngôi nhà Trần để đem quân sang cuối năm 1406. Đầu năm 1407, thành Đa Bang và Đông Đô thất thủ. Đến tháng 6 năm 1407, cuộc kháng chiến thất bại, cha con Hồ Quý Ly bị quân Minh bắt.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XV. Nhà Hồ (1400-1407), mục 2 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VIII, các năm 1401–1402, trang PDF 596–599 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=596"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, mục 1–3, tr. 74–76 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, về đất Thăng Hoa, tr. 29–30 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=30"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 304. Hồ sơ proposals/bai-doc/304-vua-ho-han-thuong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

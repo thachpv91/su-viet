@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 54,
+  "title": "Trần Nhân Tông lên Yên Tử",
+  "kind": "Văn hóa",
+  "intro": "Tháng 8 năm 1299 theo âm lịch, Thượng hoàng Trần Nhân Tông rời phủ Thiên Trường lên núi Yên Tử, thuộc Quảng Ninh ngày nay, để tu khổ hạnh. Người từng làm vua và hai lần cùng quân dân đánh thắng quân Nguyên nay chọn đời sống của một nhà tu.",
+  "sections": [
+    {
+      "title": "Mến đạo Phật từ nhỏ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách Tam tổ thực lục của nhà chùa kể rằng khi còn trẻ, ông từng vượt thành ban đêm, định lên Yên Tử. Vua cha cho người đi tìm, ông đành quay về. Ông được Tuệ Trung Thượng Sĩ, anh của mẹ ông và rất giỏi Thiền, chỉ dạy. Thiền là một dòng tu của đạo Phật, chú trọng lắng tâm suy ngẫm.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1293, ông nhường ngôi cho con. Trước khi lên Yên Tử, ông đã có lần xuất gia, tức rời nhà đi tu, ở cung Vũ Lâm rồi lại trở về.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trúc Lâm đại sĩ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trên núi, ông tu ở ngọn Tử Tiêu và lấy hiệu là Trúc Lâm đại sĩ. Ông lập ra Thiền phái Trúc Lâm Yên Tử và trở thành vị tổ thứ nhất. Sau khi ông mất, hai thiền sư Pháp Loa và Huyền Quang nối tiếp. Người đời gọi ba vị là Trúc Lâm Tam Tổ.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông còn viết sách và thơ về đạo Thiền. Bài Cư trần lạc đạo phú của ông viết bằng chữ Nôm, chữ người Việt đặt ra để ghi tiếng nói của mình. Tên bài có ý sống giữa đời mà vẫn vui với đạo. Nhờ nhà chùa khắc in và truyền lại, ta còn đọc được đến nay.",
+          "refs": [
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đi tu mà vẫn đi nhiều nơi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà tu ấy không ngồi yên một chỗ. Năm 1301, ông đi vân du, nghĩa là đi khắp các nơi, và sang cả Chiêm Thành. Trong chuyến này, ông hứa gả công chúa Huyền Trân cho vua Chiêm là Chế Mân.",
+          "refs": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngày cuối trên núi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 11 năm 1308 theo âm lịch, ông mất ở am Ngọa Vân trên núi Yên Tử. Am là ngôi nhà nhỏ để tu hành. Sử cũ kể rằng trước đó ông còn xuống núi thăm chị đang ốm nặng, rồi trở lại dặn dò Pháp Loa. Ngày nay Yên Tử vẫn gắn với tên ông và dòng Thiền Trúc Lâm.",
+          "refs": [
+            "s5",
+            "s8"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, tr. 549–550 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=46"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1293, trang PDF 410 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=410"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, các năm 1295 và 1299, trang PDF 426–431 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=426"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 13, tr. 65–66 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1308, trang PDF 449 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=449"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, tr. 580 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=77"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1301, trang PDF 441 (lời hứa nhắc lại ở trang 446) · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=441"
+    },
+    {
+      "id": "s8",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, tr. 596–597 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=94"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 54 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 13, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Liên quan mốc 92. Hồ sơ proposals/bai-doc/54-tran-nhan-tong-len-yen-tu.md. Chưa công khai."
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 65,
+  "title": "Lý Thánh Tông",
+  "kind": "Vua",
+  "intro": "Một ngày đông rét đậm năm 1055, vua Lý Thánh Tông nghĩ đến những người đang bị giam trong ngục. Ông mặc áo lông, sưởi than mà còn lạnh, nên sai phát chăn chiếu và cho họ ăn ngày hai bữa.",
+  "sections": [
+    {
+      "title": "Ông vua thương người tù",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thái tử Nhật Tôn lên ngôi năm 1054, khi vua cha qua đời. Ngay thời ông, nước đổi tên thành Đại Việt. Năm 1064, khi đang xử kiện, vua chỉ vào công chúa Động Thiên đứng cạnh và nói rằng ông thương dân cũng như thương con. Ông lệnh giảm nhẹ hình phạt cho người phạm tội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1067, vua còn định lương hằng năm bằng tiền và lúa cho một số viên chức coi việc hình ngục, để họ sống đủ mà giữ mình trong sạch.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cũng chú ý việc cày cấy. Ông xuống chiếu khuyên dân làm ruộng, và gặp năm đại hạn thì phát thóc, tiền, lụa trong kho cho người nghèo.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh Chiêm Thành, dựng Văn Miếu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1069, vua tự đem quân đánh Chiêm Thành và bắt được vua Chiêm là Chế Củ. Để được thả về, Chế Củ xin chuộc tội bằng đất của ba châu là Địa Lý, Ma Linh, Bố Chính. Sử cũ còn kể trong lúc vua đi xa, nguyên phi Ỷ Lan ở nhà giúp việc trị nước rất giỏi, lòng dân yên ổn.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1070, vua cho dựng Văn Miếu, nơi thờ Khổng Tử và các bậc hiền của Nho học. Thái tử đến học tại đó.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xây tháp lớn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua rất quý đạo Phật. Ông cho đúc chuông lớn và xây tháp Báo Thiên cao mười hai tầng ở kinh thành. Toàn thư khen ông là vua tốt, thương dân, trọng nghề nông. Sách cũng chê việc xây tháp và cung điện làm dân mệt, tốn của.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua mất đầu năm 1072. Thái tử Càn Đức mới bảy tuổi theo cách tính tuổi của sử cũ lên nối ngôi.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 11, tr. 53 và 57 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, Lý Thánh Tông, trang PDF 221–227 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=224"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VI, tr. 219–220 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=27"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 65. Văn Miếu đã có mốc riêng nên chỉ nhắc ngắn. Hồ sơ proposals/bai-doc/65-vua-ly-thanh-tong.md lưu căn cứ. Chưa công khai."
+}

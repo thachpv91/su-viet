@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 309,
+  "title": "Mạc Mậu Hợp",
+  "kind": "Vua",
+  "intro": "Lên ngôi khi còn phải có người bế ra coi chầu, Mạc Mậu Hợp làm vua ba mươi năm. Ông là vị vua cuối cùng của nhà Mạc giữ được Thăng Long.",
+  "sections": [
+    {
+      "title": "Dựa vào ông chú",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mậu Hợp nối ngôi cha đầu năm 1562. Vì vua còn nhỏ, triều đình cử Mạc Đôn Nhượng làm phụ chính, tức người giúp vua nhỏ trị nước. Ông chú của vua là Mạc Kính Điển giữ quân đội. Sau năm 1570, họ Trịnh trong triều Lê lục đục, quân Mạc liên tiếp đánh vào Thanh Hóa, Nghệ An. Nhà cửa, ruộng đồng ở đó bị tàn phá nặng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1580, Mạc Kính Điển mất. Mùa thu năm sau, quân Mạc thua một trận lớn ở Thanh Hóa. Từ đó thế mạnh chuyển dần sang nhà Lê.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đắp lũy giữ kinh thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mậu Hợp cho sửa thành Thăng Long rồi đắp thêm nhiều lớp lũy bao ngoài, đào hào, trồng tre. Dân các xứ phải nung gạch, chở gỗ, làm việc rất vất vả. Ông vẫn cho người sang cống nhà Minh, mong được chỗ dựa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1592, Trịnh Tùng đem đại quân ra bắc. Mậu Hợp tự cầm quân nghênh chiến và thua. Ít lâu sau Thăng Long thất thủ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kết cục",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử sách cho rằng lúc này vua ngày càng ăn chơi phóng túng, chính sự đổ nát. Tướng thủy quân Bùi Văn Khuê quay sang chống lại ông và xin theo nhà Lê. Cuối năm ấy quân Lê đánh ra lần nữa, Mậu Hợp bỏ kinh thành chạy trốn.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1593, ông bị bắt trong một ngôi chùa ở huyện Phượng Nhỡn, bị đưa về Thăng Long và xử tử. Con cháu họ Mạc còn đánh tiếp, sau giữ đất Cao Bằng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 430 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=90"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 512, 514, 518, 519, 520, 522, 524, 525, 527, 528, 529, 598 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=12"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1232 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1232"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 309. Hồ sơ proposals/bai-doc/309-vua-mac-mau-hop.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

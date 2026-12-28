@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 307,
+  "title": "Mạc Phúc Hải",
+  "kind": "Vua",
+  "intro": "Năm 1542, một ông vua nhà Mạc đi lên cửa ải phía bắc để nhận lịch và ấn của nhà Minh. Đó là Mạc Phúc Hải, cháu nội Mạc Đăng Dung.",
+  "sections": [
+    {
+      "title": "Nối ngôi và quan hệ với nhà Minh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cha mất năm 1540, Phúc Hải lên nối ngôi khi ông nội còn sống. Ông nội mất năm 1541. Tháng 3 năm sau, Phúc Hải lên ải Nam Quan nhận một nghìn bản lịch cùng ấn bạc. Cuối năm ấy, nhà Minh phong ông làm Đô thống sứ.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ đó, nhà Mạc theo lệ ba năm một lần đưa lễ cống sang nhà Minh. Việc đi lại giữa hai bên tạm ổn định.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất đất phía nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong khi ấy, quân nhà Lê ngày càng mạnh. Năm 1543, vua Lê lấy lại thành Tây Đô ở Thanh Hóa, tướng giữ thành của nhà Mạc ra hàng. Năm 1545, nhân lúc Nguyễn Kim mất, Phúc Hải sai quân đánh vào nhưng bị Trịnh Kiểm đánh tan.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phúc Hải mất năm 1546. Con trưởng là Mạc Phúc Nguyên lên ngôi khi còn nhỏ, và triều Mạc lập tức sinh tranh chấp.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 426, 427, 428, 500 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=86"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 502 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=2"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1219, 1221 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1219"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 307. Hồ sơ proposals/bai-doc/307-vua-mac-phuc-hai.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

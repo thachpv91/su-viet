@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 63,
+  "title": "Lý Thái Tổ",
+  "kind": "Vua",
+  "intro": "Cuối năm 1009, vua Lê Long Đĩnh qua đời, con còn nhỏ. Sư Vạn Hạnh cùng nhiều người trong triều đưa một vị tướng chỉ huy quân bảo vệ vua lên ngôi. Người đó là Lý Công Uẩn.",
+  "sections": [
+    {
+      "title": "Từ chú bé ở chùa đến ngôi vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lý Công Uẩn quê ở châu Cổ Pháp, nay thuộc Bắc Ninh. Lên ba tuổi, ông được nhà sư Lý Khánh Văn nhận làm con nuôi, sau đó học với sư Vạn Hạnh. Lớn lên, ông vào làm quan ở kinh đô Hoa Lư và lên đến chức chỉ huy cấm quân, đội quân canh giữ nhà vua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc ấy nhiều người đã chán ghét vua Lê Long Đĩnh, ông vua mà sử cũ chép là tàn ác. Lý Công Uẩn lại được tiếng là khoan hòa và đang nắm binh quyền. Triều đại nhà Lý bắt đầu từ đó.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những việc đầu tiên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1010, vua đặt niên hiệu là Thuận Thiên và dời đô từ Hoa Lư về Đại La, rồi đổi tên thành Thăng Long. Cũng trong năm đó, ông tha thuế cho dân trong ba năm. Những người già yếu, mồ côi, góa chồng còn nợ thuế cũ đều được xóa nợ.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau này vua còn nhiều lần giảm và tha thuế ruộng. Với vùng núi xa, ông gả con gái cho tù trưởng, tức thủ lĩnh địa phương, để giữ họ gắn bó với triều đình.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua rất quý đạo Phật. Ông cho dựng chùa, đúc chuông và cử sứ sang nhà Tống xin bộ kinh Phật lớn gọi là Tam tạng. Khi vùng biên hay địa phương có loạn, ông thường sai các con cầm quân đi dẹp. Năm 1020, thái tử Phật Mã đem quân đánh Chiêm Thành ở trại Bố Chính.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sử đời sau nhìn lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1028, vua mất. Sử thần Ngô Sĩ Liên khen ông có lòng nhân, thương dân, dời đô giúp nước yên ổn và biết tính việc như một bậc đế vương. Ông cũng chê nhà vua quá ham đạo Phật, đạo Lão.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 11, tr. 52–54 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV, tr. 147–151 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=146"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương V, tr. 231 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=39"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển II, Lý Thái Tổ, trang PDF 173–184 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=175"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 63. Liên kết mốc dời đô, Chiếu dời đô và nhà Lý, chỉ nhắc một câu. Hồ sơ proposals/bai-doc/63-vua-ly-thai-to.md lưu căn cứ. Chưa công khai."
+}

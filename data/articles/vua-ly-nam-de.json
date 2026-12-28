@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 122,
+  "title": "Lý Nam Đế",
+  "kind": "Vua",
+  "intro": "Ở những vùng có đền thờ Lý Nam Đế, dân kiêng gọi tên quả bí, chỉ gọi là quả bầu. Họ tránh nhắc đến tên húy của ông, Lý Bí.",
+  "sections": [
+    {
+      "title": "Người bỏ quan về quê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lý Bí, còn được gọi là Lý Bôn, là một hào trưởng, tức người có thế lực ở địa phương. Theo thư tịch Việt Nam, tổ tiên ông từ phương Bắc sang từ thời Tây Hán. Ông giỏi cả văn lẫn võ, từng làm quan cho nhà Lương rồi bỏ về.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, ông quê ở vùng nay là phường Vạn Xuân, tỉnh Thái Nguyên. Phần đông nhà khoa học cũng nghiêng về vùng này.",
+          "refs": [
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Một bản thần tích, tức sự tích vị thần do làng lưu giữ, kể rằng ông mồ côi từ nhỏ. Sau đó ông được một nhà sư nuôi dạy ở chùa làng Giang Xá.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm vua nước Vạn Xuân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 544, Lý Bí lên ngôi và đặt tên nước là Vạn Xuân. Viện Sử học coi ông là người Việt đầu tiên xưng đế. Triều đình mới còn đơn sơ, chia hai ban văn, võ. Ông giao tướng Lý Phục Man giữ vùng biên giới.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm sau quân Lương sang. Sau nhiều trận thua, vua lui vào động Khuất Lão, giao quân cho Triệu Quang Phục. Ông mất ở đó năm 548.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu thắc mắc vì sao vua có trong tay 5 vạn quân mà vẫn mất nước, rồi cho rằng ông không may gặp Trần Bá Tiên là tướng giỏi. Ngô Sĩ Liên thì coi việc ông dấy binh trừ bạo là thuận đạo trời.",
+          "refs": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đền thờ ở hai miền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở phường Tiên Phong, tỉnh Thái Nguyên, có đền Mục thờ ông, là di tích lịch sử quốc gia và được tu bổ xong năm 2024. Ở Giang Xá, Hà Nội, nơi tương truyền ông lớn lên, dân cũng thờ ông.",
+          "refs": [
+            "s8",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quanh vùng hồ Điển Triệt, nơi quân Vạn Xuân từng đóng, bốn thôn của xã Tứ Yên cũ còn đền thờ.",
+          "refs": [
+            "s9"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 280, chính văn và chú thích · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=282"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 281 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=283"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 74 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 287 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=289"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 289 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=291"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Ngoại kỷ, trang PDF 75–76 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=75"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · lời bàn của Lê Văn Hưu và Ngô Sĩ Liên, trang PDF 76 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=76"
+    },
+    {
+      "id": "s8",
+      "label": "Báo Nhân Dân · Tri ân Hoàng đế Lý Nam Đế, người lập nước Vạn Xuân · tra 28/12/2026",
+      "url": "https://nhandan.vn/tri-an-hoang-de-ly-nam-de-nguoi-lap-nuoc-van-xuan-post842717.html"
+    },
+    {
+      "id": "s9",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 289 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=291"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Sử cũ ghi quê ông ở Thái Bình.",
+      "refs": [
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 122. Liên quan các bài: khoi-nghia-ly-bi, van-xuan. Hồ sơ proposals/bai-doc/122-vua-ly-nam-de.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

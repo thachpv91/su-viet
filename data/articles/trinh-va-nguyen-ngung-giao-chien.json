@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 180,
+  "title": "Trịnh và Nguyễn ngừng giao chiến",
+  "kind": "Sự kiện",
+  "intro": "Mùa đông năm 1672, dưới chân lũy Trấn Ninh, quân Trịnh leo lên đông như kiến. Trên lũy, quân Nguyễn bắn xuống và chĩa mác đâm. Đó là lần đánh lớn cuối cùng của cuộc chiến đã kéo dài 45 năm.",
+  "sections": [
+    {
+      "title": "Sau mười năm, quân Trịnh lại vào",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hai họ Trịnh, Nguyễn đánh nhau từ năm 1627. Lần thứ sáu kết thúc năm 1662. Suốt mười năm sau, họ Trịnh bận đối phó với tàn quân nhà Mạc ở Cao Bằng. Đến tháng 6 âm lịch năm 1672, chúa Trịnh Tạc đưa vua Lê đi đánh phương nam, giao Trịnh Căn thống lĩnh đại quân.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 8 nhuận, quân Trịnh đến châu Bố Chính, vùng bên sông Gianh. Trịnh Căn ra lời dụ kêu gọi dân Thuận Hóa, Quảng Nam theo về triều đình. Phía bên kia, chúa Nguyễn là Nguyễn Phúc Tần, thường gọi chúa Hiền, cử con thứ tư là Hiệp làm Nguyên soái. Chúa còn tự dẫn quân ra tiếp ứng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giằng co ở lũy Trấn Ninh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm, tướng Trịnh là Lê Thì Hiến đánh gấp vào lũy Trấn Ninh. Quân Trịnh san hào, áp sát chân lũy, thả diều giấy mang lửa để đốt. Trong một ngày, lũy mấy lần gần vỡ. Có người xin bỏ lũy lui về sau, nhưng Hiệp không nghe.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tướng Nguyễn Hữu Dật đem quân đến cứu khi lũy đã sạt một đoạn dài. Ông cho đốt đuốc trong đêm, dựng ván và lấy sọt tre đựng đất đắp lại. Sáng hôm sau, quân Trịnh tiến đến thì lũy đã đứng vững. Nhiều ngày đánh tiếp, người chết và bị thương của cả hai bên rất nhiều.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rút quân và lấy sông Gianh làm giới tuyến",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến tháng 12 âm lịch, họ Trịnh cho rút quân vì đất ẩm thấp, trời rét, quân lính khó ở lâu. Sách của Viện Sử học còn cho biết Trịnh Căn bị ốm nặng. Họ Trịnh để tướng ở lại Nghệ An giữ vùng Bố Chính.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ đó hai bên thôi đánh. Sông Gianh, nay thuộc tỉnh Quảng Trị, thành ranh giới giữa Đàng Ngoài và Đàng Trong. Đất nước vẫn do hai chính quyền cai quản cho đến khi phong trào Tây Sơn lật đổ cả hai vào cuối thế kỉ 18.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Trịnh đông hơn nhưng phải đánh xa, chở lương khó, lại hay ốm đau. Quân Nguyễn đánh trên đất mình và có hệ thống lũy kiên cố. Vì thế không bên nào thôn tính được bên kia. Dân chúng phải chịu nhiều đau khổ, mất mát.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, tr. 59–64 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=60"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, năm 1672, trang PDF 1431–1433 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1431"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 5 và bài 8, tr. 26–27, 40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 180 theo Viện Sử học, đối chiếu Đại Việt sử ký toàn thư và SGK Lịch sử và Địa lí 8. Liên kết mốc 178. Hồ sơ proposals/bai-doc/180-trinh-va-nguyen-ngung-giao-chien.md. Chưa công khai."
+}

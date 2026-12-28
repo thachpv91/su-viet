@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 320,
+  "title": "Lê Hy Tông",
+  "kind": "Vua",
+  "intro": "Vua Lê Thần Tông mất khi một người vợ trong cung đang mang thai. Đứa con ra đời sau đó được nuôi trong phủ chúa, rồi trở thành vua Lê Hy Tông.",
+  "sections": [
+    {
+      "title": "Người con sinh sau khi cha mất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Hợp, sinh năm 1663. Trước khi mất, vua cha dặn chúa Trịnh trông nom đứa con chưa chào đời. Lên 9 tuổi, cậu vào sống ở phủ chúa. Vua anh là Lê Gia Tông mất, cuối năm 1675 chúa Trịnh Tạc đích thân đưa cậu lên điện làm vua. Năm 1682, Trịnh Căn nối quyền chúa. Cả hai đời chúa đều nắm việc lớn thay vua.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Việc làm trong 30 năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua dùng hai niên hiệu là Vĩnh Trị và Chính Hòa. Khi ông mới lên ngôi, triều đình ra chỉ dụ quy định lại phần việc của sáu bộ, tức sáu cơ quan lo quan lại, ruộng đất và thuế, lễ nghi và thi cử, quân sự, hình pháp, xây dựng.",
+          "refs": [
+            "b",
+            "d"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1678, thể lệ thi Hương được định lại gồm 16 điều. Đây là kỳ thi ở các trấn, học trò phải qua trước khi thi cao hơn. Năm 1697, bộ Đại Việt sử ký toàn thư được khắc in. Bộ sử này chép từ thời Hồng Bàng đến năm 1675 và còn được đọc đến nay.",
+          "refs": [
+            "e",
+            "f"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhường ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1705, vua nhường ngôi cho con trưởng là Duy Đường rồi làm Thái thượng hoàng. Ông mất năm 1716. Bản tóm lược lịch sử trên trang Quê Hương viết rằng ông dựa vào chúa Trịnh để giữ cơ nghiệp và được người đời khen là vị vua hàng đầu thời Lê Trung Hưng.",
+          "refs": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 10 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1440, 1441 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1440"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590, 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 78 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=79"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 516 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=28"
+    },
+    {
+      "id": "f",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 581 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=93"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 320. Hồ sơ proposals/bai-doc/320-vua-le-hy-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

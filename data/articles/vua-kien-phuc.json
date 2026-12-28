@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 334,
+  "title": "Kiến Phúc",
+  "kind": "Vua",
+  "intro": "Cuối năm 1883, một cậu bé mới khoảng 14, 15 tuổi được đưa lên ngai vàng ở Huế. Đó là vua Kiến Phúc, con nuôi của vua Tự Đức.",
+  "sections": [
+    {
+      "title": "Lên ngôi giữa lúc rối ren",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Tự Đức mất năm 1883. Chỉ trong mấy tháng, Dục Đức bị phế, rồi Hiệp Hoà cũng mất ngôi và mất mạng. Ngày 2 tháng 12 năm ấy, triều đình đưa Ưng Đăng lên làm vua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua còn nhỏ. Mọi việc nằm trong tay hai đại thần phụ chính là Tôn Thất Thuyết và Nguyễn Văn Tường. Phụ chính là người giúp vua trông coi việc nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hiệp ước năm 1884",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 6 tháng 6 năm 1884, triều đình Huế kí với Pháp Hiệp ước Pa-tơ-nốt. Hiệp ước buộc nước ta nhận sự bảo hộ của Pháp. Từ đó Pháp thay mặt triều đình trong mọi việc giao thiệp với nước ngoài.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở ngôi được hơn tám tháng, Kiến Phúc lâm bệnh và qua đời ngày 31 tháng 7 năm 1884. Em ông là Ưng Lịch lên nối ngôi, tức vua Hàm Nghi.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương IV, tr. 223–224 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=1"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương III, tr. 217 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=218"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 334. Hồ sơ proposals/bai-doc/334-vua-kien-phuc.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

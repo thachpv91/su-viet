@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 311,
+  "title": "Lê Trung Tông",
+  "kind": "Vua",
+  "intro": "Lê Trung Tông tên là Huyên, con trưởng của Lê Trang Tông. Ông làm vua tám năm và qua đời khi mới ngoài hai mươi tuổi.",
+  "sections": [
+    {
+      "title": "Vua ở Thanh Hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông lên ngôi năm 1548. Việc quân lúc này do Trịnh Kiểm nắm. Triều đình đóng ở Thanh Hóa và đang mạnh dần. Năm 1554, vua mở chế khoa, một kỳ thi đặc biệt để tìm người tài.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong thời ông, nhiều tướng của nhà Mạc, đứng đầu là Lê Bá Ly, đem quân vào theo. Năm 1551, vua xuống chiếu cho Trịnh Kiểm tiến ra bắc, có lúc chiếm được Thăng Long. Năm 1555, quân Lê lại đánh tan một đạo quân Mạc kéo vào Thanh Hóa.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngôi vua không người nối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trung Tông mất đầu năm 1556 mà không có con. Trịnh Kiểm cùng các đại thần phải đi tìm người trong họ nhà vua. Họ đón Lê Duy Bang, cháu nhiều đời của Lê Trừ, anh vua Lê Thái Tổ, về lập làm vua.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 484 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=144"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 504, 505, 506 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=4"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1221, 1222, 1224, 1225, 1226 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1221"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 311. Hồ sơ proposals/bai-doc/311-vua-le-trung-tong.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

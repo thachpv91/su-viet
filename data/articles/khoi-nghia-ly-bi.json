@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 120,
+  "title": "Khởi nghĩa Lý Bí",
+  "kind": "Sự kiện",
+  "intro": "Tinh Thiều học giỏi, văn hay, sang tận kinh đô nhà Lương để xin làm quan. Vì dòng họ ông trước đó không ai làm quan to, ông chỉ được cho một chức coi cổng thành. Ông bỏ về quê, cùng Lý Bí bàn việc khởi nghĩa.",
+  "sections": [
+    {
+      "title": "Vì sao người Giao Châu nổi dậy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Lương cử Tiêu Tư, một người trong họ vua, làm Thứ sử Giao Châu. Ông ta cai trị hà khắc và tham lam, đặt ra hàng trăm thứ thuế. Nhiều người khổ đến mức phải bán vợ con. Cả người tài cũng bị coi thường nếu không sinh trong dòng họ quyền quý.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lý Bí là hào trưởng, tức người có thế lực ở địa phương. Sách giáo khoa cho biết quê ông thuộc Thái Nguyên ngày nay. Ông giỏi cả văn lẫn võ, từng làm Giám quân, chức trông coi việc quân, ở Đức Châu cho nhà Lương. Bất bình với chính quyền, ông bỏ quan về quê, chiêu mộ người cùng chí hướng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba tháng làm chủ Long Biên",
+      "mapId": 120,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hào kiệt nhiều châu đã liên kết với Lý Bí. Cha con Triệu Túc, Triệu Quang Phục ở Chu Diên đem quân đến sớm. Trong hàng ngũ còn có Tinh Thiều và tướng Phạm Tu.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 542, khởi nghĩa bùng nổ. Chưa đầy ba tháng, nghĩa quân chiếm được Long Biên, nơi đặt bộ máy đô hộ, nay thuộc Bắc Ninh. Tiêu Tư sợ hãi, sai người đem của đút lót cho Lý Bí rồi bỏ chạy.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Lương không chịu mất Giao Châu. Ngay trong năm 542, họ đem quân sang đánh nhưng thất bại. Cuối năm, vua Lương lại sai Tôn Quýnh và Lư Tử Hùng đi đánh. Sử cũ chép quân đến Hợp Phố thì mười phần chết sáu, bảy, phải tan rã.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc ấy ở phía nam, vua Lâm Ấp đem quân đánh lên. Năm 543, Phạm Tu được cử vào đánh tan đội quân này ở Cửu Đức, vùng đất phía nam Giao Châu.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lý Nam Đế và nước Vạn Xuân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 544, Lý Bí lên ngôi hoàng đế, người đời gọi là Lý Nam Đế. Ông đặt tên nước là Vạn Xuân, mong đất nước bền đến muôn đời. Ông bỏ niên hiệu của nhà Lương, tức tên gọi dùng để tính năm, và đặt niên hiệu riêng là Thiên Đức.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình mới đóng ở vùng cửa sông Tô Lịch thuộc Hà Nội ngày nay, có hai ban văn và võ. Cuộc khởi nghĩa đã thắng, nhưng chỉ một năm sau, quân Lương lại kéo sang.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 74–75 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 279–288 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=281"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân, toàn bài · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, kỷ nhà Tiền Lý, các năm 541–544, trang PDF 73–74 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=73"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bảo tàng Lịch sử Quốc gia kể Lý Bí đón đánh ở Hợp Phố và ghi năm 543. Có sách nói quân Lương tự tan vì bệnh tật và bất đồng.",
+      "refs": [
+        "s3",
+        "s2",
+        "s4"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 120. Theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học, Bảo tàng Lịch sử Quốc gia và Toàn thư. Giai đoạn sau năm 544 để ở mốc 121 và 123. Hồ sơ proposals/bai-doc/120-khoi-nghia-ly-bi.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

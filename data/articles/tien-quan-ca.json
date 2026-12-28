@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 250,
+  "title": "Tiến quân ca",
+  "kind": "Nghệ thuật",
+  "intro": "Mùa đông năm 1944, một chàng trai 21 tuổi ngồi viết nhạc trên căn gác nhỏ ở Hà Nội. Ông được giao làm một bài hát cho những người lính cách mạng. Bài hát ấy về sau trở thành Quốc ca. Tác giả là nhạc sĩ Văn Cao.",
+  "sections": [
+    {
+      "title": "Một bài hát theo yêu cầu của cách mạng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi ấy nước ta còn dưới ách Pháp và Nhật. Văn Cao gặp cán bộ Việt Minh Vũ Quý ở ga Hàng Cỏ. Ông Vũ Quý khuyên chàng nhạc sĩ tham gia cách mạng và giao cho việc đầu tiên là viết một bài hát cổ vũ quân cách mạng.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nơi ông viết là căn gác ở số 171 phố Mông-gơ-răng, nay là 45 phố Nguyễn Thượng Hiền. Đó là một hành khúc, tức bài nhạc có nhịp đi mạnh mẽ, để đoàn người vừa bước vừa hát. Văn Cao đặt tên là Tiến quân ca.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In bí mật trên đá",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 11 năm 1944, bài hát được in lần đầu trên báo Độc Lập, một tờ báo cách mạng. Thợ in không chép được nốt nhạc. Vì vậy Văn Cao tự tay viết bài hát lên bản đá dùng để in.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng trong thời gian đó, văn nghệ sĩ yêu nước dùng thơ, nhạc để động viên người dân đi theo Việt Minh. Văn Cao là một trong những nhạc sĩ ấy.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Tân Trào đến Ba Đình",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 8 năm 1945, Đại hội Quốc dân họp ở Tân Trào. Đại hội chọn cờ đỏ sao vàng làm quốc kì và Tiến quân ca làm quốc ca cho nước Việt Nam độc lập.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiều 17 tháng 8, bài hát vang lên trong cuộc mít tinh trước Nhà hát Lớn Hà Nội. Ngày 19 tháng 8, cuộc mít tinh giành chính quyền cũng mở đầu bằng bài hát này. Ngày 2 tháng 9, ban nhạc Giải phóng quân cử Tiến quân ca tại quảng trường Ba Đình trong lễ Tuyên ngôn Độc lập.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1946, Hiến pháp đầu tiên ghi nhận Tiến quân ca là Quốc ca của nước Việt Nam Dân chủ Cộng hòa. Năm 2016, gia đình nhạc sĩ hiến tặng bài hát cho Nhà nước và nhân dân.",
+          "refs": [
+            "s1",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · “Tiến quân ca” - bài ca của nhân dân Việt Nam · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/74120/tien-quan-ca-bai-ca-cua-nhan-dan-viet-nam.html"
+    },
+    {
+      "id": "s2",
+      "label": "Báo Nhân Dân · Nhạc sĩ Văn Cao và Tiến quân ca · tra 28/12/2026",
+      "url": "https://nhandan.vn/chinhtri/nhac-si-van-cao-va-tien-quan-ca-240312"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 663 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=66"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 695, 701 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=98"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia · Bản nhạc “Tiến quân ca” · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/28351/ban-nhac-tien-quan-ca.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 250. Theo Bảo tàng Lịch sử Quốc gia, Báo Nhân Dân và Viện Sử học. Không đăng lời bài hát. Hồ sơ proposals/bai-doc/250-tien-quan-ca.md lưu căn cứ. Chưa công khai."
+}

@@ -1,0 +1,24 @@
+# Phong trào dân chủ 1936–1939 · ID 246
+
+Bản ghi hiện có mới có phần tóm tắt. Đề xuất thêm bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [phong-trao-dan-chu-1936-1939.json](../../data/articles/phong-trao-dan-chu-1936-1939.json), tra ngày 28/12/2026. Viện Sử học là *Lịch sử Việt Nam*, tập 9, số trang là số in trên sách.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 246, cảnh mở đầu, bến Nhà Rồng 1/1/1937 | [Viện Sử học, tr. 421](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=36) | Đám đông, khẩu hiệu | [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Số người lệch: báo cáo an ninh hơn 1 vạn, báo Nhành lúa gần 2 vạn. Bài ghi “hàng nghìn” |
+| 246, bối cảnh Mặt trận Nhân dân Pháp | [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Đại hội VII Quốc tế Cộng sản, chính phủ 1936 | [Viện Sử học, tr. 390](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=5) |  |
+| 246, Hội nghị 7/1936, tên mặt trận | [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Nhiệm vụ trước mắt | [Viện Sử học, tr. 390](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=5) | Sách Viện Sử học ghi đổi tên tại hội nghị tháng 3/1938 |
+| 246, Đông Dương Đại hội, Nguyễn An Ninh | [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Bị bắt tháng 9, thả tháng 11/1936 | [Viện Sử học, tr. 397](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=12), [Viện Sử học, tr. 398](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=13), [Viện Sử học, tr. 405](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=20) |  |
+| 246, Gô-đa, Brê-vi-ê, bãi công | [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Mít tinh, đưa dân nguyện | [Viện Sử học, tr. 421](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=36), [Viện Sử học, tr. 422](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=37), [Viện Sử học, tr. 431](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=46) |  |
+| 246, mít tinh 1/5/1938, 25 000 người | [Viện Sử học, tr. 463](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=78) | Số người, thành phần | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/vi/Articles/3097/14191/ngay-1-5-trong-qua-trinh-djau-tranh-cach-mang-viet-nam.html), [SGK Lịch sử và Địa lí 9, tr. 32](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Bảo tàng và Viện Sử học lệch về cuộc mít tinh ở Sài Gòn cùng ngày; bài không nêu |
+| 246, tranh cử, báo chí | [SGK Lịch sử và Địa lí 9, tr. 33](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Tên báo, các cuộc bầu cử | [Viện Sử học, tr. 483](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=98) | Viện Sử học ghi 15 ghế ở Bắc Kì; bài ghi “nhiều ghế” |
+| 246, Hội Truyền bá chữ quốc ngữ | [Viện Sử học, tr. 479](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=94) | Lập năm 1938, lớp miễn phí | [Viện Sử học, tr. 663](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=66) | Mốc ngoài SGK, hai chỗ cùng một công trình |
+| 246, kết thúc, ý nghĩa | [SGK Lịch sử và Địa lí 9, tr. 33](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301) | Chấm dứt 9/1939, nhượng bộ, diễn tập | [Viện Sử học, tr. 489](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=104) |  |
+
+**Kết luận. Đủ căn cứ để trình duyệt.** Diễn biến chính khớp giữa SGK và Viện Sử học.
+
+Bản ghi để `start` và `end` cùng là 1936, trong khi tên mốc là 1936–1939. Nên xem lại năm kết thúc. Nguồn Bảo tàng “Cách mạng Tháng Tám” của bản ghi chưa dùng.
+
+AI đã soạn bài và đối chiếu từng nhận định. SGK và sách Viện Sử học đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): đã so với SGK 9 tr. 32–33, Viện Sử học tập 9 tr. 390, 405–408, 420–422, 431, 463–464, 479, 483, 489, bài BTLSQG ngày 1/5; sửa người phát động Đông Dương Đại hội là Đảng theo SGK, câu "nông dân bãi công", cách viết số. Chưa đọc lại tr. 395–404, 409–411.
+Duyệt sau soát (28/12/2026, AI): đã so với SGK 9 tr. 32–33 và tập 9 tr. 421, 463, 479, 483, 489, khớp.

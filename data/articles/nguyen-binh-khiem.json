@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 175,
+  "title": "Nguyễn Bỉnh Khiêm",
+  "kind": "Nhân vật",
+  "intro": "Hơn bốn mươi tuổi ông mới đi thi, rồi đỗ Trạng nguyên. Làm quan vài năm, ông lại về quê dựng một chiếc am để dạy học và làm thơ.",
+  "sections": [
+    {
+      "title": "Đỗ đạt muộn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Bỉnh Khiêm sinh năm 1491 ở làng Trung Am, nay thuộc Hải Phòng. Thầy của ông là Bảng nhãn Lương Đắc Bằng. Ông học rộng, hiểu sâu Kinh Dịch, nhưng thời cuối Lê rối ren nên bỏ qua nhiều khoa thi.",
+          "refs": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến đời Mạc, mọi việc tạm yên, người thân khuyên ông ra giúp nước. Năm 1535, ông đi thi và đỗ Trạng nguyên. Ông làm tới Tả thị lang bộ Lại, kiêm Đông các đại học sĩ.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dâng sớ rồi về quê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở triều được tám năm, ông dâng sớ xin giết mười tám người lộng quyền. Con rể ông là Phạm Dao cũng cậy thế làm càn. Ông lấy cớ đau ốm để thôi việc.",
+          "refs": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về làng, ông dựng am Bạch Vân, lấy hiệu là Bạch Vân cư sĩ, mở trường dạy học. Học trò có nhiều người nổi tiếng như Phùng Khắc Khoan, Lương Hữu Khánh, Nguyễn Dữ. Vua Mạc vẫn sai người đến hỏi việc lớn và phong ông tước Trình quốc công. Vì thế người đời gọi ông là Trạng Trình.",
+          "refs": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lúc rảnh, ông thả thuyền ra biển Đồ Sơn xem đánh cá, hoặc chống gậy đi thăm núi và chùa. Tuy sống nhàn hơn bốn mươi năm, ông vẫn lo cho đời và gửi nỗi lo ấy vào thơ.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhà thơ lo đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông để lại rất nhiều thơ chữ Hán và chữ Nôm, trong đó có Bạch Vân am thi tập và Bạch Vân quốc ngữ thi tập. Thơ ông yêu cuộc sống gần gũi thiên nhiên, chê thói đời bạc bẽo và ghét chiến tranh. Một bài thơ tả cảnh ruộng đồng bỏ không vì binh lửa nối nhau.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông mất năm 1585, thọ 95 tuổi.",
+          "refs": [
+            "s3",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những câu chuyện tương truyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người xưa còn kể ông biết trước mọi việc. Chuyện hay được nhắc là Nguyễn Hoàng cho người đến hỏi đường thoát thân. Ông nhìn đàn kiến bò trên hòn non bộ rồi đáp bằng câu chữ Hán “Hoành Sơn nhất đái, vạn đại dung thân”. Ý câu là dựa vào một dải núi ngang thì yên thân được lâu dài. Đây là chuyện tương truyền. Nhiều nhà nghiên cứu cho là người đời sau đặt ra.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 475, 476 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=135"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 597, 598, 599 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=97"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Nguyễn - lịch sử thăng trầm của một dòng họ, kỳ 1 (bài đăng lại từ báo Tuổi Trẻ) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65046/nha-nguyen-lich-su-thang-tram-cua-mot-dong-ho-ky-1.html"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Mạc: Được mùa thi cử (bài đăng lại), đoạn về khoa thi năm 1535 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/6367/nha-mac-djuoc-mua-thi-cu.html"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia · Những ông trạng tài ba thời Mạc (1) (bài đăng lại), đoạn về Nguyễn Bỉnh Khiêm · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14623/nhung-ong-trang-tai-ba-thoi-mac-1.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 175. Hồ sơ proposals/bai-doc/175-nguyen-binh-khiem.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

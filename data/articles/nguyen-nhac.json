@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 184,
+  "title": "Nguyễn Nhạc",
+  "kind": "Nhân vật",
+  "intro": "Theo sử cũ, muốn chiếm thành Quy Nhơn, Nguyễn Nhạc tự ngồi vào cũi để người của mình giải nộp cho quan giữ thành. Đêm xuống, ông phá cũi, mở cửa thành cho nghĩa quân. Người bày mưu ấy về sau trở thành vị vua đầu tiên của nhà Tây Sơn.",
+  "sections": [
+    {
+      "title": "Người đứng đầu nghĩa quân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Nhạc là anh cả trong ba anh em Tây Sơn. Ông từng buôn trầu, hay qua lại miền núi và quen thân với người Ba Na. Ông cũng làm chức thu thuế ở địa phương.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi khởi nghĩa nổ ra năm 1771, ông là người chủ xướng và giữ quyền chỉ huy cao nhất. Nguyễn Huệ lúc ấy nhận lệnh của anh. Chuyện ngồi cũi lấy thành được sách Cương mục của triều Nguyễn chép lại.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1774, quân Trịnh chiếm Phú Xuân ở phía bắc, còn quân chúa Nguyễn đánh từ phía nam. Nguyễn Nhạc tạm hòa với quân Trịnh để dồn sức đánh họ Nguyễn. Đến năm 1777, chính quyền chúa Nguyễn bị lật đổ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lên ngôi ở thành Hoàng Đế",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1776, Nguyễn Nhạc xưng là Tây Sơn vương. Ông cho sửa đắp thành Chà Bàn, kinh đô cũ của người Chăm, giữa đồng bằng Bình Định.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1778, ông lên ngôi hoàng đế, đặt niên hiệu Thái Đức. Tòa thành được đổi tên là thành Hoàng Đế, nay thuộc tỉnh Gia Lai. Thành có ba vòng tường, vòng ngoài đắp bằng đất và mở năm cửa. Khi ấy vua Lê vẫn còn ở Thăng Long.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm chia rẽ cuối đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1786, Nguyễn Huệ đem quân ra Bắc. Nguyễn Nhạc lo em mình không còn nghe lệnh nên đích thân ra Thăng Long đón về. Sau đó ba anh em chia đất. Nguyễn Nhạc giữ vùng từ Quảng Nam trở vào, đóng ở Quy Nhơn. Nguyễn Huệ làm Bắc Bình vương ở phía bắc, Nguyễn Lữ coi Gia Định.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1787, hai anh em đem quân đánh nhau, Nguyễn Nhạc bị vây trong thành. Những năm sau, Nguyễn Ánh lấy lại Gia Định rồi lấn dần ra. Vùng đất của Nguyễn Nhạc ngày một thu hẹp.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1793, quân Nguyễn Ánh vây Quy Nhơn, ông phải cầu cứu Phú Xuân. Lúc đó Quang Trung đã mất. Quân cứu viện giải được vây nhưng tướng cầm quân lại chiếm luôn thành và thu của cải. Nguyễn Nhạc tức giận, phát bệnh rồi qua đời.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 36–37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, IX và X, tr. 331–375, 391–398, 475 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=7"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thành Hoàng Đế - Kinh đô vương triều Tây Sơn · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12506/thanh-hoang-dje-kinh-djo-vuong-trieu-tay-son.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vài nét về khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 184, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/184-nguyen-nhac.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

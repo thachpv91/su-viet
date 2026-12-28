@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 310,
+  "title": "Lê Trang Tông",
+  "kind": "Vua",
+  "intro": "Đầu năm 1533, một lễ lên ngôi diễn ra ở tận bên nước Lào. Người được tôn làm vua là Lê Ninh, con của vua Lê Chiêu Tông, nhà vua đã bị Mạc Đăng Dung sát hại.",
+  "sections": [
+    {
+      "title": "Lên ngôi nơi đất khách",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi nhà Mạc cướp ngôi, Lê Ninh phải lánh đi. Quan võ Nguyễn Kim cho người tìm con cháu nhà Lê, đón ông sang Ai Lao và lập làm vua. Đó là Lê Trang Tông, đặt niên hiệu Nguyên Hòa. Vua giao việc quân cho Nguyễn Kim và dựa vào sự giúp đỡ của vua Ai Lao về lương thực, khí giới.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua mới còn sai Trịnh Duy Liêu vượt biển sang nhà Minh, nhờ đem quân đánh nhà Mạc. Việc ấy góp thêm cớ để nhà Minh gây sức ép ở biên giới.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trở về Thanh Hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người theo vua đông dần. Con rể Nguyễn Kim là Trịnh Kiểm được cử cầm quân. Năm 1542, quân Lê tiến đánh Thanh Hóa, Nghệ An. Năm 1543, vua về lấy lại thành Tây Đô.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1545, Nguyễn Kim mất. Quyền cầm quân chuyển sang Trịnh Kiểm. Năm sau, Trịnh Kiểm cho dựng cung điện ở Vạn Lại, Thanh Hóa, để vua ở và đặt quan lại như một triều đình.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trang Tông mất đầu năm 1548, con trưởng là Huyên nối ngôi. Toàn thư khen ông biết dùng tướng giỏi, đặt nền móng cho việc dựng lại nhà Lê.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 408, 415, 499, 500 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=75"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 501 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=1"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1194, 1214, 1218, 1219, 1221 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1194"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách chép Nguyễn Kim bị một tướng Mạc ra hàng đầu độc.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 310. Hồ sơ proposals/bai-doc/310-vua-le-trang-tong.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

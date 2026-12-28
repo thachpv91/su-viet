@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 235,
+  "title": "Khai thác thuộc địa lần thứ nhất",
+  "kind": "Sự kiện",
+  "intro": "Năm 1902, cầu Long Biên bắc qua sông Hồng ở Hà Nội được làm xong. Đó là một trong nhiều công trình người Pháp xây sau khi đã cơ bản dập tắt các cuộc kháng chiến vũ trang. Đường mới, cầu mới giúp ai, và ai phải trả tiền?",
+  "sections": [
+    {
+      "title": "Một chương trình bắt đầu từ năm 1897",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến năm 1896, quân Pháp cơ bản đã dập tắt các cuộc nổi dậy lớn. Tháng 2 năm 1897, Pôn Đu-me sang làm Toàn quyền Đông Dương, tức người Pháp đứng đầu cả bộ máy cai trị ở đây. Ông vạch một chương trình gồm 7 điểm: tổ chức lại chính quyền, đặt hệ thống thuế mới, làm đường sá, bến cảng và khai thác của cải thuộc địa để đem lợi về cho nước Pháp. Đợt khai thác lần thứ nhất kéo dài từ năm 1897 đến năm 1914.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Việt Nam bị chia làm ba kì là Bắc Kì, Trung Kì và Nam Kì, mỗi kì theo một chế độ cai trị khác nhau.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đường sắt, mỏ than và đồn điền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Pháp mở đường sắt, đường bộ, đường thủy và cảng biển. Tuyến Hà Nội đi Hải Phòng dài 102 km, xong năm 1902. Tuyến Hà Nội đi Lào Cai xong năm 1906. Ở miền Trung và miền Nam, đường ray được đặt từng đoạn. Đến trước Chiến tranh thế giới thứ nhất, đường bộ đã xây được khoảng 20 000 km. Nhờ những con đường này, hàng hóa và tài nguyên đi ra cảng nhanh hơn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mỏ được đào ngày càng nhiều. Riêng than, năm 1897 khai thác được hơn 200 nghìn tấn, đến năm 1913 là khoảng 500 nghìn tấn. Nhiều ruộng đất bị chiếm hoặc cấp gần như cho không cho chủ đồn điền để trồng lúa và cây công nghiệp. Người Pháp cũng lập một số nhà máy như xi măng, điện nước, xay gạo. Họ không định biến Đông Dương thành xứ công nghiệp mạnh có thể cạnh tranh với nước Pháp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thuế đè lên người dân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tiền làm công trình lấy từ các khoản vay và ngân sách. Cuối cùng, người dân thuộc địa phải đóng thuế để trả. Chính quyền đặt nhiều thứ thuế mới. Muối là thứ nhà nào cũng cần, nhưng nhà nước thực dân giữ độc quyền, mua của người làm muối với giá rẻ mạt rồi bán ra đắt gấp nhiều lần.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xã hội đổi khác",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đô thị lớn lên ở cả ba miền. Một số trường học, cơ sở văn hóa và y tế kiểu mới xuất hiện, chủ yếu để đào tạo người giúp việc cho bộ máy thống trị. Trong xã hội có thêm học sinh, sinh viên, và số công nhân tăng nhanh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phần đông người Việt vẫn là nông dân nghèo. Kinh tế phát triển chậm và ngày càng phụ thuộc vào nước Pháp. Trong hoàn cảnh ấy, đầu thế kỉ XX, các sĩ phu như Phan Bội Châu và Phan Châu Trinh bắt đầu đi tìm lối cứu nước mới.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 88–90 · tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7 (1897–1918), 2017 · tr. 26–27, 81–83, 91–93, 99, 102, 134 · tra ngày 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-151.pdf#page=26"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Quá trình hình thành và vai trò của hệ thống đường thuộc địa Đông Dương thời Pháp thuộc · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/69513/qua-trinh-hinh-thanh-va-vai-tro-cua-he-thong-duong-thuoc-dia-dong-duong-thoi-phap-thuoc.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời, bước ngoặt lịch sử của cách mạng Việt Nam · tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."
+}

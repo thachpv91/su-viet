@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 242,
+  "title": "Báo Thanh Niên",
+  "kind": "Văn hóa",
+  "intro": "Ngày 21 tháng 6 năm 1925, ở Quảng Châu (Trung Quốc), một tờ báo tiếng Việt ra số đầu tiên. Báo được in bằng tay trên giấy sáp, mỗi lần chỉ chừng một trăm tờ. Tên báo là Thanh Niên.",
+  "sections": [
+    {
+      "title": "Vì sao cần một tờ báo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1925, Nguyễn Ái Quốc lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu. Hội tập hợp những thanh niên yêu nước đang ở Trung Quốc và từ trong nước sang. Hội cần tuyên truyền đường lối, đào tạo hội viên và tập hợp người dân. Theo sáng kiến của ông, Hội ra tuần báo Thanh Niên, cơ quan của Hội.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo Viện Sử học, trước đó chưa tổ chức cách mạng nào ở Việt Nam có một tờ báo chính trị như vậy. Báo có mục đích nói rõ tôn chỉ của Hội, trình bày đường lối cách mạng và chủ nghĩa Mác – Lê-nin cho người đọc.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trong báo viết những gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Báo chỉ rõ người Việt phải chống thực dân Pháp. Báo giải thích vì sao không nên sợ kẻ thù ấy, vì người Việt Nam có thế mạnh của mình. Báo cũng phân tích chỗ yếu của những tổ chức yêu nước khác.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Báo cũng giúp người đọc hiểu rằng cách mạng muốn thắng phải chuẩn bị lâu dài, phải có tổ chức và một đảng cách mạng lãnh đạo. Năm 1929, báo phân tích sai lầm của Việt Nam Quốc dân đảng để người đọc rút ra bài học.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Quảng Châu về trong nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Một số lượng lớn báo được bí mật chuyển về Việt Nam, cả sang Xiêm (Thái Lan) và đến người Việt ở nam Trung Quốc. Ở trong nước, các cơ sở chép tay thêm nhiều bản rồi chuyền nhau đọc. Sở Mật thám Pháp cũng phải ghi nhận người đọc còn chép lại nhiều lần để tuyên truyền cho người khác.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến tháng 4 năm 1927, khi Nguyễn Ái Quốc rời Quảng Châu, báo đã ra 88 số. Các học trò của ông làm tiếp đến tháng 5 năm 1930. Tổng cộng có 208 số.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để nhớ số báo đầu tiên ấy, nước ta chọn 21 tháng 6 làm Ngày Báo chí cách mạng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 5 và 6, tr. 24, 27 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương VIII, tr. 477–483 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=479"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Báo chí cách mạng Việt Nam: cội nguồn, đặc trưng, trọng trách · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3091/48996/bao-chi-cach-mang-viet-nam-coi-nguon-djac-trung-trong-trach.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 242, theo sách giáo khoa Lịch sử và Địa lí 9, Viện Sử học tập 8 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 241, 243. Hồ sơ proposals/bai-doc/242-bao-thanh-nien.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 176,
+  "title": "Nguyễn Hoàng",
+  "kind": "Nhân vật",
+  "intro": "Tháng Mười năm 1558 âm lịch, một viên tướng nhận cờ lệnh vào giữ Thuận Hóa, vùng đất xa về phía nam. Ông đi để giữ đất cho vua Lê, và cũng để giữ mạng mình.",
+  "sections": [
+    {
+      "title": "Mối nguy từ người anh rể",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Hoàng sinh năm 1525, là con thứ của Nguyễn Kim. Lớn lên, ông cầm quân giúp nhà Lê và lập được nhiều công. Năm 1545 cha mất, quyền quân vào tay anh rể là Trịnh Kiểm. Anh trai ông là Nguyễn Uông bị Trịnh Kiểm sát hại.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyễn Hoàng lo đến lượt mình. Chị ông, bà Ngọc Bảo, là vợ Trịnh Kiểm. Ông nhờ chị nói giúp để được đi giữ đất Thuận Hóa. Trịnh Kiểm thấy đất ấy xa và hiểm, lòng người chưa yên, quân Mạc có thể theo đường biển đánh vào, nên tâu vua cho ông đi. Tương truyền trước đó ông đã cho người hỏi Nguyễn Bỉnh Khiêm.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dựng cơ sở ở Thuận Quảng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cùng đi có người đồng hương và quân thân tín ở Thanh Hóa. Ông đóng dinh ở Ái Tử, nay thuộc Quảng Trị. Vùng này khi đó mới yên, lòng người chưa thuận. Người theo ông cùng dân địa phương mở đất, lập thêm nhiều làng. Những năm Thanh Hóa, Nghệ An mất mùa, dân đói cũng kéo vào. Ông thu dùng người tài, thu thuế nhẹ, giữ quân lệnh nghiêm. Dân mến phục, gọi ông là chúa Tiên.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông cho đặt đồn ở các cửa biển để phòng quân Mạc. Năm 1570, ông được giao thêm xứ Quảng Nam. Năm 1572, tướng Mạc là Lập Bạo đem hàng chục chiến thuyền vào đánh. Nguyễn Hoàng dùng mưu trừ được Lập Bạo, đất Thuận Quảng lại yên. Thuyền buôn nước ngoài đến nhiều.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bề tôi nhà Lê, mầm mống Đàng Trong",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bấy giờ ông vẫn nộp thuế và góp lương cho triều đình. Năm 1593, ông đem quân ra bắc giúp đánh tàn quân nhà Mạc và bị giữ lại nhiều năm. Năm 1600, ông tìm được cớ đem quân về nam. Ông mất năm 1613.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Con cháu ông nối nhau cai quản phía nam, dần không còn lệ thuộc họ Trịnh. Vùng đất ấy về sau được gọi là Đàng Trong.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017 · tr. 25, 26, 27, 28, 34, 35, 36, 37, 38 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=26"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chúa Nguyễn Hoàng (1525-1613) người mở mang bờ cõi, các đoạn 1545-1572 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/19375/chua-nguyen-hoang-1525-1613-nguoi-mo-mang-bo-coi.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Nguyễn - lịch sử thăng trầm của một dòng họ, kỳ 1 (bài đăng lại từ báo Tuổi Trẻ) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65046/nha-nguyen-lich-su-thang-tram-cua-mot-dong-ho-ky-1.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 176. Hồ sơ proposals/bai-doc/176-nguyen-hoang.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

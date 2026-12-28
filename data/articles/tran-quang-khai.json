@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 93,
+  "title": "Trần Quang Khải",
+  "kind": "Nhân vật",
+  "intro": "Một lần, Trần Quốc Tuấn cởi áo Trần Quang Khải, lấy nước thơm tắm cho ông và đùa rằng được tắm cho Thượng tướng. Quang Khải đáp lại rằng được Quốc công tắm cho. Sử cũ kể hai người vốn không ưa nhau, từ đó mới thân hơn.",
+  "sections": [
+    {
+      "title": "Hoàng tử ham học",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Quang Khải sinh năm 1241, là con vua Trần Thái Tông và là em vua Trần Thánh Tông. Ông chăm học, thích làm thơ và biết tiếng nói của nhiều dân tộc, nhiều nước. Năm 1258, ông được phong làm Chiêu Minh Đại Vương. Năm 1266, ông đã trông coi vùng Nghệ An.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người tiếp sứ nhà Nguyên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vì hiểu nhiều thứ tiếng, ông thường được chọn để tiếp sứ nước ngoài. Năm 1278, sứ nhà Nguyên là Sài Thung sang, ra lời đòi hỏi ngang ngược. Trần Quang Khải giữ chức đứng đầu các quan, ra bờ sông Hồng đón và đưa sứ về nhà khách.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông còn làm thơ tiễn sứ. Lời thơ nhã nhặn nhưng không nhận việc vua Trần phải sang chầu vua Nguyên.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ mặt trận phía nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau hội nghị Bình Than, ông được cử làm Thượng tướng Thái sư. Đầu năm 1285, giặc đánh Đại Việt từ cả phía bắc lẫn phía nam. Ngày 5 tháng 3, vua sai Trần Quang Khải đem quân vào Nghệ An chặn cánh quân của Toa Đô.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Việc này rất khó. Toa Đô đã chiếm Nghệ An trước khi quân tiếp viện tới. Trần Kiện, một người trong họ nhà vua, đem quân đầu hàng rồi dẫn giặc đánh Quang Khải ở bến Phú Tân. Một số tướng ta hy sinh, ông phải lui quân.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vài tháng sau, ông cùng Trần Quốc Tuấn và Trần Nhật Duật đem quân ra bắc phản công. Trận thắng ở Chương Dương gắn liền với tên ông.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Võ tướng và nhà thơ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi theo vua về Thăng Long, ông làm bài thơ Tụng giá hoàn kinh sư, quen gọi là Phò giá về kinh. Ông có tập thơ Lạc Đạo, nay đã mất. Đời sau, Lê Quý Đôn chỉ sưu tầm được chín bài thơ của ông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trần Quang Khải mất ngày 3 tháng 7 âm lịch năm 1294. Sử cũ xếp ông và Trần Quốc Tuấn vào hàng đầu trong những người giúp vua, cả việc văn lẫn việc võ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chiêu Minh Vương Trần Quang Khải, các mục về ngoại giao, cầm quân và thơ · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1294, trang PDF 423–424 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=423"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 527–534 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=24"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 93 theo Bảo tàng Lịch sử Quốc gia, Toàn thư và Lịch sử Việt Nam tập 2. Diễn biến trận Chương Dương để ở ID 90, bài thơ để ở ID 98. Hồ sơ proposals/bai-doc/93-tran-quang-khai.md. Chưa công khai."
+}

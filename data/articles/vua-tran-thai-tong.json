@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 28,
+  "title": "Trần Thái Tông",
+  "kind": "Vua",
+  "intro": "Tháng 1 năm 1226, Lý Chiêu Hoàng nhường ngôi cho chồng là Trần Cảnh. Vị vua đầu tiên của nhà Trần khi ấy còn là một cậu bé. Bên cạnh vua là Trần Thủ Độ, người nắm nhiều quyền nhất trong triều.",
+  "sections": [
+    {
+      "title": "Những năm đầu nhiều sóng gió",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà mới lập, trong nước vẫn còn các thế lực cát cứ, tức là tự chiếm giữ một vùng riêng. Triều đình vừa đánh vừa dụ để thu phục. Đến năm 1229, Nguyễn Nộn, người làm chủ vùng Bắc Giang, ốm chết. Đất nước yên dần.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1237, vì hoàng hậu Chiêu Thánh chưa có con, Trần Thủ Độ ép vua lấy chị dâu đang mang thai, là vợ của Trần Liễu. Trần Liễu đem quân nổi loạn. Vua buồn chán, bỏ kinh thành lên núi Yên Tử. Thủ Độ dẫn các quan lên mời, vua mới chịu về. Vài tuần sau, Trần Liễu xin hàng và được vua che chở.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đặt phép nước, đắp đê, mở khoa thi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1230, triều đình xét lại luật lệ cũ và sửa hình luật, tức luật định tội. Năm 1248, vua lệnh cho các lộ đắp đê ngăn lũ từ đầu nguồn ra tới biển. Triều đình đặt thêm chức Hà đê sứ để trông coi. Đê đắp lấn vào ruộng của dân thì dân được trả tiền.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cũng chú ý chọn người tài qua thi cử. Từ khoa thi năm 1247, triều đình xếp riêng ba người đỗ cao nhất. Đứng đầu năm ấy là trạng nguyên Nguyễn Hiền. Người đỗ thứ nhì, gọi là bảng nhãn, là Lê Văn Hưu.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1251, vua tự viết một bài minh, tức lời răn, để dạy các hoàng tử về lòng trung, lòng hiếu, sự hòa nhã và khiêm cung.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ nước rồi nhường ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1257, quân Mông Cổ tràn sang. Vua cùng quân dân rút khỏi Thăng Long rồi phản công, buộc giặc phải rút về. Đầu năm 1258, vua nhường ngôi cho thái tử Hoảng và trở thành Thái thượng hoàng, tức vua cha, cùng con coi việc nước. Ông mất năm 1277.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 1. Trần Thái Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1230, 1247, 1248, trang PDF 335, 346–347 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=335"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, mục I và II, tr. 357–358, 378 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=1"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 28. Hồ sơ proposals/bai-doc/28-vua-tran-thai-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

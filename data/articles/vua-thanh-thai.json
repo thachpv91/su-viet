@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 337,
+  "title": "Thành Thái",
+  "kind": "Vua",
+  "intro": "Đầu năm 1889, triều đình Huế lập một cậu bé 10 tuổi lên ngôi, đặt niên hiệu Thành Thái. Lớn lên, ông cắt tóc ngắn, tập lái xe hơi, và làm người Pháp ngày càng lo.",
+  "sections": [
+    {
+      "title": "Cậu bé lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thành Thái tên là Bửu Lân, con vua Dục Đức. Cha ông làm vua ba ngày thì bị phế, rồi bị hại. Ngày 2 tháng 2 năm 1889, Bửu Lân lên ngôi nối vua Đồng Khánh.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Muốn học cái mới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua học chữ Nho, học cả chữ Pháp và chịu khó tìm hiểu máy móc phương Tây. Năm 1896, ông ra dụ lập trường Quốc học ở Huế. Thời ông, Huế dựng cầu sắt bắc qua sông Hương, tức cầu Trường Tiền.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong khi đó, người Pháp lấn dần quyền của triều đình. Năm 1897, họ bỏ chức Kinh lược ở Bắc Kỳ bằng một đạo dụ của vua, rồi chuyển hết việc sang Thống sứ người Pháp. Quyền của triều đình ở Bắc Kỳ không còn.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng năm 1897, một đạo dụ khác sắp xếp lại bộ máy triều đình Huế. Từ đó Khâm sứ người Pháp được ngồi chủ toạ Viện Cơ mật, nơi các quan đầu triều bàn việc lớn, và có quyền quyết định.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị ép rời ngai vàng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Theo Bảo tàng Lịch sử Quốc gia, vua ngầm lập các đội nữ binh và cho vẽ mẫu súng, chờ dịp chống Pháp. Khi sự việc bị lộ, ông giả làm người mất trí. Người Pháp vin vào đó, nói vua bị điên.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 9 năm 1907, ông bị ép thoái vị, tức rời ngôi vua. Pháp đưa ông đi quản thúc ở Vũng Tàu. Năm 1916, ông cùng con là vua Duy Tân bị đày sang đảo Rê-uy-ni-ông trên Ấn Độ Dương. Nhiều năm sau ông mới được về nước, và mất năm 1954.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương V, tr. 341–342 và 360 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=119"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Hoàng đế Thành Thái - vị vua yêu nước của vương triều Nguyễn · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/15571/hoang-dje-thanh-thai-vi-vua-yeu-nuoc-cua-vuong-trieu-nguyen.html"
+    },
+    {
+      "id": "s3",
+      "label": "Trung tâm Lưu trữ quốc gia I · Vua Thành Thái và những uẩn ức của một ông vua yêu nước · tra 28/12/2026",
+      "url": "https://www.archives.org.vn/tin-tong-hop/vua-thanh-thai-va-nhung-uan-uc-cua-mot-ong-vua-yeu-nuoc.htm"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 7, chương I, tr. 43 và 73–74 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-151.pdf#page=73"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 337. Hồ sơ proposals/bai-doc/337-vua-thanh-thai.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

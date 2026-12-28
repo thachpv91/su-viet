@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 163,
+  "title": "Nhà Nguyễn trước 1858",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1802, một triều đại mới lập kinh đô ở Phú Xuân, nay thuộc thành phố Huế. Lần đầu sau hơn hai trăm năm, một triều đình cai quản cả Đàng Trong lẫn Đàng Ngoài. Hơn nửa thế kỉ sau, quân Pháp nổ súng ở Đà Nẵng.",
+  "sections": [
+    {
+      "title": "Dựng bộ máy cai trị",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Ánh đánh bại triều Tây Sơn, lên ngôi với niên hiệu Gia Long. Ba miền vốn có cách cai trị khác nhau, nên buổi đầu vua vẫn giữ nhiều nếp cũ. Miền Bắc và miền Nam mỗi nơi có một quan Tổng trấn đứng đầu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua nắm mọi quyền lớn. Bộ Luật Gia Long được ban hành để bảo vệ quyền của vua và trật tự xã hội. Đến thời vua Minh Mạng, hai miền không còn Tổng trấn. Vua chia đất nước ra 30 tỉnh, riêng vùng kinh đô là phủ Thừa Thiên, để triều đình quản lí chặt chẽ hơn.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đời sống của người dân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triều đình tổ chức khai hoang, đưa dân đi lập ấp, lập đồn điền. Ở vùng cuối sông Hồng, Nguyễn Công Trứ giúp lập hai huyện mới là Tiền Hải và Kim Sơn. Nghề thủ công và buôn bán có bước tiến, nghề khai mỏ được đẩy mạnh.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhưng nhiều nông dân vẫn không có ruộng vì địa chủ, cường hào chiếm mất. Miền Bắc hay lụt và hạn. Nhà nước đặt thuế và quy định ngặt nghèo, lại hạn chế buôn bán với bên ngoài. Thăng Long, Phố Hiến, Hội An dần kém sầm uất.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đời sống cực khổ làm nhiều cuộc nổi dậy bùng lên. Có thể kể khởi nghĩa của Phan Bá Vành, Lê Duy Lương, Nông Văn Vân, Cao Bá Quát. Từ 1802 đến 1862 có khoảng 405 cuộc.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Văn hóa và biển đảo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Văn học chữ Nôm phát triển mạnh, nổi bật là Truyện Kiều của đại thi hào Nguyễn Du. Hai nữ sĩ Hồ Xuân Hương và Bà Huyện Thanh Quan cũng để lại nhiều bài thơ hay. Nhiều bộ sử và địa lí lớn được biên soạn. Kinh thành Huế và chín đỉnh đồng là những công trình nổi tiếng.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các vua cho thủy quân đi làm nhiệm vụ ở quần đảo Hoàng Sa và Trường Sa: đo đạc, vẽ bản đồ, dựng miếu, trồng cây và cắm mốc.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trước cơn bão từ phương Tây",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Nguyễn giữ quan hệ mềm mỏng với nhà Thanh, nhưng từ chối giao thiệp và buôn bán với các nước Âu - Mỹ. Triều đình còn cấm đạo Công giáo gay gắt, để lại nhiều hậu quả về sau.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 1 tháng 9 năm 1858, liên quân Pháp - Tây Ban Nha tấn công Đà Nẵng. Một thời kì mới bắt đầu: nhân dân chống thực dân Pháp xâm lược. Triều Nguyễn vẫn còn tồn tại sau mốc này.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16 và bài 17, tr. 71–75, 77–78 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 25, 110–116 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=111"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Châu bản triều Nguyễn - tư liệu cổ có giá trị kép, các đoạn về thời Gia Long và Minh Mạng · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66733/chau-ban-trieu-nguyen-tu-lieu-co-co-gia-tri-kep-khang-djinh-chu-quyen-hoang-sa-truong-sa-cua-viet-nam.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 163. Theo SGK Lịch sử và Địa lí 8, đối chiếu Viện Sử học. Liên kết các mốc 190, 194, 195, 196. Hồ sơ proposals/bai-doc/163-nha-nguyen-truoc-1858.md lưu căn cứ. Chưa công khai."
+}

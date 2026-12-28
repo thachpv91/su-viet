@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 333,
+  "title": "Tự Đức",
+  "kind": "Vua",
+  "intro": "Vua Tự Đức học rộng, mê đọc sách và làm thơ. Ông ở ngôi 36 năm. Trong những năm ấy, quân Pháp nổ súng vào Đà Nẵng rồi lần lượt chiếm đất nước.",
+  "sections": [
+    {
+      "title": "Người con thứ lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hồng Nhậm là con thứ hai của vua Thiệu Trị. Năm 1847, ông lên ngôi khi 19 tuổi, đặt niên hiệu Tự Đức. Ông sức yếu nên ít đi xem xét các địa phương. Bù lại, ông thông minh, am hiểu Nho học.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đời sống nhiều người dân khổ cực. Nhiều cuộc nổi dậy nổ ra, trong đó có khởi nghĩa của Cao Bá Quát ở vùng Hà Nội từ năm 1854 đến 1856.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đối mặt với quân Pháp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 1 tháng 9 năm 1858, liên quân Pháp và Tây Ban Nha đánh Đà Nẵng. Sau đó quân Pháp vào đánh Gia Định. Năm 1862, triều đình kí Hiệp ước Nhâm Tuất, để Pháp cai quản ba tỉnh miền Đông Nam Kì.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1867, Pháp chiếm nốt ba tỉnh miền Tây. Năm 1874, sau khi Pháp đánh Hà Nội lần thứ nhất, triều đình lại kí Hiệp ước Giáp Tuất, chịu nhận sáu tỉnh Nam Kì thuộc Pháp. Sách giáo khoa nhận xét sau Hiệp ước Nhâm Tuất, triều đình có thái độ bạc nhược, tức yếu đuối, trong khi nhân dân vẫn đánh giặc.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những đề nghị đổi mới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều người dâng sớ xin vua cải cách. Riêng Nguyễn Trường Tộ gửi 14 bản điều trần, tức bản trình bày ý kiến, bàn về quan lại, buôn bán, quân đội, học hành. Phần lớn đề nghị không được thực hiện. Sách giáo khoa nêu một số lí do, như đất nước chưa đủ điều kiện kinh tế, xã hội và tư tưởng bảo thủ trong triều đình và dân chúng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tự Đức không có con, nuôi ba người cháu làm con. Tháng 7 năm 1883, ông mất giữa lúc quân Pháp đang ép mạnh. Việc chọn người nối ngôi rối ren. Chỉ hơn một năm, triều đình đã thay bốn vua.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bài 17, tr. 77–83, và bài 16, tr. 73 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 1 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ với nhà Thanh, tr. 440 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=58"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương IV, tr. 223–224, và chương V, tr. 341 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=1"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 333. Hồ sơ proposals/bai-doc/333-vua-tu-duc.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

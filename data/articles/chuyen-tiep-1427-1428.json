@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 8,
+  "title": "Chuyển tiếp",
+  "kind": "Giai đoạn",
+  "intro": "Hội thề Đông Quan xong vào tháng 12 năm 1427. Phải đến tháng 4 năm 1428, Lê Lợi mới lên ngôi vua. Trong mấy tháng ở giữa, đất nước đã sạch bóng quân Minh nhưng còn nhiều việc phải thu xếp.",
+  "sections": [
+    {
+      "title": "Tiễn quân Minh về",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việc đầu tiên là giữ lời thề. Nghĩa quân cấp 500 chiếc thuyền cho cánh quân đi đường biển, cấp lương cho cánh đi đường bộ. Các thành còn quân Minh được giải vây. Ngày 3 tháng 1 năm 1428, toán quân cuối cùng của Vương Thông rời đi.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuộc chiến kết thúc, Lê Lợi sai Nguyễn Trãi soạn Bình Ngô đại cáo, bài văn báo cho cả nước biết giặc đã bị đánh tan.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chuyện ông vua Trần Cảo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúc này, trên danh nghĩa, người làm vua vẫn là Trần Cảo. Lê Lợi đã lập ông từ cuối năm 1426 như một cách tạm thời, để có cớ thương lượng với nhà Minh. Quân Minh đi rồi, vai trò ấy không còn. Đầu năm 1428, Trần Cảo bỏ trốn rồi mất.",
+          "refs": [
+            "s2",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhà Lê ra đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 3 âm lịch năm 1428, sứ nhà Minh đến Thăng Long. Trước đó nhà Minh đã quyết định phong cho Trần Cảo. Phía ta cử sứ sang đáp lễ, báo rằng Trần Cảo đã mất, con cháu họ Trần không còn ai.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 29 tháng 4 năm 1428, tức rằm tháng 4 âm lịch, Lê Lợi lên ngôi hoàng đế ở Đông Kinh, tên mới của Đông Quan, cũng là Thăng Long. Ông đặt niên hiệu là Thuận Thiên, tức tên gọi để tính năm của đời vua, và lấy lại quốc hiệu Đại Việt. Nhà Lê sơ bắt đầu.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay dịp ấy, vua đại xá, tức tha tội cho nhiều người đang bị giam. Ông tha thuế ruộng và một số thứ thuế khác trong hai năm. Người già từ 70 tuổi được miễn phu dịch. Trước lễ lên ngôi ít lâu, vua đã họp các quan văn, quan võ để xét công, ban thưởng.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Với nhà Minh, chuyện chưa xong ngay. Đến năm 1431, họ mới cho Lê Lợi tạm trông coi việc nước, chưa chịu phong làm vua. Trên thực tế, ông đã đứng đầu Đại Việt.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16–17, tr. 82–83 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương II–III, tr. 129, 139, 141 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=139"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Thái Tổ, các năm 1427–1428, trang PDF 708–741 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=738"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương V, tr. 262–268 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=96"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư ghi ông bị bắt lại và bị buộc phải chết, rồi kể thêm vài thuyết khác.",
+      "refs": [
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 8. Mốc nối, không phải triều đại. Dựa trên SGK 7, Viện Sử học và Toàn thư. Hồ sơ proposals/bai-doc/8-chuyen-tiep-1427-1428.md. Chưa công khai."
+}
