@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 328,
+  "title": "Quang Trung",
+  "kind": "Vua",
+  "intro": "Cuối năm 1788, tin quân Thanh tràn vào Thăng Long bay đến Phú Xuân. Nguyễn Huệ cho làm lễ ở núi Bân, lên ngôi Hoàng đế rồi mới xuất quân.",
+  "sections": [
+    {
+      "title": "Lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông lấy niên hiệu Quang Trung. Đầu năm 1789, quân do vua chỉ huy đánh tan quân Thanh. Sau chiến thắng, ông chọn Phú Xuân, nay thuộc thành phố Huế, làm nơi đóng đô. Vùng ông cai quản kéo từ đó ra Bắc. Phía nam còn vùng đất của người anh là Nguyễn Nhạc.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đưa dân về ruộng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau chiến tranh, nhiều nơi mất mùa, có dịch bệnh, ruộng bỏ hoang. Năm 1789, vua ban Chiếu khuyến nông, tức tờ lệnh khuyến khích làm ruộng. Người phiêu bạt phải trở về khai khẩn. Ruộng công để hoang quá hạn bị thu thuế gấp đôi, ruộng tư để hoang thì bị lấy làm ruộng công.",
+          "refs": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cho lập lại sổ người và sổ ruộng. Mỗi người được phát một tấm thẻ gọi là tín bài, ghi họ tên và quê quán, gặp ai hỏi phải đưa ra. Ai không có thẻ bị coi là dân trốn sổ, và dân xã của người ấy bị phạt đi phu. Vua cũng cho đúc tiền mới và chủ trương mở cửa ải để buôn bán.",
+          "refs": [
+            "d",
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Việc học và giữ nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua ban Chiếu lập học và cho dùng chữ Nôm trong giấy tờ nhà nước. Ông mời Nguyễn Thiếp đứng đầu Viện Sùng chính, lo việc dạy học và dịch sách chữ Hán ra chữ Nôm. Đến năm 1792, các sách Tiểu học và Tứ thư đã dịch xong. Vua cũng gấp rút xây dựng quân đội. Với nhà Thanh, ông giữ cách ứng xử vừa mềm mỏng vừa cứng rắn để tránh chiến tranh trở lại.",
+          "refs": [
+            "a",
+            "f",
+            "g"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1792, vua mất đột ngột. Con là Quang Toản nối ngôi. Nhiều việc còn dở dang, trong đó có việc dịch sách.",
+          "refs": [
+            "a",
+            "f"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 39, 40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 383, 392 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=55"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 417, 418 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=89"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 424 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=96"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 421 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=93"
+    },
+    {
+      "id": "f",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 428 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=100"
+    },
+    {
+      "id": "g",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 433 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=105"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 328. Hồ sơ proposals/bai-doc/328-vua-quang-trung.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

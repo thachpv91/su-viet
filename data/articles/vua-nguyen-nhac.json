@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 327,
+  "title": "Nguyễn Nhạc",
+  "kind": "Vua",
+  "intro": "Năm 1778, ở Quy Nhơn, thành Đồ Bàn được đắp cao to hơn trước, bên trong dựng thêm cung điện bằng đá ong. Nguyễn Nhạc xưng Hoàng đế tại đó.",
+  "sections": [
+    {
+      "title": "Lập kinh đô, đặt niên hiệu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Nhạc là người anh cả đứng đầu cuộc khởi nghĩa Tây Sơn. Khi xưng đế, ông đặt niên hiệu Thái Đức và gọi Đồ Bàn là thành Hoàng Đế. Ông phong chức cho hai em là Nguyễn Huệ và Nguyễn Lữ. Theo Viện Sử học, bộ máy lúc này chủ yếu vẫn là ban chỉ huy cuộc khởi nghĩa, chưa thành một triều đình đầy đủ. Vua còn cho đúc tiền đồng Thái Đức thông bảo, lưu hành ở vùng mình cai quản.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đất chia ba phần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1786, Nguyễn Huệ tự đem quân ra Bắc. Nguyễn Nhạc lo ngại, thân hành ra Thăng Long đưa em về. Sau đó đất đai được chia cho ba anh em. Nguyễn Nhạc xưng Trung ương hoàng đế, đóng ở Quy Nhơn, giữ dải đất từ Quảng Nam trở vào phía nam. Nguyễn Huệ giữ phần phía bắc, đóng ở Phú Xuân. Nguyễn Lữ giữ Gia Định. Năm 1787, hai anh em Nhạc và Huệ đem quân đánh nhau.",
+          "refs": [
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm cuối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Ánh lấy lại Gia Định rồi từ năm 1790 đánh dần ra, vùng đất của Nguyễn Nhạc thu hẹp. Viện Sử học nhận xét ông sớm bằng lòng với ngôi vị, không lo phòng bị lâu dài. Lời nhận xét này dựa vào sử triều Nguyễn, triều đại đối địch với Tây Sơn.",
+          "refs": [
+            "e"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1793, quân Nguyễn vây thành Quy Nhơn. Ông cầu cứu Phú Xuân. Viện binh của cháu là vua Quang Toản đến giải vây nhưng rồi chiếm luôn thành. Nguyễn Nhạc tức giận, phát bệnh mà mất. Vùng đất của ông nhập vào triều đình Phú Xuân.",
+          "refs": [
+            "d",
+            "f"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 352 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=24"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 374, 392, 393 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=64"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 421 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=93"
+    },
+    {
+      "id": "d",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXI. Nhà Tây Sơn 24 năm 1778-1802, mục 1 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxi.-nha-tay-son-24-nam-1778-1802-kinh-do-phu-xuan-hue-.html"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 397 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=69"
+    },
+    {
+      "id": "f",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 475 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=147"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 327. Hồ sơ proposals/bai-doc/327-vua-nguyen-nhac.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

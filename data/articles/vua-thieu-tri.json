@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 332,
+  "title": "Thiệu Trị",
+  "kind": "Vua",
+  "intro": "Trưa ngày 13 tháng 4 năm 1847, chiến thuyền Pháp bất ngờ nổ súng ở Đà Nẵng. Nhiều thuyền của triều đình bị bắn chìm. Vua ở Huế lúc ấy là Thiệu Trị.",
+  "sections": [
+    {
+      "title": "Nối ngôi theo nếp cũ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Miên Tông là con trưởng của vua Minh Mạng. Đầu năm 1841, ông lên ngôi khi đã 34 tuổi, đặt niên hiệu Thiệu Trị. Ông phần lớn giữ các phép tắc đã có từ thời cha, làm theo lời cha dặn lại.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1842, vua ra Hà Nội để nhận lễ sắc phong của sứ nhà Thanh, tức lễ công nhận ngôi vua. Đoàn hộ tống đông hơn một vạn bảy nghìn người, có cả voi và ngựa.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rút quân khỏi Trấn Tây",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trấn Tây là tên triều Nguyễn đặt cho vùng đất Chân Lạp (Campuchia ngày nay) do mình cai quản từ thời vua trước. Lúc Thiệu Trị lên ngôi, người dân ở đó chống lại dữ dội và quân Xiêm cũng kéo vào. Cuối năm 1841, vua đồng ý rút quân về An Giang. Năm sau, triều đình bỏ hết các chức quan ở Trấn Tây.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tháp Phước Duyên và tiếng súng ở Đà Nẵng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1844, ông cho dựng tháp Phước Duyên bảy tầng ở Huế.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1847, quân Pháp đến đòi triều đình bỏ lệnh cấm đạo. Trong lúc còn thương lượng, họ nổ súng đánh thuyền ta. Vua rất giận. Ông cấm đạo gắt hơn, cho xây thêm lũy, pháo đài và đúc thêm súng để giữ bờ biển.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mấy tháng sau, Thiệu Trị bị bệnh và mất. Con thứ hai của ông nối ngôi, tức vua Tự Đức.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 1 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ với Chân Lạp, tr. 468 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=86"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục kiến trúc, tr. 623 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=63"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ với phương Tây, tr. 493–494 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=111"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ với nhà Thanh, tr. 439 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=57"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 332. Hồ sơ proposals/bai-doc/332-vua-thieu-tri.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

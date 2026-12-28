@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 105,
+  "title": "Trống đồng Đông Sơn",
+  "kind": "Nghệ thuật",
+  "intro": "Trên mặt trống đồng Ngọc Lũ có người giã gạo, người chèo thuyền, và những mái nhà cong. Chiếc trống ấy tìm thấy ở tỉnh Hà Nam cũ. Người xưa đã đúc nó thế nào?",
+  "sections": [
+    {
+      "title": "Trống của văn hóa Đông Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1924, những hiện vật đầu tiên của văn hóa Đông Sơn được phát hiện bên bờ sông Mã, ở Thanh Hóa. Văn hóa này được gọi theo tên xã Đông Sơn. Nó có niên đại khoảng 2.500 đến 2.000 năm cách ngày nay và là cơ sở vật chất của nước Văn Lang, Âu Lạc. Sách của Viện Sử học lại dẫn kết quả đo khác: văn hóa này bắt đầu từ thế kỉ VIII trước Công nguyên và kết thúc vào thế kỉ II sau Công nguyên.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong rất nhiều đồ đồng Đông Sơn, trống là thứ nổi tiếng nhất. Đến khi sách của Viện Sử học được soạn, đã biết hơn 150 trống lớn và khoảng 100 trống minh khí, tức trống nhỏ làm để chôn theo người chết. Trống Ngọc Lũ được coi là một trong những chiếc đẹp nhất.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cách đúc một chiếc trống",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trống được đúc bằng đồng thau, pha thêm thiếc và chì. Người thợ Đông Sơn biết thay đổi tỉ lệ. Lưỡi rìu, mũi giáo cần cứng thì pha nhiều thiếc. Trống cần đồng chảy loãng, dễ rót thì pha nhiều chì hơn.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để nấu đồng đúc trống, lò phải nóng khoảng 1.200 độ hoặc hơn. Theo sách của Viện Sử học, người ta chưa thấy khuôn đúc trống nguyên vẹn, mới có một mảnh khuôn ở Luy Lâu, Bắc Ninh. Vì vậy cách pha chế và đúc trống vẫn chưa được hiểu hết.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đúc trống là việc khó. Sách của Viện Sử học cho rằng những người thợ giỏi ấy đã tách khỏi nghề nông để chuyên làm đúc đồng.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc hình trên mặt trống",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trên trống có hình nhà sàn, thuyền, người giã gạo, người múa hát, người cầm vũ khí. Có người đội đồ hóa trang bằng lông chim. Xen giữa là chim, cá, hươu, hình tia mặt trời và các vòng hoa văn hình học.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhờ những hình ấy, ta hình dung được phần nào nhà cửa, trang phục và hội hè của người Việt cổ. Nhưng nhiều hình còn được hiểu theo nhiều cách. Chẳng hạn, có người bảo một vòng hoa văn là cảnh giã gạo, người khác lại cho là cảnh khác. Sách của Viện Sử học nói rõ chưa cách giải thích nào đủ sức thuyết phục.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trống Đông Sơn tập trung nhiều nhất ở miền Bắc nước ta. Người ta cũng gặp chúng ở miền nam Trung Quốc cùng vài nước láng giềng, như Lào, Thái Lan và xa hơn là In-đô-nê-xi-a.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, Từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, mục II.2 và III, tr. 98, 102–104, 112–113 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=105"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Văn hóa Đông Sơn, khoảng 2.500 – 2.000 năm cách ngày nay · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4017/van-hoa-djong-son-khoang-2-500-2-000-nam-cach-ngay-nay"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 63–64 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 105, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 14, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/105-trong-dong-dong-son.md. Chưa công khai."
+}

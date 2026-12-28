@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 303,
+  "title": "Hồ Quý Ly",
+  "kind": "Vua",
+  "intro": "Tháng 2 âm lịch năm 1400, Quý Ly lên ngôi sau nhiều lần giả vờ từ chối. Ông đặt tên nước là Đại Ngu và lấy lại họ Hồ của tổ tiên.",
+  "sections": [
+    {
+      "title": "Chưa đầy một năm làm vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trước đó, Quý Ly đã nắm quyền triều Trần nhiều năm và đã làm nhiều cải cách. Chuyện này được kể ở bài nhân vật Hồ Quý Ly.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lên ngôi, ông sai người đi các lộ dò hỏi quan nào hay, quan nào dở, dân được lợi hay bị hại, để thăng hoặc giáng chức. Tháng 8, nhà Hồ mở khoa thi, lấy đỗ 20 người, trong đó có Nguyễn Trãi. Triều đình cũng đem quân đánh Chiêm Thành.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhường ngôi mà vẫn giữ quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm đó, Quý Ly nhường ngôi cho con thứ là Hán Thương rồi tự làm Thượng hoàng, giống cách của các vua Trần. Ông vẫn cùng coi và quyết mọi việc. Tính theo dương lịch, việc nhường ngôi rơi vào đầu năm 1401.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XV. Nhà Hồ (1400-1407), mục 1–2 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xv.-nha-ho-1400-1407-quoc-hieu-dai-ngu-kinh-do-tay-do-thanh-hoa-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VIII, năm 1400, trang PDF 594–596 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=594"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, mục 1–2, tr. 74–75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 303. Hồ sơ proposals/bai-doc/303-vua-ho-quy-ly.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

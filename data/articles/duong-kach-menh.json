@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 243,
+  "title": "Đường Kách mệnh",
+  "kind": "Văn học",
+  "intro": "Tháng 3 năm 1930, một phó lý ở huyện Thanh Hà nộp lên quan một cuốn sách bị cấm mà ông ta bắt được. Sách mỏng, khoảng 100 trang, in trên giấy nến. Đó là Đường Kách mệnh, cuốn sách dạy người Việt Nam cách làm cách mạng.",
+  "sections": [
+    {
+      "title": "Từ lớp học thành sách",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Kách mệnh là cách viết của hai chữ cách mạng trong nhan đề sách. Từ năm 1925, ở Quảng Châu (Trung Quốc), Hội Việt Nam Cách mạng Thanh niên mở lớp huấn luyện chính trị. Mỗi khóa kéo dài một tháng rưỡi. Người giảng chính là Nguyễn Ái Quốc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1927, các bài giảng được gom lại in thành sách. Một hội quốc tế của các dân tộc bị áp bức, qua bộ phận tuyên truyền, xuất bản cuốn sách tại Quảng Châu. Học viên mang những bản in về nước một cách bí mật.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sách nói gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngay đầu sách, tác giả nêu những câu hỏi: vì sao phải cách mạng, vì sao đó là việc chung của cả dân chúng, ai là bạn, ai là thù, và phải làm thế nào. Lối viết ngắn, dễ hiểu.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách đem cách mạng Mỹ, cách mạng Pháp và Cách mạng tháng Mười Nga ra so sánh. Theo tác giả, cách mạng Mỹ và Pháp chưa đến nơi, vì công nhân, nông dân vẫn khổ. Cách mạng Nga thì dân chúng được hưởng tự do, bình đẳng thật.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ đó sách rút ra mấy điều. Cách mạng là việc của quần chúng, lấy công nhân và nông dân làm gốc. Phải có một đảng vững vàng lãnh đạo, giống con thuyền cần người cầm lái giỏi. Người làm cách mạng Việt Nam cần liên lạc, đoàn kết với bạn bè quốc tế cùng cảnh ngộ.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách còn chỉ cách tổ chức công hội, nông hội, thanh niên, phụ nữ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuốn sách được giữ lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Theo Viện Sử học, trước đó chưa có cuốn sách tiếng Việt nào đem lý luận Mác – Lê-nin về nước. Sách giáo khoa nhắc tên sách khi kể việc chuẩn bị lập Đảng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bản in mà phó lý xã Hạ Trường nộp lên quan vẫn còn. Đây là một trong số ít bản in đầu tiên năm 1927, hiện được Bảo tàng Lịch sử Quốc gia gìn giữ. Năm 2012, cuốn sách được công nhận là Bảo vật Quốc gia.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 5 và 6, tr. 24, 27 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương VIII, tr. 485–489 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=485"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Ba Bảo vật Quốc gia, di sản vô giá của Chủ tịch Hồ Chí Minh tại Bảo tàng Lịch sử Quốc gia · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3101/71483/ba-bao-vat-quoc-gia-di-san-vo-gia-cua-chu-tich-ho-chi-minh-tai-bao-tang-lich-su-quoc-gia.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 243, theo sách giáo khoa Lịch sử và Địa lí 9, Viện Sử học tập 8 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 242, 244. Hồ sơ proposals/bai-doc/243-duong-kach-menh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

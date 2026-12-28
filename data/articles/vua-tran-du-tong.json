@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 34,
+  "title": "Trần Dụ Tông",
+  "kind": "Vua",
+  "intro": "Thầy giáo Chu Văn An dâng sớ, tức tờ tâu, xin chém bảy kẻ nịnh thần. Vua Trần Dụ Tông không nghe. Chu Văn An liền bỏ quan, về ở ẩn và dạy học tại Chí Linh.",
+  "sections": [
+    {
+      "title": "Buổi đầu còn yên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Dụ Tông là con của Minh Tông, lên ngôi năm 1341 khi còn nhỏ. Sử cũ khen vua thông minh, và chép rằng những năm đầu chính sự còn tốt. Năm 1343 mất mùa đói kém, triều đình giảm một nửa thuế nhân đinh, là thuế tính theo đầu người.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều người đói phải đi cướp, đông nhất là gia nô của các vương hầu. Năm 1344, Ngô Bệ tụ họp dân nghèo ở núi Yên Phụ nổi dậy. Cuộc nổi dậy có lúc tan rồi lại lên, đến năm 1360 mới bị dẹp.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở biên giới, năm 1346 quân Ai Lao sang cướp phá và bị đánh tan.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình cũng sắp xếp lại việc quân. Năm 1342, Khu mật viện được lập ra để quản cấm quân, là đội quân bảo vệ vua và kinh thành.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua ham chơi, nước suy yếu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thượng hoàng mất năm 1357, các quan giỏi lớp trước cũng dần qua đời. Vua sa vào rượu chè, chơi bời. Năm 1362, vua bắt các nhà vương hầu dâng trò vui lên để chấm thưởng, lại gọi người giàu vào cung đánh bạc, có ván đặt tới hàng trăm quan tiền. Kẻ gian kết bè kết cánh trong triều.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong sớ xin chém nịnh thần, Chu Văn An muốn vua chỉnh lại triều đình. Sách giáo khoa gọi ông là vị quan thanh liêm, cương trực.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngôi vua không người nối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Dụ Tông mất năm 1369, không có con trai. Ngôi vua rơi vào tay Dương Nhật Lễ. Người đời sau xem đời ông là lúc cơ nghiệp nhà Trần bắt đầu đi xuống.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 7. Trần Dụ Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1341–1369, trang PDF 504–526, 532 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=504"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, mục II, tr. 619 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=116"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15, khung Em có biết · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, mục III, tr. 394 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=38"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 34. Hồ sơ proposals/bai-doc/34-vua-tran-du-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,111 @@
+{
+ "schemaVersion": 1,
+ "status": "draft",
+ "recordId": 168,
+ "title": "Phát hành tiền giấy",
+ "kind": "Sự kiện",
+ "intro": "Tháng 4 năm 1396, người ta được gọi đem tiền đồng đến đổi. Nộp một quan tiền đồng, họ nhận về những tờ giấy có giá một quan hai tiền. Triều Trần gọi loại tiền mới này là Thông bảo hội sao.",
+ "sections": [
+  {
+   "title": "Đổi đồng lấy giấy",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Trước đó, người Đại Việt quen dùng tiền đồng. Nhà Trần đã nhiều lần đúc tiền này. Người có ruộng đóng thuế bằng tiền, việc buôn bán cũng cần đến tiền.",
+     "refs": [
+      "s3"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Năm 1396, vua Trần còn ở ngôi, nhưng người thúc đẩy việc đổi tiền là đại thần Hồ Quý Ly. Sử cũ chép rằng cách làm này theo lời bàn của một viên quan là thiếu bảo Vương Nhữ Chu. Triều đình cho in tiền giấy, in xong thì ra lệnh cho dân đến đổi.",
+     "refs": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Vì sao phải làm vậy? Công trình của Viện Sử học cho biết việc phát hành tiền giấy được coi là một cách gom đồng lại để đúc vũ khí.",
+     "refs": [
+      "s3"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tờ tiền và luật đi kèm",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Tiền giấy có nhiều mệnh giá, tức nhiều mức tiền ghi trên tờ. Mỗi mức mang một hình vẽ để dễ nhận ra. Trên tờ 1 tiền có hình mây. Hình rùa dành cho tờ 2 tiền, con lân cho tờ 3 tiền, chim phượng cho tờ 5 tiền. Lớn nhất là tờ 1 quan in hình rồng.",
+     "refs": [
+      "s1"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Luật rất nặng. Ai làm tiền giả phải chịu tội chết và bị tịch thu ruộng đất, tài sản. Tiền đồng bị cấm dùng. Dân không được giấu hay lén tiêu, mà phải nộp hết về kho ở kinh thành hoặc ở nơi đặt chính quyền địa phương. Người trái lệnh bị phạt như kẻ làm tiền giả.",
+     "refs": [
+      "s1"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Người mua bán không ưa",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Đến thời nhà Hồ, tiền giấy đã có mặt trong việc thu thuế. Năm 1402, triều đình định thuế đất bãi trồng dâu bằng tiền giấy, mỗi mẫu từ 3 đến 5 quan tùy đất tốt xấu.",
+     "refs": [
+      "s4"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Ngoài chợ thì khác. Năm 1403, triều đình định giá tiền giấy để dân mua bán với nhau. Sử cũ chép rằng phần lớn người buôn bán chê loại tiền này. Triều đình bèn đặt luật xử tội người không chịu nhận tiền giấy, người bán giá cao, đóng cửa hàng hoặc bao che cho nhau.",
+     "refs": [
+      "s5"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Công trình của Viện Sử học nhận xét rằng khi ấy tiền giấy đã làm việc trao đổi khó khăn hơn, khiến buôn bán bị đình trệ. Sách giáo khoa vẫn xếp tiền giấy vào những cải cách lớn của Hồ Quý Ly, cùng với việc đổi thuế khóa và thống nhất đơn vị đo lường.",
+     "refs": [
+      "s3",
+      "s2"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm Bính Tý (1396), trang PDF 583–584 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=583"
+  },
+  {
+   "id": "s2",
+   "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 15, tr. 75 · Tra ngày 28/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+  },
+  {
+   "id": "s3",
+   "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · chương IX, tr. 492 · Tra ngày 28/12/2026",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=136"
+  },
+  {
+   "id": "s4",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, lệ thuế và tô ruộng năm 1402, trang PDF 600 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=600"
+  },
+  {
+   "id": "s5",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm Quý Mùi (1403), trang PDF 601 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=601"
+  }
+ ],
+ "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."
+}

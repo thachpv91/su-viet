@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 189,
+  "title": "Nguyễn Quang Toản",
+  "kind": "Nhân vật",
+  "intro": "Năm 1792, Nguyễn Quang Toản lên nối ngôi vua cha khi mới khoảng 10 tuổi. Cậu bé đứng đầu một triều đình đang có kẻ thù mạnh ở phía nam. Trong triều, các quan lớn lại không tin nhau.",
+  "sections": [
+    {
+      "title": "Vua nhỏ, quyền ở tay người khác",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quang Toản là con của vua Quang Trung và đã được lập làm thái tử. Khi lên ngôi, ông đặt niên hiệu Cảnh Thịnh. Mọi việc lớn nằm trong tay Thái sư Bùi Đắc Tuyên, cậu ruột của vua.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bùi Đắc Tuyên lộng quyền, nhiều quan oán giận. Năm 1795, tướng Vũ Văn Dũng cùng một số người bắt rồi hại chết ông ta. Con và bè cánh của Tuyên cũng chịu chung số phận.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Triều đình tự làm mình yếu đi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau vụ đó, tướng Trần Quang Diệu đang vây quân Nguyễn Ánh ở Diên Khánh phải bỏ về. Quang Toản đứng ra hòa giải. Nhưng các tướng vẫn chia bè phái, hại lẫn nhau, vua không ngăn được.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1798, con của Nguyễn Nhạc là Nguyễn Văn Bảo tìm cách hàng Nguyễn Ánh, bị vua sai xử tử. Một số tướng khác cũng bị xử tử. Nhiều người nản lòng, bỏ sang phía đối phương.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất Phú Xuân, rồi mất cả cơ đồ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Giữa năm 1801, thủy quân Nguyễn Ánh đánh thẳng vào Phú Xuân. Lúc ấy, hai tướng giỏi Trần Quang Diệu và Vũ Văn Dũng còn đang mải vây thành Quy Nhơn. Quân giữ cửa biển tan vỡ, Quang Toản bỏ chạy ra Bắc. Tại đây ông đổi niên hiệu là Bảo Hưng và cho tuyển thêm lính.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm ấy, ông đem khoảng 3 vạn quân vào đánh lại. Nữ tướng Bùi Thị Xuân, vợ của Trần Quang Diệu, cưỡi voi đánh suốt buổi ở vùng lũy Trấn Ninh, thuộc Quảng Bình, không chịu lùi. Thủy quân thua ở cửa Nhật Lệ, bộ binh tan theo, vua phải chạy về.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giữa năm 1802, Nguyễn Ánh, lúc này đã lấy niên hiệu Gia Long, đem đại quân ra Bắc. Chỉ khoảng một tháng, Thăng Long thất thủ. Trần Quang Diệu, Bùi Thị Xuân và Vũ Văn Dũng đều sa vào tay đối phương. Quang Toản chạy qua sông Hồng nhưng cũng bị bắt. Ông là vị vua cuối cùng của nhà Tây Sơn.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương IX và X, tr. 406, 475–488 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=147"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều Tây Sơn (1778 - 1802) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4050/trieu-tay-son-1778-1802"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 189, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/189-nguyen-quang-toan.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

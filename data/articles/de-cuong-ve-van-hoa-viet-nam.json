@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 249,
+  "title": "Đề cương về văn hóa Việt Nam",
+  "kind": "Văn hóa",
+  "intro": "Đầu năm 1943, chiến tranh đang lan rộng, Pháp và Nhật cùng cai trị nước ta. Giữa lúc đó, Đảng Cộng sản Đông Dương bàn đến văn hóa: người Việt Nam nên viết gì, học gì, sáng tác cho ai. Câu trả lời được ghi trong một văn bản ngắn, gọi là Đề cương về văn hóa Việt Nam.",
+  "sections": [
+    {
+      "title": "Vì sao bàn văn hóa giữa lúc chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chính quyền thuộc địa và phát xít dùng sách báo, tuyên truyền để ràng buộc người dân. Đảng cần lôi cuốn trí thức, văn nghệ sĩ, học sinh, sinh viên về phía cách mạng. Tháng 2 năm 1943, Ban Thường vụ Trung ương Đảng họp và ra nghị quyết yêu cầu gây một phong trào văn hóa cứu quốc. Ở những thành phố lớn như Hà Nội, Sài Gòn, Huế, nghị quyết muốn có các nhóm văn hóa hoạt động công khai hoặc nửa công khai.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tổng Bí thư Trường Chinh soạn bản đề cương. Hội nghị họp ở Võng La, nay thuộc Hà Nội, đã thông qua văn bản này. Toàn văn chỉ khoảng 1.500 chữ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba nguyên tắc dễ nhớ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đề cương xem văn hóa là một mặt trận, bên cạnh kinh tế và chính trị. Làm cách mạng chính trị chưa đủ, còn phải làm cách mạng văn hóa.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyên tắc thứ nhất là dân tộc hóa: chống những ảnh hưởng nô dịch, thuộc địa để văn hóa Việt Nam phát triển độc lập.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyên tắc thứ hai là đại chúng hóa: văn hóa không được xa rời hay đi ngược lại số đông người dân.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyên tắc thứ ba là khoa học hóa: chống những gì trái khoa học, lạc hậu.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi đề cương ra đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1943, Hội Văn hóa cứu quốc được thành lập và đứng trong Mặt trận Việt Minh. Nhiều nhà văn tham gia, trong đó có Nguyên Hồng, Nam Cao, Nguyễn Huy Tưởng, Nguyễn Đình Thi. Hội ra tạp chí Tiên Phong, lúc đầu xuất bản bí mật.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau Cách mạng tháng Tám, tạp chí Tiên Phong số 1 ra ngày 10 tháng 11 năm 1945 đăng toàn văn đề cương. Bảo tàng Lịch sử Quốc gia hiện còn giữ số báo này. Đây được xem là bản in sớm nhất còn lại có đủ toàn văn đề cương.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 661 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=64"
+    },
+    {
+      "id": "s2",
+      "label": "Nguyễn Trọng Lượng · Bản Đề cương về văn hóa Việt Nam năm 1943 đăng trên Tạp chí Tiên Phong số 1 năm 1945, Thông báo khoa học, Bảo tàng Lịch sử Quốc gia, 2023, tr. 19–28 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/DataFiles/2023/09/News/Tieng%20Viet/20.9.2023/Thong%20bao%20khoa%20h%E1%BB%8Dc%20s%C3%B3%201%20nam%202023/003.pdf#page=1"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 662 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=65"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 663 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=66"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 249. Theo Viện Sử học và bài nghiên cứu của Bảo tàng Lịch sử Quốc gia. SGK Lịch sử và Địa lí 9 không nêu văn bản này. Hồ sơ proposals/bai-doc/249-de-cuong-ve-van-hoa-viet-nam.md lưu căn cứ. Chưa công khai."
+}

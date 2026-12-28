@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1422,
+  "title": "Cao Thắng",
+  "kind": "Nhân vật",
+  "intro": "Làm sao có súng tốt khi trong tay chỉ có giáo mác và vài khẩu súng cướp được của địch? Cao Thắng, một người con nhà nông ở Hà Tĩnh, đã tháo rời súng Pháp ra để học cách làm.",
+  "sections": [
+    {
+      "title": "Người thanh niên ra khỏi nhà lao",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông sinh năm 1864 ở Sơn Lễ, huyện Hương Sơn. Khi còn trẻ, ông theo cuộc khởi nghĩa của Trần Quang Cán và bị bắt giam ở Hà Tĩnh. Tháng 11 năm 1885, nghĩa quân của Lê Ninh đánh vào tỉnh thành, mở nhà lao. Cao Thắng được thoát.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông cùng em là Cao Nữu và bạn bè lập đội nghĩa quân ở quê. Năm 1886, ông đem quân về với Phan Đình Phùng.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lò rèn trong rừng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi Phan Đình Phùng ra Bắc, Cao Thắng ở lại lo căn cứ và luyện quân. Ông gọi thợ rèn giỏi về lập xưởng. Thợ rèn, thợ mộc, thợ đúc đồng cùng nhau làm súng và đạn. Riêng lò ở căn cứ Thượng Bồng đã đông đến hàng trăm người.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông nghiên cứu khẩu súng trường kiểu năm 1874 của Pháp rồi làm theo. Súng của nghĩa quân rất giống súng Pháp, chỉ thua ở hai chỗ. Nòng không có rãnh xoắn và lò xo còn yếu, vì thế đạn đi gần và hay lệch. Dù vậy, nó tốt hơn nhiều so với vũ khí thô sơ. Theo Bảo tàng Lịch sử Quốc gia, nghĩa quân làm được 350 khẩu. Bảo tàng còn trưng bày một khẩu.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trận đánh cuối cùng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông còn trực tiếp cầm quân. Năm 1890, ông đích thân chỉ huy đánh đồn Trường Lưu và đồn Nầm.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến đầu những năm 1890, quân Pháp vây ngày càng chặt. Để phá vây, ông tính đánh thẳng vào tỉnh lỵ Nghệ An. Cuối năm 1893, khoảng một nghìn nghĩa quân rời căn cứ Ngàn Trươi theo ông. Trên đường đi, nghĩa quân hạ được một số đồn.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi đánh đồn Nu ở Thanh Chương, ông trúng đạn và hi sinh, mới 29 tuổi. Mất vị tướng giỏi, nghĩa quân yếu đi rõ rệt. Phan Đình Phùng vẫn chiến đấu thêm hai năm.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 257–263 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=35"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 252–254 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=30"
+    },
+    {
+      "id": "s3",
+      "label": "Báo Quân đội nhân dân (Sự kiện và Nhân chứng) · Cao Thắng - người thủ lĩnh nông dân · tra 28/12/2026",
+      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/cao-thang-nguoi-thu-linh-nong-dan-502292"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Súng trường do Cao Thắng chế tạo trong cuộc khởi nghĩa Hương Khê · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/1002/13780/sung-truong-do-cao-thang-che-tao-trong-cuoc-khoi-nghia-huong-khe-1885-1896.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1422. Bản ghi lấy năm sinh 1864 làm mốc. Hồ sơ: proposals/bai-doc/1422-cao-thang.md. Chưa công khai."
+}

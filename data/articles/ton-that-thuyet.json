@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1420,
+  "title": "Tôn Thất Thuyết",
+  "kind": "Nhân vật",
+  "intro": "Trước khi đánh úp quân Pháp ở Huế, Tôn Thất Thuyết đã bí mật chuyển súng, thóc và bạc ra một tòa thành trên vùng núi Quảng Trị. Ông tính sẵn đường cho nhà vua, phòng khi phải rời kinh đô.",
+  "sections": [
+    {
+      "title": "Một võ quan từ trận mạc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông sinh năm 1835 tại làng Phú Mộng, cạnh kinh thành Huế, thuộc dòng dõi chúa Nguyễn. Đời ông gắn với việc binh. Ông từng đi đánh dẹp nhiều nơi ở Bắc Kỳ. Cuối năm 1873, quân triều đình cùng quân Cờ Đen của Lưu Vĩnh Phúc đặt phục binh ở Cầu Giấy, Hà Nội. Chỉ huy Pháp Gác-ni-ê tử trận. Về sau ông làm Thượng thư Bộ Binh, đứng đầu việc quân.",
+          "refs": [
+            "s4",
+            "s6b",
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1",
+            "c2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người nắm quyền ở triều đình",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1883, trước khi mất, vua Tự Đức chọn ông làm một trong ba phụ chính, tức đại thần giúp vua mới trị nước. Ông và Nguyễn Văn Tường đã nhiều lần phế vua này, lập vua khác, mong tìm được người cùng chí chống Pháp. Phái chủ chiến do ông đứng đầu cũng thẳng tay trừ những người chủ hòa. Năm 1884, họ đưa Hàm Nghi lên ngôi mà không xin phép Pháp.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông cho xây thành Tân Sở ở Cam Lộ, đắp lũy, đào hầm và tích trữ khí giới.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đêm đánh Pháp và chiếu Cần Vương",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Pháp coi ông là kẻ cần loại bỏ trước tiên. Ông quyết định ra tay trước. Đêm 4 rạng sáng 5 tháng 7 năm 1885, quân triều đình nổ súng vào đồn Mang Cá và Tòa Khâm sứ. Quân Pháp giữ thế thủ rồi phản công khi trời sáng. Kinh thành thất thủ.",
+          "refs": [
+            "s2",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tôn Thất Thuyết đưa vua Hàm Nghi ra Tân Sở. Tại đó, ông thảo lời kêu gọi để vua ban dụ Cần Vương. Sau đó ông tiếp tục hộ tống vua ra phía Bắc và giao cho Phan Đình Phùng tổ chức đánh Pháp ở Hà Tĩnh.",
+          "refs": [
+            "s3",
+            "s4",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những năm xa nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1886, ông sang Trung Quốc xin nhà Thanh giúp. Hai con trai ông ở lại bảo vệ vua và đều mất năm 1888. Việc cầu viện không thành. Theo sức ép của Pháp, nhà Thanh quản thúc ông, không cho đi lại. Ông mất ở Trung Quốc ngày 22 tháng 9 năm 1913.",
+          "refs": [
+            "s2",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 173–174 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=174"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tôn Thất Thuyết và phong trào Cần Vương · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 224–237 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=3"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 84 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cuộc tấn công vào Tòa Khâm sứ Pháp (5/7/1885) tại Kinh thành Huế · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/14612/cuoc-tan-cong-vao-toa-kham-su-phap-5-7-1885-tai-kinh-thanh-hue-su-vung-day-cuoi-cung-cua-vuong-trieu-nguyen.html"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 287 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=65"
+    },
+    {
+      "id": "s6b",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 80 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Năm 1835 theo sách giáo khoa lớp 8. Viện Sử học và Bảo tàng Lịch sử Quốc gia ghi năm 1839.",
+      "refs": [
+        "s4",
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Bảo tàng Lịch sử Quốc gia kể Tôn Thất Thuyết cùng Hoàng Tá Viêm đặt phục binh trong trận này. Viện Sử học dẫn sử cũ chỉ nhắc quân Cờ Đen.",
+      "refs": [
+        "s2",
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1420. Bản ghi lấy năm sinh 1839 làm mốc. Hồ sơ: proposals/bai-doc/1420-ton-that-thuyet.md. Chưa công khai."
+}

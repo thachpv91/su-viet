@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 233,
+  "title": "Hòa ước Giáp Thân",
+  "kind": "Sự kiện",
+  "intro": "Năm 1884, ngay sau khi ký hòa ước mới, triều đình Huế phải phá chiếc ấn mà nhà Thanh từng ban cho vua nước ta. Người Pháp muốn cắt đứt hẳn mối quan hệ cũ giữa hai triều đình. Hòa ước ấy là Hòa ước Giáp Thân.",
+  "sections": [
+    {
+      "title": "Vì sao phải ký thêm một hòa ước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 8 năm 1883, quân Pháp đánh cửa Thuận An, cửa biển sát kinh thành Huế. Triều đình hoảng sợ và ký Hiệp ước Hác-măng ngày 25 tháng 8. Theo đó, Việt Nam phải chịu sự bảo hộ của Pháp, tức là để Pháp nắm quyền bên trên. Nhiều quan lại và nhân dân Bắc Kỳ không nghe lệnh rút quân, vẫn tiếp tục đánh.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 5 năm 1884, Pháp ký với nhà Thanh Quy ước Thiên Tân, theo đó quân Thanh phải rút khỏi Bắc Kỳ. Trong tình hình mới, Pháp cử Pa-tơ-nốt sang Huế để sửa lại một số điểm của bản hiệp ước cũ. Họ muốn làm dịu phản ứng của nhà Thanh và lôi kéo thêm triều Nguyễn.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hòa ước viết gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 6 tháng 6 năm 1884, hai bên ký tại Huế. Đại diện triều Nguyễn là Phạm Thận Duật, Tôn Thất Phan và Nguyễn Văn Tường. Bản hòa ước gồm 19 khoản, còn gọi là Hiệp ước Pa-tơ-nốt. Triều đình nhận quyền bảo hộ của Pháp. Khi giao thiệp với nước ngoài, Pháp thay mặt Việt Nam.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ giáp Nam Kỳ đến giáp Ninh Bình, quan của triều đình vẫn cai trị dân như trước, trừ một số việc như thuế quan và công trình xây dựng. Quân Pháp được đóng lâu dài ở Thuận An. Quan Khâm sứ, người đứng đầu của Pháp ở Huế, được vào gặp thẳng nhà vua.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "So với năm trước, Pháp trả lại cho triều đình quyền quản lí bốn tỉnh: Thanh Hóa, Nghệ An, Hà Tĩnh và Bình Thuận. Tuy vậy, đất nước vẫn bị chia làm ba. Nam Kỳ là thuộc địa, còn Trung Kỳ và Bắc Kỳ là đất bảo hộ.",
+          "refs": [
+            "s2",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi ký",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trên giấy tờ, triều đình Huế vẫn còn vua, quan và được có quân đội riêng. Trong thực tế, cả ba miền đã nằm trong tay Pháp. Viện Sử học coi đây là lúc nhà nước Việt Nam độc lập sụp đổ.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Không phải ai cũng chịu. Có quan không chịu ra làm việc với Pháp, có người mộ quân đánh Pháp. Ở Huế, Tôn Thất Thuyết và Nguyễn Văn Tường lo tổ chức lực lượng. Một năm sau, cuộc đối đầu nổ ra ngay tại kinh thành và mở đầu phong trào Cần Vương.",
+          "refs": [
+            "s6",
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 81–82 và 84 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 217–219 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=218"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Triều đình Nguyễn ký Hòa ước Giáp Thân 1884 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/14428/cach-djay-129-nam-6-6-1884-6-6-2013-trieu-djinh-nguyen-ky-hoa-uoc-giap-than-1884-con-co-ten-khac-la-hoa-uoc-patenotre-voi-thuc-dan-phap.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 208–212 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=209"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 82 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 226 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=4"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, Phụ lục (văn bản Hiệp ước Giáp Thân), tr. 437–438 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=215"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 233, đối chiếu SGK lớp 8, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ: proposals/bai-doc/233-hoa-uoc-giap-than.md. Chưa công khai."
+}

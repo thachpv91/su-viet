@@ -1,0 +1,26 @@
+# Chiến thắng Chương Dương · ID 90
+
+Đề xuất bổ sung bài đọc [chien-thang-chuong-duong.json](../../data/articles/chien-thang-chuong-duong.json), không sửa bản ghi. Tra ngày 27/12/2026. Viện Sử học là *Lịch sử Việt Nam*, tập 2 (Trần Thị Vinh chủ biên, 2013), số trang in. Toàn thư ghi theo trang tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 90, tin thắng trận đến chỗ vua | [Toàn thư, trang PDF 394](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=394) | Ghi ngày 10 tháng 5 âm lịch | [Bảo tàng Lịch sử Quốc gia, Trần Quang Khải](https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html) | Bảo tàng chép "10 tháng 3" nhưng quy đổi 14/6, có vẻ in nhầm |
+| 90, quân số, rút khỏi Thăng Long | [SGK Lịch sử và Địa lí 7, tr. 70](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) | Hơn 50 vạn | [Viện Sử học, tr. 526](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=23), [Viện Sử học, tr. 531](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=28) | SGK "hơn 50 vạn", Viện Sử học 50 vạn kể cả tàn quân từ Chiêm Thành |
+| 90, vườn không nhà trống, ốm đau, phản công tháng 5 | [Viện Sử học, tr. 534](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=31), [Viện Sử học, tr. 535](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=32) | Giặc thiếu lương, quân ta ra bắc | [SGK Lịch sử và Địa lí 7, tr. 70–71](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) |  |
+| 90, phân việc, A Lỗ, Tây Kết | [Viện Sử học, tr. 535](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=32), [Viện Sử học, tr. 536](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=33) | Nêu tướng và đồn | [Bảo tàng Lịch sử Quốc gia, Trần Quang Khải](https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html) | Thứ tự các trận chưa thống nhất: Toàn thư đặt Hàm Tử, Tây Kết từ tháng 4 âm lịch; Viện Sử học đặt Tây Kết cuối tháng 5 |
+| 90, vị trí, lực lượng ở Chương Dương | [Viện Sử học, tr. 536](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=33) | Hữu ngạn, đối diện Hàm Tử; Quang Khải và dân binh | [Toàn thư, trang PDF 394](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=394) (thêm Quốc Toản) |  |
+| 90, giặc bỏ Thăng Long, rút | [Viện Sử học, tr. 536](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=33) | Bao vây, Thoát Hoan sang bờ bắc | [SGK Lịch sử và Địa lí 7, tr. 71](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644), [Toàn thư, trang PDF 394](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=394) |  |
+| 90, Toa Đô, cuối tháng 6, ngày 9/7 về kinh | [Viện Sử học, tr. 537](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=34) | Ngày dương lịch | [Toàn thư, trang PDF 395](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=395), [Toàn thư, trang PDF 396](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=396) |  |
+| 90, nhận định về vị trí trận thắng | [Bảo tàng Lịch sử Quốc gia, Trần Quang Khải](https://baotanglichsu.vn/VI/Articles/3098/17651/chieu-minh-vuong-tran-quang-khai.html) | Cứ điểm trọng yếu cuối trên sông Hồng | Chưa có | Bài ghi là nhận định của Bảo tàng |
+
+**Kết luận. Chuyển chuyên gia. Trận đánh có hai công trình, nhưng thứ tự các trận khác nhau và không có số liệu riêng cho trận này.**
+
+Lược đồ 90 (data/depth-middle.json): bước 2 ghi quân Trần Nhật Duật tiếp ứng ở Chương Dương. Ý này thấy ở [báo QĐND](https://sknc.qdnd.vn/chuyen-xua-nay/tran-nhat-duat-danh-tuong-xuat-sac-trieu-tran-504155), không thấy ở Toàn thư và Viện Sử học nên bài không nêu. Trang scov.gov.vn của bản ghi đăng cùng bài với Bảo tàng, tính là một nguồn.
+
+AI đã soạn bài và đối chiếu từng nhận định. Sách đọc qua chữ nhận dạng tự động, chưa xem ảnh trang in. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): đã so với SGK 7 tr. 69–71, Viện Sử học tập 2 tr. 527–538, Toàn thư PDF 394–396 và trang Bảo tàng Lịch sử Quốc gia; sửa câu "Ông tự dẫn đại quân" thành "Còn Trần Quốc Tuấn tự dẫn đại quân" để rõ người. Trang Bảo tàng ghi nhầm "10 tháng 3" âm lịch và năm "1258"; bài theo Toàn thư, tập 2 (tháng 5 âm, năm 1285). Không xem ảnh trang.
+
+Chú thích (28/12/2026, người dùng quyết định): chỗ nguồn lệch nhau chuyển xuống chú thích cuối trang; bài chính ưu tiên SGK, rồi Toàn thư.
+
+Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.

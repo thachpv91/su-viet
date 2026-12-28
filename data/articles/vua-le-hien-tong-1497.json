@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 77,
+  "title": "Lê Hiến Tông",
+  "kind": "Vua",
+  "intro": "Năm 1497, Thái tử con trưởng của Lê Thánh Tông lên ngôi. Vua mới nói rằng ông cha đã định sẵn phép tắc, mình chỉ cần giữ theo và làm cho sáng thêm.",
+  "sections": [
+    {
+      "title": "Giữ nếp cũ, lo đê điều",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Hiến Tông quan tâm đến việc làm ruộng. Ông viết sắc chỉ sai quan địa phương đi khuyên dân đắp đê, đào ngòi, giữ bờ ruộng để phòng hạn và lụt. Mỗi xã có người chuyên trông nom đồng ruộng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử thần trong Đại Việt sử ký toàn thư khen ông sáng suốt, giữ được cảnh thái bình trong bảy năm ở ngôi.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bên ngoài yên, bên trong có chỗ rạn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách của Viện Sử học cho thấy mặt khác. Ruộng công của làng xã bị quan lại, nhà quyền thế lấn chiếm nhiều hơn. Nhà vua cho dựng nhiều cung điện làm chỗ nghỉ ngơi, đọc sách, khiến dân thêm mệt. Một nhà chép sử triều Lê viết rằng bề ngoài yên ổn, nhưng việc chính sự bên trong đã hư hỏng.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Hiến Tông mất năm 1504 vì bệnh, sử chép là do ham mê sắc đẹp. Con thứ ba của ông là Lê Túc Tông được nối ngôi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Hiến Tông, trang PDF 1064–1066, 1095–1096 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1066"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 367–374 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=30"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 77. Theo Toàn thư và Viện Sử học tập 3; nêu cả lời khen và lời chê. Hồ sơ proposals/bai-doc/77-vua-le-hien-tong-1497.md. Chưa công khai."
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 127,
+  "title": "Từ họ Khúc đến Ngô Quyền",
+  "kind": "Giai đoạn",
+  "intro": "Năm 905, Khúc Thừa Dụ nắm quyền cai quản đất nước và xưng một chức quan của nhà Đường. Đến năm 939, Ngô Quyền bỏ chức ấy để xưng vương. Ba mươi tư năm ở giữa, người Việt phải nhiều lần giữ lấy quyền tự chủ của mình.",
+  "sections": [
+    {
+      "title": "Khúc Thừa Dụ giành quyền cai quản",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối thế kỉ IX, nhà Đường rối loạn vì nhiều cuộc nổi dậy. Ở nước ta, chính quyền đô hộ không còn người đủ sức nắm giữ. Khúc Thừa Dụ là hào trưởng, tức người có thế lực đứng đầu một vùng, ở Hồng Châu, nay thuộc Hải Phòng. Ông tính khoan hòa, hay thương người, được dân mến.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 905, ông cùng dân chiếm phủ thành, nay ở Hà Nội, rồi tự xưng Tiết độ sứ, chức quan đứng đầu vùng đất này. Năm 906, nhà Đường phải công nhận. Tên chức vẫn là của nhà Đường, nhưng mọi việc trong nước do người Việt quyết định. Đó gọi là tự chủ: tự mình lo liệu, dù chưa tuyên bố thành một nước riêng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khúc Hạo sửa sang việc nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 907, Khúc Thừa Dụ qua đời, con là Khúc Hạo lên thay. Cũng năm ấy, nhà Đường mất. Khúc Hạo định lại mức thuế cho công bằng, bỏ lực dịch và lập sổ hộ khẩu. Lực dịch là những việc nặng dân phải làm không công cho quan. Nhờ sổ, chính quyền biết ở mỗi nơi có những ai.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai lần đánh quân Nam Hán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nam Hán là một nước ở sát phía bắc, lập ra sau khi nhà Đường tan rã. Năm 930, quân Nam Hán đánh sang và bắt Khúc Thừa Mỹ, con của Khúc Hạo.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 931, Dương Đình Nghệ, một tướng cũ của họ Khúc, đem quân từ Thanh Hóa ra đánh đuổi quân Nam Hán. Ông đánh tan cả quân tiếp viện rồi tự xưng Tiết độ sứ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 937, Dương Đình Nghệ bị Kiều Công Tiễn, một tướng dưới quyền, giết để đoạt chức. Ngô Quyền, con rể của ông, đem quân ra hỏi tội. Kiều Công Tiễn xin quân Nam Hán sang cứu. Ngô Quyền diệt Kiều Công Tiễn trước, rồi cuối năm 938 đóng cọc ở cửa sông Bạch Đằng, đánh tan đoàn thuyền Nam Hán.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bước sang một thời mới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mùa xuân năm 939, Ngô Quyền xưng vương và đóng đô ở Cổ Loa. Ông không còn dùng chức quan của phương Bắc nữa. Thời hơn một nghìn năm Bắc thuộc đã khép lại.",
+          "refs": [
+            "s1",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 18, tr. 81–84 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV), chương I, tr. 29–36 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=28"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X (tái bản 2017), chương VI, tr. 382–383 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=384"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 45 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · các năm 937–939, trang PDF 104 và 106 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=104"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Ngoại kỷ quyển V, năm 923, trang PDF 103 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=103"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Năm 930 theo sách giáo khoa và Viện Sử học. Toàn thư chép việc này vào năm 923.",
+      "refs": [
+        "s1",
+        "s2",
+        "s6"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 127, bài tổng quan giai đoạn, theo sách giáo khoa Lịch sử và Địa lí 6 bài 18 và 7 bài 9, đối chiếu Viện Sử học. Chi tiết xem các bài Khúc Hạo, Dương Đình Nghệ, Chiến thắng Bạch Đằng, Ngô Quyền xưng vương. Hồ sơ proposals/bai-doc/127-tu-ho-khuc-den-ngo-quyen.md. Chưa công khai."
+}

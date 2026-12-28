@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 228,
+  "title": "Liên quân Pháp – Tây Ban Nha đánh Đà Nẵng",
+  "kind": "Sự kiện",
+  "intro": "Sáng ngày 1 tháng 9 năm 1858, tàu chiến đậu trước cửa biển Đà Nẵng gửi vào bờ một tối hậu thư, tức lời đòi cuối cùng kèm đe dọa. Họ chỉ cho hai giờ để trả lời. Chưa hết hạn, đại bác đã nổ vào các đồn của quân triều đình.",
+  "sections": [
+    {
+      "title": "Vì sao giặc chọn Đà Nẵng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lúc này các nước tư bản phương Tây cần thêm thị trường và nguyên liệu, nên đua nhau chiếm đất ở phương Đông. Pháp lấy cớ bảo vệ đạo Công giáo để đưa quân vào Việt Nam. Quân Tây Ban Nha cùng đi, vì vậy người ta gọi đây là liên quân, nghĩa là quân nhiều nước hợp lại. Họ có hơn chục tàu chiến và vài nghìn lính.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đà Nẵng có cửa biển rộng và sâu, tàu lớn ra vào dễ. Từ đây vượt đèo Hải Vân là tới kinh đô Huế. Vùng Quảng Nam, Quảng Ngãi lại đông dân, nhiều lúa gạo. Người Pháp tính đánh thật nhanh, rồi ép triều đình Huế đầu hàng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lũy đất và hố chông",
+      "mapId": 228,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 2 tháng 9, giặc bắn dữ dội vào thành Điện Hải và cho quân lên bán đảo Sơn Trà. Triều đình vội đưa thêm quân vào, rồi cử Nguyễn Tri Phương làm tổng chỉ huy mặt trận. Vũ khí của quân ta thô sơ hơn hẳn đối phương.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nguyễn Tri Phương cho đắp lũy dài để vây giặc ở ven biển. Trước lũy, quân ta đào hố, cắm chông và ngụy trang. Ông còn bảo dân lùi vào sâu, không để lại lương thực hay người cho giặc bắt, gọi là “vườn không nhà trống”. Tháng 1 năm 1859, giặc theo ba đường tiến vào. Quân mai phục bắn ra từ lũy, một số tên sụp xuống hố chông, cả toán phải tháo chạy.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mười chín tháng không tiến được",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau năm tháng, quân Pháp và Tây Ban Nha gần như vẫn đứng tại chỗ. Lính ốm và chết nhiều vì không quen khí hậu, thuốc men và đồ ăn đều thiếu. Tháng 2 năm 1859, phần lớn quân giặc kéo vào đánh Gia Định, chỉ để một ít ở lại Đà Nẵng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các trận đánh sau đó vẫn ác liệt, có trận quân ta mất nhiều đồn. Tháng 11 năm 1859, giặc đánh lên đèo Hải Vân để mở đường ra Huế. Quân triều đình bắn trả, dùng cả bẫy đá từ trên đỉnh đèo dội xuống, buộc chúng quay lại. Ngày 23 tháng 3 năm 1860, toán lính cuối cùng rút khỏi Đà Nẵng. Ý định đánh nhanh thắng nhanh đã thất bại.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người dân cũng góp sức. Ở Quảng Nam có dân quân phối hợp với quân triều đình. Từ tận Nam Định, đốc học Phạm Văn Nghị, người trông coi việc học của tỉnh, mộ được 300 người xin vào đánh giặc.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 77–78 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 97–111 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=98"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Ngày 1/9/1858, liên quân Pháp – Tây Ban Nha nổ súng vào thành Đà Nẵng · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/12567/ngay-1-9-1858-lien-quan-phap-tay-ban-nha-no-sung-vao-thanh-dja-nang.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Tri Phương - Vị Tổng đốc quyết liệt chống Pháp giữ thành Hà Nội · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13604/nguyen-tri-phuong-vi-tong-djoc-quyet-liet-chong-phap-giu-thanh-ha-noi.html"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 122 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=123"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 228, theo SGK Lịch sử và Địa lí 8 bản 2026, Viện Sử học tập 6 và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/228-lien-quan-danh-da-nang.md lưu căn cứ. Chưa công khai."
+}

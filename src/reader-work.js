@@ -20,6 +20,7 @@ function toggleNote(button,i){
 // Các phần của bài đọc, dùng chung cho trang đọc và khung bên.
 function articleSections(article){
  const numbers=new Map(article.sources.map((s,i)=>[s.id,i+1]))
+ const marks=new Map((article.footnotes||[]).map((n,i)=>[n.id,i+1]))
  const seen=new Set()
  return article.sections.map(section=>{
   const body=section.blocks.map(b=>{
@@ -29,10 +30,30 @@ function articleSections(article){
     return `<a href="${safe(article.sources[n-1].url)}" target="_blank" rel="noopener" title="${label}" aria-label="${label}">[${n}]</a>`
    }).join(' ')
    if(b.type==='work')return workText(pack.works[b.workId],links)
-   return '<p>'+noted(b.text,seen)+(links?' <sup>'+links+'</sup>':'')+'</p>'
+   const notes=(b.notes||[]).map(key=>`<button class="noteMark" data-note-mark="${marks.get(key)}" aria-label="Xem chú thích ${marks.get(key)}" onclick="goNote(this,'item')">${marks.get(key)}</button>`).join('')
+   return '<p>'+noted(b.text,seen)+notes+(links?' <sup>'+links+'</sup>':'')+'</p>'
   }).join('')
   return {title:safe(section.title),body:(db[section.mapId]?.record.campaign?inlineMap(section.mapId):'')+body}
  })
+}
+// Chú thích đánh số, đặt cuối trang. Dùng cho chỗ các nguồn chép khác nhau và chi tiết không hợp để trong bài chính.
+function articleFootnotes(article){
+ const numbers=new Map(article.sources.map((s,i)=>[s.id,i+1]))
+ const items=(article.footnotes||[]).map((note,i)=>{
+  const links=note.refs.map(key=>{
+   const n=numbers.get(key),label=safe(article.sources[n-1].label)
+   return `<a href="${safe(article.sources[n-1].url)}" target="_blank" rel="noopener" title="${label}" aria-label="${label}">[${n}]</a>`
+  }).join(' ')
+  return `<p class="footnote" tabindex="-1" data-note-item="${i+1}"><button class="noteMark" aria-label="Về chỗ có chú thích ${i+1} trong bài" onclick="goNote(this,'mark')">${i+1}</button> ${safe(note.text)} <sup>${links}</sup></p>`
+ })
+ return items.join('')
+}
+function goNote(button,kind){
+ const target=button.getRootNode().querySelector(`[data-note-${kind}="${button.textContent}"]`)
+ if(!target)return
+ for(let box=target.closest('details');box;box=box.parentElement.closest('details'))box.open=true
+ target.scrollIntoView({block:'center'})
+ target.focus({preventScroll:true})
 }
 // Bài của từng mốc hiện trọn trong khung bên. Bài dài và bài về cả giai đoạn có trang đọc riêng.
 function shortArticle(e){

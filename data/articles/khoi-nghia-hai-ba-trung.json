@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 115,
+  "title": "Khởi nghĩa Hai Bà Trưng",
+  "kind": "Sự kiện",
+  "intro": "Tương truyền, bên cửa sông Hát, quân sĩ tụ về đông đảo, có cả thuyền chiến. Hai chị em Trưng Trắc, Trưng Nhị làm lễ tế cờ, thề đánh đuổi quân đô hộ. Đó là lúc cuộc nổi dậy năm 40 bắt đầu.",
+  "sections": [
+    {
+      "title": "Vì sao nổi dậy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi ấy nước ta bị nhà Đông Hán cai trị. Thái thú Tô Định đặt tô thuế nặng, dùng luật pháp bó buộc dân. Các lạc tướng, thủ lĩnh người Việt ở huyện, cũng bị kìm kẹp nên rất bất bình.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trưng Trắc và Trưng Nhị là con gái lạc tướng huyện Mê Linh. Chồng Trưng Trắc là Thi Sách, con trai lạc tướng huyện Chu Diên. Hai nhà kết thân, thế lực càng mạnh. Tô Định giết Thi Sách. Thù chồng cộng với nỗi khổ của dân khiến bà cùng em gái quyết khởi binh.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Hát Môn đến Luy Lâu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cửa sông Hát nay thuộc xã Hát Môn, Hà Nội. Tương truyền tại đây bà Trưng đọc lời thề. Trước hết xin rửa sạch thù nước, sau đó nối lại nghiệp các vua Hùng, rồi mới đến nỗi oan của chồng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ sông Hát, nghĩa quân đánh chiếm Mê Linh, rồi Cổ Loa. Sau đó họ tiến xuống Luy Lâu, nơi đặt bộ máy cai trị của quân đô hộ, nay thuộc Bắc Ninh. Tô Định chống không nổi. Ông ta cắt tóc, cạo râu để cải trang rồi bỏ chạy về phương Bắc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều nơi còn thờ các tướng của Hai Bà, trong đó có nhiều phụ nữ như Lê Chân, Thánh Thiên, Bát Nàn. Những chuyện về họ phần lớn lấy từ thần tích, tức sự tích chép ở đền làng, nên cần được kiểm tra thêm.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "65 thành hưởng ứng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tin thắng trận lan đi. Người dân ở Cửu Chân, Nhật Nam, Hợp Phố cũng nổi lên. Trong thời gian ngắn, nghĩa quân lấy được 65 thành. Sử gia Ngô Thì Sĩ cho rằng con số đúng chỉ là 56, nhưng phần lớn sách sử chép là 65.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trưng Trắc được tôn lên làm vua, đóng đô ở Mê Linh. Người đời sau gọi bà là Trưng Vương. Người Việt giành lại được quyền tự làm chủ. Nhà Hán không chịu bỏ qua, và hai năm sau đại quân của Mã Viện kéo sang.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 70–72 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 215–223 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=217"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cuộc khởi nghĩa Hai Bà Trưng (năm 40 - 43 sau Công nguyên) · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, kỷ Trưng Nữ Vương, trang PDF 46 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=46"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 115, theo SGK Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học, Bảo tàng Lịch sử Quốc gia và Đại Việt sử ký toàn thư. Liên kết các mốc 110, 113, 1410. Chưa công khai."
+}

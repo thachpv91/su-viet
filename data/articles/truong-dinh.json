@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 231,
+  "title": "Trương Định",
+  "kind": "Nhân vật",
+  "intro": "Năm 1862, triều đình ra lệnh cho Trương Định thôi đánh và đi nhận chức ở tỉnh khác. Nghĩa quân và dân chúng lại mong ông ở lại cầm đầu họ. Ông chọn ở lại.",
+  "sections": [
+    {
+      "title": "Người mở đồn điền ở Gò Công",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trương Định sinh năm 1820 ở Quảng Ngãi, sau theo cha vào Gia Định. Ông chiêu mộ dân nghèo đi khai hoang, lập đồn điền ở Gò Công, và được triều đình cho giữ chức quản cơ, tức người chỉ huy một đội quân địa phương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1859, giặc Pháp chiếm thành Gia Định. Ông đem đội quân gồm những nông dân đồn điền của mình lên đánh, rồi phối hợp với quân triều đình. Đầu năm 1861, đại đồn Chí Hòa vỡ. Ông rút về Gò Công để đánh lâu dài. Ở đây ông chiêu thêm người, tích lương thực, chế và mua vũ khí. Nhà thơ Nguyễn Đình Chiểu làm quân sư, tức người góp mưu kế, cho đội quân này.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bình Tây Đại Nguyên soái",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghĩa quân lớn lên rất nhanh, hoạt động từ Gò Công, Tân An, Mỹ Tho tới vùng Chợ Lớn. Khi triều đình ký Hiệp ước Nhâm Tuất và buộc ông bãi binh, ông không nghe. Dân chúng suy tôn ông làm Bình Tây Đại Nguyên soái, nghĩa là vị tướng đứng đầu lo dẹp quân Tây.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phan Thanh Giản viết thư khuyên ông ngừng đánh. Tướng Pháp cũng gửi thư dụ ông đầu hàng nhiều lần. Trương Định không nghe. Ông nói dù phải mang tội với triều đình, ông cũng không thể đứng nhìn giặc.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nghĩa quân đắp lũy, đào hào, chắn sông, rèn vũ khí ngày đêm. Ngày 16 tháng 12 năm 1862, họ đồng loạt đánh các đồn Pháp ở Gia Định, Biên Hòa và Mỹ Tho. Nhiều nơi giặc bị đẩy vào thế lúng túng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trận cuối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Được thêm quân, Pháp đánh vào căn cứ Tân Hòa ở Gò Công. Nghĩa quân chống giữ ba ngày. Đến ngày 28 tháng 2 năm 1863 họ phải rút đi lập căn cứ mới, và vẫn tiếp tục đánh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sáng ngày 20 tháng 8 năm 1864, một kẻ từng theo nghĩa quân rồi đầu hàng giặc đã dẫn quân Pháp lọt vào nơi ông đóng. Trương Định bị trúng đạn gãy xương sống. Không để giặc bắt sống, ông rút gươm tự sát, khi 44 tuổi. Con trai ông là Trương Quyền đưa quân lên Tây Ninh đánh tiếp.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 125–131 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=126"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tháng 9/1861. Trương Định (Trương Công Định) khởi nghĩa chống Pháp ở Gia Định · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15047/thang-9-1861-truong-djinhtruong-cong-djinh-khoi-nghia-chong-phap-o-gia-djinh.html"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 79 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 231, theo SGK 8 bản 2026, Viện Sử học tập 6 và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/231-truong-dinh.md lưu căn cứ. Chưa công khai."
+}

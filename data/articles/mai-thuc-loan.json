@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 125,
+  "title": "Mai Thúc Loan",
+  "kind": "Nhân vật",
+  "intro": "Đầu thế kỉ VIII, ở vùng Hoan Châu, nay là Nghệ An và Hà Tĩnh, một người làng muối kêu gọi dân đứng lên chống nhà Đường. Ông là Mai Thúc Loan, người đời sau quen gọi là Mai Hắc Đế.",
+  "sections": [
+    {
+      "title": "Người làng Mai Phụ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mai Thúc Loan quê ở Mai Phụ, một làng làm muối ven biển, nay thuộc tỉnh Hà Tĩnh. Sách Việt điện u linh, tập truyện về các vị thần được thờ, kể rằng ông mồ côi từ nhỏ, được bạn của cha nuôi. Lớn lên ông lấy con gái người ấy, làm ăn khá giả và kết giao với nhiều người tài. Đây là chuyện truyền lại, không phải mọi chi tiết đều kiểm chứng được.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dân lúc ấy khổ vì thuế nặng, lao dịch nhiều và quan đô hộ tàn bạo. Đó là lý do nhiều người theo ông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dựng chính quyền ở Vạn An",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuộc khởi nghĩa nổ ra năm 713 và nhanh chóng làm chủ Hoan Châu. Mai Thúc Loan xưng đế, lấy thành Vạn An ở Nghệ An làm kinh đô. Ông lấy hiệu là Hắc Đế. Hắc nghĩa là đen. Có sách giải thích vì da ông đen. Cách giải thích khác cho rằng ông thuộc mệnh thủy, mà màu đen ứng với nước.",
+          "refs": [
+            "s2",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông liên kết với các nước ở phía nam là Lâm Ấp và Chân Lạp. Nghĩa quân sau đó tiến ra Bắc, đánh đuổi chính quyền đô hộ và làm chủ thành Tống Bình, nay thuộc Hà Nội. Sách của nhà Đường chép dân 32 châu theo ông.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quân Đường đàn áp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Đường sai tướng Dương Tư Húc cùng đô hộ Quang Sở Khách đem quân sang. Sách Đường ghi Dương Tư Húc mộ được hơn 10 vạn quân, đi theo con đường cũ của Mã Viện dọc bờ biển và đánh bất ngờ. Cuộc khởi nghĩa thất bại năm 722. Quân Đường giết rất nhiều người, rồi chất xác thành gò cao. Các sách cổ chép Mai Thúc Loan chết trong lần đàn áp này.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Điều nhiều người hiểu lầm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhiều người từng nghe rằng ông nổi dậy vì phải gánh quả vải đem cống cho vua Đường. Bảo tàng Lịch sử Quốc gia và Viện Sử học cho rằng lý do này thiếu căn cứ. Nguyên nhân chính là ách cai trị hà khắc.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X (tái bản 2017), chương VI, tr. 366–374 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=368"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 75–76 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, năm 722, trang PDF 90 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=90"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Những hiểu lầm về Mai Hắc Đế · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/6483/nhung-hieu-lam-ve-mai-hac-dje.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Năm 713 theo sách giáo khoa. Viện Sử học cũng lấy khoảng 713 đến 722, tức gần 10 năm. Toàn thư chỉ chép cuộc khởi nghĩa vào năm 722, là năm quân Đường sang đánh.",
+      "refs": [
+        "s2",
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Toàn thư chép nghĩa quân có 30 vạn người, sách khác ghi 40 vạn. Các sử quan triều Nguyễn ngờ rằng con số ấy chép theo sách Trung Quốc mà chưa xét kĩ.",
+      "refs": [
+        "s3",
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 125 theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học, Toàn thư và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc Bắc thuộc sau Vạn Xuân, Phùng Hưng. Hồ sơ proposals/bai-doc/125-mai-thuc-loan.md. Chưa công khai."
+}

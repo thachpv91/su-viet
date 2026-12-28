@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 174,
+  "title": "Khôi phục nhà Lê",
+  "kind": "Sự kiện",
+  "intro": "Ngai vua nhà Lê đã mất từ năm 1527. Sáu năm sau, một ông vua họ Lê mới được lập lên, nhưng không phải ở Thăng Long.",
+  "sections": [
+    {
+      "title": "Những người không theo nhà Mạc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau khi Mạc Đăng Dung cướp ngôi, nhiều quan và quý tộc cũ của nhà Lê chống lại. Lê Công Uyên rồi Lê Ý lần lượt nổi quân ở Thanh Hóa nhưng đều bị dẹp. Riêng Lê Ý từng tập hợp được vài vạn người và thắng quân Mạc nhiều trận. Sau ông chủ quan, để quân địch đánh úp và bắt được.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quan võ Nguyễn Kim chọn cách khác. Năm 1529, ông đem con em sang Ai Lao, được vua nước này cho ở đất Sầm Châu. Tại đây ông nuôi quân, thu nạp người tài và cho người tìm con cháu họ Lê. Nhiều người trong đạo quân của Lê Ý cũng chạy sang theo.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lập Lê Trang Tông",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1533, Nguyễn Kim và các cựu thần tôn Lê Ninh, con vua Lê Chiêu Tông, lên ngôi. Đó là Lê Trang Tông. Vua phong Nguyễn Kim làm Thái sư, trao cho ông trông coi mọi việc quân dân.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách giáo khoa kể rằng Nguyễn Kim vào Thanh Hóa, đưa con vua lên ngôi. Về sau, vùng Thanh Hóa mới dần thành đất đứng chân của triều đình.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ nước ngoài trở về",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việc đánh về nước không dễ. Trước khi lập vua mới, năm 1531, Nguyễn Kim đánh ra Thanh Hóa, thắng mấy trận, rồi phải rút về Ai Lao vì mưa lũ và thiếu lương. Dần dần người theo về đông hơn. Con rể ông là Trịnh Kiểm được trao quân. Năm 1543, vua Lê lấy lại thành Tây Đô. Từ đó Thanh Hóa, Nghệ An thuộc quyền nhà Lê.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1545, Nguyễn Kim mất, Trịnh Kiểm thay ông cầm quân. Cuộc đánh nhau giữa Nam triều và Bắc triều còn kéo dài đến cuối thế kỉ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 24, 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 495, 496, 497, 498, 499, 500 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=155"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 501 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=1"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1190, 1192, 1194, 1214, 1219 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1190"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chép lễ lên ngôi diễn ra ở Ai Lao, thuộc nước Lào ngày nay.",
+      "refs": [
+        "s4"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Các sách chép Nguyễn Kim bị một tướng Mạc ra hàng đầu độc.",
+      "refs": [
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 174. Hồ sơ proposals/bai-doc/174-khoi-phuc-nha-le.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

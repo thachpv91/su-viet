@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 247,
+  "title": "Thành lập Mặt trận Việt Minh",
+  "kind": "Sự kiện",
+  "intro": "Tên đầy đủ của Mặt trận là Việt Nam Độc lập Đồng minh. Người dân gọi ngắn là Việt Minh. Mặt trận ra đời ngày 19 tháng 5 năm 1941, khi đất nước đang bị cả Pháp và Nhật cai trị.",
+  "sections": [
+    {
+      "title": "Đặt việc cứu nước lên trước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1940, quân Nhật vào Đông Dương. Pháp đầu hàng rồi cùng Nhật bóc lột người dân. Nhiều cuộc nổi dậy ở Bắc Sơn, Nam Kì, Đô Lương nổ ra nhưng chưa thành công.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 5 năm 1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám của Ban Chấp hành Trung ương Đảng tại Pác Bó, Cao Bằng. Hội nghị cho rằng lúc này việc cần làm ngay là giải phóng dân tộc. Các mục tiêu riêng của từng giai cấp phải đặt sau sự sống còn của cả nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mặt trận cho mọi người yêu nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việt Minh mời mọi người yêu nước cùng tham gia, giàu hay nghèo, già hay trẻ, nam hay nữ, theo tôn giáo nào cũng được. Người dân vào các hội Cứu quốc dành cho từng giới, chẳng hạn Công nhân cứu quốc hội hay Phụ nữ cứu quốc hội. Vào hội không cần hiểu chủ nghĩa cộng sản. Điều cần nhất là muốn cứu nước và chịu đấu tranh.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chương trình của Việt Minh nêu những việc sẽ làm khi giành được độc lập. Người dân được bầu cử, được hưởng các quyền tự do. Thuế thân, thứ thuế đánh vào đầu người, sẽ bị bỏ. Trẻ em được học hết bậc tiểu học. Cờ đỏ sao vàng năm cánh được chọn làm quốc kì.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để giải thích cho dân, Tổng bộ Việt Minh ra báo Cứu quốc. Số đầu tiên in bí mật vào đầu năm 1942. Các địa phương cũng làm báo riêng, như tờ Việt Nam độc lập ở Cao Bằng.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Cao Bằng lan ra",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cao Bằng là nơi thử nghiệm đầu tiên. Đến đầu năm 1942, ở ba trong số chín châu của tỉnh, hầu hết người dân đã vào hội của Việt Minh. Ban Việt Minh xã ở những nơi này làm công việc của chính quyền. Người Tày, Nùng, Kinh, rồi người Dao, Hmông cùng tham gia.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đi cùng các hội là đội tự vệ. Ở Bắc Sơn và Võ Nhai, lực lượng Cứu quốc quân đánh du kích và giữ cơ sở cách mạng.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến năm 1945, Việt Minh đã trở thành ngọn cờ tập hợp người dân trong phong trào phá kho thóc cứu đói và trong Tổng khởi nghĩa tháng Tám.",
+          "refs": [
+            "s1",
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 8, tr. 34–37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 631–632 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=34"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 635–636 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=38"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 636–637 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=40"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 643 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=46"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia, Lê Khiêm (tổng hợp) · 19/5/1941: Thành lập Mặt trận Việt Minh · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68162/19-5-1941-thanh-lap-mat-tran-viet-minh.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 247. Theo SGK Lịch sử và Địa lí 9, bài 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 223, 253. Hồ sơ proposals/bai-doc/247-thanh-lap-mat-tran-viet-minh.md lưu căn cứ. Chưa công khai."
+}

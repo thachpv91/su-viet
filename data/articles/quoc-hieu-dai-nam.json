@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 197,
+  "title": "Quốc hiệu Đại Nam",
+  "kind": "Sự kiện",
+  "intro": "Tháng 3 âm lịch năm 1838, vua Minh Mạng công bố một tờ dụ, tức lời vua truyền xuống. Tên nước Việt Nam, dùng từ năm 1804, nay đổi thành Đại Nam.",
+  "sections": [
+    {
+      "title": "Vì sao đổi tên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đại nghĩa là lớn, Nam là phương nam. Trong tờ dụ, vua cho rằng triều đình đã có cả cõi phương nam, bờ cõi ngày càng rộng, phía đông đến tận biển Nam, rồi vòng qua biển Tây. Gọi là Đại Nam thì càng tỏ rõ ý lớn lao ấy.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dùng tên mới ra sao",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua quy định từ đó giấy tờ, xưng hô đều phải theo tên Đại Nam. Người ta có thể nói liền là Đại Việt Nam, nhưng không được gọi là Đại Việt. Lịch năm ấy đã in xong thì không phải sửa lại.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Từ năm sau, lịch in tên mới để mọi nơi cùng biết. Năm 1839, triều đình bắt đầu khắc ấn mang tên Đại Nam. Các con dấu này được đóng trên công văn ngoại giao gửi nhiều nước, trong đó có Pháp.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay tháng 3 năm 1838, quan địa phương đã nhận được giấy truyền lệnh về cách dùng quốc hiệu mới.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cái tên sau này",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trước đó, nước ta đã mang nhiều tên khác nhau, như Văn Lang, Âu Lạc, Vạn Xuân, Đại Cồ Việt, Đại Việt. Mỗi tên gắn với một chặng đường lịch sử. Đại Nam là quốc hiệu cuối cùng của thời quân chủ.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quốc hiệu Đại Nam được dùng đến năm 1945, khoảng 107 năm. Tên Việt Nam vẫn không mất. Đến khoảng đầu thế kỉ XX, các nhà sử học và chí sĩ yêu nước dùng lại tên này trong sách vở và tên tổ chức.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau Cách mạng tháng Tám năm 1945, tên Việt Nam trở lại trong tên nước Việt Nam Dân chủ Cộng hòa.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc ở mộc bản và sử cũ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lời dụ được ghi trong bộ Đại Nam thực lục, bộ sử triều Nguyễn, và còn trên mộc bản, là những tấm gỗ khắc để in sách. Nhờ vậy, ngày nay ta biết khá rõ lí do nhà vua đưa ra.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều công trình thời ấy cũng mang tên mới, chẳng hạn bộ sử Đại Nam thực lục và bản đồ Đại Nam nhất thống toàn đồ.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Minh Mạng đặt Quốc hiệu Đại Nam qua mộc bản triều Nguyễn, bản dịch tờ dụ · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66363/minh-mang-djat-quoc-hieu-djai-nam-qua-moc-ban-trieu-nguyen.html"
+    },
+    {
+      "id": "s2",
+      "label": "Trung tâm Lưu trữ quốc gia (Cục Văn thư và Lưu trữ Nhà nước) · Quốc hiệu Việt Nam qua các thời kỳ lịch sử, các mục Việt Nam và Đại Nam · tra 28/12/2026",
+      "url": "https://www.archives.org.vn/gioi-thieu-tai-lieu-nghiep-vu/quoc-hieu-viet-nam-quan-cac-thoi-ki-lich-su.htm"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Quốc hiệu Việt Nam qua góc độ từ Mộc bản triều Nguyễn, đoạn về Đại Nam và tên Việt Nam sau này · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/13392/quoc-hieu-viet-nam-qua-goc-djo-tu-moc-ban-trieu-nguyen.html"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 197. Theo Bảo tàng Lịch sử Quốc gia và cơ quan lưu trữ. Liên kết mốc 191. Hồ sơ proposals/bai-doc/197-quoc-hieu-dai-nam.md lưu căn cứ. Chưa công khai."
+}

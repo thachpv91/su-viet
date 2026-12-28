@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 2,
+  "title": "Đinh",
+  "kind": "Giai đoạn",
+  "intro": "Năm 968, Đinh Bộ Lĩnh lên ngôi hoàng đế ở Hoa Lư, một vùng đất hẹp nằm giữa nhiều dãy núi. Ông vừa dẹp xong các sứ quân, tức những thủ lĩnh mỗi người chiếm một vùng. Đất nước đã về một mối, nhưng bộ máy cai quản còn phải dựng gần như từ đầu.",
+  "sections": [
+    {
+      "title": "Một nước có tên riêng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Đinh đặt tên nước là Đại Cồ Việt. Người đời sau gọi ông là Đinh Tiên Hoàng. Năm 970, ông đặt niên hiệu Thái Bình. Niên hiệu là tên vua chọn để tính năm. Có tên riêng để tính năm nghĩa là nước mình không dùng cách tính của vua phương Bắc. Cùng năm đó, ông cử sứ giả sang giao hảo với nhà Tống.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Việc ông dẹp loạn và chọn Hoa Lư đã có bài riêng ở các mốc năm 967 và 968. Bài này nhìn chung cả thời nhà Đinh.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kinh đô dựa vào núi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quanh Hoa Lư là những dãy núi đá. Triều Đinh cho đắp tường nối chỗ trống giữa các núi, tạo thành hai khu gọi là thành Ngoại và thành Nội. Sông Hoàng Long chảy qua vùng này, giúp thuyền bè đi ra sông Đáy. Nhờ núi và sông, nơi đây dễ phòng giữ. Trong thành có cung điện, còn dân sống ở bên ngoài.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua, quan và quân đội",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hoàng đế nắm quyền cao nhất. Giúp vua có quan văn, quan võ và các nhà sư có học. Thời ấy chưa mở khoa thi để chọn quan, nên triều đình trọng dụng các nhà sư. Năm 971, nhà vua giao cho Lê Hoàn chức Thập đạo tướng quân để chỉ huy quân đội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà vua chia việc cai quản ở địa phương thành đạo, giáp, xã, và tổ chức quân đội gồm 10 đạo. Triều đình còn cho đúc tiền để dùng trong nước. Người phạm tội nặng bị phạt rất nghiêm. Các hoàng tử được phong vương, còn tướng thân cận giữ những chức quan trọng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Biến cố cuối năm 979",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 979, vua Đinh và Đinh Liễn, người con cả, bị sát hại. Người con nhỏ là Đinh Toàn mới 6 tuổi lên nối ngôi. Lê Hoàn làm phụ chính, tức thay vua nhỏ lo việc nước. Giữa lúc đó, nhà Tống chuẩn bị đem quân sang.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 980, triều thần và quân sĩ tôn Lê Hoàn làm vua để chỉ huy kháng chiến. Thời Đinh khép lại, nhà Tiền Lê bắt đầu.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 10, tr. 48–49 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương II, tr. 77–84 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=76"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương III, tr. 98 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=97"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 2 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 10, đối chiếu Viện Sử học. Liên quan các mốc 967, 968, 980. Hồ sơ proposals/bai-doc/2-dinh.md. Chưa công khai."
+}

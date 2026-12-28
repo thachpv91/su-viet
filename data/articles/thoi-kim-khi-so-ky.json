@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 102,
+  "title": "Thời kim khí sơ kỳ",
+  "kind": "Giai đoạn",
+  "intro": "Ở một nơi gọi là Gò Bông, các nhà khảo cổ nhặt được xỉ đồng, tức cặn còn lại sau khi nấu đồng. Cặn ấy cho biết cách đây khoảng bốn nghìn năm, đã có người biết luyện đồng. Nhưng phải qua nhiều đời, đồ đồng mới thành thứ quen dùng.",
+  "sections": [
+    {
+      "title": "Bước đầu: Phùng Nguyên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Văn hóa Phùng Nguyên được gọi theo tên một di chỉ, tức nơi có dấu vết người xưa, ở Lâm Thao, Phú Thọ, phát hiện năm 1959. Văn hóa này tồn tại khoảng cuối thiên niên kỉ III đến nửa đầu thiên niên kỉ II trước Công nguyên.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người Phùng Nguyên đã biết đến đồng thau, là hợp kim của đồng và thiếc. Nhưng đồ đồng còn rất hiếm, các nhà khảo cổ chưa thấy món đồ đồng nguyên vẹn nào. Hằng ngày họ vẫn dùng đồ đá và đồ gốm, trồng lúa nước, săn bắn và đánh cá.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đồng nhiều dần: Đồng Đậu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tiếp theo là văn hóa Đồng Đậu, đặt theo một di chỉ ở vùng Vĩnh Phúc trước đây. Đồ đồng được dùng ngày một nhiều, nhưng theo sách của Viện Sử học, công cụ đá lúc này vẫn nhiều hơn. Nhưng người thợ đã đúc được rìu, giáo, mũi tên, đục, lưỡi câu bằng đồng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Thành Dền, thuộc Mê Linh, Hà Nội, người ta tìm thấy 44 mảnh khuôn đúc và 4 lò nấu đồng. Khuôn gồm hai mảnh ghép lại, rót đồng nóng chảy vào trong là ra hình mũi tên hoặc lưỡi rìu. Người Đồng Đậu còn biết thêm thiếc và chì để đồ cứng và sắc hơn.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gần tới Đông Sơn: Gò Mun",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Văn hóa Gò Mun, cũng ở Phú Thọ, nối tiếp Đồng Đậu, từ khoảng 1100 đến 700 năm trước Công nguyên. Cư dân tiến dần xuống đồng bằng sông Hồng, lập thêm làng mới. Đồ đồng tăng lên, có cả vòng tay, khuyên tai, trâm cài. Một công cụ mới xuất hiện là chiếc liềm đồng để cắt lúa.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gốm Gò Mun được nung trong lò, nóng khoảng 800 đến 900 độ, nên cứng và không thấm nước. Trên gốm có những đường gấp khúc, hình tam giác và vòng tròn.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một dòng nối liền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba văn hóa Phùng Nguyên, Đồng Đậu, Gò Mun nằm trên cùng một vùng đất. Kiểu rìu, đồ trang sức và hoa văn được truyền từ đời này sang đời khác. Các nhà khảo cổ coi đó là bằng chứng cư dân tại chỗ tự phát triển lên. Sau Gò Mun là văn hóa Đông Sơn, gắn với nước Văn Lang.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, Từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, mục II.1, tr. 88–97 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=90"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Các văn hóa Tiền Đông Sơn: Phùng Nguyên, Đồng Đậu, Gò Mun · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4016/cac-van-hoa-tien-djong-son-phung-nguyen-djong-djau-go-mun-khoang-4-000-2-500-nam-cach-ngay-nay"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 102, theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 103, 105. Hồ sơ proposals/bai-doc/102-thoi-kim-khi-so-ky.md. Chưa công khai."
+}

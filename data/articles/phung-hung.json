@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 126,
+  "title": "Phùng Hưng",
+  "kind": "Nhân vật",
+  "intro": "Người đời kể rằng Phùng Hưng khỏe đến mức vật được trâu, đánh được hổ. Ông là hào trưởng đất Đường Lâm, nay thuộc Hà Nội, và đã cùng dân đứng lên chống ách đô hộ nhà Đường.",
+  "sections": [
+    {
+      "title": "Ba anh em họ Phùng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hào trưởng là người có thế lực đứng đầu một vùng. Họ Phùng giàu có và được dân quanh vùng tin cậy. Phùng Hưng có hai em là Phùng Hải và Phùng Dĩnh, cả ba đều khỏe mạnh. Chuyện ông dùng mưu giết hổ cứu dân làng còn được truyền đến nay.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vào nửa sau thế kỉ VIII, nhà Đường yếu đi. Ở An Nam, đô hộ Cao Chính Bình bắt dân đóng góp nặng và ra sức vơ vét. Dân oán giận, các hào trưởng cũng bất bình.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Đường Lâm đến phủ thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba anh em làm chủ vùng Đường Lâm rồi mở rộng ra chung quanh. Phùng Hưng tự xưng Đô Quân, Phùng Hải là Đô Bảo, Phùng Dĩnh là Đô Tổng. Họ chia quân giữ nơi hiểm yếu, tích lương và nuôi quân. Cao Chính Bình nhiều lần đem quân đánh mà không thắng.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 791, một người cùng làng là Đỗ Anh Hàn bày kế cho ông. Phùng Hưng làm theo, cho quân vây phủ thành Tống Bình. Cao Chính Bình lo sợ, sinh bệnh rồi chết. Phùng Hưng vào thành, nắm quyền cai quản đất nước.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bố Cái đại vương",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Phùng Hưng cầm quyền chưa bao lâu thì mất. Con ông là Phùng An nối nghiệp. Theo Toàn thư, An tôn cha là Bố Cái đại vương, vì tục gọi cha là Bố, mẹ là Cái. Cũng có ý kiến hiểu Bố Cái là vua lớn. Dân lập đền thờ ông.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Đường cử Triệu Xương sang làm đô hộ. Xương cho người dụ, Phùng An đem quân ra hàng. Thời tự chủ của họ Phùng chấm dứt.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chín năm tự cai quản",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, nghĩa quân sắp đặt việc cai trị được 9 năm. Sau đó quân Đường kéo sang đàn áp, chiếm lại vùng này.",
+          "refs": [
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X (tái bản 2017), chương VI, tr. 375–378 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=377"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 77 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, năm 791, trang PDF 91–92 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=91"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Chuyện về Phùng Hưng của đất Đường Lâm hai vua · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/12335/chuyen-ve-phung-hung-cua-djat-djuong-lam-hai-vua.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Sử cũ không cho biết chắc ông nổi dậy năm nào. Toàn thư chép khoảng niên hiệu Đại Lịch, từ năm 766 đến 779, anh em ông đã thu phục các ấp quanh vùng, còn trận vây phủ thành là năm 791. Viện Sử học dẫn những cách ghi khác về thời gian cầm quyền: 7 năm hoặc 11 năm.",
+      "refs": [
+        "s3",
+        "s1"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 126 theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học, Toàn thư và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc Bắc thuộc sau Vạn Xuân, Mai Thúc Loan. Hồ sơ proposals/bai-doc/126-phung-hung.md. Chưa công khai."
+}

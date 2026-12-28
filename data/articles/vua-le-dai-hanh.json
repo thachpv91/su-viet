@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 85,
+  "title": "Lê Đại Hành",
+  "kind": "Vua",
+  "intro": "Có ông vua sẵn sàng cởi áo bào, lội xuống sông bắt cá như dân chài. Khi tiếp sứ Tống, ông còn hát cho khách nghe những bài hát thuần Việt. Đó là Lê Hoàn.",
+  "sections": [
+    {
+      "title": "Một ông vua gần gũi và những chuyện kể",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử cũ kể mẹ ông mang thai thì mơ thấy trong bụng nở hoa sen. Lại có chuyện một đêm đông cậu bé mồ côi ngủ úp mình trong cối, người cha nuôi thấy rồng vàng che chở. Đó là những điềm lạ người xưa thường gắn cho vua.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Viện Sử học, theo sử nhà Tống, cho biết vua sống giản dị, ngồi trên ngựa mà mời trầu khách. Ông cũng cày ruộng, vét mương như nhà nông.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trong cung và ngoài cõi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 984, vua cho dựng nhiều cung điện ở Hoa Lư, có điện cột dát vàng bạc, mái lợp ngói bạc. Ngày sinh của vua, triều đình làm núi giả trên thuyền và mở đua thuyền, sau thành lệ.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 986, vua cho điểm dân để lấy lính. Cuối đời, ông nhiều lần tự cầm quân dẹp các động và châu chống lại triều đình.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 997, nhà Tống phong ông làm Nam Bình Vương. Toàn thư chép trước đó sứ Tống hay mượn cớ đòi nộp nước mắm. Vua Tống mới lên ngôi biết chuyện, chỉ bảo quan giữ biên giới đến nhận lệnh, không cử sứ sang nữa.",
+          "refs": [
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiến thắng quân Tống, kênh đào, lễ cày ruộng đã kể ở bài riêng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khen, chê và nơi thờ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu khen công đánh giặc của ông, nhưng cho rằng ông lo tính lâu dài không bằng Lý Thái Tổ. Ngô Sĩ Liên trách ông lấy ngôi vua nhỏ và lập thái hậu nhà Đinh làm hoàng hậu của mình. Toàn thư cũng tiếc ông không sớm chọn con nối.",
+          "refs": [
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đền vua Lê ở Hoa Lư đặt tượng ông ở gian giữa, hai bên có tượng Thái hậu Dương Vân Nga và Lê Long Đĩnh. Lăng ông ở chân núi Mã Yên.",
+          "refs": [
+            "s9"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Đại Hành, trang PDF 136 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=136"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 142 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=141"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 139 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=139"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 139 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=139"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 148–149 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=148"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 147 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=147"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · lời bàn, trang PDF 137–138 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=137"
+    },
+    {
+      "id": "s8",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 136 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=136"
+    },
+    {
+      "id": "s9",
+      "label": "Cục Di sản văn hóa · Di tích lịch sử và kiến trúc nghệ thuật Cố đô Hoa Lư · tra 28/12/2026",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-co-do-hoa-lu-2952"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 85. Liên quan các bài: le-hoan, khang-chien-chong-tong-981. Hồ sơ proposals/bai-doc/85-vua-le-dai-hanh.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

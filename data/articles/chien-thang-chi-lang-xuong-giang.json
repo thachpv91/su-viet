@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 88,
+  "title": "Chiến thắng Chi Lăng – Xương Giang",
+  "kind": "Sự kiện",
+  "intro": "Mùa thu năm 1427, quân Minh trong thành Đông Quan (Hà Nội ngày nay) đã bị vây chặt và chỉ còn mong viện binh. Viện binh đến theo hai đường. Nghĩa quân Lam Sơn chờ sẵn ở cả hai.",
+  "sections": [
+    {
+      "title": "Đánh thành hay đánh viện binh?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Minh cho hai đạo quân sang cứu Vương Thông, tướng đang giữ Đông Quan. Liễu Thăng đi từ Quảng Tây xuống. Mộc Thạnh đi từ Vân Nam sang. Sử nước ta chép tổng cộng khoảng 15 vạn quân, tức 150 nghìn người. Sử nhà Minh ghi con số nhỏ hơn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều tướng khuyên Lê Lợi đánh gấp các thành để giặc bên trong không còn ai tiếp ứng. Ông không nghe. Thành bền, đánh lâu quân sẽ mệt, lại dễ bị ép từ hai phía. Ông chọn dưỡng quân, đón đánh viện binh trước. Viện binh thua thì quân trong thành phải hàng. Trước khi viện binh tới, ngày 28 tháng 9, nghĩa quân đã hạ thành Xương Giang (nay thuộc Bắc Ninh), một chốt nằm trên đường giặc sẽ đi qua.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Chi Lăng đến Xương Giang",
+      "mapId": 88,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu tháng 10, Liễu Thăng đánh vào ải Pha Lũy ở biên giới. Tướng Trần Lựu giữ ải đánh một lúc rồi lui, lui tiếp qua ải Lưu về Chi Lăng (Lạng Sơn). Ở đó, một vạn quân tinh nhuệ và 5 con voi đã nấp sẵn. Thắng mấy trận liền, Liễu Thăng chủ quan đuổi theo. Ngày 10 tháng 10, quân mai phục đổ ra. Liễu Thăng tử trận ở núi Mã Yên.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Minh còn đông nên vẫn tiến xuống. Nghĩa quân đánh tiếp ở Cần Trạm, hạ tướng Lương Minh, rồi đánh ở Phố Cát. Hai tướng Thôi Tụ và Hoàng Phúc cố đưa quân về thành Xương Giang để trú. Đến nơi, họ mới biết thành đã mất. Họ đành đắp lũy ngay giữa cánh đồng. Nghĩa quân vây bốn mặt, chặn đường lương và đường rút.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 3 tháng 11, quân Lam Sơn tổng tấn công. Theo sử cũ, hơn 5 vạn quân Minh tử trận, hơn 3 vạn người bị bắt, trong đó có Thôi Tụ và Hoàng Phúc.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đạo quân thứ hai bỏ chạy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mộc Thạnh là viên tướng già, thận trọng. Ông ta đóng quân gần biên giới để nghe tin Liễu Thăng. Lê Lợi đoán được. Ông sai đưa mấy tù binh mang ấn tín, giấy tờ của Liễu Thăng sang trại Mộc Thạnh. Nhìn thấy những thứ ấy, quân Vân Nam hoảng sợ và tan chạy. Các tướng Phạm Văn Xảo, Trịnh Khả đuổi đánh ở Lãnh Câu và Đan Xá.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Lợi cho đem tướng giặc bị bắt và ấn tín đến trước thành Đông Quan. Vương Thông hiểu rằng không còn ai đến cứu mình. Con đường dẫn tới Hội thề Đông Quan mở ra.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16, tr. 81 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương II, tr. 130–138 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=134"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Thái Tổ, năm 1427, trang PDF 700–703 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=700"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Ngày 10-12-1427: Hội thề Đông Quan, đoạn sau chiến thắng Xương Giang · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 88. Dựa trên SGK Lịch sử và Địa lí 7 bài 16, Viện Sử học và Toàn thư. Hồ sơ proposals/bai-doc/88-chien-thang-chi-lang-xuong-giang.md. Chưa công khai."
+}

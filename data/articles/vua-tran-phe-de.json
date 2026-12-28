@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 38,
+  "title": "Trần Phế Đế",
+  "kind": "Vua",
+  "intro": "Năm 1377, cha tử trận, hoàng tử Hiện được Thượng hoàng Nghệ Tông đưa lên ngôi. Người đời sau gọi ông là Phế Đế, nghĩa là vua bị phế bỏ.",
+  "sections": [
+    {
+      "title": "Đất nước liên tiếp bị đánh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1378, quân Chiêm Thành đánh Nghệ An rồi tiến vào kinh sư cướp bóc. Để có tiền lo việc quân, triều đình bắt mỗi đinh nam nộp 3 quan tiền.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1381, triều đình gọi cả nhà sư khỏe mạnh đi đánh Chiêm Thành. Năm 1383, quân Chiêm lại theo đường núi kéo ra, làm kinh thành náo động. Trong những năm ấy, Lê Quý Ly ngày càng được giao nhiều chức và quân quyền.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua bị phế",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1388, vua bàn với quan Thái úy Ngạc cách trừ Lê Quý Ly trước khi quá muộn. Việc bị lộ. Quý Ly tâu lên Thượng hoàng. Nghệ Tông giả đi xa, gọi vua đến rồi giam lại, giáng xuống làm Linh Đức vương. Sau đó ông bị thắt cổ chết. Con út của Nghệ Tông lên thay.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ chê Phế Đế kém cỏi, nhu nhược. Tờ chiếu phế vua khi ấy thì trách ông nghe lời gièm pha và hại người có công.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 10. Trần Phế Đế · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VIII, các năm 1377–1388, trang PDF 556–569 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=556"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương XI, mục II, tr. 619 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=116"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 38. Hồ sơ proposals/bai-doc/38-vua-tran-phe-de.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

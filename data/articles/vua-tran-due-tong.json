@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 37,
+  "title": "Trần Duệ Tông",
+  "kind": "Vua",
+  "intro": "Đầu năm 1377, vua Trần Duệ Tông mặc áo đen, cưỡi ngựa, giục quân tiến vào thành Đồ Bàn, kinh đô Chiêm Thành. Một viên tướng can vua. Vua không nghe.",
+  "sections": [
+    {
+      "title": "Chuẩn bị đánh Chiêm Thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Duệ Tông tên là Kính, em của Nghệ Tông. Ông đã góp quân lính, khí giới giúp anh giành lại ngôi, nên được anh nhường ngôi vào cuối năm 1372.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau lần Thăng Long bị đốt phá, vua cho bổ sung quân và đóng sửa thuyền chiến. Năm 1374, triều đình mở khoa thi, Đào Sư Tích đỗ trạng nguyên.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thất bại ở Đồ Bàn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử cũ chép Chế Bồng Nga gửi vàng nộp vua, nhưng viên quan trấn giữ Hóa Châu là Đỗ Tử Bình giấu đi, rồi tâu rằng Chiêm Thành vô lễ. Vua tự cầm quân đi đánh. Tới nơi, người Chiêm trá hàng và báo rằng vua Chiêm đã bỏ thành chạy. Tướng Đỗ Lễ khuyên đừng vội vào. Vua vẫn tiến quân, bị phục kích và chết tại trận.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đỗ Tử Bình chỉ huy quân phía sau mà không đến cứu, về sau bị phạt làm lính. Con trưởng của Duệ Tông là Hiện được đưa lên ngôi. Sử cũ chê vua cố chấp, không nghe lời can và coi thường giặc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 9. Trần Duệ Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1372–1377, trang PDF 537–544 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=537"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 37. Hồ sơ proposals/bai-doc/37-vua-tran-due-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 182,
+  "title": "Khởi nghĩa Tây Sơn",
+  "kind": "Sự kiện",
+  "intro": "Năm 1771, Nguyễn Nhạc đang làm chức thu thuế thì bị truy bắt vì không có đủ tiền nộp. Ông lên vùng núi An Khê. Tại đó, cùng Nguyễn Huệ và Nguyễn Lữ, ông dựng cờ chống lại quan lại của chúa Nguyễn.",
+  "sections": [
+    {
+      "title": "Đàng Trong những năm khó khăn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đàng Trong là phần đất phía nam sông Gianh, do các chúa Nguyễn cai quản. Đến giữa thế kỉ XVIII, chính quyền ở đây yếu dần. Quan lại đông mà tham, địa chủ và cường hào lấn ruộng của nông dân. Người dân vừa đóng thuế vừa phải đi phu nặng nhọc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1765, chúa mới lên ngôi khi còn là một đứa trẻ. Quyền lớn rơi vào tay Trương Phúc Loan. Ông ta thâu tóm mọi việc, vơ vét của cải và bị nhiều người oán ghét.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phủ Quy Nhơn, quê của ba anh em, chịu thuế rất nặng. Người dân nơi đây còn phải góp nhiều thuyền để chở lương cho chúa.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba anh em và căn cứ trên đất Tây Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tổ tiên ba anh em vốn ở Nghệ An, bị quân chúa Nguyễn bắt vào Đàng Trong khai hoang. Đến đời cha, gia đình đã khá giả. Cả ba được đi học với một thầy đồ tên là Giáo Hiến.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Căn cứ đầu tiên nằm ở Tây Sơn thượng đạo, vùng núi phía trên đèo An Khê, nay thuộc tỉnh Gia Lai. Nguyễn Nhạc cho đắp lũy ngay trên đỉnh đèo. Một số nhà giàu như Huyền Khê góp tiền giúp nghĩa quân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nghĩa quân hứa đem của nhà giàu chia lại cho dân nghèo. Họ cũng tuyên bố chống Trương Phúc Loan và ủng hộ hoàng tôn Phúc Dương, một người cháu của chúa trước. Nhờ vậy, cả dân nghèo lẫn một số người có thế lực đều đi theo.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ núi xuống đồng bằng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghĩa quân xuống vùng Tây Sơn hạ đạo, tức miền chân đèo phía đông, rồi mở rộng ra các làng xã. Mùa thu năm 1773, họ hạ được thành Quy Nhơn. Tù nhân được thả, nhiều người dân xin vào nghĩa quân.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay trong năm đó, quân Tây Sơn đánh tiếp vào Quảng Ngãi. Đến năm 1774, vùng họ làm chủ đã trải dài qua nhiều phủ ở miền Trung. Lúc này, quân chúa Trịnh từ Đàng Ngoài cũng kéo vào. Cuộc khởi nghĩa bước sang một chặng khó hơn, với kẻ địch ở cả hai phía.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 35–37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, tr. 331–339 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=1"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vài nét về khởi nghĩa nông dân Tây Sơn mùa xuân năm 1771 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/19624/vai-net-ve-khoi-nghia-nong-dan-tayson-mua-xuan-nam-1771.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 182, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/182-khoi-nghia-tay-son.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

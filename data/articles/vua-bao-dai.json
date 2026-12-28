@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 340,
+  "title": "Bảo Đại",
+  "kind": "Vua",
+  "intro": "Chiều 30 tháng 8 năm 1945, đông đảo người dân Huế tụ họp trước cửa Ngọ Môn. Vua Bảo Đại đọc chiếu thoái vị rồi trao ấn và kiếm cho đại diện Chính phủ cách mạng.",
+  "sections": [
+    {
+      "title": "Lên ngôi rồi trở lại Pháp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vĩnh Thụy sinh năm 1913, là con vua Khải Định. Từ nhỏ ông được đưa sang Pháp học. Vua cha mất, ông về nước chịu tang và lên ngôi ngày 8 tháng 1 năm 1926, đặt niên hiệu Bảo Đại. Sau đó ông lại sang Pháp học tiếp, việc triều đình do một hội đồng lo thay.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cải cách trong vòng tay người Pháp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1932, Bảo Đại về nước và ra đạo dụ tự mình nắm việc triều chính. Năm 1933, ông cải tổ bộ máy triều đình, đưa một số người mới vào làm Thượng thư, tức người đứng đầu một bộ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách của Viện Sử học nhận xét rằng chương trình cải cách ấy do chính quyền thuộc địa sắp đặt, và Bảo Đại là con bài trong tay họ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Năm 1945",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 3 năm 1945, Nhật lật đổ Pháp. Ngày 11 tháng 3, Bảo Đại tuyên bố Việt Nam độc lập và hợp tác với Nhật. Tháng 4, ông chuẩn y chính phủ do Trần Trọng Kim đứng đầu. Viện Sử học coi đây là một chính quyền thân Nhật.",
+          "refs": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 8, Nhật đầu hàng, nhân dân nổi dậy giành chính quyền. Một số quan chức trong chính phủ khuyên vua tự nguyện thoái vị. Trong lễ ngày 30 tháng 8, Bảo Đại tuyên bố làm dân một nước độc lập hơn làm vua một nước nô lệ. Chế độ quân chủ nhà Nguyễn chấm dứt.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau khi thoái vị",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Công dân Vĩnh Thụy được Chủ tịch Hồ Chí Minh mời làm cố vấn cho Chính phủ. Năm 1946, ông đi cùng một phái đoàn sang Trung Quốc rồi không về. Năm 1949, ông được đưa về nước làm chính trị trở lại. Sau bị Ngô Đình Diệm lật đổ, ông sang Pháp sống và mất năm 1997.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Bảo Đại - Vị Hoàng đế cuối cùng trong lịch sử phong kiến Việt Nam · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/19511/bao-djai-vi-hoang-dje-cuoi-cung-trong-lich-su-phong-kien-viet-nam.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9, tái bản 2017, chương I, tr. 60 và 65 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-197.pdf#page=60"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9, tái bản 2017, chương V, tr. 592–593 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=207"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9, tái bản 2017, chương VI, tr. 713 và 718 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=116"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 340. Hồ sơ proposals/bai-doc/340-vua-bao-dai.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

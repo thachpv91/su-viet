@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 30,
+  "title": "Trần Nhân Tông",
+  "kind": "Vua",
+  "intro": "Năm 1282, nghe tin quân Nguyên sắp sang, vua Trần Nhân Tông ra bến Bình Than họp các vương hầu và trăm quan. Vua lên ngôi chưa được bao lâu đã phải lo một cuộc chiến lớn.",
+  "sections": [
+    {
+      "title": "Lo việc giữ nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cha nhường ngôi cho vua vào cuối năm 1278. Ở hội nghị Bình Than, triều đình bàn cách đánh, cách giữ và chia nhau đóng những nơi hiểm yếu. Cuối năm 1284, Thượng hoàng mời các bô lão tới điện Diên Hồng hỏi nên đánh hay không. Các cụ đồng thanh xin đánh.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đời sống chữ nghĩa thời ấy cũng có nét mới. Hình bộ thượng thư Nguyễn Thuyên giỏi làm thơ phú bằng quốc ngữ, tức tiếng Việt. Sử cũ chép từ đó người nước ta làm thơ phú bằng tiếng mình nhiều hơn.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân dân Đại Việt đánh bại quân Nguyên trong hai lần kháng chiến, năm 1285 và năm 1288. Những trận ấy được kể ở các bài riêng.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gây dựng lại sau chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Giặc tan, triều đình bắt được cả một hòm thư của những người xin hàng giặc. Thượng hoàng sai đốt đi để họ khỏi lo sợ. Kẻ đã theo hẳn sang giặc thì vẫn bị xử tội. Năm 1289, triều đình định công và ban thưởng cho người có công.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai năm 1290 và 1291 đói lớn, nhiều người chết. Có người phải bị bán làm nô tì. Năm 1292, vua xuống chiếu cho chuộc lại những người lương thiện đã bị mua làm nô tì.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ kể vua đi đường gặp đầy tớ của các vương hầu thường hỏi thăm chủ họ, và dặn lính hầu không được quát đuổi. Vua bảo rằng lúc nước hoạn nạn, chính những người ấy đã ở bên mình.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truyền ngôi cho con",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 3 âm lịch năm 1293, vua nhường ngôi cho thái tử Thuyên rồi làm Thượng hoàng. Về sau ông đi tu ở núi Yên Tử. Chuyện đời tu hành của ông nằm ở bài nhân vật Trần Nhân Tông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 3. Trần Nhân Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1278–1293, trang PDF 381–410 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=381"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, cuộc kháng chiến lần thứ hai chống quân Nguyên · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 30. Hồ sơ proposals/bai-doc/30-vua-tran-nhan-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

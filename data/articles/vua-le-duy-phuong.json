@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 322,
+  "title": "Lê Duy Phường",
+  "kind": "Vua",
+  "intro": "Lê Duy Phường được làm vua nhờ cha nhường ngôi. Ba năm sau, một ông chúa mới tước ngôi của ông.",
+  "sections": [
+    {
+      "title": "Lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Duy Phường sinh năm 1708, là con thứ của Lê Dụ Tông và là cháu ngoại chúa Trịnh Cương. Năm 1729, ông nhận ngôi, đặt niên hiệu Vĩnh Khánh. Cũng trong năm ấy Trịnh Cương mất, con là Trịnh Giang lên làm chúa. Chỗ dựa của vua không còn.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị phế và bị giết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trịnh Giang lấn át nhà vua, tin dùng hoạn quan, tức những người hầu trong phủ đã bị thiến. Tháng 8 năm 1732, chúa giáng Duy Phường xuống làm Hôn Đức công, rồi lập người anh của ông là Duy Tường làm vua. Tháng 9 năm 1735, Duy Phường bị bức hại. Trong bảng kê các đời vua của Viện Sử học, ông không có miếu hiệu, tức tên dùng khi thờ cúng.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 12 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590, 592 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 266 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=101"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách chép ông bị ép phải tự kết liễu.",
+      "refs": [
+        "a",
+        "b",
+        "c"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 322. Hồ sơ proposals/bai-doc/322-vua-le-duy-phuong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

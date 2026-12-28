@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 181,
+  "title": "Nguyễn Hữu Cảnh",
+  "kind": "Nhân vật",
+  "intro": "Năm 1698, một viên quan võ của chúa Nguyễn được cử vào xứ Đồng Nai. Ở đó đã có nhiều người Việt đến làm ruộng, buôn bán. Ông lập huyện, đặt quan, cho ghi sổ dân và sổ ruộng.",
+  "sections": [
+    {
+      "title": "Người con nhà tướng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông sinh năm 1650. Tên ông trong sử còn chép là Nguyễn Hữu Kính. Cha ông là Nguyễn Hữu Dật, tướng giỏi của chúa Nguyễn trong cuộc chiến với họ Trịnh. Quê ông ở huyện Phong Lộc, vùng Quảng Bình, nay thuộc tỉnh Quảng Trị.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1692, vua Chiêm Thành là Bà Tranh đắp lũy, đem quân đánh vào đất chúa Nguyễn. Chúa Nguyễn Phúc Chu sai Nguyễn Hữu Cảnh đi đánh. Đầu năm 1693 ông bắt được Bà Tranh. Phần đất còn lại của Chiêm Thành bị đặt thành trấn Thuận Thành.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối năm ấy, người Chăm ở đó cùng một người gốc Hoa tên là A Ban nổi dậy. Chúa lại giao ông cùng các tướng dẹp yên. Ông được cử giữ dinh Bình Khang, vùng Khánh Hòa ngày nay.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lập phủ Gia Định",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1698, ông làm Thống suất vào kinh lược, tức sắp đặt việc cai trị, ở xứ Đồng Nai. Ông lấy đất Đồng Nai lập huyện Phước Long, dựng dinh Trấn Biên. Đất Sài Gòn lập thành huyện Tân Bình, dựng dinh Phiên Trấn. Cả hai thuộc phủ Gia Định.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mỗi dinh có quan cai quản và có quân đội. Dân từ Bố Chính trở vào được mộ đến khai hoang. Xã, thôn được lập, ruộng đất được chia ranh giới, thuế và sổ đinh được quy định. Người Hoa ở Trấn Biên lập thành xã Thanh Hà, ở Phiên Trấn lập xã Minh Hương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ chép đất mở thêm nghìn dặm, dân có hơn bốn vạn hộ. Theo sách giáo khoa, phủ Gia Định khi ấy bao trùm Thành phố Hồ Chí Minh cùng các tỉnh Đồng Nai, Tây Ninh và Đồng Tháp ngày nay.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Năm cuối đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1700, ông đem quân sang đánh Chân Lạp. Sau đó ông rút quân, đóng một thời gian ở cù lao Cây Sao, vùng An Giang. Tháng 5 âm lịch năm ấy ông lâm bệnh nặng và mất, thọ 51 tuổi. Về sau cù lao này được gọi là cù lao Ông Chưởng.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều nơi ở Nam Bộ lập đền thờ ông, trong đó có đền ở Cù Lao Phố, Đồng Nai.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, chương III, tr. 136–137, 151–153 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=137"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Lễ Thành Hầu Nguyễn Hữu Cảnh với sự nghiệp mở cõi phương Nam cuối thế kỷ XVII · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/14383/le-thanh-hau-nguyen-huu-canh-voi-su-nghiep-mo-coi-phuong-nam-cuoi-the-ky-xvii.html"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 6, tr. 29 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 181 theo SGK Lịch sử và Địa lí 8, bài 6, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/181-nguyen-huu-canh.md. Chưa công khai."
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 81,
+  "title": "Lê Chiêu Tông",
+  "kind": "Vua",
+  "intro": "Năm 1516, vua Tương Dực bị sát hại. Giữa lúc quân Trần Cảo đang uy hiếp Thăng Long, các đại thần đưa Lê Y, còn trẻ tuổi, lên ngôi. Quyền thật lại nằm trong tay các tướng.",
+  "sections": [
+    {
+      "title": "Ngôi vua giữa các phe",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Kinh thành bị đốt phá, vua được đưa về Tây Đô ở Thanh Hóa. Năm 1517, hai phe Trịnh Tuy và Nguyễn Hoằng Dụ đánh nhau ngay ở Thăng Long, vua muốn hòa giải mà không được.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó Trần Chân nắm hết quyền. Những người ghét ông đặt ra một câu sấm, tức lời đoán trước, rằng họ Trần sẽ có người làm vua. Vua lo sợ, nghe lời gièm và cho xử tử ông. Tướng dưới quyền Trần Chân kéo quân đánh kinh thành, vua phải chạy sang Gia Lâm trong đêm.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mạc Đăng Dung lớn mạnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua cầu cứu Mạc Đăng Dung, một võ tướng xuất thân từ kỳ thi đô vật. Đăng Dung dẹp các phe đối địch và được phong chức ngày càng cao. Đến năm 1521, ông đã nắm toàn bộ quân thủy, quân bộ.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1522, vua trốn khỏi kinh thành, gọi quân các nơi về đánh Đăng Dung. Đăng Dung liền lập em vua là Xuân lên ngôi. Lúc đầu nhiều người theo Chiêu Tông, nhưng tướng của ông là Trịnh Tuy lại ép ông về Thanh Hóa, khiến lực lượng tan rã.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1525, Đăng Dung bắt được Chiêu Tông đưa về Thăng Long. Cuối năm 1526, vua bị sát hại theo lệnh của ông.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 379–383, 397–408 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=61"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, trang PDF 1150–1185 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1150"
+    },
+    {
+      "id": "s3",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XVIII. Triều Lê sơ 99 năm (1428-1527), mục Lê Chiêu Tông và Lê Cung Hoàng · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xviii.-trieu-le-so-99-nam-1428-1527-quoc-hieu-dai-viet-kinh-do-dong-do-ha-noi-.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 81. Theo Viện Sử học tập 3 và Toàn thư. Tuổi lên ngôi các sách chép khác nhau nên bài không ghi. Hồ sơ proposals/bai-doc/81-vua-le-chieu-tong.md. Chưa công khai."
+}

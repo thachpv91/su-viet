@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 190,
+  "title": "Gia Long – Nguyễn Ánh",
+  "kind": "Nhân vật",
+  "intro": "Năm 1777, chúa Nguyễn ở Đàng Trong bị quân Tây Sơn bắt và xử tử. Một người trong họ chạy thoát, đó là Nguyễn Ánh, lúc ấy còn rất trẻ. Hai mươi lăm năm sau, ông trở thành vua đầu tiên của triều Nguyễn.",
+  "sections": [
+    {
+      "title": "Những năm chạy trốn và gây lại lực lượng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Ánh sinh năm 1762. Sau biến cố năm 1777, ông tập hợp quân ở miền Nam, lấy lại Sài Gòn. Năm 1778, các tướng tôn ông làm Đại nguyên soái. Đầu năm 1780, ông xưng vương. Quân Tây Sơn nhiều lần đánh vào, ông phải chạy ra các đảo và sang Xiêm (Thái Lan ngày nay).",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cầu viện nước ngoài",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vì yếu thế, Nguyễn Ánh sang nhờ vua Xiêm đem quân giúp. Năm 1784, khoảng 5 vạn quân Xiêm theo đường thủy và đường bộ kéo vào Gia Định. Tháng 1 năm 1785, Nguyễn Huệ đánh tan đạo quân này ở Rạch Gầm - Xoài Mút. Sách giáo khoa gọi đây là quân Xiêm xâm lược.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông còn nhờ giám mục người Pháp Bá Đa Lộc sang Pháp xin giúp và gửi theo con trai là Hoàng tử Cảnh. Năm 1787, một hiệp ước được kí ở Pháp. Theo đó, Pháp hứa giúp tàu chiến và binh lính, đổi lại được nhận nhiều quyền lợi, trong đó có cảng Hội An và quần đảo Côn Lôn. Sách của Viện Sử học phê phán việc này là đem một phần đất nước đổi lấy sự giúp đỡ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh bại Tây Sơn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1787, thấy vua Xiêm không giúp được gì thêm và anh em Tây Sơn đang đánh nhau, Nguyễn Ánh về nước. Ông xây dựng căn cứ ở Gia Định, lo tích trữ lương thực, đóng thuyền và giữ kỉ luật quân lính.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau khi vua Quang Trung mất năm 1792, triều Tây Sơn suy yếu dần. Năm 1801, quân Nguyễn thắng lớn ở cửa biển Thị Nại rồi chiếm Phú Xuân. Mùa hè năm 1802, Nguyễn Ánh đặt niên hiệu Gia Long, sau đó đưa quân ra bắc, vào Thăng Long. Vua Tây Sơn cùng nhiều người bị bắt. Trước đó cũng đã có người bên Tây Sơn bị bắt rồi bị xử tử.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm vua một đất nước thống nhất",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua Gia Long đóng đô ở Phú Xuân (thành phố Huế). Đất nước lúc này liền một dải từ ải Nam Quan đến mũi Cà Mau, sau hơn hai trăm năm chia cắt Đàng Trong, Đàng Ngoài. Vua nắm mọi quyền lớn, cho ban hành bộ luật Hoàng Việt luật lệ, thường gọi là Luật Gia Long.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông đặt quốc hiệu Việt Nam, cho xây Kinh thành Huế, lập lại đội Hoàng Sa và đội Bắc Hải để làm nhiệm vụ trên biển. Vua Gia Long mất đầu năm 1820.",
+          "refs": [
+            "s1",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8 và bài 16, tr. 37, 71–72, 75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, tr. 349–353, 357–358, 451–453, 464, 477–488 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=123"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 25 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=26"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Những Kim Bảo đời vua Gia Long (1802–1819), phần tiểu sử vua Gia Long · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3101/71301/nhung-kim-bao-djoi-vua-gia-long-1802-1819.html"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Khai mạc triển lãm \"Kinh thành Huế - Dấu xưa còn lại\", đoạn về việc xây Kinh thành · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/74435/khai-mac-trien-lam-kinh-thanh-hue-dau-xua-con-lai.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 190. Theo SGK Lịch sử và Địa lí 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Công và tội chỉ kể theo điều đã đọc trong nguồn. Hồ sơ proposals/bai-doc/190-gia-long-nguyen-anh.md lưu căn cứ. Chưa công khai."
+}

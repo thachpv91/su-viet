@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 329,
+  "title": "Cảnh Thịnh",
+  "kind": "Vua",
+  "intro": "Khi cha mất năm 1792, Nguyễn Quang Toản mới 10 tuổi. Cậu bé nối ngôi một triều đại đang phải đối đầu với Nguyễn Ánh ở phía nam.",
+  "sections": [
+    {
+      "title": "Vua nhỏ, quan lớn lấn quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quang Toản dùng niên hiệu Cảnh Thịnh từ năm 1793. Quyền hành rơi vào tay cậu ruột của vua là Thái sư Bùi Đắc Tuyên. Nhiều quan trong triều oán giận ông. Năm 1795, tướng Vũ Văn Dũng cùng một số người đang đêm vây bắt rồi hại chết Bùi Đắc Tuyên.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tướng lĩnh đánh giết nhau",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau đó các tướng chia bè phái. Vua đứng ra hòa giải nhưng không ngăn được. Năm 1798, con của Nguyễn Nhạc là Nguyễn Văn Bảo tính hàng Nguyễn Ánh. Vua sai bắt và xử tử ông cùng vài viên tướng. Lòng quân tan rã, nhiều người bỏ sang phía Nguyễn Ánh. Trong khi đó, đối phương tích lương, luyện quân và ngày càng mạnh.",
+          "refs": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất Phú Xuân, mất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1801, kinh đô Phú Xuân thất thủ. Vua chạy ra Bắc Thành, tức Thăng Long, đổi niên hiệu là Bảo Hưng. Cuối năm ấy, ông đem khoảng 30.000 quân vượt sông Gianh phản công. Đầu năm 1802, ở vùng Trấn Ninh và cửa Nhật Lệ, quân Tây Sơn thua to. Nữ tướng Bùi Thị Xuân vẫn cưỡi voi đánh đến khi toàn quân tan vỡ.",
+          "refs": [
+            "c",
+            "d"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Giữa năm 1802, Nguyễn Ánh lên ngôi, đặt niên hiệu Gia Long, rồi đem đại quân ra Bắc. Triều Tây Sơn sụp đổ.",
+          "refs": [
+            "d",
+            "e"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 475 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=147"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 475, 476 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=147"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 483, 484 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=155"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 485, 486 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=157"
+    },
+    {
+      "id": "e",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 71 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 329. Hồ sơ proposals/bai-doc/329-vua-canh-thinh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

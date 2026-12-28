@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 300,
+  "title": "Ngô Quyền",
+  "kind": "Vua",
+  "intro": "Toàn thư kể rằng khi Ngô Quyền ra đời, trong nhà có ánh sáng lạ, trên lưng cậu bé có ba nốt ruồi. Thầy tướng bảo đứa trẻ này có thể làm chủ một phương, nên cha đặt tên là Quyền.",
+  "sections": [
+    {
+      "title": "Từ cậu bé Đường Lâm đến vị tướng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngô Quyền sinh năm 898 ở Đường Lâm, nay thuộc Hà Nội. Cha là Ngô Mân, từng làm châu mục, tức quan đứng đầu châu. Sử tả ông lớn lên khôi ngô, mắt sáng như chớp, có mưu, có gan và sức khỏe hơn người.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông làm nha tướng, tức tướng thân cận, cho Dương Đình Nghệ và được gả con gái. Năm 931, ông theo chủ tướng đánh đuổi quân Nam Hán khỏi Đại La. Sau đó ông được giao cai quản châu Ái.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sáu năm làm vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 938, trận Bạch Đằng kết thúc với phần thắng thuộc về ông. Năm 939 ông xưng vương, đóng đô ở Cổ Loa, đặt quan chức và nghi lễ triều đình. Hai việc này đã kể ở bài riêng.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông mất năm 944. Trước khi mất, ông dặn Dương Tam Kha giúp con mình. Người này lại cướp ngôi.",
+          "refs": [
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu khen ông đem quân mới họp mà đánh tan quân mạnh, nối lại dòng vua của nước Việt. Ngô Sĩ Liên tiếc rằng ông ở ngôi không lâu nên chưa thấy hết kết quả trị nước.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lăng và đền ở Đường Lâm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở làng cổ Đường Lâm có lăng Ngô Quyền, dạng nhà bia bốn mái xây đầu thế kỷ XX, và đền thờ cách đó khoảng 100 mét. Gần lăng có đồi Hổ Gầm, tương truyền là nơi cậu bé Quyền chăn trâu, tập võ cùng bạn. Người dân còn kể ông từng buộc voi chiến ở rặng duối cổ.",
+          "refs": [
+            "s6"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Tiền Ngô Vương, trang PDF 105 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=105"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 42 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=41"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 43 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=42"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 106 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Dương Tam Kha, trang PDF 106 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106"
+    },
+    {
+      "id": "s6",
+      "label": "Báo Nhân Dân · Làng cổ Đường Lâm, hồn Việt ở đất hai vua · tra 28/12/2026",
+      "url": "https://special.nhandan.vn/hon-que-viet-o-dat-hai-Vua/index.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 300. Liên quan các bài: ngo-quyen-xung-vuong, chien-thang-bach-dang-938. Hồ sơ proposals/bai-doc/300-vua-ngo-quyen.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

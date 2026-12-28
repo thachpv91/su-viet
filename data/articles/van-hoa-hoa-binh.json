@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 101,
+  "title": "Văn hóa Hòa Bình",
+  "kind": "Văn hóa",
+  "intro": "Trong nhiều hang đá mà người xưa từng ở, vỏ ốc chất thành lớp dày, có nơi tới vài mét. Lẫn trong đó là xương thú, than tro và những hòn cuội đã ghè. Ai đã ăn hết ngần ấy ốc?",
+  "sections": [
+    {
+      "title": "Tìm ra một nền văn hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 1927, bà Ma-đơ-len Cô-la-ni, một nhà khảo cổ người Pháp, đi tìm di tích trong các hang núi đá vôi từ Hòa Bình vào phía nam. Năm 1932, bà công bố tên gọi “văn hóa Hòa Bình”. Tên này chỉ những di tích có đồ vật giống nhau mà người xưa để lại.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đến nay, riêng ở Việt Nam đã biết hơn 130 địa điểm, nhiều nhất là ở vùng Hòa Bình và Thanh Hóa. Theo Bảo tàng Lịch sử Quốc gia, văn hóa này có niên đại khoảng 18.000 đến 7.500 năm cách ngày nay. Sách của Viện Sử học lại dẫn kết quả đo khác: sớm nhất khoảng hơn 11.000 năm, muộn nhất khoảng 7.700 năm trước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sống trong hang, kiếm ăn ngoài suối rừng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Hòa Bình thường chọn hang gần sông suối nhưng cao hơn mặt nước vài chục mét, để khỏi ngập khi mưa lũ. Nhiều hang quay về hướng đông hoặc đông nam, tránh được gió mùa đông bắc.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Suối cho họ ốc, trai, cua, cá. Rừng cho quả, củ, rau và thú như hoẵng, lợn, hươu, nai, khỉ. Ăn xong, họ còn đập xương lớn để lấy tủy. Trong hang còn dấu bếp: người ta gặp các hòn đá ám khói lẫn trong tro than.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Công cụ làm từ đá cuội nhặt ở sông suối. Người thợ lấy đá đập vào đá, thường ghè một mặt, còn mặt kia để nguyên. Họ có loại rìu ngắn, bề ngang rộng hơn chiều dọc, và chày để nghiền hạt. Họ cũng đã làm đồ gốm thô bằng tay.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong vài hang, các nhà khảo cổ tìm thấy phấn hoa và bào tử, những hạt li ti của cây cỏ. Có người cho rằng người Hòa Bình đã biết trồng rau đậu. Sách của Viện Sử học lưu ý rằng cần thêm chứng cứ, vì gió cũng có thể đưa phấn hoa vào hang.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hình khắc và cách chôn người chết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở hang Đồng Nội, các nhà khảo cổ gặp hình khắc mặt một con thú và ba khuôn mặt người có sừng. Ta chưa biết chắc họ muốn nói gì. Có người đoán đó là tục thờ con vật được coi là tổ của mình.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người chết được chôn ngay trong hang đang ở, thường nằm co hoặc ngồi bó gối. Người sống đặt theo công cụ, vòng ốc, có khi rắc bột thổ hoàng, một loại đất màu đỏ. Theo sách của Viện Sử học, điều đó cho thấy họ tin người chết vẫn sống tiếp ở một thế giới khác.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Hòa Bình, hang Xóm Trại là một di tích tiêu biểu. Tại đây có vỏ ốc, xương thú, đồ đá, đồ gốm và cả hài cốt người. Sau văn hóa Hòa Bình, vùng Lạng Sơn có văn hóa Bắc Sơn tiếp nối, với những chiếc rìu đã biết mài lưỡi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, Từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương I, mục III–IV, tr. 33–40 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=35"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · “Văn hóa Hòa Bình”: Nền văn hóa tiền sử độc đáo · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/48948/van-hoa-hoa-binh-nen-van-hoa-tien-su-djoc-djao.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 101, theo Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hai nguồn lệch nhau về niên đại và cách xếp thời đại. Hồ sơ proposals/bai-doc/101-van-hoa-hoa-binh.md. Chưa công khai."
+}

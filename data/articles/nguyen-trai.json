@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 94,
+  "title": "Nguyễn Trãi",
+  "kind": "Nhân vật",
+  "intro": "Trong lúc đánh nhau, Nguyễn Trãi viết thư. Thư gửi tướng Minh, gửi người giữ thành, phân tích lẽ được thua cho họ nghe. Có thành đọc thư xong thì mở cửa ra hàng.",
+  "sections": [
+    {
+      "title": "Người đỗ đạt tìm đường cứu nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Trãi sinh năm 1380, hiệu là Ức Trai, người Nhị Khê, huyện Thường Tín (Hà Nội). Cha ông là Nguyễn Phi Khanh, ông ngoại là Trần Nguyên Đán. Năm 1400, ông đỗ Thái học sinh, tức đỗ cao trong kì thi của triều đình, rồi làm quan cho nhà Hồ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Minh sang, nhà Hồ thất bại, cha ông bị bắt. Nguyễn Trãi bị giữ ở thành Đông Quan. Sau ông trốn vào Thanh Hóa theo Lê Lợi và dâng kế đánh giặc.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đánh giặc bằng thư",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở Lam Sơn, ông lo việc bàn mưu và giao thiệp với quân Minh. Chẳng hạn, năm 1427, ông đến thành Tam Giang (Phú Thọ) cùng một viên tướng đã hàng để khuyên quân giữ thành. Tướng giữ thành nhận thư liền xin hàng. Những thư ấy còn được gom trong tập Quân trung từ mệnh tập.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông chủ trương hòa để kết thúc chiến tranh. Ông biết quân Minh đã yếu, còn dân ta cần được yên. Khi giặc rút, ông thay lời Lê Lợi viết Bình Ngô đại cáo.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Làm quan và nỗi oan",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1428, ông được ban họ vua. Về sau ông có lúc mất chức. Đến đời Lê Thái Tông, ông lại được trọng dụng. Ông khuyên vua lấy nhân nghĩa trị nước hơn là dựa vào hình phạt. Có lần bảy người trẻ phạm tội trộm bị đề nghị xử tử, ông xin vua rộng lòng. Cuối cùng hai người bị xử tử, những người còn lại bị đày.",
+          "refs": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1442, vua Lê Thái Tông đi tuần miền Đông, ghé nơi ông ở, rồi mất đột ngột tại Vườn Vải, tức Lệ Chi Viên. Triều đình đổ tội cho Nguyễn Trãi và vợ là Nguyễn Thị Lộ. Ông bị xử tử, nhiều người thân cũng bị liên lụy. Năm 1464, vua Lê Thánh Tông giải oan cho ông.",
+          "refs": [
+            "s3",
+            "s6",
+            "s5"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngoài văn thư, ông còn để lại Quốc âm thi tập, tập thơ chữ Nôm xưa nhất còn đến nay, và Dư địa chí, sách ghi về đất đai, sản vật nước ta. Năm 1980, UNESCO vinh danh ông là danh nhân văn hóa thế giới.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16–17, tr. 79, 82, 87 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · Phụ lục nhân vật, tr. 605–606 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=105"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · các năm 1427–1428 và 1442, trang PDF 706, 741, 818–819 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=819"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương II, tr. 129–132 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=130"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nguyễn Trãi – anh hùng dân tộc, danh nhân văn hóa (1380–1442) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/18122/nguyen-trai-anh-hung-dan-toc-danh-nhan-van-hoa-1380-1442.html"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương V, tr. 250–252 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=80"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Án này lan tới ba họ nhà Nguyễn Trãi, thường gọi là vụ án Lệ Chi Viên.",
+      "refs": [
+        "s3",
+        "s6",
+        "s5"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 94. Dựa trên SGK 7, Viện Sử học, Toàn thư và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/94-nguyen-trai.md. Chưa công khai."
+}

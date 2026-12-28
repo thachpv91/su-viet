@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 325,
+  "title": "Lê Hiển Tông",
+  "kind": "Vua",
+  "intro": "Lê Hiển Tông ở ngôi 46 năm, lâu hơn các vua Lê Trung Hưng khác. Trong phần lớn thời gian ấy, ông đứng ngoài việc nước.",
+  "sections": [
+    {
+      "title": "Ngôi vua và phủ chúa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Diêu, con trưởng của Lê Thuần Tông. Năm 1740, chú ruột là Lê Ý Tông trao ngôi cho ông theo sự sắp đặt của chúa Trịnh Doanh. Niên hiệu Cảnh Hưng được dùng suốt đời vua. Đàng Ngoài lúc ấy có nhiều cuộc khởi nghĩa của nông dân. Phủ chúa giữ mọi quyền. Sách giáo khoa gọi vua Lê thời này là \"cái bóng mờ\" trong cung cấm.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Không giữ nổi thái tử",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua lập con là Duy Vĩ làm thái tử, người sẽ nối ngôi. Duy Vĩ muốn giành lại quyền cho vua. Chúa Trịnh Sâm ghen ghét, năm 1769 vu tội, truất ngôi và bắt giam thái tử, rồi lập người con khác của vua là Duy Cận. Duy Vĩ về sau chết trong ngục. Vua cha không làm gì được. Theo Viện Sử học, nhà vua chọn cách sống nhàn, không hỏi đến chính sự để giữ lấy mạng sống và việc thờ cúng dòng họ.",
+          "refs": [
+            "a",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Năm cuối cùng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1786, Nguyễn Huệ đem quân Tây Sơn ra Thăng Long, lật đổ chúa Trịnh. Nguyễn Huệ vào chầu vua ở điện Vạn Thọ và trao quyền lại cho nhà Lê. Vua phong tước cho Nguyễn Huệ và gả công chúa Ngọc Hân cho vị tướng này. Tháng 7 âm lịch năm ấy, chỉ hai ngày sau buổi lễ mừng đất nước về một mối, vua mất, thọ 70 tuổi. Cháu đích tôn là Lê Duy Kỳ, con của Duy Vĩ, được nối ngôi.",
+          "refs": [
+            "e",
+            "f"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 15 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=103"
+    },
+    {
+      "id": "c",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 31 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 306, 307 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=139"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 371, 372 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=43"
+    },
+    {
+      "id": "f",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 16 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 325. Hồ sơ proposals/bai-doc/325-vua-le-hien-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

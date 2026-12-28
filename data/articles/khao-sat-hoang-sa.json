@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 195,
+  "title": "Khảo sát Hoàng Sa",
+  "kind": "Sự kiện",
+  "intro": "Mùa xuân năm 1836, ở Huế, bộ Công dâng vua một đề nghị về vùng biển xa. Vua đồng ý. Một đội thủy quân do Phạm Hữu Nhật chỉ huy chuẩn bị ra Hoàng Sa, mang theo những bài gỗ khắc chữ.",
+  "sections": [
+    {
+      "title": "Việc làm có từ trước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ thời các chúa Nguyễn, đội Hoàng Sa và đội Bắc Hải đã ra hai quần đảo Hoàng Sa, Trường Sa làm nhiệm vụ. Dưới triều Gia Long, Hoàng Sa và Trường Sa do phủ Quảng Nghĩa (Quảng Ngãi) quản. Hai đội được tổ chức lại và xếp vào lực lượng quân đội.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1815, Phạm Quang Ảnh thuộc đội Hoàng Sa được phái ra đảo xem xét và đo đường biển. Năm 1816, vua lại cho thủy quân cùng đội Hoàng Sa ra đó. Đến thời Minh Mạng, việc này làm thường xuyên hơn. Năm 1835, vua sai đem vật liệu ra dựng miếu, lập bia và trồng cây.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chuyến đi năm 1836",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bộ Công tâu rằng Hoàng Sa rất hiểm yếu, cần cử người ra xem xét hằng năm để thuộc đường biển. Vua chuẩn y. Từ đó, hằng năm vào cuối tháng giêng âm lịch, thủy quân cùng lính Giám thành, đội chuyên lo đo vẽ, ra đảo.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay năm ấy, Suất đội Phạm Hữu Nhật đem binh thuyền đi. Ông mang theo mười bài gỗ để dựng làm mốc. Trên bài khắc năm Minh Mạng thứ 17, tức 1836, cùng tên ông và việc ông vâng mệnh ra Hoàng Sa đo đạc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đo đạc những gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lệnh giao rất cụ thể. Đến đảo, cồn cát nào cũng phải đo chiều dài, chiều ngang, chu vi. Phải xem nước xung quanh sâu hay nông, có đá ngầm không. Phải ghi ngày rời bờ, hướng đi, khoảng cách, rồi vẽ thành bản đồ dâng vua.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Các năm sau, những đoàn khác tiếp tục đi. Kết quả đo vẽ dần đầy đủ hơn, dù có lần bản đồ bị bộ Công yêu cầu vẽ lại.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tư liệu còn lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Việc này được ghi trong châu bản, tức văn bản hành chính có lời phê của vua, và trong bộ sử Đại Nam thực lục. Khoảng năm 1838, Quốc sử quán cho vẽ Đại Nam nhất thống toàn đồ, bản đồ cả nước, có vẽ Hoàng Sa và Trường Sa thuộc lãnh thổ Việt Nam.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sách giáo khoa, đây là quá trình thực thi chủ quyền, tức thực hiện quyền làm chủ của Việt Nam trên hai quần đảo, qua nhiều đời vua.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 6 và bài 16, tr. 29, 75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, NXB Khoa học xã hội, tái bản 2017, tr. 612–615 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=52"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Châu bản triều Nguyễn - tư liệu cổ có giá trị kép khẳng định chủ quyền Hoàng Sa, Trường Sa, các đoạn về năm 1815–1838 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66733/chau-ban-trieu-nguyen-tu-lieu-co-co-gia-tri-kep-khang-djinh-chu-quyen-hoang-sa-truong-sa-cua-viet-nam.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 195. Theo SGK Lịch sử và Địa lí 8 và Viện Sử học là hai nguồn chính, đối chiếu Bảo tàng Lịch sử Quốc gia dẫn châu bản. Thuộc nội dung chủ quyền, chờ chuyên gia duyệt. Hồ sơ proposals/bai-doc/195-khao-sat-hoang-sa.md lưu căn cứ. Chưa công khai."
+}

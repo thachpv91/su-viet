@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 44,
+  "title": "Bình Ngô đại cáo",
+  "kind": "Văn học",
+  "intro": "Sau mười năm đánh giặc, làm sao báo cho người cả nước biết chiến tranh đã hết? Lê Lợi giao việc ấy cho Nguyễn Trãi. Ông viết một bài cáo, loại văn vua dùng để công bố việc lớn với mọi người.",
+  "sections": [
+    {
+      "title": "Một lời báo tin cho cả nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chữ “Ngô” trong tên bài chỉ giặc Minh. “Bình” là dẹp yên. Tên bài có thể hiểu là bài công bố lớn về việc đã dẹp xong giặc Minh. Bài viết bằng chữ Hán, ra đời khi quân Minh đã rút và nhà Lê mở đầu, khoảng cuối năm 1427 đến năm 1428. Nguyễn Trãi viết thay lời Lê Lợi, nên chữ “ta” trong bài là giọng của người cầm quân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trước đó, trong chiến tranh, Nguyễn Trãi đã soạn nhiều thư gửi quan tướng nhà Minh. Những thư ấy nói với đối phương. Còn bài cáo này nói với chính người dân nước ta.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đọc đoạn mở đầu",
+      "blocks": [
+        {
+          "type": "work",
+          "workId": "binh-ngo-dai-cao",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mở đầu, tác giả nói điều nhân nghĩa trước hết là để dân được sống yên, muốn vậy phải trừ kẻ bạo ngược. Tiếp theo, ông nêu những điều làm nên một nước riêng: có văn hiến, có bờ cõi, có phong tục, có các triều đại của mình và không đời nào thiếu người tài.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Phần còn lại kể gì?",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bài cáo kể tội quân Minh: thuế nặng, phu dịch liên miên, bắt dân tìm vàng, mò ngọc. Rồi đến chuyện người dấy quân ở Lam Sơn. Buổi đầu thiếu người giỏi, có lúc hết lương ở núi Chí Linh. Sau đó là các trận thắng từ Nghệ An ra Bắc, Tốt Động, Chi Lăng, Xương Giang.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Gần cuối là chuyện tha cho quân giặc đã hàng, cấp thuyền và ngựa để họ về, cho dân được nghỉ ngơi. Bài khép lại bằng lời báo cho gần xa rằng đất nước bước vào thời thái bình.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vì sao được nhớ lâu",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sách giáo khoa coi đây là bản Tuyên ngôn Độc lập của Đại Việt đầu thế kỉ XV. Người đời sau còn gọi bài là “thiên cổ hùng văn”, nghĩa là áng văn mạnh mẽ truyền đến nghìn đời. Khi đọc, em thử tìm hai việc: chỗ nào nói về người dân, và chỗ nào nói về ranh giới giữa nước ta với phương Bắc.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16–17, tr. 82, 86 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Thái Tổ, toàn văn bài Đại cáo, trang PDF 727–735 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=727"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương VII, tr. 346 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=6"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 44. Văn bản đọc tại chỗ lấy từ data/works/binh-ngo-dai-cao.json. Hồ sơ proposals/bai-doc/44-binh-ngo-dai-cao.md. Chưa công khai."
+}

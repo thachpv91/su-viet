@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 335,
+  "title": "Hàm Nghi",
+  "kind": "Vua",
+  "intro": "Cuối năm 1888, giữa rừng Quảng Bình, một thanh niên đưa thanh gươm cho kẻ đến bắt mình. Theo sách sử, ông nói thà chết còn hơn bị đem nộp cho Tây. Người ấy là vua Hàm Nghi.",
+  "sections": [
+    {
+      "title": "Ông vua không xin phép Pháp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 8 năm 1884, Ưng Lịch được đưa lên ngôi, đặt niên hiệu Hàm Nghi. Lúc ấy ông mới khoảng 12, 13 tuổi. Triều đình không xin phép Pháp khi lập vua. Người Pháp tức giận, đem quân và pháo vào Huế ra oai.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong triều, Tôn Thất Thuyết đứng đầu phái chủ chiến, tức những người muốn đánh Pháp. Ông là người góp công đưa Ưng Lịch lên ngôi.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rời kinh thành đi kháng chiến",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu tháng 7 năm 1885, phái chủ chiến đánh quân Pháp ở kinh thành Huế nhưng thất bại. Tôn Thất Thuyết đưa vua ra Tân Sở ở Quảng Trị. Tại đây, dụ Cần vương được ban ra dưới tên vua, kêu gọi cả nước giúp vua cứu nước.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó vua lánh vào vùng rừng núi Quảng Bình. Bà Từ Dũ mấy lần viết thư khuyên ông trở về Huế, nhưng ông không về. Ông theo cuộc kháng chiến khoảng ba năm.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị bắt và đi đày",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Một người hầu cận tên Nguyễn Đình Tình ra hàng Pháp. Hắn cùng Trương Quang Ngọc dẫn lính đến vây lều vua trong đêm và bắt được ông. Khi bị giải về, vua im lặng, không chịu nhận người quen, làm quân Pháp không dám chắc đó là vua. Chỉ khi gặp thầy học cũ, ông mới đỡ cụ và vái chào.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Pháp đày ông sang An-giê-ri ở Bắc Phi. Trước lúc xa quê, ông nhìn lên bờ và oà khóc. Ông sống ở thủ đô An-giê và mất tại đó ngày 4 tháng 1 năm 1943.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6, tái bản 2017, chương IV, tr. 223–245 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=1"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bài 18, tr. 84 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s3",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 335. Hồ sơ proposals/bai-doc/335-vua-ham-nghi.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

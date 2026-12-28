@@ -1,0 +1,23 @@
+# Hội thề Đông Quan · ID 172
+
+Bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [hoi-the-dong-quan.json](../../data/articles/hoi-the-dong-quan.json), tra ngày 28/12/2026. Toàn thư ghi theo số trang PDF; ngày trong Toàn thư là âm lịch.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 172, ngày 10/12/1427, phía nam thành, bên sông | [SGK Lịch sử và Địa lí 7, tr. 82](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) | Lê Lợi và Vương Thông dự hội thề | [Viện Sử học, tập 3, tr. 138](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=138), [Bảo tàng LSQG, Hội thề Đông Quan](https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html) | Lệch: Viện Sử học tập 3 (chương đối ngoại, tr. 262) ghi 16/12/1427; bài Bảo tàng về Lê Thái Tổ cũng ghi 16/12. Toàn thư ghi ngày 22 (tháng 11 âm), Viện Sử học tr. 138 ghi ngày 21. Bài theo SGK |
+| 172, giảng hòa lần đầu cuối 1426, lập Trần Cảo, đổ vỡ | [Viện Sử học, tập 3, tr. 129](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=129) | Tướng Minh phản đối, thư xin viện bị bắt | [Viện Sử học, tập 3, tr. 128](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=128) | Chỉ một công trình kể chi tiết |
+| 172, bản doanh Bồ Đề, thư dụ hàng | [Viện Sử học, tập 3, tr. 132](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=132) | Lầu ở Bồ Đề, Nguyễn Trãi thảo thư | [Bảo tàng LSQG, Hội thề Đông Quan](https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html) |  |
+| 172, Vương Thông đánh ra, ngã ngựa; trao con tin | [Viện Sử học, tập 3, tr. 138](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=138) | Tư Tề, Lưu Nhân Chú, Sơn Thọ, Mã Kỳ | [Toàn thư, trang PDF 705](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=705), [Bảo tàng LSQG, Hội thề Đông Quan](https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html) |  |
+| 172, cam kết rút quân, văn thề | [Viện Sử học, tập 3, tr. 138](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=138) | Cam kết rút hết | [Bảo tàng LSQG, Hội thề Đông Quan](https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html) (văn thề do Nguyễn Trãi soạn), [SGK Lịch sử và Địa lí 7, tr. 82](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644) |  |
+| 172, xin giết quân hàng, Lê Lợi không nghe, Nguyễn Trãi chủ hòa | [Toàn thư, trang PDF 708](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=708) | Lời dụ của vua | [Toàn thư, trang PDF 706](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=706) | Chỉ có Toàn thư, bài ghi theo Toàn thư |
+| 172, rút từ 29/12, toán cuối 3/1/1428, khoảng 86.000 | [Viện Sử học, tập 3, tr. 139](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=139) | 500 thuyền, cấp lương | [Bảo tàng LSQG, Hội thề Đông Quan](https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html), [Bảo tàng LSQG, Lê Thái Tổ](https://baotanglichsu.vn/VI/Articles/3098/14470/tai-tri-cua-vua-le-thai-to-trong-muoi-nam-khang-chien-chong-quan-minh-1418-1427.html) | SGK: đầu tháng 1/1428. Số 86.000 là ước tính |
+
+**Kết luận. Chuyển chuyên gia.** Liên quan chiến tranh và quan hệ với Trung Quốc; ngày hội thề có hai cách ghi.
+
+
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng tự động, chưa xem trên ảnh trang. Chưa chạy `node build.mjs` (không được giao build). Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): so với Toàn thư trang PDF 704–708, tập 3 tr. 128–139, SGK 7, bài BTLSQG; không sửa.
+
+Chú thích (28/12/2026, người dùng quyết định): chỗ nguồn lệch nhau chuyển xuống chú thích cuối trang; bài chính ưu tiên SGK, rồi Toàn thư.

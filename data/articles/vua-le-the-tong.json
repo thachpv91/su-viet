@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 313,
+  "title": "Lê Thế Tông",
+  "kind": "Vua",
+  "intro": "Lê Thế Tông lên ngôi khi còn là một cậu bé, ngay lúc cha đang chạy trốn. Hai mươi năm sau, chính ông là vị vua Lê trở lại ngự ở Thăng Long.",
+  "sections": [
+    {
+      "title": "Ông vua nhỏ ở Thanh Hóa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1573, Trịnh Tùng lập hoàng tử Duy Đàm, người con thứ năm của Anh Tông, làm vua. Vua ra chiếu tha thuế, tha phu dịch cho dân nghèo bị chiến tranh làm xiêu dạt và cho họ về quê.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Mọi việc quân và việc nước đều ở trong tay Trịnh Tùng. Quân Lê phải chống đỡ nhiều năm ở Thanh Hóa, Nghệ An, rồi từ năm 1583 dần chuyển sang đánh ra bắc.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trở về kinh thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1592, quân Lê chiếm được Thăng Long. Tháng 4 năm 1593, vua lên chính điện cho trăm quan chầu mừng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đi lên biên giới",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Họ Mạc nói với nhà Minh rằng người đang làm vua không phải con cháu nhà Lê. Nhà Minh đòi khám xét. Vua hai lần phải lên cửa ải ở Lạng Sơn. Đến năm 1597, việc khám xét giữa hai bên mới xong.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó Phùng Khắc Khoan đi sứ. Nhà Minh chỉ phong vua làm Đô thống sứ. Khoan phản đối, vì đó là chức trước đây trao cho họ Mạc, nhưng vua Minh khuyên cứ tạm nhận. Lê Thế Tông mất năm 1599, ngôi truyền cho con thứ là Duy Tân.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 474 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=134"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 519, 520, 527, 530 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=19"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1260, 1261, 1315, 1317, 1318, 1328, 1331 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1260"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 313. Hồ sơ proposals/bai-doc/313-vua-le-the-tong.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

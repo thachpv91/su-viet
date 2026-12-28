@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 43,
+  "title": "Trận Bạch Đằng",
+  "kind": "Sự kiện",
+  "intro": "Sáng sớm ngày 9 tháng 4 năm 1288, đoàn thuyền chiến của Ô Mã Nhi tiến đến sông Bạch Đằng. Nước triều còn cao, che kín những hàng cọc đóng dưới lòng sông.",
+  "sections": [
+    {
+      "title": "Đường rút của quân Nguyên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lần sang thứ ba, quân Nguyên mang theo một đoàn thuyền chở lương. Trần Khánh Dư đánh tan đoàn thuyền ấy ở vùng ven biển Đông Bắc. Thoát Hoan chiếm được Thăng Long nhưng không bắt được vua Trần, quân lính thì thiếu ăn. Đến tháng 3 năm 1288, ông ta phải lui về Vạn Kiếp rồi tính đường về nước.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Nguyên chia hai ngả. Thoát Hoan đi đường bộ. Ô Mã Nhi và Phàn Tiếp đưa thủy quân ra biển theo sông Bạch Đằng, xuất phát ngày 30 tháng 3. Một đội kỵ binh đi dọc bờ để che chở. Cầu đường đã bị phá, đội này không qua được sông ở Đông Triều và phải quay lại.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bãi cọc và quân mai phục",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trần Quốc Tuấn đoán được đường rút và chọn sông Bạch Đằng để đánh. Quân lính và dân hai bên bờ đẵn gỗ, đóng cọc xuống sông, rồi phủ cỏ lên để che mắt. Bộ binh nấp ở vùng núi đá Tràng Kênh và trong rừng bên sông. Thuyền chiến giấu ở các sông nhánh.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nước rút, thuyền mắc cọc",
+      "mapId": 43,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khi triều còn cao, quân Trần cho thuyền ra khiêu chiến rồi giả thua. Ô Mã Nhi đuổi theo. Nước xuống thấp, bãi cọc chặn lại, thuyền giặc dồn vào nhau, nhiều chiếc vỡ và đắm. Quân mai phục từ hai bên đổ ra đánh.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tướng Nguyễn Khoái dẫn quân Thánh Dực xông vào. Thượng hoàng, vua Trần và Trần Quốc Tuấn đem đại quân tiếp ứng. Sách giáo khoa còn kể quân ta đốt những thuyền chất đầy đồ dễ cháy rồi thả trôi vào thuyền giặc, gọi là kế hỏa công.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ô Mã Nhi và Phàn Tiếp bị bắt sống. Hơn 400 thuyền lọt vào tay quân ta. Bảo tàng Lịch sử Quốc gia ước tính hơn 4 vạn quân Nguyên bị loại khỏi vòng chiến, tức bị chết, bị thương hoặc bị bắt.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau trận đánh và điều còn bàn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cánh quân bộ của Thoát Hoan cũng bị chặn đánh liên tiếp. Ngày 19 tháng 4, họ mới về đến Tư Minh bên đất Nguyên. Ngày 28 tháng 4, hai vua trở về Thăng Long giữa những cung điện đã bị đốt, rồi giảm tô thuế cho những nơi bị giặc tàn phá.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư kể hơi khác: thuyền lương của Trương Văn Hổ cũng mắc cọc ở Bạch Đằng. Sách giáo khoa và Viện Sử học đều viết đoàn thuyền lương đã bị đánh từ trước ở vùng biển. Vị trí các bãi cọc cũng còn được tranh luận. Người ta đã tìm thấy cọc ở một số nơi, nhưng chưa thể nói chắc đâu là trận địa chính.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 71–72 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương X, tr. 542–547 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/504-620.pdf#page=39"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ, năm 1288, trang PDF 401–402 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=401"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Phát hiện bãi cọc trong trận thủy chiến trên sông Bạch Đằng năm 1288, 2019 · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3100/71253/phat-hien-bai-coc-trong-tran-thuy-chien-tren-song-bach-djang-nam-1288.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 43 theo sách giáo khoa, Lịch sử Việt Nam tập 2, Toàn thư và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/43-tran-bach-dang-1288.md. Chưa công khai."
+}

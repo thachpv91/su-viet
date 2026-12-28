@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 351,
+  "title": "Hiệp Hòa",
+  "kind": "Nhân vật",
+  "intro": "Tháng 7 năm 1883, triều đình Huế vừa phế một ông vua sau ba ngày. Người được đưa lên thay là Hồng Dật, con út của vua Thiệu Trị. Ông giữ ngôi được bốn tháng.",
+  "sections": [
+    {
+      "title": "Lên ngôi giữa lúc nguy khó",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông lên ngôi ngày 30 tháng 7 năm 1883, lấy niên hiệu là Hiệp Hòa. Chưa đầy một tháng sau, quân Pháp đánh cửa Thuận An, sát kinh thành. Triều đình vội xin đình chiến. Ngày 25 tháng 8, Huế ký Hiệp ước Hác-măng, chịu để Pháp bảo hộ.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bị phế và bị ép chết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quyền lớn trong triều nằm ở hai phụ chính Tôn Thất Thuyết và Nguyễn Văn Tường. Theo một bản tóm tắt sử trên trang của Ủy ban Nhà nước về người Việt Nam ở nước ngoài, vua không bằng lòng và muốn bớt quyền của họ. Có người dâng tờ tâu kín xin trừ hai ông, nhưng việc bị lộ.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trung tâm Bảo tồn Di tích Cố đô Huế lại ghi rằng vua bị phế vì có ý thân Pháp. Ông bị bức hại và mất ngày 29 tháng 11 năm 1883. Triều đình đưa Kiến Phúc, một người con nuôi của Tự Đức, lên thay.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Trung tâm Bảo tồn Di tích Cố đô Huế · Hoàng đế Hiệp Hòa (1883, 4 tháng) · tra 28/12/2026",
+      "url": "https://hueworldheritage.org.vn/Di-san/Chi-tiet/pid/2616/cid/149?tid=6-Hoang-de-Hiep-Hoa-1883-4-thang.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 223 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=1"
+    },
+    {
+      "id": "s3",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · Tóm tắt biên niên sử Việt Nam, phần Nhà Nguyễn (phần 2) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 210 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=211"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách chép ông bị ép uống thuốc độc.",
+      "refs": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 351. Vua ở ngôi bốn tháng, sử liệu ít nên bài ngắn. Hồ sơ: proposals/bai-doc/351-hiep-hoa.md. Chưa công khai."
+}

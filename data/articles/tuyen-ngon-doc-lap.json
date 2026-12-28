@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 254,
+  "title": "Tuyên ngôn Độc lập",
+  "kind": "Sự kiện",
+  "intro": "Chiều 2 tháng 9 năm 1945, lễ chào cờ ở vườn hoa Ba Đình vừa xong. Trước khi đọc, Chủ tịch Hồ Chí Minh hỏi mọi người có nghe rõ không. Phía dưới đáp vang: “Có ạ!”. Câu chuyện này do người phụ trách âm thanh buổi lễ, ông Nguyễn Dực, kể lại trong hồi ký.",
+  "sections": [
+    {
+      "title": "Chuẩn bị cho ngày lễ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 25 tháng 8, Hồ Chí Minh từ Tân Trào về đến Hà Nội. Người soạn bản Tuyên ngôn Độc lập tại ngôi nhà số 48 phố Hàng Ngang. Cùng lúc, Chính phủ lâm thời mở rộng thành phần, mời thêm nhiều nhân sĩ ngoài Đảng, và quyết định tổ chức lễ công bố độc lập vào ngày 2 tháng 9.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Buổi lễ bắt đầu lúc hai giờ chiều. Hàng vạn người dân Hà Nội và vùng lân cận đến dự. Đại diện một số phái bộ Đồng minh và phóng viên nước ngoài cũng chứng kiến.",
+          "refs": [
+            "s1",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bản Tuyên ngôn nói gì",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Bản Tuyên ngôn mở đầu bằng lời trong Tuyên ngôn độc lập của Mỹ và Tuyên ngôn Nhân quyền và Dân quyền của Pháp. Từ quyền của mỗi con người, bản văn suy ra quyền của mỗi dân tộc được sống, được tự do.",
+          "refs": [
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tiếp đó là những việc làm của thực dân Pháp: không cho dân tự do, lập nhà tù nhiều hơn trường học, đặt thuế nặng nề. Năm 1940, Pháp đầu hàng và để Nhật vào. Người dân chịu hai tầng xiềng xích. Bản văn viết rằng từ cuối năm 1944 sang đầu năm 1945, hơn hai triệu đồng bào chết đói.",
+          "refs": [
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phần cuối tuyên bố xóa bỏ các hiệp ước và đặc quyền của Pháp ở Việt Nam. Người Việt Nam đã lấy lại nước từ tay Nhật, vua Bảo Đại đã thoái vị. Vì vậy nước Việt Nam có quyền tự do, độc lập, và đã thật sự tự do, độc lập. Toàn dân quyết đem hết sức lực, tính mạng và của cải để giữ quyền ấy.",
+          "refs": [
+            "s5",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một nước mới ra đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau bản Tuyên ngôn, nước Việt Nam Dân chủ Cộng hòa chính thức ra đời. Chế độ quân chủ tồn tại hàng nghìn năm và ách thuộc địa đã chấm dứt. Ngày 2 tháng 9 về sau là ngày Quốc khánh, ngày lễ lớn của cả nước.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhưng độc lập chưa yên. Bản văn đã nhắc đến âm mưu của thực dân Pháp muốn quay lại. Giữ lấy nền độc lập trở thành việc trước mắt của chính quyền mới.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 8, tr. 39–40 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia (đăng lại bài của Thiên Điểu, Tuổi Trẻ) · Những kỷ vật thiêng liêng, kỳ cuối: Chiếc micro lễ đài 2-9 và tờ báo ngày Độc lập · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/71327/nhung-ky-vat-thieng-lieng-ky-cuoi-chiec-micro-le-djai-2-9-va-to-bao-ngay-djoc-lap.html"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 719–722 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=124"
+    },
+    {
+      "id": "s5",
+      "label": "Cổng Thông tin điện tử Chính phủ (tư liệu Trung tâm Lưu trữ Quốc gia III) · Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập · tra 28/12/2026",
+      "url": "https://media.chinhphu.vn/chu-tich-ho-chi-minh-doc-tuyen-ngon-doc-lap-nam-1945-102260831123435279.htm"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "“Hàng vạn” theo sách giáo khoa. Viện Sử học ghi có trên 50 vạn người.",
+      "refs": [
+        "s1",
+        "s4"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 254. Theo SGK Lịch sử và Địa lí 9, bài 8, văn bản Tuyên ngôn trên Cổng Thông tin Chính phủ, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 253. Hồ sơ proposals/bai-doc/254-tuyen-ngon-doc-lap.md lưu căn cứ. Chưa công khai."
+}

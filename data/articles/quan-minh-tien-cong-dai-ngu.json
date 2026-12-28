@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 171,
+  "title": "Quân Minh tiến công Đại Ngu",
+  "kind": "Sự kiện",
+  "intro": "Năm 1406, quân Minh viết chữ lên nhiều mảnh gỗ rồi thả trôi theo dòng sông. Trên đó họ kể tội họ Hồ và hứa tìm con cháu nhà Trần để lập lại làm vua.",
+  "sections": [
+    {
+      "title": "Cái cớ và sự chuẩn bị",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Hồ lên thay nhà Trần năm 1400, đặt tên nước là Đại Ngu. Nhà Minh lấy việc ấy làm cớ để đem quân sang.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Hồ sớm lo phòng giặc. Năm 1405, triều đình cho đắp thành Đa Bang và gọi các quan về bàn nên đánh hay hòa. Tả tướng quốc Hồ Nguyên Trừng, con của Hồ Quý Ly, nói rằng ông không sợ đánh, chỉ sợ lòng dân không theo.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 4 âm lịch năm 1406, một đạo quân Minh từ Quảng Tây kéo tới, nói là đưa một người tên Thiêm Bình, tự nhận là con vua Trần, về nước. Quân nhà Hồ thua trận đầu nhưng sau đó chặn được đường về, và quân Minh phải giao nộp Thiêm Bình.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ba tháng sau, Hồ Hán Thương, lúc này làm vua, lệnh đóng cọc gỗ ở bờ nam sông Hồng để làm thế phòng thủ.",
+          "refs": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai đạo quân và trận Đa Bang",
+      "mapId": 171,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1406, Trương Phụ và Mộc Thạnh chỉ huy quân Minh tiến vào nước ta. Một đạo đi từ Quảng Tây qua vùng Lạng Sơn, một đạo đi từ Vân Nam xuống. Toàn thư chép tổng cộng 80 vạn quân. Hai đạo gặp nhau ở bờ bắc sông Hồng, vùng Bạch Hạc. Quân nhà Hồ giữ bờ nam.",
+          "refs": [
+            "s1",
+            "s5",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều binh sĩ đọc được những mảnh gỗ trôi sông. Sử cũ chép rằng họ tin lời ấy, lại chán chính sự hà khắc của họ Hồ, nên không còn muốn đánh.",
+          "refs": [
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Quân Minh dồn sức đánh vào Đa Bang, vị trí then chốt của phòng tuyến. Sử cũ kể xác người chất cao ngang mặt thành mà họ vẫn tiến. Quân nhà Hồ đào thành cho voi xông ra. Quân Minh bắn tên lửa, voi lùi lại, họ theo đó tràn vào. Thành mất, quân giữ dọc sông tan vỡ.",
+          "refs": [
+            "s7",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cuối tháng 1 năm 1407, Đông Đô, tức Thăng Long, rơi vào tay quân Minh.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lui dần về phía nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Hồ lui quân. Tháng 3 âm lịch năm 1407, Hồ Nguyên Trừng đem thủy bộ 7 vạn người phản công ở cửa Hàm Tử, nhưng gặp mai phục và thua nặng. Thuyền chiến, thuyền lương đều chìm.",
+          "refs": [
+            "s8",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cha con họ Hồ vượt biển về Thanh Hóa rồi chạy tiếp vào phía nam. Đến tháng 5 âm lịch, Hồ Quý Ly, Hồ Hán Thương và Hồ Nguyên Trừng lần lượt bị bắt ở vùng nay thuộc Hà Tĩnh. Cuộc kháng chiến thất bại vào tháng 6 năm 1407.",
+          "refs": [
+            "s9",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách giáo khoa chỉ ra một điểm yếu lớn. Nhà Hồ quá trông vào phòng tuyến và quân chính quy nên tự đẩy mình vào thế chống đỡ bị động. Dù vậy, ở nhiều nơi người dân vẫn tiếp tục nổi dậy chống quân Minh.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm Bính Tuất (1406), trang PDF 609–611 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=609"
+    },
+    {
+      "id": "s2",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 15, tr. 76 · Tra ngày 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, năm 1405, việc đắp thành Đa Bang và họp bàn đánh hay hòa, trang PDF 608 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=608"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, việc đóng cọc tháng 7 năm 1406, trang PDF 611 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=611"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thất bại của nhà Hồ trong cuộc kháng chiến chống quân Minh · Tra ngày 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3096/11772/that-bai-cua-nha-ho-trong-cuoc-khang-chien-chong-quan-minh.html"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, hai đạo quân Minh và bảng văn thả sông, trang PDF 612 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=612"
+    },
+    {
+      "id": "s7",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, trận Đa Bang, trang PDF 613 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=613"
+    },
+    {
+      "id": "s8",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển IX, năm Đinh Hợi (1407), trang PDF 630 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=630"
+    },
+    {
+      "id": "s9",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển IX, tháng 4–5 năm 1407, trang PDF 631 · Tra ngày 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=631"
+    }
+  ],
+  "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."
+}

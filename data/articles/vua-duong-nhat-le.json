@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 35,
+  "title": "Dương Nhật Lễ",
+  "kind": "Vua",
+  "intro": "Năm 1369, một người không mang họ Trần ngồi lên ngôi vua nhà Trần. Đó là Dương Nhật Lễ.",
+  "sections": [
+    {
+      "title": "Vì sao Nhật Lễ được lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử cũ chép cha mẹ Nhật Lễ làm nghề hát, cha là Dương Khương. Mẹ Nhật Lễ đang có thai thì về làm vợ Cung Túc vương Trần Dục, anh của Dụ Tông. Vì thế Nhật Lễ được coi như con của Dục. Dụ Tông không có con trai. Khi vua mất, Thái hậu cho đón Nhật Lễ lên ngôi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ở ngôi hơn một năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử cũ chê Nhật Lễ chơi bời, muốn đổi lại họ Dương, và hại cả bà Thái hậu đã đưa mình lên. Năm 1370, một số người trong họ Trần vào cung định lật đổ ông nhưng việc không thành, nhiều người bị hại.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người con của Minh Tông là Trần Phủ lánh lên vùng Đà Giang, rồi cùng các em dấy quân ở Thanh Hóa. Quân được sai đi đánh nhiều người bỏ theo ông. Cuối năm 1370, Nhật Lễ bị truất, sau đó bị xử tử. Trần Phủ lên ngôi, tức Trần Nghệ Tông.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, đoạn cuối mục 7. Trần Dụ Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ nhà Trần, các năm 1369–1370, trang PDF 526–532 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=526"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 35. Hồ sơ proposals/bai-doc/35-vua-duong-nhat-le.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

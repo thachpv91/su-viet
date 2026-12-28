@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 72,
+  "title": "Lê Thái Tổ",
+  "kind": "Vua",
+  "intro": "Tháng 4 năm 1428, quân Minh đã về nước, Lê Lợi lên ngôi ở thành Thăng Long. Ông đặt lại tên nước là Đại Việt. Trước mắt nhà vua mới là ruộng đất bỏ hoang và một bộ máy quan lại phải dựng lại.",
+  "sections": [
+    {
+      "title": "Lo cho ruộng đồng và người cày",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngay khi lên ngôi, vua xuống chiếu tha tô ruộng và nhiều thứ thuế trong hai năm. Người già từ 70 tuổi không phải đi sai dịch, tức làm việc công không lương. Cuối năm ấy, triều đình cho các địa phương khám xét ruộng đất, lập sổ ruộng và sổ hộ tịch. Sổ hộ tịch ghi số người, số nhà trong từng nơi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1429, vua ra phép quân điền. Quan địa phương đo ruộng công, đất hoang, ghi vào sổ, rồi triều đình chia cho các hạng người, từ đại thần đến người già yếu, góa bụa. Cùng năm, một phần quân lính được về làm ruộng. Ai để ruộng hoang có thể bị xử phạt.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đặt phép tắc và tìm người làm việc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua chọn dùng luật để trị nước. Trong mấy năm đầu, triều đình ban lệnh về kiện tụng, cấm đánh bạc, cấm bỏ ruộng hoang. Cả nước được chia thành các đạo, mỗi đạo có quan giữ sổ quân và dân. Xã lớn, xã nhỏ đều đặt xã quan.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để có người làm quan, vua ra lệnh cho quan văn, quan võ và dân đến kinh thành dự thi. Năm 1429, ông bắt các đại thần từ tam phẩm trở lên, mỗi người tiến cử một người tài. Ai thấy mình đủ sức mà chưa được ai giới thiệu thì cũng được tự xin ra làm việc. Ở Thăng Long, vua cho dựng lại Quốc Tử Giám, trường học cao nhất của nước.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chọn người nối ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1429, vua lập con thứ là Nguyên Long, còn rất nhỏ, làm Hoàng thái tử. Con trưởng Tư Tề được phong làm Quốc vương để giúp coi việc nước. Đến năm 1433, Tư Tề bị giáng xuống làm Quận vương, ngôi nối về tay Nguyên Long. Cuối mùa thu năm ấy, vua mất.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chuyện ông cầm quân đánh giặc Minh được kể trong bài về Lê Lợi. Sử thần đời sau, trong Đại Việt sử ký toàn thư, khen ông định luật lệnh, mở khoa thi, dựng quan chức, mở trường học. Sách cũng nêu chỗ chưa hay của ông.",
+          "refs": [
+            "s1"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Thái Tổ, trang PDF 741–758 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=741"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 248, 290–293 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=78"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương III, tr. 145–147 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=145"
+    },
+    {
+      "id": "s4",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 17, tr. 83, 87 (số trang in) · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 184 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=14"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, phần nhân vật, tr. 610, 621 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=110"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chê ông đa nghi và trừng phạt quá nặng tay. Hai công thần Trần Nguyên Hãn và Phạm Văn Xảo bị tố cáo mưu phản rồi mất trong những năm ông làm vua. Các sách kể không giống nhau. Có chỗ chép ông nghe lời xúi giục mà xử tội hai người. Có chỗ chép Trần Nguyên Hãn bị bắt về hỏi tội, giữa đường thuyền lật nên chết đuối. Năm 1455, vua Lê Nhân Tông minh oan cho Trần Nguyên Hãn. Năm 1484, Phạm Văn Xảo được vua Lê Thánh Tông truy phong.",
+      "refs": [
+        "s1",
+        "s5",
+        "s6"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 72. Bài chỉ kể việc trị nước sau năm 1428. Theo Toàn thư, Viện Sử học tập 3 và sách giáo khoa 7. Hồ sơ proposals/bai-doc/72-vua-le-thai-to.md. Chưa công khai."
+}

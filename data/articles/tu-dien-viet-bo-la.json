@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 179,
+  "title": "Từ điển Việt – Bồ – La",
+  "kind": "Văn hóa",
+  "intro": "“Muấn”, “nếo”, “bao nheo”. Đó là cách một cuốn từ điển in năm 1651 ghi các tiếng muốn, nếu, bao nhiêu. Người Việt ngày nay đọc vào thấy vừa quen vừa lạ.",
+  "sections": [
+    {
+      "title": "Người phương Tây học nói tiếng Việt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thế kỉ 17, nhiều giáo sĩ, tức người đi truyền đạo, từ châu Âu đến Đại Việt. Muốn giảng đạo thì phải nói được tiếng của người nghe. Họ học tiếng Việt rồi dùng chữ cái La-tinh, loại chữ của nhiều nước châu Âu, để ghi lại âm đã nghe. Cách ghi ấy về sau gọi là chữ Quốc ngữ.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Một trong số họ là A-lếch-xăng đơ Rốt (Alexandre de Rhodes), người Pháp, còn gọi là Đắc Lộ. Ông đến Đàng Trong cuối năm 1624, ra Đàng Ngoài năm 1627. Ông từng kể rằng một cậu bé người Việt đã dạy ông phân biệt các thanh giọng trong khoảng ba tuần.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Công sức của nhiều người",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đắc Lộ không phải người đầu tiên ghi tiếng Việt bằng chữ La-tinh. Trước ông, nhiều giáo sĩ Bồ Đào Nha và I-ta-li-a đã làm việc này. Francisco de Pina được người đương thời coi là thầy dạy tiếng Việt. Gaspar do Amaral soạn từ điển Việt – Bồ, Antonio Barbosa soạn từ điển Bồ – Việt.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đắc Lộ dựa vào công trình của người đi trước để làm cuốn từ điển của mình. Người Việt dạy tiếng cho các giáo sĩ cũng góp phần, dù nhiều người không được ghi tên. Vì vậy, chữ Quốc ngữ là thành quả chung, không của riêng một người.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuốn sách in ở Rô-ma",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1651, từ điển Việt – Bồ – La của A-lếch-xăng đơ Rốt được in tại Rô-ma. Mỗi từ tiếng Việt được giải nghĩa bằng tiếng Bồ Đào Nha và tiếng La-tinh. In kèm có phần giới thiệu ngắn về ngữ pháp tiếng Việt. Sách làm ra trước hết cho các giáo sĩ dùng.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chữ ghi trong sách còn khác chữ ngày nay khá nhiều. “Đức chúa Blời” là đức Chúa Trời, “tôi blả” là tôi trả, “iêo” là yêu. Nhờ những chỗ khác này, ta biết thêm người xưa phát âm và ghi âm ra sao.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phải đến thế kỉ 19, chữ Quốc ngữ mới dần có dáng gần như bây giờ. Trước đó, nó chủ yếu được dùng trong cộng đồng theo đạo, còn sách vở trong nước vẫn viết bằng chữ Hán và chữ Nôm.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 44–45 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, NXB Khoa học xã hội, tái bản 2017, chương XI, tr. 505–513 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=24"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · 130 năm thăng trầm chữ Việt. Kỳ 1: Hai thế kỷ và một quyết định (bài đăng lại từ tuoitre.vn, 05/01/2012) · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65942/130-nam-thang-tram-chu-viet-ky-1-hai-the-ky-va-mot-quyet-djinh.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 179 theo SGK Lịch sử và Địa lí 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/179-tu-dien-viet-bo-la.md. Chưa công khai."
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 83,
+  "title": "Đinh Tiên Hoàng",
+  "kind": "Vua",
+  "intro": "Sử cũ kể rằng thuở còn nghèo, Đinh Bộ Lĩnh đánh cá, kéo lưới được một viên ngọc. Một nhà sư xem ngọc rồi than rằng người này sau giàu sang không kể xiết, chỉ tiếc phúc không được dài.",
+  "sections": [
+    {
+      "title": "Cậu bé mồ côi ở Hoa Lư",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đinh Bộ Lĩnh sinh năm 924. Cha là Đinh Công Trứ, làm thứ sử châu Hoan, mất khi con còn nhỏ. Mẹ họ Đàm đưa gia đình về ở cạnh đền sơn thần trong động.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư kể ông đánh nhau với người chú, thua chạy qua cầu thì cầu gãy, rơi xuống bùn. Người chú định đâm, bỗng thấy hai con rồng vàng che chở ông nên sợ mà lui. Đây là chuyện truyền lại.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ông làm gì khi ở ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 968, sau khi dẹp 12 sứ quân, ông xưng hoàng đế, đặt tên nước Đại Cồ Việt. Việc đặt đô, chia quân và định chức quan đã có ở bài riêng.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông lập một lúc năm hoàng hậu. Lê Văn Hưu chê rằng xưa nay chỉ lập một người, việc này làm rối thứ bậc trong cung.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Với nhà Tống, ông giữ hòa hiếu. Năm 973, vua Tống phong ông làm Giao Chỉ Quận Vương. Năm 975, triều đình định áo mũ cho quan văn võ và sai Trịnh Tú đem vàng lụa, ngà voi sang Tống.",
+          "refs": [
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lê Văn Hưu khen ông tài giỏi, một lần cất quân mà thu phục cả 12 sứ quân. Toàn thư tiếc rằng ông không biết phòng trước. Năm 979, ông bị viên quan hầu Đỗ Thích sát hại.",
+          "refs": [
+            "s4",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đền và lăng ở cố đô",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày nay ở Hoa Lư, tỉnh Ninh Bình, đền vua Đinh dựng trên nền cung điện cũ. Lăng ông nằm trên đỉnh núi Mã Yên, có bia đá dựng năm 1840.",
+          "refs": [
+            "s7"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hằng năm vào tháng 3 âm lịch, người dân mở hội Hoa Lư. Trong hội có lễ rước nước từ sông Hoàng Long, gắn với chuyện rồng vàng đưa cậu bé Bộ Lĩnh qua sông.",
+          "refs": [
+            "s8"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Đinh Tiên Hoàng, trang PDF 120 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=120"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 121 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=121"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 48 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · lời bàn của Lê Văn Hưu, trang PDF 122 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=122"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 123 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=123"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 120 và 125 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=125"
+    },
+    {
+      "id": "s7",
+      "label": "Cục Di sản văn hóa · Di tích lịch sử và kiến trúc nghệ thuật Cố đô Hoa Lư · tra 28/12/2026",
+      "url": "https://dsvh.gov.vn/di-tich-lich-su-va-kien-truc-nghe-thuat-co-do-hoa-lu-2952"
+    },
+    {
+      "id": "s8",
+      "label": "Báo Nhân Dân · Lễ hội Hoa Lư, tinh hoa hội tụ trên kinh đô đá · tra 28/12/2026",
+      "url": "https://nhandan.vn/le-hoi-hoa-lu-tinh-hoa-hoi-tu-tren-kinh-do-da-post642916.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 83. Liên quan các bài: dinh-bo-linh-thong-nhat, dinh-bo-linh-len-ngoi. Hồ sơ proposals/bai-doc/83-vua-dinh-tien-hoang.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 323,
+  "title": "Lê Thuần Tông",
+  "kind": "Vua",
+  "intro": "Năm 1732, chúa Trịnh Giang phế một ông vua và đưa người anh của vua ấy lên thay. Người anh đó là Lê Thuần Tông.",
+  "sections": [
+    {
+      "title": "Được chúa chọn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Tường, sinh năm 1699, con trưởng của Lê Dụ Tông. Trước kia cha đã không trao ngôi cho ông mà trao cho em là Duy Phường. Đến khi Duy Phường bị phế, Trịnh Giang mới lập ông, đổi niên hiệu là Long Đức.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba năm ở ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Quyền hành nằm trong phủ chúa. Viện Sử học cho biết Trịnh Giang ăn chơi xa xỉ, xây nhiều chùa và phủ đệ, bắt dân phục dịch. Sách cũng dẫn sử cũ rằng từ đời vua Dụ Tông và đời Long Đức trở đi, ruộng cấp làm bổng lộc cho quan ngày một nhiều. Về sau kho công không còn của thừa để tích trữ. Các tài liệu dùng cho bài này không chép việc gì do chính nhà vua quyết định. Năm 1735, vua mất, thọ 37 tuổi. Chúa Trịnh lập em ông lên thay.",
+          "refs": [
+            "a",
+            "c",
+            "d"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 13 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 590 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=102"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 266–267 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=101"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 301 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=134"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 323. Hồ sơ proposals/bai-doc/323-vua-le-thuan-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

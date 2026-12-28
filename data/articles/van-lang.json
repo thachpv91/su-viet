@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 104,
+  "title": "Văn Lang",
+  "kind": "Giai đoạn",
+  "intro": "Người Việt có câu nhắc nhau nhớ ngày giỗ Tổ mùng Mười tháng Ba. Ngày đó, người ta tưởng nhớ các vua Hùng. Truyện xưa kể rằng các vua đứng đầu nước Văn Lang. Còn khảo cổ học tìm được gì dưới lòng đất?",
+  "sections": [
+    {
+      "title": "Nước Văn Lang ra đời",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Khoảng thế kỉ VII trước Công nguyên, công cụ bằng đồng và sắt giúp người Việt cổ làm ăn khá hơn. Họ cần sống gần nhau, cùng làm thủy lợi và chống giặc ngoài. Từ đó, nhà nước đầu tiên ra đời, gọi là Văn Lang. Người Văn Lang sống chủ yếu ven các sông lớn, từ miền Bắc vào đến Bắc Trung Bộ ngày nay. Kinh đô là Phong Châu, thuộc Phú Thọ ngày nay.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Một bộ sử cổ là Việt sử lược chép rằng vào thời Chu Trang Vương bên Trung Quốc, có người dùng phép lạ thu phục các bộ lạc, xưng là Hùng Vương. Đó là lời sử cũ kể. Sách của Viện Sử học cho biết chưa rõ bộ sử ấy dựa vào đâu, nhưng mốc thời gian có phần khớp với kết quả khảo cổ.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ai làm việc gì trong nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Hùng Vương đứng đầu cả nước. Giúp vua có các Lạc hầu. Nước chia làm 15 bộ, mỗi bộ do một Lạc tướng trông coi. Dưới bộ là chiềng, chạ, tức làng bản, do Bồ chính đứng đầu. Tương truyền ngôi vua truyền từ cha sang con qua 18 đời.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bộ máy ấy còn rất đơn giản. Nước chưa có chữ viết và chưa có luật ghi thành văn. Theo Viện Sử học, các Lạc tướng vốn là người đứng đầu bộ lạc, không phải quan lúc nào cũng ở bên vua như các đời sau.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Người Văn Lang sống ra sao",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghề chính của họ là trồng lúa nước. Họ còn trồng hoa màu, trồng dâu nuôi tằm. Thợ giỏi đúc đồng, để lại trống đồng Ngọc Lũ và thạp đồng Đào Thịnh. Người ta cũng bắt đầu biết rèn sắt.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà ở phần nhiều là nhà sàn bằng tre, nứa, gỗ, lá. Nam đóng khố, nữ mặc váy và yếm. Ngày lễ, họ có thể đội mũ lông chim, đeo vòng, khuyên tai. Họ thờ cúng tổ tiên, thờ thần Sông, thần Núi, thần Mặt Trời, có tục xăm mình, nhuộm răng, ăn trầu.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truyền thuyết và chứng cứ khảo cổ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chuyện Thánh Gióng đánh giặc Ân vào đời Hùng Vương thứ sáu là truyền thuyết. Người thời Hùng Vương chưa để lại chữ viết, nên truyện được kể miệng qua nhiều đời và thêm bớt dần. Truyền thuyết gợi cho ta manh mối, nhưng khó xác định được năm tháng.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chứng cứ cầm được trên tay đến từ các di chỉ, tức nơi còn dấu vết người xưa. Nhiều nhà nghiên cứu cho rằng văn hóa Đông Sơn ứng với thời Văn Lang và Âu Lạc. Trong mộ Đông Sơn, người ta gặp nhiều dao găm, giáo, rìu chôn theo người chết.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 14, tr. 60–64 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà nước Văn Lang - Âu Lạc · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4043/nha-nuoc-van-lang-au-lac"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, tr. 73, 98, 117–126 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=123"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 104, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 14, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 108. Hồ sơ proposals/bai-doc/104-van-lang.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

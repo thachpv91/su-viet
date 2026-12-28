@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 0,
+  "title": "Ngô",
+  "kind": "Giai đoạn",
+  "intro": "Năm 939, sau trận Bạch Đằng, Ngô Quyền xưng vương ở Cổ Loa. Nhà Ngô mà ông mở ra chỉ kéo dài hơn hai mươi năm, và ngôi vua đã có lúc rơi vào tay người khác họ.",
+  "sections": [
+    {
+      "title": "Dựng lại một triều đình",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngô Quyền bỏ chức Tiết độ sứ, chức quan do phương Bắc đặt ra. Ông chọn Cổ Loa, kinh đô của Âu Lạc ngày trước, làm nơi đóng đô. Vua đứng đầu và quyết định mọi việc, dưới có quan văn, quan võ. Những châu quan trọng được giao cho các tướng tin cậy. Đinh Công Trứ tiếp tục giữ châu Hoan, vùng Nghệ An và Hà Tĩnh.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chính quyền mới còn đơn giản. Ở nhiều nơi, làng xã vẫn tự lo việc của mình. Các dòng họ lớn, như họ Kiều ở châu Phong hay họ Đinh ở Hoa Lư, có thế lực riêng. Khi triều đình yếu, họ dễ tách ra.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dương Tam Kha chiếm ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngô Quyền mất năm 944. Trước đó, ông dặn Dương Tam Kha, anh em của hoàng hậu, giúp con mình. Tam Kha lại tự lập làm vua, xưng là Bình Vương. Con trưởng của Ngô Quyền là Ngô Xương Ngập chạy trốn, được một người tên Phạm Lệnh Công che giấu. Tam Kha ba lần cho người đến bắt mà không được.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người con thứ là Ngô Xương Văn được Tam Kha nhận làm con nuôi. Năm 950, Xương Văn được sai cầm quân đi đánh hai thôn. Giữa đường, ông thuyết phục hai tướng cùng quay về đánh úp Tam Kha và giành lại ngôi. Ông không giết Tam Kha mà chỉ giáng chức.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Một nước hai vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Xương Văn xưng là Nam Tấn vương và đón anh về cùng trị nước. Xương Ngập xưng là Thiên Sách vương. Người anh dần nắm hết quyền, người em không được dự việc triều chính, hai bên sinh hiềm khích. Trong khi đó, Đinh Bộ Lĩnh ở Hoa Lư không chịu phục. Hai vua đem quân đánh mà không hạ được.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 954, Xương Ngập mất. Xương Văn một mình giữ ngôi và cho sứ sang xin Nam Hán phong chức Tiết độ sứ. Như vậy, ông lại nhận một chức quan của phương Bắc.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhà Ngô tan rã",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 965, Xương Văn đem quân đi đánh hai thôn Đường, Nguyễn, bị quân mai phục bắn nỏ trúng và chết. Triều đình Cổ Loa không còn người đứng đầu và rơi vào hỗn loạn. Thủ lĩnh nhiều nơi nổi lên, mỗi người giữ một vùng. Đất nước bước vào thời 12 sứ quân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 9, tr. 45–46 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV), chương II, tr. 60 và 65–69 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=64"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Ngoại kỷ, các năm 945–965, trang PDF 106–109 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=106"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 0, bài tổng quan nhà Ngô, theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 9, đối chiếu Viện Sử học và Toàn thư. Liên kết bài Ngô Quyền xưng vương, 12 sứ quân, Đinh Bộ Lĩnh thống nhất. Hồ sơ proposals/bai-doc/0-ngo.md. Chưa công khai."
+}

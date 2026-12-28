@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 121,
+  "title": "Vạn Xuân",
+  "kind": "Giai đoạn",
+  "intro": "Mùa xuân năm 544, ở vùng cửa sông Tô Lịch có một triều đình mới của người Việt. Vua tự xưng hoàng đế, ngang hàng với vua phương Bắc. Tên nước Vạn Xuân gửi gắm mong muốn bền lâu muôn đời.",
+  "sections": [
+    {
+      "title": "Dựng một triều đình riêng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lý Nam Đế đặt niên hiệu Thiên Đức, đặt ra trăm quan và chia thành hai ban văn, võ. Triệu Túc làm Thái phó, một chức quan lớn trong triều. Tinh Thiều đứng đầu quan văn, Phạm Tu đứng đầu quan võ. Ông cho dựng điện Vạn Thọ làm nơi họp triều, xây chùa Khai Quốc và đúc tiền riêng. Chùa Trấn Quốc ở Hà Nội ngày nay có tiền thân là chùa Khai Quốc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giặc Lương trở lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 545, nhà Lương sai Dương Phiêu và Trần Bá Tiên đem quân sang. Lý Nam Đế thua ở Chu Diên và cửa sông Tô Lịch, rồi lui về thành Gia Ninh, vùng Việt Trì ngày nay. Thành mất, ông rút lên miền núi, gom quân và đóng ở hồ Điển Triệt. Một đêm nước sông dâng cao tràn vào hồ. Bá Tiên theo dòng nước đánh vào, quân Vạn Xuân tan vỡ.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Lý Nam Đế lui vào động Khuất Lão, giao quân cho Triệu Quang Phục rồi qua đời năm 548. Triệu Quang Phục dựa vào đầm Dạ Trạch để đánh lâu dài. Ông đuổi được quân Lương, lấy lại Long Biên và làm vua, sử gọi là Triệu Việt Vương.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai họ tranh quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Một người trong họ Lý là Lý Phật Tử cũng nắm quân. Năm 557, ông đem quân đánh Triệu Việt Vương. Đánh mãi không phân thắng bại, hai bên giảng hòa và chia đất. Khoảng năm 571, Phật Tử bất ngờ đánh úp. Triệu Việt Vương thua và tự vẫn. Lý Phật Tử làm vua, đời sau gọi là Hậu Lý Nam Đế.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Năm 602, Vạn Xuân chấm dứt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở phương Bắc, nhà Tùy đã thống nhất Trung Quốc. Họ đòi Lý Phật Tử sang chầu nhưng ông không muốn chịu phục. Quân Tùy do Lưu Phương chỉ huy kéo sang, vây thành Cổ Loa. Lý Phật Tử đầu hàng và bị đưa về kinh đô Trường An. Nước Vạn Xuân chấm dứt năm 602.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 16, tr. 74–75 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương IV, tr. 287–293 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=289"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tháng 2/544- Lý Nam Đế tuyên bố dựng nước độc lập, Quốc hiệu Vạn Xuân, đoạn về triều đình Vạn Xuân · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/15798/thang-2-544-ly-nam-dje-tuyen-bo-dung-nuoc-djoc-lap-quoc-hieu-van-xuan.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, kỷ Tiền Lý, Triệu Việt Vương, Hậu Lý, trang PDF 74–79 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=74"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Năm 602 theo sách giáo khoa, Toàn thư cũng xếp việc này vào năm ấy. Viện Sử học chép quân Tùy được lệnh tiến đánh vào đầu năm 603.",
+      "refs": [
+        "s1",
+        "s4",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 121. Theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 16, đối chiếu Viện Sử học, Bảo tàng Lịch sử Quốc gia và Toàn thư. Khởi nghĩa (mốc 120) và Triệu Quang Phục (mốc 123) có bài riêng. Hồ sơ proposals/bai-doc/121-van-xuan.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

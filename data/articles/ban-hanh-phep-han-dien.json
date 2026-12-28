@@ -1,0 +1,110 @@
+{
+ "schemaVersion": 1,
+ "status": "draft",
+ "recordId": 1624,
+ "title": "Ban hành phép hạn điền",
+ "kind": "Sự kiện",
+ "intro": "Dưới thời Trần, các nhà tôn thất, tức họ hàng nhà vua, thường sai nô tì ra bờ biển đắp đê ngăn nước mặn. Vài năm sau, đất bồi thành ruộng và trở thành điền trang riêng của chủ. Tháng 6 âm lịch năm 1397, triều đình ra lệnh giới hạn ruộng tư.",
+ "sections": [
+  {
+   "title": "Vì sao phải hạn ruộng",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Điền trang là vùng ruộng đất lớn do một nhà quý tộc làm chủ. Hoa lợi ở điền trang, tức thóc lúa thu được, họ hưởng trọn và không phải nộp cho nhà nước. Ruộng tư mở rộng thì ruộng công thu hẹp, nguồn thu của triều đình giảm theo.",
+     "refs": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Đến nửa sau thế kỉ XIV, kho của triều đình trống rỗng. Công trình của Viện Sử học coi đây là một nguyên nhân dẫn tới chính sách hạn điền. Người khởi xướng là Hồ Quý Ly, đại thần đang nắm quyền dưới triều Trần. Sách giáo khoa cho biết ông muốn bớt quyền lực của quý tộc nhà Trần.",
+     "refs": [
+      "s3",
+      "s4"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lệnh quy định gì",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Hạn điền nghĩa là đặt mức tối đa cho số ruộng được giữ. Đại vương và trưởng công chúa, tức những người hàng cao nhất trong họ vua, không bị hạn chế. Sử cũ chép mức của thứ dân, tức dân thường, là 10 mẫu.",
+     "refs": [
+      "s1"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Ai có nhiều hơn phải hiến phần thừa cho nhà nước. Người mắc tội được phép đem ruộng ra chuộc tội. Quan bị hạ bậc hoặc bị cách chức cũng có thể dùng ruộng theo cách ấy.",
+     "refs": [
+      "s1"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đo ruộng, cắm tên",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Muốn biết ai thừa ruộng thì phải đếm. Năm 1398, triều đình bắt chủ ruộng khai số mẫu mình có. Một viên quan là Hà Đức Lân nói riêng với người nhà rằng phép này chỉ để cướp ruộng của dân. Quý Ly nghe được liền giáng chức ông.",
+     "refs": [
+      "s5"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Dân còn phải cắm thẻ ghi họ tên trên ruộng. Quan lộ, phủ, châu, huyện cùng đến khám xét, đo đạc và lập sổ. Công việc kéo dài 5 năm mới xong. Ruộng không có giấy khai báo hay cam kết bị lấy làm ruộng công.",
+     "refs": [
+      "s5"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Nhờ hạn điền, cùng với phép hạn nô ban hành sau đó, thế lực quý tộc cũ suy yếu và nhà nước mạnh thêm về kinh tế. Nhìn chung các cải cách của Hồ Quý Ly, sách giáo khoa ghi nhận nhiều mặt tiến bộ. Sách cũng nói chúng chưa triệt để và kết quả trên thực tế chưa nhiều.",
+     "refs": [
+      "s6",
+      "s4"
+     ]
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, tháng 6 năm 1397, trang PDF 587 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=587"
+  },
+  {
+   "id": "s2",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, nguyên do của lệnh hạn điền, trang PDF 588 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=588"
+  },
+  {
+   "id": "s3",
+   "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · chương IX, tr. 466 · Tra ngày 28/12/2026",
+   "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=110"
+  },
+  {
+   "id": "s4",
+   "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 15, tr. 75 · Tra ngày 28/12/2026",
+   "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+  },
+  {
+   "id": "s5",
+   "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Bản kỷ quyển VIII, việc khai báo và đo ruộng từ năm 1398, trang PDF 590 · Tra ngày 28/12/2026",
+   "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=590"
+  },
+  {
+   "id": "s6",
+   "label": "Lê Khiêm (tổng hợp) · Bảo tàng Lịch sử Quốc gia · Những cải cách của Hồ Quý Ly cuối thế kỷ XIV – đầu thế kỷ XV, đoạn tài chính, ruộng đất và xã hội · Tra ngày 28/12/2026",
+   "url": "https://baotanglichsu.vn/vi/Articles/3098/14720/nhung-cai-cach-cua-ho-quy-ly-cuoi-the-ky-xiy-djau-the-ky-xy.html"
+  }
+ ],
+ "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chờ người duyệt thẩm định."
+}

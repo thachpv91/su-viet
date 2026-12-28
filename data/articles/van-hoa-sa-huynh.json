@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 106,
+  "title": "Văn hóa Sa Huỳnh",
+  "kind": "Văn hóa",
+  "intro": "Đầu thế kỉ XX, giới khảo cổ cho biết có khoảng 200 chiếc chum nằm không sâu trong một cồn cát ven biển Sa Huỳnh, thuộc Quảng Ngãi. Đó là những chiếc quan tài bằng gốm. Từ tên vùng đất ấy, các nhà khảo cổ gọi nền văn hóa này là Sa Huỳnh.",
+  "sections": [
+    {
+      "title": "Sống dọc miền Trung",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các di tích Sa Huỳnh trải dọc miền Trung và Nam Trung Bộ, lên cả Tây Nguyên và ra một số đảo như Lý Sơn, Côn Đảo. Dày đặc nhất là dải đồng bằng ven biển. Nhờ sống cạnh biển, văn hóa của họ mang đậm nét biển.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo Bảo tàng Lịch sử Quốc gia, văn hóa này có niên đại khoảng 2.500 đến 2.000 năm cách ngày nay. Sách giáo khoa xếp cư dân Sa Huỳnh vào thời đại đồ sắt. Sách của Viện Sử học lại dẫn một số kết quả đo sớm hơn nhiều, khoảng 3.500 đến 4.000 năm.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chum gốm chôn người chết",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Sa Huỳnh chôn người chết trong chum gốm lớn, kiểu mộ này còn gọi là mộ vò. Các chum được chôn thành bãi hoặc từng cụm. Trong chum có đồ tùy táng, tức đồ vật chôn theo người đã khuất. Nhiều chiếc bình, vò có hoa văn đẹp, cho thấy thợ gốm khéo tay.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhờ đào các khu mộ, người ta mới biết nhiều về đời sống của họ. Người chết không để lại sách vở, nhưng đồ vật trong mộ kể được họ làm ra gì, dùng gì và quen biết ai.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nghề sắt và đồ trang sức",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người Sa Huỳnh biết luyện sắt. Họ dùng cuốc, thuổng, liềm, dao bằng sắt để làm ruộng, thay cho cuốc đá, rìu đá trước kia. Đồ đồng cũng khá nhiều, chủ yếu là trang sức và vũ khí như vòng, nhạc, giáo, rìu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ nổi tiếng về trang sức. Có khuyên tai hai đầu thú và khuyên tai ba mấu làm bằng đá hoặc thủy tinh. Có chuỗi hạt thủy tinh và mã não, một loại đá quý có vân màu. Những món này còn được đem trao đổi tới nhiều vùng lân cận ở Đông Nam Á.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ Sa Huỳnh đến Chăm-pa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Về sau, con cháu người Sa Huỳnh hòa vào cư dân vương quốc Chăm-pa. Năm 192, người dân huyện Tượng Lâm, do Khu Liên đứng đầu, nổi dậy chống ách đô hộ của nhà Hán và lập nước Lâm Ấp. Đó là tên gọi ban đầu của Chăm-pa. Viện Sử học cũng viết rằng từ cuối thế kỉ II, vùng đất của văn hóa Sa Huỳnh là nơi người Chăm và nhiều cộng đồng khác sinh sống.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Văn hóa Sa Huỳnh, khoảng 2.500 - 2.000 năm cách ngày nay · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4018/van-hoa-sa-huynh-khoang-2-500-2-000-nam-cach-ngay-nay"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương I, tr. 60, và chương VIII, tr. 447–448 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=449"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 19, tr. 87 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 106, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 19, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Niên đại là khoảng. Hồ sơ proposals/bai-doc/106-van-hoa-sa-huynh.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

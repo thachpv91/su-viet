@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 252,
+  "title": "Nhật đảo chính Pháp",
+  "kind": "Sự kiện",
+  "intro": "Chiều 9 tháng 3 năm 1945, đại sứ Nhật đưa cho Toàn quyền Pháp một tối hậu thư, tức lời đòi hỏi cuối cùng, phải trả lời trong vài giờ. Đến tối, súng nổ. Chính quyền Pháp ở Đông Dương, tồn tại đã hơn tám mươi năm, sụp đổ rất nhanh.",
+  "sections": [
+    {
+      "title": "Hai kẻ cai trị trở mặt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ năm 1940, Nhật vào Đông Dương nhưng vẫn để bộ máy Pháp cai trị giúp mình. Đầu năm 1945, chiến tranh sắp kết thúc. Đức thua liên tiếp, Nhật bị Đồng minh đẩy lùi ở Thái Bình Dương. Một số người Pháp ở Đông Dương chờ dịp đánh lại Nhật.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhật quyết định ra tay trước để một mình nắm Đông Dương.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đêm 9 tháng 3",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhật đòi quân Pháp phải đặt dưới quyền chỉ huy của mình. Pháp xin hoãn trả lời. Khoảng 21 giờ 30, quân Nhật đồng loạt tấn công trên toàn Đông Dương. Toàn quyền Đờ-cu bị bắt.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sự kháng cự của Pháp yếu ớt. Chiều hôm sau, các thành phố lớn như Hà Nội, Huế, Sài Gòn và nhiều tỉnh lị đã vào tay Nhật. Vài đơn vị chạy qua biên giới sang Trung Quốc.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cách mạng đổi cách đánh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngay đêm đó, Ban Thường vụ Trung ương Đảng họp ở Đình Bảng. Ngày 12 tháng 3, một chỉ thị ra đời với tên “Nhật - Pháp bắn nhau và hành động của chúng ta”. Chỉ thị cho rằng kẻ thù chính lúc này là phát xít Nhật, thời cơ tổng khởi nghĩa chưa chín nhưng đang đến gần. Đảng phát động cao trào kháng Nhật cứu nước.",
+          "refs": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nạn đói khi ấy rất nặng. Sách của Viện Sử học viết rằng hàng triệu người ở đồng bằng Bắc Kì đã chết đói. Khẩu hiệu phá kho thóc Nhật để cứu đói kéo rất đông nông dân vào phong trào.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khởi nghĩa Ba Tơ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở Quảng Ngãi, Ba Tơ là nơi thực dân Pháp giam lỏng nhiều người làm cách mạng. Đêm 11 tháng 3, họ cùng quần chúng đánh chiếm đồn Ba Tơ, buộc lính trong đồn đầu hàng. Chính quyền cách mạng được lập ngay tại đây.",
+          "refs": [
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày 14 tháng 3, Đội du kích Ba Tơ tuyên thệ với 28 người. Khi Nhật kéo đến, đội rút vào rừng, được đồng bào che chở, rồi dần mở rộng hoạt động xuống đồng bằng. Đến tháng 8, đội góp sức vào cuộc khởi nghĩa giành chính quyền ở Quảng Ngãi.",
+          "refs": [
+            "s7",
+            "s8"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 8, tr. 34, 37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 664–665 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=68"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 665–666 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=69"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 666–668 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=70"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 8, tr. 37 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 674, 730 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=133"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 682 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=85"
+    },
+    {
+      "id": "s8",
+      "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 68 năm khởi nghĩa Ba Tơ · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/13813/ky-niem-68-nam-khoi-nghia-ba-to-11-3-1945-11-3-2013.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 252. Theo SGK Lịch sử và Địa lí 9, bài 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 223, 253. Hồ sơ proposals/bai-doc/252-nhat-dao-chinh-phap.md lưu căn cứ. Chưa công khai."
+}

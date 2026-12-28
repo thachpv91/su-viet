@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 78,
+  "title": "Lê Túc Tông",
+  "kind": "Vua",
+  "intro": "Tháng 5 âm lịch năm 1504, Lê Hiến Tông mất. Người nối ngôi là con thứ ba, tên Thuần, khi ấy khoảng 17 tuổi.",
+  "sections": [
+    {
+      "title": "Mấy việc đầu tiên",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đại Việt sử ký toàn thư chép rằng ngay khi lên ngôi, vua trẻ tha tù, cho cung nữ về, dừng những việc chưa gấp và giảm việc nặng cho dân. Ông cũng tìm cách kiềm chế thế lực họ ngoại, tức họ hàng bên mẹ của vua.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sáu tháng ngắn ngủi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua sớm mắc bệnh nặng. Ông không có con, nên trước khi mất đã dặn các quan lập người anh thứ hai là Tuấn lên thay. Sách của Viện Sử học còn chép rằng một bà phi trong cung đã bàn với hoạn quan để đưa Tuấn lên ngôi. Lê Túc Tông ở ngôi khoảng sáu tháng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử cũ khen ông ham học, gần người hiền, và tiếc vì ông mất quá sớm. Người lên sau, Lê Uy Mục, lại đưa triều đình sang một thời rối loạn.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Túc Tông, trang PDF 1096–1098 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1096"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 374 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=34"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 78. Theo Toàn thư và Viện Sử học tập 3. Ngôi vua ngắn nên bài ngắn. Hồ sơ proposals/bai-doc/78-vua-le-tuc-tong.md. Chưa công khai."
+}

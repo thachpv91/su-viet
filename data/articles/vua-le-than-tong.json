@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 315,
+  "title": "Lê Thần Tông",
+  "kind": "Vua",
+  "intro": "Một cậu bé 12 tuổi lên ngôi vài tuần sau khi cha bị bức hại. Người lập cậu làm vua lại chính là ông ngoại, chúa Trịnh Tùng.",
+  "sections": [
+    {
+      "title": "Lên ngôi giữa một vụ án",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Kỳ, sinh năm 1607, con trưởng của Lê Kính Tông và bà Trịnh Thị Ngọc Trinh, con gái Trịnh Tùng. Năm 1619, vua cha mất sau khi việc mưu trừ chúa bị lộ. Trịnh Tùng đưa Duy Kỳ lên ngôi, đổi niên hiệu là Vĩnh Tộ. Năm 1623, Trịnh Tùng mất, con là Trịnh Tráng nối quyền. Việc lớn vẫn do phủ chúa quyết định.",
+          "refs": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thu thuế và theo chúa ra trận",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1625, triều đình ban biểu thuế thân cho bốn trấn quanh kinh thành. Đó là thứ thuế đánh vào từng người. Mức nộp khác nhau giữa lính, dân và các hạng khác. Các hạng ấy mỗi năm chỉ phải nộp bảy phần, được tha ba phần. Quan viên, giám sinh, đàn bà góa và lão nhiêu, tức người già được miễn thuế, không phải nộp.",
+          "refs": [
+            "d"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trịnh Tráng nhiều lần dùng sắc của vua để đòi chúa Nguyễn ở phương Nam nộp thuế và ra chầu. Chúa Nguyễn từ chối. Đầu năm 1627, chúa Trịnh đưa vua theo đại quân vào đến cửa sông Nhật Lệ, mở đầu những cuộc đánh nhau giữa hai họ. Năm 1643, vua lại có mặt trong một lần tiến quân vào châu Bố Chính.",
+          "refs": [
+            "b",
+            "e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhường ngôi cho con",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 10 âm lịch năm 1643, nhà vua truyền ngôi cho con trưởng là Duy Hựu, tức vua Lê Chân Tông. Ông làm Thái thượng hoàng, danh hiệu dành cho vua cha đã nhường ngôi. Sáu năm sau, ông sẽ trở lại ngai vàng.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 6 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1352, 1353, 1354, 1358, 1369, 1370 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1352"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 589, 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=101"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 180 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=15"
+    },
+    {
+      "id": "e",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 45 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=46"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 315. Hồ sơ proposals/bai-doc/315-vua-le-than-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

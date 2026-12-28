@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 1421,
+  "title": "Phan Đình Phùng",
+  "kind": "Nhân vật",
+  "intro": "Một ông quan đỗ đầu kỳ thi tiến sĩ bị cách chức, đuổi về quê vì phản đối việc bỏ vua này lập vua khác. Hai năm sau, khi nhà vua chạy ra vùng núi Hà Tĩnh, ông vẫn tìm đến yết kiến. Đó là Phan Đình Phùng.",
+  "sections": [
+    {
+      "title": "Vị Đình nguyên cương trực",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông sinh năm 1847 ở làng Đông Thái, huyện Đức Thọ, Hà Tĩnh. Năm 1877, ông đỗ Đình nguyên Tiến sĩ, tức đỗ đầu ở kỳ thi cao nhất. Ông làm tri huyện rồi làm ngự sử, chức quan được quyền can ngăn, tố cáo việc sai.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1883, ông phản đối Tôn Thất Thuyết phế vua Dục Đức nên bị cách chức. Năm 1885, vua Hàm Nghi giao cho ông chỉ huy phong trào chống Pháp ở bốn tỉnh Thanh Hóa, Nghệ An, Hà Tĩnh và Quảng Bình.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dựng nghĩa quân Hương Khê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ông ra Bắc liên kết với những người yêu nước, giao việc ở nhà cho Cao Thắng. Khi trở về, ông trực tiếp chỉ huy và thống nhất nhiều toán quân. Nghĩa quân chia thành 15 quân thứ, tức 15 đơn vị, mỗi đơn vị thường mang tên địa phương. Căn cứ nằm ở vùng rừng núi.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Dân góp thóc, góp cả nồi đồng, mâm thau để đúc súng đạn. Nghĩa quân đánh đồn, phục kích, chặn đường tiếp tế, gài bẫy và hầm chông. Nhiều làng che giấu nghĩa quân nên bị phạt nặng. Tháng 8 năm 1892, một cánh quân ban đêm đánh úp thị xã Hà Tĩnh, phá nhà lao và giải thoát hơn 700 người tù.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trận Vũ Quang và những ngày cuối",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1893, Cao Thắng hi sinh. Nghĩa quân yếu đi nhiều nhưng chưa bỏ cuộc. Tháng 10 năm 1894, ở Vũ Quang, ông cho chặn nước đầu nguồn và để sẵn gỗ lớn. Khi địch đang lội sang sông, nghĩa quân phá đập. Nước cuốn gỗ lao xuống, quân hai bên bờ đánh ra. Địch chết rất nhiều.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó đại thần Nguyễn Thân được triều đình Huế cử đem 3.000 quân đến vây. Theo sách của Viện Sử học, Phan Đình Phùng bị thương trong chiến đấu và hi sinh ngày 28 tháng 12 năm 1895. Sách cũng ghi rằng người Pháp từng phao tin ông chết vì bệnh. Nghĩa quân tan rã dần.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 251–264 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=34"
+    },
+    {
+      "id": "s2",
+      "label": "Báo Quân đội nhân dân (Sự kiện và Nhân chứng) · Tán lý Quân vụ Phan Đình Phùng · tra 28/12/2026",
+      "url": "https://sknc.qdnd.vn/chuyen-xua-nay/tan-ly-quan-vu-phan-dinh-phung-502976"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 254 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=32"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Tôn Thất Thuyết và phong trào Cần Vương · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3098/12112/ton-that-thuyet-va-phong-trao-can-vuong.html"
+    },
+    {
+      "id": "s5",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 85–86 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 1421. Bản ghi lấy năm sinh 1847 làm mốc. Hồ sơ: proposals/bai-doc/1421-phan-dinh-phung.md. Chưa công khai."
+}

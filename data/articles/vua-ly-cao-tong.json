@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 69,
+  "title": "Lý Cao Tông",
+  "kind": "Vua",
+  "intro": "Năm 1209, quân nổi loạn phá cửa tiến vào hoàng cung. Vua Lý Cao Tông phải bỏ Thăng Long chạy lên miền Quy Hóa. Vì sao một triều đại đã đứng vững gần hai trăm năm lại đến nông nỗi ấy?",
+  "sections": [
+    {
+      "title": "Một người phụ chính ngay thẳng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Long Trát lên ngôi năm 1175 khi mới hai, ba tuổi. Chiêu Linh Thái hậu muốn đưa con trai mình là Long Xưởng lên thay, nên đem vàng bạc đút cho vợ Tô Hiến Thành. Ông từ chối, nói rằng nhận của đút để làm trái thì không còn mặt mũi nào gặp vua đã khuất. Nhờ vậy ngôi vua không bị đổi.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1179, Tô Hiến Thành mất. Quyền phụ chính sang tay Đỗ An Di, em trai mẹ vua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chơi bời giữa lúc dân đói",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lớn lên, vua ham rong chơi và cho xây nhiều cung điện, làm dân rất khổ. Sử cũ chép các quan nhiều người bán chức, ăn tiền khi xử án. Giặc cướp nổi khắp nơi. Năm 1208 có nạn đói lớn, rất nhiều người chết.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1185, triều đình cũng thi chọn người trẻ biết chữ nghĩa, lấy 30 người vào hầu học bên vua. Năm 1207, khi giặc cướp đã nhiều, vua xuống chiếu trả lại ruộng đất, của cải đã tịch thu của dân.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Những lời chép này đến từ sử đời sau, nhà Trần và nhà Lê. Dù vậy, cả Toàn thư lẫn sách của Viện Sử học đều cho thấy đất nước lúc ấy rối loạn nặng.",
+          "refs": [
+            "s2",
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Loạn đến kinh thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua nghe lời Phạm Du, người từng làm phản ở Nghệ An, cho bắt giam Phạm Bỉnh Di, người vừa đem quân đi đánh Du. Tướng của Bỉnh Di là Quách Bốc liền đem quân phá cửa vào cung. Cha con Bỉnh Di bị sát hại, còn Quách Bốc lập một hoàng tử khác làm vua.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thái tử Sảm chạy về Lưu Gia (vùng Hải Ấp), lấy con gái của Trần Lý, một nhà giàu làm nghề đánh cá có đông người theo. Họ Trần đem quân dẹp loạn và đưa vua về kinh. Cuối năm 1210, vua mất.",
+          "refs": [
+            "s2",
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 338–348 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=146"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển IV, Lý Anh Tông và Lý Cao Tông, trang PDF 298–311 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=309"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 13, tr. 62 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 69. Đánh giá xấu về vua gắn với sử đời sau. Hồ sơ proposals/bai-doc/69-vua-ly-cao-tong.md lưu căn cứ. Chưa công khai."
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 240,
+  "title": "Yêu sách của nhân dân An Nam",
+  "kind": "Sự kiện",
+  "intro": "Tháng 6 năm 1919, các nước thắng trận đang họp ở Véc-xai, gần Pa-ri. Một thanh niên Việt Nam tìm cách đưa đến đó một bản đề nghị gồm 8 điểm. Dưới văn bản là một cái tên mới: Nguyễn Ái Quốc.",
+  "sections": [
+    {
+      "title": "Một hội nghị hứa hẹn nhiều điều",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Chiến tranh thế giới thứ nhất vừa kết thúc. Hội nghị hòa bình Véc-xai mở từ tháng 1 năm 1919 để các nước thắng trận bàn việc sau chiến tranh. Tổng thống Mỹ Uyn-xơn nêu chương trình 14 điểm, trong đó nói đến quyền tự quyết của các dân tộc. Nhiều dân tộc bị áp bức gửi người đến hội nghị để xin được lắng nghe.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Pháp, Nguyễn Tất Thành đang tham gia Đảng Xã hội Pháp và hoạt động trong Việt kiều, tức người Việt sống ở nước ngoài. Người Việt yêu nước ở Pháp có một tổ chức riêng. Họ muốn đưa tiếng nói của mình tới hội nghị. Trong nhóm này có Phan Châu Trinh, Phan Văn Trường, Nguyễn Thế Truyền.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tám điểm đòi quyền",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 18 tháng 6 năm 1919, bản Yêu sách của nhân dân An Nam được đưa ra, ký tên Nguyễn Ái Quốc. Văn bản chưa đòi độc lập. Nó đòi những quyền cơ bản mà người Việt đang bị tước mất.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Bản yêu sách xin ân xá cho tù chính trị. Nó đòi người bản xứ được pháp luật bảo vệ như người Âu và bỏ các tòa án đặc biệt. Nó đòi tự do báo chí, ngôn luận, lập hội, hội họp, đi lại và học tập. Hai điểm còn lại đòi cai trị bằng luật thay cho sắc lệnh và cho người Việt cử đại biểu vào Nghị viện Pháp.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo Bảo tàng Lịch sử Quốc gia, Nguyễn Ái Quốc nghĩ ra nội dung, còn luật sư Phan Văn Trường viết thành tiếng Pháp. Lúc ấy chàng thanh niên chưa viết thạo tiếng Pháp. Sau đó anh ra sức học tiếng Pháp và học làm báo.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Không được trả lời, nhưng được nghe thấy",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nguyễn Ái Quốc gửi bản yêu sách cho đại biểu nhiều nước. Báo Nhân đạo và báo Dân chúng ở Pháp đăng lên. Ông còn cho in hàng nghìn bản, phát ở các cuộc mít tinh và tìm cách gửi về trong nước. Một báo cáo của Bộ Nội vụ Pháp nhận định Nguyễn Ái Quốc chính là linh hồn của phong trào ủng hộ bản yêu sách.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hội nghị Véc-xai không xem xét bản yêu sách. Đây là nơi các nước thắng trận chia phần với nhau, nên quyền lợi của người dân thuộc địa bị bỏ qua. Nguyễn Ái Quốc thấy rõ rằng những lời hứa tự do của các nước lớn không đáng tin. Ông tiếp tục đi tìm con đường khác. Một năm sau, ông đọc được luận cương của Lê-nin.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 6, tr. 27 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương VII, tr. 400–403 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=401"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Cách đây 94 năm (18/6/1919–18/6/2013), Nguyễn Ái Quốc gửi tới Hội nghị Véc-xai bản yêu sách · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68023/cach-djay-94-nam-18-6-1919-18-6-2013-nguyen-ai-quoc-gui-toi-hoi-nghi-vecxay-versailles-ban-yeu-sach-cua-nhan-dan-viet-nam.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời, bước ngoặt lịch sử của cách mạng Việt Nam · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 240, theo sách giáo khoa Lịch sử và Địa lí 9, Viện Sử học tập 8 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 222, 241. Hồ sơ proposals/bai-doc/240-yeu-sach-cua-nhan-dan-an-nam.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

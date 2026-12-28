@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 109,
+  "title": "An Dương Vương",
+  "kind": "Vua",
+  "intro": "Tương truyền, khi vua đắp thành Cổ Loa, cứ đắp lên thì hôm sau đất lại sụt. Vua phải làm lại nhiều lần, còn cầu khấn trời đất. Người đắp thành ấy là Thục Phán, tức An Dương Vương.",
+  "sections": [
+    {
+      "title": "Ông vua chọn đất Cổ Loa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thục Phán lập nước Âu Lạc khoảng năm 208 trước Công nguyên, sau cuộc chiến chống quân Tần. Nước mới gồm hai nhóm người Tây Âu và Lạc Việt. Vua cần một nơi đóng đô để cai quản cả hai.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông chọn Cổ Loa. Theo Viện Sử học, đây là vùng giữa đồng bằng sông Hồng, đông người, làm ăn phát đạt, đi đường bộ hay đường sông đều tiện.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tin vào nỏ và thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triệu Đà từng đem quân đến đánh nhưng thua. Toàn thư chép ông ta phải lui quân, sai sứ giảng hòa, rồi cho con trai là Trọng Thủy sang cầu hôn công chúa Mỵ Châu.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Viện Sử học cho rằng nhà vua có lỗi lớn khi để mất nước. Ông ỷ vào thành chắc, vũ khí mạnh nên mất cảnh giác. Nhiều tướng giỏi như Cao Lỗ, Nồi Hầu bị bạc đãi, bị hại hoặc bỏ đi. Một phần điều này được rút ra từ truyền thuyết dân gian.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử thần Ngô Sĩ Liên không tin hẳn chuyện móng rùa làm lẫy nỏ. Ông bàn rằng giữ nước phải theo đạo lý, được nhiều người giúp thì nước mới vững.",
+          "refs": [
+            "s5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nơi người đời sau thờ vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Truyền thuyết kể vua thua trận, cầm sừng tê rẽ nước đi xuống biển. Tục truyền nơi ấy ở vùng Diễn Châu, Nghệ An. Vùng đó nay còn đền thờ ông.",
+          "refs": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Cổ Loa, hằng năm dân mở hội vào đầu xuân, chính hội là mồng 6 tháng Giêng âm lịch. Người ta tin đó là ngày vua lên ngôi. Các làng rước kiệu về đền dâng lễ. Lễ hội đã được ghi vào danh mục di sản văn hóa phi vật thể quốc gia.",
+          "refs": [
+            "s7",
+            "s8"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 61–62 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 175–176 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=177"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Ngoại kỷ, kỷ An Dương Vương, trang PDF 19 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=19"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 196 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=198"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · lời bàn của Ngô Sĩ Liên, trang PDF 21 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=21"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 20 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=20"
+    },
+    {
+      "id": "s7",
+      "label": "Báo Nhân Dân · Tưng bừng lễ hội Cổ Loa xuân Bính Ngọ (2026) · tra 28/12/2026",
+      "url": "https://nhandan.vn/tung-bung-le-hoi-co-loa-xuan-binh-ngo-post944144.html"
+    },
+    {
+      "id": "s8",
+      "label": "Bảo tàng Lịch sử Quốc gia · Lễ hội Cổ Loa xuân Canh Tý 2020 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/71311/le-hoi-co-loa-xuan-canh-ty-2020.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 109. Liên quan các bài: au-lac. Hồ sơ proposals/bai-doc/109-vua-an-duong-vuong.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

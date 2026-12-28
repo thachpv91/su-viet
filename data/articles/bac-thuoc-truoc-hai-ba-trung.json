@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 110,
+  "title": "Bắc thuộc trước Hai Bà Trưng",
+  "kind": "Giai đoạn",
+  "intro": "Năm 179 trước Công nguyên, Triệu Đà chiếm được nước Âu Lạc. Hơn hai trăm năm sau, Hai Bà Trưng mới nổi dậy. Trong quãng ấy, người Âu Lạc đã sống dưới những người cai trị nào?",
+  "sections": [
+    {
+      "title": "Thời thuộc Nam Việt",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triệu Đà vốn là quan của nhà Tần. Ông dựng nước Nam Việt ở phía bắc, rồi đem quân đánh An Dương Vương. Chiếm được Âu Lạc, nhà Triệu chia đất này thành hai quận là Giao Chỉ và Cửu Chân. Quận là đơn vị hành chính lớn, gồm nhiều huyện.",
+          "refs": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Để giữ quyền, Triệu Đà tìm cách gần người bản địa. Ông lấy vợ người Việt, theo một số tục Việt và khuyến khích quan lính người Hán làm như vậy. Sách của Viện Sử học cho rằng đây cũng là cách đưa dần lối sống Hán vào phương Nam.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đổi sang tay nhà Hán",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 111 trước Công nguyên, nhà Hán đánh bại Nam Việt. Âu Lạc đổi chủ theo. Nhà Hán lập ba quận trên đất này: Giao Chỉ ở Bắc Bộ, Cửu Chân ở vùng Thanh Hóa đến Hà Tĩnh, Nhật Nam từ dãy Hoành Sơn trở vào. Ba quận cùng một số quận nay thuộc Trung Quốc hợp thành châu Giao.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đứng đầu châu là viên thứ sử, đứng đầu mỗi quận là viên thái thú. Xuống đến huyện thì nhà Hán chưa nắm được. Ở đó, các lạc tướng, thủ lĩnh người Việt cha truyền con nối, vẫn trông coi dân và giữ tục cũ.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Của cải và phong tục",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Buổi đầu, nhà Hán lấy của chủ yếu bằng cống nạp, tức bắt dâng nộp sản vật. Ngọc trai, sừng tê, ngà voi, đồi mồi, hoa quả lần lượt được chở về phương Bắc. Lạc tướng phải đốc thúc dân thu gom, rồi nộp lên quận.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu Công nguyên, chính quyền đô hộ đưa thêm nhiều người Hán sang ở lẫn với người Việt. Họ mở trường, dạy lễ nghĩa kiểu Hán, muốn người Việt cưới hỏi, ăn mặc theo lối của họ. Đó là chính sách đồng hóa, nghĩa là làm cho một dân tộc dần giống dân tộc khác.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nỗi bất bình dồn lại",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 34, Tô Định sang làm thái thú Giao Chỉ. Lúc này nhà Hán đã sang giai đoạn gọi là Đông Hán. Tô Định nổi tiếng tham lam, tàn bạo. Dân bị chiếm ruộng, phải nộp nhiều thứ thuế. Các dòng họ lạc tướng cũng mất dần quyền và của.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Người Việt từ dân thường đến quý tộc đều oán giận. Năm 40, hai con gái của lạc tướng Mê Linh là Trưng Trắc và Trưng Nhị dựng cờ khởi nghĩa.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 15 và 16, tr. 65–70 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương III và IV, tr. 183–217 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=187"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Giờ học lịch sử với chủ đề 10 thế kỷ đầu công nguyên, thời kỳ chống Bắc thuộc · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3316/17526/gio-hoc-lich-su-tai-bao-tang-lich-su-quoc-gia-voi-chu-dje-10-the-ky-djau-cong-nguyen-thoi-ky-chong-bac-thuoc.html"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, kỷ thuộc Tây Hán và kỷ Trưng Nữ Vương, trang PDF 41–46 · tra 27/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=46"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương III, tr. 197 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=199"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 110. Trục là SGK Lịch sử và Địa lí 6 bản 2026, đối chiếu Viện Sử học, Bảo tàng Lịch sử Quốc gia và Đại Việt sử ký toàn thư. Liên kết các mốc 111, 115. Chưa công khai."
+}

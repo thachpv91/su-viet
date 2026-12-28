@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 10,
+  "title": "Mạc",
+  "kind": "Giai đoạn",
+  "intro": "Năm 1527, một quan võ quê ở vùng biển Hải Phòng ngồi lên ngai vàng ở Thăng Long. Dòng họ của ông giữ kinh thành này hơn sáu mươi năm.",
+  "sections": [
+    {
+      "title": "Một triều đại thay nhà Lê",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu thế kỉ 16, triều Lê suy yếu. Phe phái trong triều đánh nhau, nông dân nổi dậy ở nhiều nơi. Mạc Đăng Dung dẹp các đối thủ và nắm hết quyền hành. Năm 1527, ông ép vua Lê nhường ngôi, lập ra nhà Mạc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử quan thời Lê coi nhà Mạc là kẻ cướp ngôi, gọi là ngụy triều. Từ những năm 1980, giới sử học Việt Nam đánh giá triều đại này cởi mở hơn, chú ý cả những việc họ đã làm được.",
+          "refs": [
+            "s4",
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cai trị đất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nhà Mạc giữ phần lớn cách tổ chức của nhà Lê, từ sáu bộ ở triều đình đến các đạo, phủ, huyện, xã. Họ đặt thêm cấp tổng nằm giữa huyện và xã, và lập thêm quân túc trực. Nhiều quan cũ của nhà Lê được dùng lại.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thi cử được coi trọng. Cứ ba năm triều Mạc mở một khoa thi Hội, kể cả lúc chiến tranh. Trong số người đỗ có Trạng nguyên Nguyễn Bỉnh Khiêm. Văn chương chữ Nôm phát triển. Nhiều chùa, cầu, đình được dựng hoặc sửa.",
+          "refs": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo sử cũ, những năm đầu triều đình cấm mang giáo mác, dao nhọn ra đường. Từ đó người đi buôn không mang vũ khí, đêm không lo trộm, mùa màng nhiều vụ liền tươi tốt.",
+          "refs": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữa hai mối lo",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở phía nam, năm 1533 Nguyễn Kim lập lại vua Lê. Sử cũ gọi bên nhà Lê là Nam triều, bên nhà Mạc là Bắc triều. Hai bên đánh nhau gần sáu mươi năm. Thanh Hóa, Nghệ An và đồng bằng Bắc Bộ thành chiến trường, dân đói khổ và ly tán.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở phía bắc, nhà Minh đem quân áp sát biên giới. Năm 1540, Mạc Đăng Dung xin hàng, cắt một số động ở vùng biên cho nhà Minh và nhận chức Đô thống sứ. Đây là việc nhà Mạc bị chê trách nhiều nhất.",
+          "refs": [
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mất Thăng Long, lên Cao Bằng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ sau năm 1581, quân Mạc yếu dần. Năm 1592, Trịnh Tùng đánh chiếm Thăng Long. Vua Mạc Mậu Hợp bị bắt đầu năm sau. Con cháu nhà Mạc còn lui lên giữ đất Cao Bằng thêm nhiều chục năm.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · tr. 23, 24, 25 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · tr. 410, 412, 413, 425, 426, 427, 431, 475, 487 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=70"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI), phần cuối · tr. 501, 519, 527, 529, 598 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-501-het.pdf#page=1"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 1193, 1195, 1217 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1193"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Nhà Mạc: Được mùa thi cử (bài đăng lại), đoạn về khoa thi năm 1535 · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/6367/nha-mac-djuoc-mua-thi-cu.html"
+    },
+    {
+      "id": "s6",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vai trò vương triều Mạc trong lịch sử dân tộc, phần mở đầu · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/66277/vai-tro-vuong-trieu-mac-trong-lich-su-dan-toc.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 10. Hồ sơ proposals/bai-doc/10-mac.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 244,
+  "title": "Thành lập Đảng Cộng sản Việt Nam",
+  "kind": "Sự kiện",
+  "intro": "Cuối năm 1929, Việt Nam có đến ba tổ chức cùng tự nhận là cộng sản. Ba tổ chức ấy làm việc riêng và giành ảnh hưởng của nhau. Một người rời Xiêm sang Trung Quốc để tìm cách gộp họ lại.",
+  "sections": [
+    {
+      "title": "Ba tổ chức trong một năm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trong những năm 1928–1929, công nhân và nhiều người yêu nước đấu tranh ngày một sôi nổi. Nhiều người trong Hội Việt Nam Cách mạng Thanh niên thấy đã đến lúc cần một đảng cộng sản. Tháng 6 năm 1929, những đại biểu của Hội ở Bắc Kỳ lập Đông Dương Cộng sản đảng tại Hà Nội.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sau đó, ở Nam Kỳ có An Nam Cộng sản đảng. Tháng 9 năm 1929, những đảng viên cấp tiến của Tân Việt lập Đông Dương Cộng sản liên đoàn. Sự ra đời liên tiếp ấy cho thấy con đường cách mạng vô sản đã có nhiều người theo. Nhưng việc chia ba dễ làm phong trào suy yếu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hai đảng ra đời trước từng gặp nhau để thử gộp lại. Hai bên đưa ra yêu cầu mà bên kia không nhận, nên chưa thành.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hội nghị ở Hương Cảng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Với tư cách phái viên của Quốc tế Cộng sản, Nguyễn Ái Quốc mời các bên đến họp và đứng đầu cuộc họp tại Hương Cảng (Trung Quốc). Hội nghị bắt đầu từ ngày 6 tháng 1 năm 1930. Dự họp có người của Đông Dương Cộng sản đảng và An Nam Cộng sản đảng. Đông Dương Cộng sản liên đoàn lập muộn nên không kịp cử người.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Những người dự họp đồng ý gộp lại, lấy tên chung là Đảng Cộng sản Việt Nam. Họ thông qua mấy bản văn ngắn do Nguyễn Ái Quốc soạn: Chính cương, Sách lược, Điều lệ và Chương trình. Các văn kiện này là Cương lĩnh chính trị đầu tiên, tức bản đường lối của Đảng.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cương lĩnh nêu việc đánh đổ đế quốc Pháp và phong kiến, giành độc lập hoàn toàn, lập chính phủ công nông binh và chia ruộng đất của đế quốc cho dân cày nghèo.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ngày 3 tháng 2",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau hội nghị, Nguyễn Ái Quốc viết lời kêu gọi người lao động, binh lính và tuổi trẻ ủng hộ Đảng. Ngày 24 tháng 2 năm 1930, Đông Dương Cộng sản liên đoàn được nhận vào Đảng. Ba tổ chức đã về một mối.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hội nghị kéo dài nhiều ngày. Năm 1960, Đại hội lần thứ III của Đảng quyết định lấy ngày 3 tháng 2 hằng năm làm ngày kỷ niệm thành lập Đảng.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Hội nghị có ý nghĩa như một Đại hội thành lập Đảng. Theo sách giáo khoa, Đảng ra đời giải quyết được bế tắc kéo dài: cứu nước theo đường nào và ai dẫn đầu.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai có chỉnh lí, bổ sung, bài 6, tr. 28–29 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 8 (1919–1930), tái bản 2017, chương IX, tr. 564–571 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=565"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Đảng Cộng sản Việt Nam ra đời, bước ngoặt lịch sử của cách mạng Việt Nam · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 244, theo sách giáo khoa Lịch sử và Địa lí 9, bài 6, Viện Sử học tập 8 và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 242, 243, 245, 1424. Hồ sơ proposals/bai-doc/244-thanh-lap-dang-cong-san-viet-nam.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 172,
+  "title": "Hội thề Đông Quan",
+  "kind": "Sự kiện",
+  "intro": "Ngày 10 tháng 12 năm 1427, bên bờ sông Hồng, phía nam thành Đông Quan, hai đoàn người gặp nhau. Một bên do Lê Lợi dẫn đầu. Bên kia là Vương Thông, tổng binh quân Minh, người phải cam kết đưa quân về nước.",
+  "sections": [
+    {
+      "title": "Một lần giảng hòa bất thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ cuối năm 1426, sau nhiều trận thua, Vương Thông đã gửi thư xin hòa. Lê Lợi nhận lời. Ông cũng lập Trần Cảo, người được giới thiệu là con cháu nhà Trần, làm vua để việc nói chuyện với nhà Minh dễ hơn. Hai bên đã bàn đến đường sá và lương thực cho quân Minh về.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhưng một số tướng Minh và vài người Việt theo giặc phản đối. Vương Thông sinh nghi, đắp thêm lũy, đào hào, lén sai người về nước xin viện binh. Nghĩa quân bắt được người đưa thư. Cuộc thương lượng dừng lại.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vây thành và viết thư",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1427, Lê Lợi đặt bản doanh ở bến Bồ Đề, đối diện Đông Quan bên kia sông. Ông siết vòng vây, còn Nguyễn Trãi viết thư khuyên Vương Thông và các tướng giữ thành khác ra hàng. Đến tháng 11, hai đạo viện binh đều tan. Vương Thông lại xin hòa.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông ta vẫn thử một lần nữa, đem quân ra đánh. Nghĩa quân giả thua rồi cho quân phục đổ ra. Vương Thông ngã ngựa, suýt bị bắt, từ đó không dám ra khỏi thành. Để hai bên tin nhau, Lê Lợi cho con là Tư Tề cùng Lưu Nhân Chú vào thành làm con tin. Tướng Minh là Sơn Thọ, Mã Kỳ ra ở dinh Bồ Đề.",
+          "refs": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lời thề và cuộc rút quân",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở hội thề, chủ tướng quân Minh hứa đưa toàn bộ quân về. Bài văn thề do Nguyễn Trãi soạn. Phía Lê Lợi bảo đảm cho quân Minh được an toàn trên đường về.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều tướng sĩ và dân chúng đã khổ vì giặc, xin giết hết cho hả giận. Lê Lợi không đồng ý. Theo Toàn thư, ông cho rằng người ta đã hàng mà còn giết là điều không lành, tha cho họ thì dập được mầm chiến tranh về sau. Nguyễn Trãi cũng chủ trương hòa.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nghĩa quân cấp thuyền, ngựa và lương thực. Quân Minh bắt đầu rút từ ngày 29 tháng 12. Ngày 3 tháng 1 năm 1428, Vương Thông đi cùng toán sau chót. Viện Sử học ước tính khoảng 8 vạn 6 nghìn người được trở về. Hơn hai mươi năm nhà Minh cai trị kết thúc.",
+          "refs": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026 · bài 16, tr. 82 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3 (thế kỷ XV–XVI) · chương II, tr. 128–139 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=138"
+    },
+    {
+      "id": "s3",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Thái Tổ, năm 1427, trang PDF 704–710 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=705"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Ngày 10-12-1427: Hội thề Đông Quan – Kết thúc thắng lợi cuộc kháng chiến chống quân Minh · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68094/ngay-10-12-1427-hoi-the-djong-quan-ket-thuc-thang-loi-cuoc-khang-chien-chong-quan-minh.html"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương V, tr. 262 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=92"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Ngày 10 tháng 12 theo sách giáo khoa. Cũng bộ sách của Viện Sử học, chỗ viết về đối ngoại lại ghi lễ thề diễn ra ngày 16 tháng 12.",
+      "refs": [
+        "s1",
+        "s5"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 172. Dựa trên SGK 7 bài 16, Viện Sử học, Toàn thư và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/172-hoi-the-dong-quan.md. Chưa công khai."
+}

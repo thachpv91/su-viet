@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 234,
+  "title": "Phong trào Cần Vương",
+  "kind": "Sự kiện",
+  "intro": "Giữa tháng 7 năm 1885, ở thành Tân Sở giữa vùng núi Quảng Trị, vua Hàm Nghi ra một tờ dụ, tức lệnh của vua. Nhà vua vừa phải bỏ kinh đô. Ông gọi người trí góp mưu, người mạnh góp sức, người giàu góp của để cứu nước.",
+  "sections": [
+    {
+      "title": "Từ kinh thành ra núi rừng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sau Hòa ước Giáp Thân, phái chủ chiến trong triều, tức những người muốn đánh Pháp, do Tôn Thất Thuyết đứng đầu. Rạng sáng ngày 5 tháng 7 năm 1885, họ bất ngờ đánh quân Pháp ở kinh thành Huế. Cuộc đánh thất bại. Tôn Thất Thuyết đưa vua Hàm Nghi ra Tân Sở, nơi đã chuẩn bị sẵn thành lũy và lương thực.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lời gọi giúp vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ngày 13 tháng 7, tờ dụ được ban ra. Cần vương nghĩa là giúp vua. Dụ nói rằng trước giặc chỉ có ba cách là đánh, giữ hoặc hòa. Đánh thì chưa có dịp, giữ thì khó chắc đủ sức, còn hòa thì địch đòi hỏi mãi không thôi. Dụ kể vì sao vua phải rời kinh thành, lên án quân Pháp và nhận lỗi về mình. Vua cũng dặn rằng ai theo sẽ được thưởng, ai trốn tránh sẽ bị phạt.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tân Sở đất nghèo, ít dân và dễ bị vây. Vua và Tôn Thất Thuyết phải đi đường núi ra phía Bắc. Tháng 9 năm 1885, khi đã tới vùng Hà Tĩnh, vua lại ban một tờ dụ nữa.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Khắp nơi nổi dậy",
+      "mapId": 234,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người dẫn đầu phần lớn là văn thân, sĩ phu, tức những người có học và có uy tín trong vùng. Ở Quảng Trị, nghĩa quân đánh chiếm tỉnh thành. Ở Quảng Bình, Quảng Nam, Bình Định và nhiều tỉnh khác cũng có người lập căn cứ.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ba cuộc khởi nghĩa được sách giáo khoa giới thiệu là Bãi Sậy, Ba Đình và Hương Khê. Bãi Sậy ở Hưng Yên đã hoạt động từ năm 1883, nghĩa quân dựa vào đầm lầy lau sậy để đánh du kích. Ba Đình ở Thanh Hóa dựa vào ba làng làm căn cứ. Hương Khê ở vùng núi Hà Tĩnh do Phan Đình Phùng lãnh đạo.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vua bị bắt, phong trào vẫn tiếp",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1888, một người hầu cận phản bội. Vua Hàm Nghi bị bắt ở vùng núi Quảng Bình rồi bị đày sang An-giê-ri, châu Phi. Nhiều nghĩa quân vẫn chiến đấu. Khởi nghĩa Hương Khê kéo dài đến năm 1896.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khi Hương Khê tan rã, phong trào đấu tranh vũ trang dưới danh nghĩa Cần Vương coi như thất bại. Theo Viện Sử học, Hương Khê thất bại chủ yếu vì chưa liên kết được lực lượng trên cả nước. Dẹp xong nơi khác, Pháp dồn quân đánh vào đây.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 84–86 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 230–264 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/224-472-da-nen.pdf#page=19"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Dụ Cần Vương: Đỉnh cao của truyền thống yêu nước · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/12032/du-can-vuong-djinh-cao-cua-truyen-thong-yeu-nuoc.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 234, theo SGK lớp 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ: proposals/bai-doc/234-phong-trao-can-vuong.md. Chưa công khai."
+}

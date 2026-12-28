@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 230,
+  "title": "Hòa ước Nhâm Tuất",
+  "kind": "Sự kiện",
+  "intro": "Ngày 5 tháng 6 năm 1862, tại Sài Gòn, Phan Thanh Giản và Lâm Duy Hiệp thay mặt vua Tự Đức ký vào một bản hòa ước mười hai khoản. Sau chữ ký ấy, ba tỉnh miền Đông Nam Kì thuộc về nước Pháp. Năm đó là năm Nhâm Tuất theo lịch cũ, nên hòa ước mang tên này.",
+  "sections": [
+    {
+      "title": "Vì sao triều đình xin hòa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đến tháng 3 năm 1862, Pháp đã chiếm Gia Định, Định Tường, Biên Hòa và Vĩnh Long. Ở Bắc Kì lại có nhiều cuộc nổi dậy chống triều đình. Theo sách của Viện Sử học, vua quan lo dẹp các cuộc nổi dậy ấy và quá sợ vũ khí của Pháp.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách ấy cũng cho biết quân Pháp lúc này đang gặp khó. Nghĩa quân đánh họ liên tiếp, quân số không đủ, còn nước Pháp đang sa lầy trong một cuộc chiến ở Mê-hi-cô. Triều đình không nắm được những chỗ yếu đó.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 4 và tháng 5 năm 1862, Pháp hai lần gửi thư ra Huế đề nghị giảng hòa. Triều đình cử hai sứ giả đi bàn, dặn họ không được nhượng đất. Cuộc bàn bạc diễn ra rất nhanh, và kết quả lại trái với lời dặn.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những điều đã ký",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ba tỉnh Gia Định, Định Tường, Biên Hòa và đảo Côn Lôn (Côn Đảo ngày nay) được nhường hẳn cho Pháp. Triều đình phải mở các cửa biển Đà Nẵng, Ba Lạt và Quảng Yên cho tàu Pháp, Tây Ban Nha vào buôn bán.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Triều đình còn phải bồi thường chiến phí, tức trả tiền đánh trận cho đối phương. Số tiền là bốn triệu đồng bạc, trả trong mười năm, tính ra khoảng 280 vạn lạng bạc. Người theo đạo Công giáo được tự do giữ đạo. Vĩnh Long thì Pháp hẹn sẽ trả, nhưng chỉ khi triều đình buộc được dân chúng ngừng đánh.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sau ngày ký",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Dân Nam Kì phản đối mạnh. Triều đình vẫn làm theo hòa ước, ra lệnh cho nghĩa quân bãi binh. Trương Định không nghe lệnh, ở lại đánh tiếp. Năm 1863, các bên trao đổi bản hòa ước đã được phê chuẩn, tức chấp thuận chính thức.",
+          "refs": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cũng năm ấy, vua sai Phan Thanh Giản sang Pháp xin chuộc lại ba tỉnh. Việc không thành. Năm 1867, Pháp chiếm thêm ba tỉnh miền Tây. Hòa ước Nhâm Tuất có hiệu lực cho tới khi Hiệp ước Giáp Tuất năm 1874 thay thế.",
+          "refs": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 121–135 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=134"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, tr. 78–79 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Hòa ước Nhâm Tuất (1862), hòa ước bất bình đẳng “đầu tiên” giữa Việt Nam và Pháp · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2002/68017/hoa-uoc-nham-tuat-1862-hoa-uoc-bat-binh-djang-djau-tien-giua-viet-nam-va-phap.html"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Võ Kim Cương (chủ biên) · Lịch sử Việt Nam, tập 6 (1858–1896), tái bản 2017, tr. 135–150 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-223.pdf#page=137"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 230, theo Viện Sử học tập 6, SGK 8 bản 2026 và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/230-hoa-uoc-nham-tuat.md lưu căn cứ. Chưa công khai."
+}

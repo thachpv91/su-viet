@@ -1,0 +1,21 @@
+# Thành lập Đảng Cộng sản Việt Nam · ID 244
+
+Bản ghi mới có phần tóm tắt. Đề xuất bổ sung bài đọc, không sửa bản ghi. Danh mục nguồn khớp [thanh-lap-dang-cong-san-viet-nam.json](../../data/articles/thanh-lap-dang-cong-san-viet-nam.json), tra ngày 28/12/2026. Số trang Viện Sử học là số in trên sách; liên kết #page là trang của tệp PDF.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 244, ba tổ chức 1929 | [SGK 9, tr. 28](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=28) | Sơ đồ quá trình ra đời | [Viện Sử học tập 8, tr. 545](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=545), [Viện Sử học tập 8, tr. 565](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=565) | SGK: An Nam Cộng sản đảng gắn mốc 8/1929; bài không ghi tháng |
+| 244, hợp nhất thử không thành; Nguyễn Ái Quốc rời Xiêm | [Viện Sử học tập 8, tr. 564](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=564) | Nêu trực tiếp | Chỉ Viện Sử học |  |
+| 244, phái viên Quốc tế Cộng sản, triệu tập, chủ trì, từ 6/1/1930 | [SGK 9, tr. 28](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=28) | Nêu trực tiếp | [Viện Sử học tập 8, tr. 565](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=565), [BTLSQG, Đảng ra đời](https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html) | Ngày kết thúc lệch: SGK ghi đại biểu về ngày 8/2; BTLSQG ghi 6/1 đến 7/2; bài Khu lưu niệm ghi 3 đến 7/2. Bài không ghi ngày kết thúc |
+| 244, thành phần, tên đảng, văn kiện | [SGK 9, tr. 28](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=28), [SGK 9, tr. 29](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=29) | Nêu trực tiếp | [Viện Sử học tập 8, tr. 565](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=565) | BTLSQG viết hội nghị hợp nhất cả ba tổ chức; SGK và Viện Sử học ghi Liên đoàn không dự, gia nhập sau |
+| 244, nội dung Cương lĩnh | [SGK 9, tr. 29](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=29) | Nêu trực tiếp | [Viện Sử học tập 8, tr. 566](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=566) |  |
+| 244, lời kêu gọi; Liên đoàn vào Đảng 24/2/1930 | [Viện Sử học tập 8, tr. 567](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=567), [Viện Sử học tập 8, tr. 568](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=568), [Viện Sử học tập 8, tr. 570](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=570) | Nêu trực tiếp | [SGK 9, tr. 28](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=28) |  |
+| 244, ngày 3/2 theo Đại hội III năm 1960; ý nghĩa | [BTLSQG, Đảng ra đời](https://baotanglichsu.vn/VI/Articles/3097/17673/djang-cong-san-viet-nam-ra-djoi-buoc-ngoat-lich-su-cua-cach-mang-viet-nam.html), [SGK 9, tr. 28](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=28), [SGK 9, tr. 29](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301#page=29) | Nêu trực tiếp | [Viện Sử học tập 8, tr. 569](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-8.pdf#page=569) |  |
+
+**Kết luận. Chuyển chuyên gia.** Sự kiện về Đảng; ngày tháng hội nghị có nhiều cách ghi.
+
+Dữ liệu trang: tóm tắt ghi "Ngày 3/2 được lấy làm ngày thành lập", đúng theo quyết định năm 1960; hội nghị thực tế bắt đầu từ 6/1/1930.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng tự động, chưa xem ảnh trang. Chưa chạy `node build.mjs` vì không được sửa tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): đã so với SGK 9 tr. 28–29, Viện Sử học tập 8 tr. 564–571, bài BTLSQG; chỉ sửa câu chữ (gọi rõ tên ba tổ chức thay cho "hai đảng ấy", "Liên đoàn").

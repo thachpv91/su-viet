@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 119,
+  "title": "Đền tháp Mỹ Sơn",
+  "kind": "Nghệ thuật",
+  "intro": "Trong một thung lũng có núi bao quanh ở Đà Nẵng ngày nay, vẫn còn những tòa tháp gạch từ nhiều thế kỉ trước. Đây là Mỹ Sơn, đất thiêng của người Chăm xưa. Các vua đã cho xây đền ở đây suốt nhiều thế kỉ.",
+  "sections": [
+    {
+      "title": "Vì sao chọn thung lũng này",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mỹ Sơn nằm ở đầu nguồn sông Thu Bồn. Dòng sông chảy qua vùng trung tâm của vương quốc Chăm rồi đổ ra biển gần Hội An. Núi vây quanh nên nơi này dễ giữ, khó đánh vào.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Khu đền bắt đầu phát triển từ thế kỉ IV. Theo Viện Sử học, ngôi đền đầu tiên làm bằng gỗ, dựng vào cuối thế kỉ ấy. Tên đền ghép tên vua Bhadravarman với tên thần Si-va. Người Chăm khi đó theo Ấn Độ giáo và coi Si-va là vị thần che chở đất nước. Vua được xem là người thay thần cai quản dân.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gạch, đá và hình chạm",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các đền tháp còn lại được xây bằng gạch nung, có cột đá và phù điêu, tức hình chạm nổi, bằng sa thạch. Nhiều hình kể lại chuyện thần thoại của đạo Hindu. Nóc tháp thu nhỏ dần qua nhiều tầng. Vòm cửa thường chạm cành lá uốn cong.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trong đền, người ta thờ thần Si-va, thường dưới dạng linga, một trụ đá tượng trưng cho thần. Thợ Chăm còn chạm hình vũ nữ và nhạc công. Trên đài thờ của một ngôi tháp có cảnh đánh nhạc, múa lụa. Nhờ những hình ấy, ta biết thêm về âm nhạc và điệu múa của người xưa.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ hoang phế đến di sản",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Qua hơn mười thế kỉ, nhiều đời vua xây thêm hoặc sửa lại đền tháp. Chiến tranh thời xưa từng làm khu đền hư hại nặng. Sau khi vương quốc Chăm-pa suy yếu, nơi này bị bỏ hoang. Đầu thế kỉ XX, các nhà khảo cổ Pháp phát hiện và nghiên cứu di tích. Bom đạn trong chiến tranh thời hiện đại lại phá thêm nhiều tháp.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngày nay còn khoảng 70 công trình trên mặt đất, nhiều cái đã đổ nát. Năm 1999, UNESCO, tổ chức văn hóa của Liên hợp quốc, ghi Mỹ Sơn là Di sản văn hóa thế giới.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thánh địa Mỹ Sơn, toàn bài · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/17335/thanh-djia-my-son.html"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, NXB Khoa học xã hội, tái bản 2017, chương VIII, tr. 492, 501–504 · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=494"
+    },
+    {
+      "id": "s3",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 19, tr. 89–90 · tra 27/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 119. Theo Bảo tàng Lịch sử Quốc gia, Viện Sử học và sách giáo khoa Lịch sử và Địa lí 6 bản 2026. Hồ sơ proposals/bai-doc/119-den-thap-my-son.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

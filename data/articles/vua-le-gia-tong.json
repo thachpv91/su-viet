@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 319,
+  "title": "Lê Gia Tông",
+  "kind": "Vua",
+  "intro": "Khi vua Lê Thần Tông mất, hoàng tử Duy Cối mới lên 2. Cậu được đưa vào phủ chúa Trịnh và lớn lên ở đó.",
+  "sections": [
+    {
+      "title": "Từ phủ chúa lên ngai vàng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vợ chúa Trịnh Tạc nuôi dạy Duy Cối. Năm 1671, anh cậu là vua Lê Huyền Tông mất mà không có con. Chúa Trịnh cùng các quan lập Duy Cối, 11 tuổi, lên ngôi. Từ năm 1672, niên hiệu là Dương Đức. Việc nước do chúa nắm.",
+          "refs": [
+            "a",
+            "b",
+            "d"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Theo quân vào Nam",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 6 âm lịch năm 1672, chúa Trịnh Tạc đưa vua theo đại quân đi đánh chúa Nguyễn. Con chúa là Trịnh Căn chỉ huy quân lính tiến đến vùng sông Gianh. Đây là lần giao chiến thứ bảy giữa hai bên. Sau đó cuộc chiến tạm dừng.",
+          "refs": [
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua mất tháng 4 âm lịch năm 1675, mới 15 tuổi. Sách Toàn thư khen vua khoan hòa, có đức của người làm vua, nhưng tiếc rằng ở ngôi ngắn quá, chưa thấy làm được việc gì.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 9 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1429, 1430, 1431, 1440 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1429"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 59, 134 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=60"
+    },
+    {
+      "id": "d",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 591 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=103"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 319. Hồ sơ proposals/bai-doc/319-vua-le-gia-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

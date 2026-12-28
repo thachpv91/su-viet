@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 114,
+  "title": "Trưng Vương",
+  "kind": "Vua",
+  "intro": "Đầu thế kỷ I, người Việt có một vị vua là phụ nữ. Đó là Trưng Trắc, người đời sau gọi là Trưng Vương.",
+  "sections": [
+    {
+      "title": "Người con gái đất Mê Linh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Trưng Trắc là con gái Lạc tướng huyện Mê Linh. Lạc tướng là người đứng đầu người Việt trong một huyện. Chồng bà, Thi Sách, cũng là con một Lạc tướng ở huyện Chu Diên.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo truyền thuyết, mẹ của Trưng Trắc và Trưng Nhị là bà Man Thiện. Ở thôn Cam Lâm, vùng Đường Lâm, thuộc Hà Nội ngày nay, còn dấu tích ngôi mộ bà, dân gọi là Miếu Mèn.",
+          "refs": [
+            "s2",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ba năm làm vua",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 40, bà cùng em nổi dậy đuổi Thái thú Tô Định rồi làm vua, đóng đô ở Mê Linh. Sử chép rất ít về ba năm ấy. Một việc còn biết được là bà tha thuế hai năm cho dân Giao Chỉ và Cửu Chân.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhà Hán sai Mã Viện đem quân sang. Đến năm 43, Hai Bà thua. Chuyện các trận đánh có ở bài riêng.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lời khen và đền thờ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Sử gia Lê Văn Hưu thời Trần khen hai chị em hô một tiếng mà các quận và 65 thành hưởng ứng. Ông trách đàn ông đời sau cúi đầu làm tôi tớ cho người phương Bắc suốt hơn nghìn năm.",
+          "refs": [
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Toàn thư kể người địa phương thương mến bà nên lập đền thờ. Theo Ngô Sĩ Liên, gặp hạn hán, lụt lội, dân đến cầu đều linh ứng. Năm 1160, triều Lý cho làm đền Hai Bà ở phường Bố Cái.",
+          "refs": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đền Hát Môn ở Hà Nội nằm bên cửa sông Hát. Hội đền mở vào đầu tháng 3 âm lịch, có tục rước bánh trôi dâng Hai Bà. Tương truyền một bà bán bánh đã dâng cả gánh bánh cho Hai Bà trước khi ra trận.",
+          "refs": [
+            "s7"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · Ngoại kỷ, kỷ Trưng Nữ Vương, trang PDF 46–47 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=46"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2 (thế kỷ X–XIV) · tr. 42, mục thân thế Ngô Quyền · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-192.pdf#page=41"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, tái bản 2017 · tr. 216 và 223 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=225"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · lời bàn của Lê Văn Hưu, trang PDF 47 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=47"
+    },
+    {
+      "id": "s5",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · trang PDF 48 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=48"
+    },
+    {
+      "id": "s6",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lý Anh Tông, năm 1160, trang PDF 294 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=294"
+    },
+    {
+      "id": "s7",
+      "label": "Báo Nhân Dân · Thăm đền Hát Môn, tưởng nhớ công lao Hai Bà Trưng · tra 28/12/2026",
+      "url": "https://nhandan.vn/tham-den-hat-mon-tuong-nho-cong-lao-hai-ba-trung-post848721.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Quê bà Man Thiện được sách của Viện Sử học ghi theo hai cách: tập 1 ghi làng Nam Nguyễn, tập 2 ghi vùng Đường Lâm.",
+      "refs": [
+        "s3",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 114. Liên quan các bài: khoi-nghia-hai-ba-trung, chinh-quyen-trung-vuong. Hồ sơ proposals/bai-doc/114-vua-trung-vuong.md lưu căn cứ và điểm chưa rõ. Chưa công khai."
+}

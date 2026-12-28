@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 67,
+  "title": "Lý Thần Tông",
+  "kind": "Vua",
+  "intro": "Lý Thần Tông tên là Dương Hoán. Ông không phải con ruột của vua trước mà là cháu, được Lý Nhân Tông nuôi trong cung và chọn nối ngôi.",
+  "sections": [
+    {
+      "title": "Ông vua còn nhỏ tuổi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cuối năm 1127, Dương Hoán lên ngôi khi mới hơn mười tuổi. Đầu năm 1128, triều đình đại xá và trả lại ruộng đất từng bị tịch thu cho người dân. Vua cũng cho quân lính thay phiên nhau về làm ruộng.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giặc ngoài và một căn bệnh lạ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1136, vua ốm nặng, chữa mãi không khỏi. Sử chép nhà sư Minh Không chữa được bệnh và được phong làm quốc sư. Quanh chuyện này có truyền thuyết rằng thầy của nhà sư đã đoán trước căn bệnh từ hai mươi năm trước.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1137, quân Chân Lạp đến cướp Nghệ An. Thái úy Lý Công Bình đem quân đánh thắng. Sử cũ cũng ghi vua rất thích những điềm lành, như chim sẻ trắng hay rùa lạ do người ta dâng lên.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1138, vua mất khi hãy còn trẻ. Con trai ông là Thiên Tộ, mới khoảng ba tuổi, lên nối ngôi. Từ đây việc triều chính dựa nhiều vào người lớn quanh vị vua nhỏ.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển III, Lý Thần Tông, trang PDF 253–268 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=253"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương IV–V, tr. 196 và 239 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=47"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 334–335 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=142"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 67. Sử chép ít nên bài ngắn. Hồ sơ proposals/bai-doc/67-vua-ly-than-tong.md lưu căn cứ. Chưa công khai."
+}

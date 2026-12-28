@@ -1,0 +1,27 @@
+# Ngọc Hồi – Đống Đa · ID 188
+
+Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [ngoc-hoi-dong-da.json](../../data/articles/ngoc-hoi-dong-da.json), tra ngày 28/12/2026. Viện Sử học là *Lịch sử Việt Nam*, tập 4 (Trần Thị Vinh chủ biên, tái bản 2017), số trang là số in trên sách.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 188, cầu viện, Tôn Sĩ Nghị, số quân | [SGK Lịch sử và Địa lí 8, tr. 38](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [Viện Sử học, tập 4, tr. 378](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=50) | 29 vạn | [Bảo tàng Lịch sử Quốc gia, Thăng Long 1788 - 1802](https://baotanglichsu.vn/vi/Articles/2001/65379/thang-long-ha-noi-thoi-tay-son1788-1802.html) (29 vạn), [Bảo tàng Lịch sử Quốc gia, Thăng Long thời Tây Sơn](https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html) (20 vạn) | **Số quân lệch**, bài nêu cả hai. 29 vạn là số điều động theo Viện Sử học |
+| 188, kế rút lui, Biện Sơn, Tam Điệp | [SGK Lịch sử và Địa lí 8, tr. 38](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [Viện Sử học, tập 4, tr. 379](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=51), [Viện Sử học, tập 4, tr. 380](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=52) |  | [Bảo tàng Lịch sử Quốc gia, Thăng Long thời Tây Sơn](https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html) |  |
+| 188, quân Thanh chủ quan, cướp bóc | [Viện Sử học, tập 4, tr. 382](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=54), [Viện Sử học, tập 4, tr. 385](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=57) |  |  | Một công trình |
+| 188, hành quân, tuyển quân, chia đạo | [Viện Sử học, tập 4, tr. 383](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=55), [Viện Sử học, tập 4, tr. 385](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=57) |  | [SGK Lịch sử và Địa lí 8, tr. 39](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637) | SGK ghi năm đạo, các sách chia đạo khác nhau; bài ghi nhiều đạo |
+| 188, đêm 30, Hà Hồi mồng 3 | [SGK Lịch sử và Địa lí 8, tr. 39](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [Viện Sử học, tập 4, tr. 386](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=58) |  | [Bảo tàng Lịch sử Quốc gia, mô hình các trận đánh](https://baotanglichsu.vn/VI/Articles/3091/10160/hinh-anh-djoc-ve-cac-tran-djanh-trong-su-viet.html) | SGK gọi sông Gián Khẩu; bài không nêu tên |
+| 188, đồn Ngọc Hồi | [Viện Sử học, tập 4, tr. 387](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=59), [Viện Sử học, tập 4, tr. 388](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=60) | Ván gỗ, rơm ướt, Đầm Mực | [Bảo tàng Lịch sử Quốc gia, mô hình các trận đánh](https://baotanglichsu.vn/VI/Articles/3091/10160/hinh-anh-djoc-ve-cac-tran-djanh-trong-su-viet.html), [Bảo tàng Lịch sử Quốc gia, Thăng Long thời Tây Sơn](https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html) | Thương vong: Viện Sử học ghi chết và bị thương quá nửa, hàng vạn ở đầm Mực; bài không nêu số |
+| 188, Đống Đa, Sầm Nghi Đống | [SGK Lịch sử và Địa lí 8, tr. 39](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [Viện Sử học, tập 4, tr. 388](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=60) |  | [Bảo tàng Lịch sử Quốc gia, Thăng Long thời Tây Sơn](https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html) | Người chỉ huy: Đô đốc Long (SGK); có ý kiến nêu Đặng Tiến Đông, bài không bàn |
+| 188, Tôn Sĩ Nghị chạy, gãy cầu | [Viện Sử học, tập 4, tr. 388](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=60) |  | SGK chỉ ghi bỏ trốn | Một công trình; bài không nêu số người rơi |
+| 188, vào Thăng Long trưa mồng 5, chôn xác | [SGK Lịch sử và Địa lí 8, tr. 39](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637), [Viện Sử học, tập 4, tr. 389](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=61) |  | [Bảo tàng Lịch sử Quốc gia, Thăng Long thời Tây Sơn](https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html) | Lập đàn cúng chỉ Bảo tàng nêu |
+
+**Kết luận. Chuyển chuyên gia.** Trận đánh có hai nguồn độc lập nhưng số quân Thanh lệch.
+
+Lược đồ 188 không trái lời bài.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng tự động, chưa xem ảnh trang gốc; số trang in của Viện Sử học suy từ số cuối trang trong bản chữ. Chưa chạy `node build.mjs` vì được dặn không build. Cần người duyệt. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): so với tập 4 (tr. 378–389), SGK 8 tr. 38–39, hai bài Bảo tàng; không sửa.
+
+Chú thích (28/12/2026, người dùng quyết định): chỗ nguồn lệch nhau chuyển xuống chú thích cuối trang; bài chính ưu tiên SGK, rồi Toàn thư.
+
+Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.

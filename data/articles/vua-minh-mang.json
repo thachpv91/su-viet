@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 331,
+  "title": "Minh Mạng",
+  "kind": "Vua",
+  "intro": "Năm 1836, thủy quân triều Nguyễn mang theo những bài gỗ ra Hoàng Sa. Đến nơi, họ dựng bài gỗ làm dấu, ghi rõ niên hiệu vua và người chỉ huy. Người ra lệnh là vua Minh Mạng.",
+  "sections": [
+    {
+      "title": "Người con thứ tư lên ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu năm 1820, vua Gia Long mất. Hoàng tử Nguyễn Phúc Đảm, người con thứ tư, lên ngôi, đặt niên hiệu Minh Mạng. Sách giáo khoa gọi ông là một vị vua tài năng.",
+          "refs": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cho sắp xếp lại bộ máy giúp việc. Năm 1829, ông lập Nội các để lo giấy tờ, chiếu dụ. Ông còn lập Cơ mật viện, gồm vài đại thần bàn các việc quân sự và việc lớn khác. Trong hai năm 1831 và 1832, vua chia cả nước thành các tỉnh.",
+          "refs": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về học hành, năm 1822 triều Nguyễn tổ chức kì thi Hội đầu tiên để chọn tiến sĩ.",
+          "refs": [
+            "s3",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đất đai, biển đảo và tên nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua cho đào tiếp sông Vĩnh Tế, con kênh nối vùng An Giang với Hà Tiên, nằm sát biên giới. Công việc xong năm 1824. Ở miền Bắc, triều đình cho khai hoang ven biển và lập hai huyện Tiền Hải, Kim Sơn.",
+          "refs": [
+            "s4",
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ông cho đo đạc, vẽ bản đồ, dựng miếu và trồng cây ở quần đảo Hoàng Sa. Năm 1838, ông đổi tên nước thành Đại Nam.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ở Huế, vua cho đúc chín chiếc đỉnh đồng lớn, gọi là Cửu đỉnh. Trên đỉnh, thợ khắc nổi sông núi, cây cỏ, con vật và cả những thứ bình dị như hạt thóc, củ hành.",
+          "refs": [
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Những điều gây sóng gió",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Thời ông có nhiều cuộc nổi dậy, như của Phan Bá Vành, Nông Văn Vân. Vua cũng thi hành chính sách cấm đạo Công giáo gay gắt. Triều đình không muốn giao thiệp, buôn bán với các nước Âu, Mỹ. Sách giáo khoa cho rằng những chính sách này để lại nhiều hệ lụy về sau.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đầu năm 1841, Minh Mạng mất sau 20 năm ở ngôi. Con trưởng của ông lên thay, tức vua Thiệu Trị.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bài 16, tr. 71–75 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 1 (đăng lại từ Quê Hương) · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-1-.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, chương I, tr. 29–41 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-211.pdf#page=30"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, đào sông Vĩnh Tế, tr. 271–272 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/212-383.pdf#page=61"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Vua Minh Mạng và việc đặt quốc hiệu Đại Nam · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3096/14839/vua-minh-mang-va-viec-djat-quoc-hieu-djai-nam.html"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục quan hệ đối ngoại, tr. 438 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/384-561.pdf#page=56"
+    },
+    {
+      "id": "s7",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, mục mĩ thuật, tr. 629 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/562-722.pdf#page=69"
+    },
+    {
+      "id": "s8",
+      "label": "Viện Sử học, Trương Thị Yến (chủ biên) · Lịch sử Việt Nam, tập 5, tái bản 2017, khẩn hoang lập huyện Tiền Hải, Kim Sơn, tr. 292–293 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/212-383.pdf#page=82"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 331. Hồ sơ proposals/bai-doc/331-vua-minh-mang.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 76,
+  "title": "Lê Thánh Tông",
+  "kind": "Vua",
+  "intro": "Giữa năm 1460, các đại thần đón Hoàng tử Tư Thành, 18 tuổi, lên ngôi. Triều đình vừa qua một vụ sát hại vua và một cuộc lật đổ. Vị vua trẻ ấy ở ngôi 37 năm.",
+  "sections": [
+    {
+      "title": "Sắp xếp lại đất nước",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lê Thánh Tông muốn triều đình nắm chắc các địa phương. Năm 1466, ông đổi 5 đạo lớn thành 12 đạo thừa tuyên, tức 12 khu vực hành chính nhỏ hơn, và cho vẽ bản đồ. Ở triều đình, sáu bộ chia nhau các việc, lại có quan giám sát theo dõi.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua chú trọng pháp luật. Bộ Quốc triều hình luật, quen gọi là luật Hồng Đức, được hoàn thiện trong thời ông. Luật có nhiều điều bảo vệ phụ nữ, chẳng hạn con gái được chia tài sản như con trai. Ven biển còn dấu đê ngăn nước mặn gọi là đê Hồng Đức, tương truyền do ông cho đắp.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Giữ đất và mở cõi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1470, vua Chiêm Thành là Trà Toàn đem quân đánh châu Hóa. Lê Thánh Tông tự cầm quân, năm 1471 hạ thành Đồ Bàn. Biên giới Đại Việt mở đến khu vực đèo Cù Mông, và triều đình lập thêm đạo Quảng Nam.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Với phương Bắc, năm 1473 ông dặn đại thần đi bàn việc biên giới rằng một thước núi, một tấc sông cũng không được bỏ, phải tranh cãi cho đến cùng.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Học hành, sách vở và thơ văn",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Triều đình mở khoa thi đều đặn. Thời ông có khoảng 500 người đỗ tiến sĩ, trong đó có trạng nguyên Lương Thế Vinh, nhà toán học. Năm 1484, vua cho dựng bia ghi tên các tiến sĩ ở Văn Miếu, tính từ khoa thi năm 1442.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Năm 1479, ông giao việc chép sử cho Ngô Sĩ Liên, người viết bộ Đại Việt sử ký toàn thư. Nhà vua còn làm thơ, lập hội thơ Tao đàn và đứng đầu hội. Ông mất năm 1497, con trưởng lên nối ngôi.",
+          "refs": [
+            "s6",
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 7, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 17, tr. 84–88 (số trang in) · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-7.4830359644"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương III, tr. 146–147, 159–162 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-1-170.pdf#page=159"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 253, 304 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=134"
+    },
+    {
+      "id": "s4",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, kỷ Lê Thánh Tông, trang PDF 875–879, 938–950, 1047 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=946"
+    },
+    {
+      "id": "s5",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 333 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-171-340.pdf#page=163"
+    },
+    {
+      "id": "s6",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, tr. 345–350 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=10"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 76. Theo sách giáo khoa 7, Viện Sử học tập 3 và Toàn thư. Không nêu số thương vong trong chiến dịch năm 1471. Hồ sơ proposals/bai-doc/76-vua-le-thanh-tong.md. Chưa công khai."
+}

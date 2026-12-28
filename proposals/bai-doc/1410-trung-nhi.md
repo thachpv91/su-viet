@@ -1,0 +1,21 @@
+# Trưng Nhị · ID 1410
+
+Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đọc, không sửa bản ghi. Viện Sử học là *Lịch sử Việt Nam*, tập 1, số trang là số in trên sách. Nguồn khớp danh mục trong [trung-nhi.json](../../data/articles/trung-nhi.json), tra ngày 27/12/2026.
+
+| ID và thay đổi | Nguồn, URL, trang hoặc mục | Căn cứ trực tiếp | Đối chiếu độc lập | Điểm chưa rõ |
+|---|---|---|---|---|
+| 1410, em gái, con lạc tướng Mê Linh | [Viện Sử học, tr. 216](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=218) | Trưng Nhị là em, dòng lạc tướng | [SGK Lịch sử và Địa lí 6, tr. 70](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427), [Toàn thư, trang PDF 46](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=46) |  |
+| 1410, chị em sinh đôi | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html) | Ghi sinh đôi | Chưa có | Chỉ một nguồn, bài ghi rõ nơi nói |
+| 1410, mẹ là Man Thiện | [Viện Sử học, tr. 216](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=218) | Truyền thuyết và thần tích | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html) | Chi tiết nuôi dạy chỉ có ở Bảo tàng |
+| 1410, khởi binh năm 40, chị làm vua | [Toàn thư, trang PDF 46](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=46) | Cùng em gái nổi binh | [SGK Lịch sử và Địa lí 6, tr. 70](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427), [Viện Sử học, tr. 218](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=220) |  |
+| 1410, giỏi võ, thầy Đỗ Năng Tế | [Viện Sử học, tr. 218](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=220) | Tinh thông võ nghệ, theo thần tích Quốc Oai | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html) (rèn võ) | Tên thầy chỉ theo thần tích |
+| 1410, đồn An Duyên, chồng Hùng Nguyên | [Viện Sử học, tr. 225–226](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=227) | Theo truyền thuyết | Chưa có | Một nguồn, truyền thuyết |
+| 1410, ra trận Lãng Bạc, mất năm 43 | [Toàn thư, trang PDF 47](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=47) | Trưng Vương cùng em chống cự, đều thua chết | [Bảo tàng Lịch sử Quốc gia](https://baotanglichsu.vn/VI/Articles/3098/13485/cuoc-khoi-nghia-hai-ba-trung-nam-40-43-sau-cong-nguyen.html), [SGK Lịch sử và Địa lí 6, tr. 72](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427) | Cách mất có ba thuyết, xem hồ sơ mốc 113 |
+| 1410, lời Lê Văn Hưu | [Toàn thư, trang PDF 47](https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=47) | Nguyên lời bình trong Toàn thư | [Viện Sử học, tr. 223](https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=225) |  |
+| 1410, đền thờ | [SGK Lịch sử và Địa lí 6, tr. 72](https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427) | Lập đền thờ Hai Bà |  |  |
+
+**Kết luận. Đủ căn cứ để trình duyệt.** Phần chính sử khớp nhau. Chi tiết sinh đôi và đồn An Duyên chỉ có một nguồn, đã ghi rõ trong bài. Bản ghi để năm bắt đầu và kết thúc đều là 40, trong khi Trưng Nhị mất năm 43.
+
+AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng, chưa xem ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
+
+Soát lần hai (28/12/2026, AI): So từng câu với chữ nhận dạng của Viện Sử học tập 1 tr. 216–229, Toàn thư PDF 46–47, SGK 6, trang Bảo tàng Lịch sử Quốc gia; thêm s3 vào refs đoạn đầu (chi tiết sinh đôi chỉ có ở s3); chưa xem ảnh trang.

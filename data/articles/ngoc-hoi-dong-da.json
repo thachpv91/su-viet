@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 188,
+  "title": "Ngọc Hồi – Đống Đa",
+  "kind": "Sự kiện",
+  "intro": "Sắp đến Tết Kỷ Dậu, vua Quang Trung cho quân sĩ ăn Tết sớm. Ông hẹn đến ngày mồng 7 sẽ vào Thăng Long mở tiệc mừng. Lúc ấy, kinh thành vẫn đang nằm trong tay quân Thanh.",
+  "sections": [
+    {
+      "title": "Quân Thanh vào Thăng Long",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Mất ngôi, Lê Chiêu Thống sai người sang cầu cứu nhà Thanh. Cuối năm 1788, Tổng đốc Lưỡng Quảng là Tôn Sĩ Nghị đem quân sang. Đạo quân ấy có 29 vạn người.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Theo kế của Ngô Thì Nhậm, quân Tây Sơn tạm rút khỏi Thăng Long để giữ sức. Thủy quân đóng ở Biện Sơn (Thanh Hóa), bộ binh giữ đèo Tam Điệp (Ninh Bình). Họ báo gấp về Phú Xuân.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Chiếm được kinh thành, quân Thanh sinh chủ quan, định sang năm mới đánh tiếp. Lính Thanh còn cướp bóc người dân.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Năm đêm ngày tiến công",
+      "mapId": 188,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Lên ngôi xong, Quang Trung đem quân ra Bắc, vừa đi vừa tuyển thêm lính ở Nghệ An. Đến Tam Điệp, ông chia quân thành nhiều đạo, có đạo đi đường biển để chặn đường về của giặc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đêm 30 Tết, tức ngày 25 tháng 1 năm 1789, đại quân vượt sông, phá đồn tiền tiêu. Đám lính do thám bị bắt hết nên các đồn phía sau không hay biết. Đêm mồng 3, quân ta vây đồn Hà Hồi, bắc loa gọi hàng. Quân Thanh hoảng sợ, nộp vũ khí.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sáng mồng 5, vua đích thân đánh đồn Ngọc Hồi ở phía nam kinh thành. Đồn này có lũy, chông và địa lôi. Voi chiến xông lên trước, đánh bật kị binh địch. Quân cảm tử đội ván gỗ phủ rơm ướt để đỡ đạn, áp sát lũy rồi đánh giáp lá cà. Đề đốc Hứa Thế Hanh tử trận. Tàn quân chạy đến Đầm Mực lại bị chặn đánh.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cùng sáng hôm đó, đạo quân của Đô đốc Long bất ngờ đánh đồn Đống Đa. Tướng giữ đồn là Sầm Nghi Đống tự vẫn.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Thăng Long được giải phóng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Nghe tin các đồn đã mất, Tôn Sĩ Nghị vội lên ngựa vượt cầu phao qua sông Hồng. Quân lính chen nhau chạy theo, cầu gãy, rất nhiều người rơi xuống sông.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Trưa mồng 5 Tết, ngày 30 tháng 1 năm 1789, Quang Trung vào thành Thăng Long giữa sự đón mừng của người dân, sớm hơn lời hẹn hai ngày. Sau đó, ông cho thu nhặt, chôn cất thi hài quân Thanh và lập đàn cúng.",
+          "refs": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 8, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, bài 8, tr. 38–39 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-dia-li-8.4830375637"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4, tái bản 2017, chương VIII, tr. 378–389 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/330-489.pdf#page=50"
+    },
+    {
+      "id": "s3",
+      "label": "Bảo tàng Lịch sử Quốc gia · Thăng Long - Hà Nội thời Tây Sơn · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/2001/65172/thang-long-ha-noi-thoi-tay-son.html"
+    },
+    {
+      "id": "s4",
+      "label": "Bảo tàng Lịch sử Quốc gia · Hình ảnh ‘độc’ về các trận đánh trong sử Việt · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3091/10160/hinh-anh-djoc-ve-cac-tran-djanh-trong-su-viet.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Số quân theo sách giáo khoa và Viện Sử học. Một bài của Bảo tàng Lịch sử Quốc gia ghi 20 vạn.",
+      "refs": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 188, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/188-ngoc-hoi-dong-da.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

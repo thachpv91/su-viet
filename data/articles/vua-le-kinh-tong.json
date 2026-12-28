@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 314,
+  "title": "Lê Kính Tông",
+  "kind": "Vua",
+  "intro": "Tháng 3 năm 1619, chúa Trịnh Tùng đi xem đua thuyền về. Đến một ngã ba, có người nấp sẵn bắn vào voi của chúa. Cuộc tra hỏi sau đó dẫn thẳng vào cung vua.",
+  "sections": [
+    {
+      "title": "Làm vua bên cạnh chúa Trịnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua tên là Duy Tân, con thứ của vua Lê Thế Tông. Năm 1599 cha mất, Trịnh Tùng đưa Duy Tân lên ngôi khi mới 11 tuổi. Từ cuối năm 1600, niên hiệu, tức tên đặt cho các năm trị vì, là Hoằng Định. Người nắm quân đội và công việc trong nước là Trịnh Tùng, được gọi là chúa. Vua giữ ngôi, còn triều đình ngày càng làm theo ý phủ chúa.",
+          "refs": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Ngay năm 1600, trong nước có biến. Nguyễn Hoàng bỏ về Thuận Hóa, một số tướng khác nổi lên chống lại. Trịnh Tùng đưa vua về Thanh Hóa để giữ vùng gốc, rồi mang quân trở ra lấy lại kinh thành.",
+          "refs": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Vụ mưu giết chúa",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Người bắn vào voi chúa bị bắt và tra hỏi. Lời khai cho biết vua cùng Trịnh Xuân, một người con của Trịnh Tùng, đã ngầm tính chuyện trừ chúa. Trịnh Xuân bị giam. Ngày 12 tháng 5 âm lịch năm 1619, nhà vua bị bức hại, khi 32 tuổi. Con trưởng của vua là Duy Kỳ được lập lên thay.",
+          "refs": [
+            "a",
+            "b"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sách Toàn thư chép rằng vua giữ được cơ nghiệp, trong nước yên, nhưng nghe theo mưu gian nên gặp họa. Bộ sử phần này được biên soạn dưới thời chúa Trịnh. Vì vậy, người đọc nên nhớ lời chê ấy có thể nghiêng về phía phủ chúa.",
+          "refs": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "a",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XX. Nhà Lê Trung Hưng: 255 năm (1533-1788), mục 5 · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xx.-nha-le-trung-hung-255-nam-1533-1788-.html"
+    },
+    {
+      "id": "b",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ tục biên, trang PDF 1337, 1340, 1352 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1337"
+    },
+    {
+      "id": "c",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 581, 589 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/490-650.pdf#page=93"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách chép ông bị ép phải tự kết liễu.",
+      "refs": [
+        "a",
+        "b"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 314. Hồ sơ proposals/bai-doc/314-vua-le-kinh-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

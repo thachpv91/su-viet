@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 82,
+  "title": "Lê Cung Hoàng",
+  "kind": "Vua",
+  "intro": "Năm 1522, khi vua Chiêu Tông bỏ kinh thành, Mạc Đăng Dung lập người em của vua, tên Xuân, lên thay. Đó là Lê Cung Hoàng, vị vua cuối cùng của nhà Lê sơ.",
+  "sections": [
+    {
+      "title": "Làm vua trong tay quyền thần",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cung Hoàng được đưa về Hải Dương, vùng Đăng Dung đang giữ. Một thời gian, đất nước có hai vua là hai anh em. Năm 1523, Đăng Dung dùng tờ chiếu giả danh Cung Hoàng để phế Chiêu Tông. Việc trong triều đều do Đăng Dung định đoạt, ngôi vua chỉ còn cái tên.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 4 âm lịch năm 1527, triều đình còn phải sai sứ mang mũ áo, xe kiệu đến tận quê Đăng Dung, phong ông làm An Hưng vương.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ép nhường ngôi",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Tháng 6 năm ấy, Đăng Dung vào Thăng Long, ép Cung Hoàng nhường ngôi. Một viên thượng thư là Trương Phu Duyệt không chịu viết tờ chiếu, người khác phải viết thay. Đăng Dung xưng hoàng đế, lập ra nhà Mạc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Cung Hoàng bị giáng làm Cung vương và giam cùng Thái hậu. Vài tháng sau, hai người bị bức hại. Sau gần một trăm năm, quyền cai trị của nhà Lê tạm dứt.",
+          "refs": [
+            "s1",
+            "s3"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Viện Sử học, Tạ Ngọc Liễn (chủ biên) · Lịch sử Việt Nam, tập 3, từ thế kỷ XV đến thế kỷ XVI, NXB Khoa học xã hội, chương VIII, tr. 403–410 · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-3-341-510.pdf#page=69"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ, trang PDF 1185–1187 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=1185"
+    },
+    {
+      "id": "s3",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XVIII. Triều Lê sơ 99 năm (1428-1527), mục Lê Cung Hoàng · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xviii.-trieu-le-so-99-nam-1428-1527-quoc-hieu-dai-viet-kinh-do-dong-do-ha-noi-.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các sách chép hai người bị buộc phải tự kết liễu.",
+      "refs": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 82. Theo Viện Sử học tập 3 và Toàn thư. Hồ sơ proposals/bai-doc/82-vua-le-cung-hoang.md. Chưa công khai."
+}

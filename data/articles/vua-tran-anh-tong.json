@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 31,
+  "title": "Trần Anh Tông",
+  "kind": "Vua",
+  "intro": "Một hôm vua trẻ Trần Anh Tông uống rượu say, ngủ không dậy được. Đúng lúc ấy Thượng hoàng Nhân Tông từ Thiên Trường về kinh. Thượng hoàng giận lắm, lập tức bỏ về và bắt các quan hôm sau phải tới đó.",
+  "sections": [
+    {
+      "title": "Vị vua biết sửa mình",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Anh Tông lên ngôi năm 1293. Chuyện say rượu xảy ra năm 1299. Tỉnh dậy, vua hoảng sợ, gặp một thư sinh tên là Đoàn Nhữ Hài và nhờ viết hộ tờ biểu tạ tội. Thượng hoàng đọc xong thì tha cho vua. Sau đó vua trọng dụng Đoàn Nhữ Hài.",
+          "refs": [
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Vua cũng nghiêm với tệ đánh bạc. Năm 1296, một viên quan tên là Nguyễn Hưng đánh bạc đã bị phạt rất nặng. Các vua Trần trước đó thường xăm hình rồng vào đùi. Anh Tông không chịu xăm, và từ đó vua nối ngôi bỏ tục này.",
+          "refs": [
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Thời ông có nhiều người học giỏi. Năm 1304, triều đình chọn được 44 người đỗ. Đứng đầu là Mạc Đĩnh Chi, sau này nổi tiếng khi đi sứ nhà Nguyên.",
+          "refs": [
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quan hệ với Chiêm Thành",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1306, công chúa Huyền Trân, em vua, được gả cho vua Chiêm Thành là Chế Mân, theo lời Thượng hoàng đã hứa. Sính lễ là đất hai châu Ô và Lý. Năm sau, triều đình đổi tên thành châu Thuận và châu Hóa. Vua sai Đoàn Nhữ Hài vào vỗ yên dân ở đó, cấp ruộng và tha thuế ba năm.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Nhiều người dân ở đó vẫn chưa thuận. Quan hệ hai nước lại căng thẳng. Cuối năm 1311, vua tự cầm quân đi đánh, năm 1312 đưa vua Chiêm là Chế Chí về Đại Việt.",
+          "refs": [
+            "s2",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nhường ngôi cho con",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1314, vua nhường ngôi cho thái tử Mạnh. Sử cũ khen ông biết nối nghiệp cha ông, nhưng cũng chê việc bắt dân xây dựng khó nhọc.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XIV. Nhà Trần 175 năm (1225 - 1400), phần 1, mục 4. Trần Anh Tông · tra 28/12/2026",
+      "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xiv.-nha-tran-175-nam-1225-1400-quoc-hieu-dai-viet-kinh-do-thang-long-phan-1-.html"
+    },
+    {
+      "id": "s2",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch, Bản kỷ quyển VI, các năm 1296–1314, trang PDF 422–459 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=422"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, tr. 382 và tr. 434–435 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=79"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Toàn thư chép viên quan này bị xử đánh đến chết.",
+      "refs": [
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 31. Hồ sơ proposals/bai-doc/31-vua-tran-anh-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."
+}

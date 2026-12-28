@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 223,
+  "title": "Đấu tranh giành chính quyền",
+  "kind": "Giai đoạn",
+  "intro": "Ngày 12 tháng 9 năm 1930, máy bay Pháp ném bom vào đoàn nông dân Hưng Nguyên đang đi biểu tình. Mười lăm năm sau, cũng vào mùa thu, người dân cả nước kéo đến các công sở để giành chính quyền. Giữa hai thời điểm ấy, cách đấu tranh đã đổi nhiều lần.",
+  "sections": [
+    {
+      "title": "Công nhân và nông dân đứng lên, 1930–1931",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đầu thập niên 1930, khủng hoảng kinh tế thế giới lan đến thuộc địa. Đời sống người lao động thêm khó khăn. Đảng Cộng sản Việt Nam mới thành lập đã dẫn dắt công nhân, nông dân bãi công, biểu tình. Người thợ muốn lương cao hơn, ngày làm ngắn hơn. Người cày muốn bớt sưu thuế.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Phong trào mạnh nhất ở Nghệ An và Hà Tĩnh. Bộ máy cai trị ở nhiều nơi tê liệt. Nhiều thôn, xã lập chính quyền của dân gọi là xô viết, một hình thức chính quyền do người lao động nắm. Chính quyền ấy chia lại ruộng công, bỏ thuế vô lí, mở lớp dạy chữ Quốc ngữ. Thực dân Pháp đàn áp dữ dội. Từ nửa cuối năm 1931, phong trào lắng xuống.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Đấu tranh công khai, 1936–1939",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Ở Pháp, từ năm 1936, chính phủ Mặt trận Nhân dân nắm quyền. Cơ hội mới mở ra cho thuộc địa. Đảng tạm chưa nêu việc đánh đổ đế quốc ngay mà đòi tự do, dân chủ, cơm áo và hòa bình. Người dân thu thập nguyện vọng, mít tinh, ra báo, vận động bầu cử. Năm 1939, thế giới lại có đại chiến, cách làm công khai không còn dùng được nữa.",
+          "refs": [
+            "s1",
+            "s3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chuẩn bị lực lượng trong chiến tranh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Từ tháng 9 năm 1940, quân Nhật vào Đông Dương. Người Việt Nam chịu cùng lúc hai ách cai trị Pháp và Nhật. Tháng 5 năm 1941, Hội nghị Trung ương Đảng do Nguyễn Ái Quốc chủ trì coi giành lại độc lập là việc số một và lập Mặt trận Việt Minh.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Việt Minh tập hợp người dân vào các hội cứu quốc. Căn cứ địa, tức vùng làm chỗ đứng chân của cách mạng, được xây ở miền núi phía bắc. Ngày 22 tháng 12 năm 1944, Đội Việt Nam Tuyên truyền Giải phóng quân ra đời ở Cao Bằng.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Chớp thời cơ, 1945",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Đêm 9 tháng 3 năm 1945, Nhật lật đổ chính quyền Pháp. Đảng phát động cao trào kháng Nhật. Giữa lúc nạn đói đang giết hại rất nhiều người, phong trào phá kho thóc chia cho dân nghèo lan rộng ở Bắc Kì và Bắc Trung Kì. Một số nơi nổi dậy giành quyền trước.",
+          "refs": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Tháng 8, Nhật đầu hàng Đồng minh. Tổng khởi nghĩa lan khắp cả nước. Hà Nội giành chính quyền ngày 19, Huế ngày 23, Sài Gòn ngày 25. Ngày 2 tháng 9, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập.",
+          "refs": [
+            "s1",
+            "s5"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử), Nghiêm Đình Vỳ và các tác giả · Sách giáo khoa Lịch sử và Địa lí 9, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, tái bản lần thứ hai, bài 7 và bài 8, tr. 30–39 · tra 28/12/2026",
+      "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-9.4844021301"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, phần phong trào 1930–1931, tr. 229–260 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/198-385.pdf#page=63"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương IV, tr. 390, 489 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/386-597.pdf#page=5"
+    },
+    {
+      "id": "s4",
+      "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 631–637, 681, 730 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=35"
+    },
+    {
+      "id": "s5",
+      "label": "Bảo tàng Lịch sử Quốc gia · Từ lời thề trước đình Tân Trào đến bản Tuyên ngôn Độc lập · tra 28/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3097/18474/tu-loi-the-truoc-djinh-tan-trao-djen-ban-tuyen-ngon-djoc-lap.html"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 223. Tổng quan giai đoạn 1930–1945 theo SGK Lịch sử và Địa lí 9, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 246, 247, 252, 253, 254. Hồ sơ proposals/bai-doc/223-dau-tranh-gianh-chinh-quyen.md lưu căn cứ. Chưa công khai."
+}

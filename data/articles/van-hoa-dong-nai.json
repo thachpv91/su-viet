@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 107,
+  "title": "Văn hóa Đồng Nai",
+  "kind": "Văn hóa",
+  "intro": "Ở Bưng Thơm, thuộc vùng Đông Nam Bộ, các nhà khảo cổ tìm thấy những bộ phận bằng gỗ của một ngôi nhà sàn. Gỗ rất dễ mục, vậy mà dấu vết ấy vẫn còn sau khoảng hơn hai nghìn năm. Đó là một phần của văn hóa Đồng Nai.",
+  "sections": [
+    {
+      "title": "Một nền văn hóa bên sông",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Văn hóa Đồng Nai là tên chung cho các di tích thời đại kim khí ở vùng hạ lưu sông Đồng Nai. Thời đại kim khí là lúc con người đã biết dùng đồng rồi dùng sắt. Bảo tàng Lịch sử Quốc gia còn gọi đây là văn hóa Tiền Óc Eo, tức có trước văn hóa Óc Eo.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Truyền thống này bắt đầu rất sớm. Giai đoạn đầu cách ngày nay khoảng 4.000 đến 3.500 năm. Đến khoảng 2.500 đến 2.000 năm cách ngày nay, cư dân đã biết dùng sắt.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Từ rìu đá đến khuôn đúc đồng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cầu Sắt, ở Xuân Lộc, Đồng Nai, là một di chỉ sớm. Khai quật 420 mét vuông, người ta thu được gần 800 hiện vật. Có nhiều rìu đá, mũi nhọn, bàn mài và dao đá lưỡi cong. Loại dao này có thể dùng để gặt lúa.",
+          "refs": [
+            "s3"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Về sau, nghề đúc đồng phát triển. Dốc Chùa, Bưng Bạc, Bưng Thơm vừa là nơi ở vừa là xưởng làm đồ. Thợ khắc khuôn bằng đá cát, gồm hai mảnh ghép lại, để đúc đồ đồng. Riêng ở Dốc Chùa đã tìm thấy 73 khuôn.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cuộc sống và mộ táng",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Cư dân chủ yếu ở nhà sàn. Họ biết làm gốm, luyện sắt và chế tác đồ trang sức. Công cụ và vũ khí sắt phần lớn được tìm thấy trong mộ vò, tức mộ dùng vò gốm lớn để chôn cất, với nhiều hình dáng khác nhau.",
+          "refs": [
+            "s1"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Đồ trang sức của họ làm bằng thủy tinh, đá quý và vàng, nhiều món rất khéo. Qua đó, ta biết họ có nhiều nghề thủ công và có qua lại với những nền văn hóa xung quanh.",
+          "refs": [
+            "s1"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Còn điều chưa biết chắc",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Các nhà khoa học đoán niên đại bằng nhiều cách, trong đó có đo lượng các-bon còn lại trong vật cổ. Với di chỉ Hàng Gòn, kết quả đo vẫn còn nhiều ý kiến khác nhau. Vì vậy, khi đọc các con số về văn hóa Đồng Nai, ta nên hiểu đó là khoảng thời gian ước chừng.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Bảo tàng Lịch sử Quốc gia · Văn hóa Đồng Nai, khoảng 2.500 - 2.000 năm cách ngày nay · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/4019/van-hoa-djong-nai-khoang-2-500-2-000-nam-cach-ngay-nay"
+    },
+    {
+      "id": "s2",
+      "label": "Bảo tàng Lịch sử Quốc gia · Luyện kim đồng ở Đông Nam Á qua những nghiên cứu so sánh · tra 27/12/2026",
+      "url": "https://baotanglichsu.vn/vi/Articles/3099/68772/luyen-kim-djong-o-djong-nam-a-qua-nhung-nghien-cuu-so-sanh.html"
+    },
+    {
+      "id": "s3",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương I, tr. 63 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=65"
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 107, theo Bảo tàng Lịch sử Quốc gia và Viện Sử học. Sách giáo khoa lớp 6 bản 2026 không thấy có mục riêng về văn hóa này. Niên đại là khoảng. Liên kết mốc 112. Hồ sơ proposals/bai-doc/107-van-hoa-dong-nai.md lưu căn cứ. Chưa công khai."
+}

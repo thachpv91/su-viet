@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "status": "draft",
+  "recordId": 70,
+  "title": "Lý Huệ Tông",
+  "kind": "Vua",
+  "intro": "Thái tử Sảm lên ngôi cuối năm 1210, khi khoảng mười sáu tuổi. Đất nước đang loạn, nhiều nơi có quân riêng và không nghe lệnh triều đình.",
+  "sections": [
+    {
+      "title": "Giữa mẹ và vợ",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua đón người vợ họ Trần về kinh. Anh bà là Trần Tự Khánh có quân mạnh. Thái hậu, mẹ vua, nghi họ Trần làm phản nên rất ghét con dâu. Cùng lúc ấy, tướng Đoàn Thượng chiếm châu Hồng, đắp thành và xưng vương. Vua cũng từng sai quân đi đánh Tự Khánh và phải chạy lên Lạng Châu.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Sử chép thái hậu tìm cách đầu độc bà. Vua chia phần cơm của mình cho vợ, giữ bà bên cạnh, rồi đang đêm cùng bà trốn đến chỗ quân Tự Khánh. Cuối năm 1216, bà được lập làm hoàng hậu, còn Tự Khánh làm Thái úy phụ chính.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ông vua mang bệnh",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Năm 1217, vua bắt đầu phát bệnh điên. Sử cũ kể có lúc ông tự xưng là tướng nhà trời, cầm giáo đùa múa từ sáng đến chiều, rồi uống rượu ngủ li bì. Việc nước dần về tay anh em họ Trần.",
+          "refs": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Họ Trần đem quân đánh các thế lực cát cứ. Năm 1222, cả nước được chia lại thành 24 lộ. Nhiều nơi yên dần, nhưng quyền hành không còn nằm ở nhà vua.",
+          "refs": [
+            "s2"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truyền ngôi cho con gái",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Vua không có con trai, chỉ có hai công chúa. Toàn thư chép cuối năm 1224 ông lập con gái thứ là Chiêu Thánh làm thái tử để truyền ngôi, rồi đi tu ở chùa Chân Giáo trong hoàng thành.",
+          "refs": [
+            "s1",
+            "s2"
+          ],
+          "notes": [
+            "c1"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, Bản kỷ quyển IV, Lý Huệ Tông, trang PDF 312–317 · tra 28/12/2026",
+      "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=312"
+    },
+    {
+      "id": "s2",
+      "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, NXB Khoa học xã hội, 2013, chương VII, tr. 348–355 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
+      "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/193-356.pdf#page=161"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Năm 1224 theo Toàn thư. Viện Sử học, dựa vào Việt sử lược, ghi việc này vào tháng 6 âm lịch năm 1225.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
+    }
+  ],
+  "note": "AI soạn bản nháp cho ID 70. Cái chết của Huệ Tông năm 1226 ngoài thời trị vì, không đưa vào bài. Hồ sơ proposals/bai-doc/70-vua-ly-hue-tong.md lưu căn cứ. Chưa công khai."
+}
