@@ -8,6 +8,8 @@
 - Người soạn tự kết luận: 110 đủ căn cứ để trình duyệt, 77 chuyển chuyên gia, 7 cần bổ sung nguồn (107, 67, 33, 313, 189, 193, 229).
 - Bản nháp giữ riêng: không có `visibility`, trang công khai không đổi. Xem bằng `node build.mjs proposals/bai-doc/dot-2.json` rồi mở `draft.html`.
 
+Nhật ký chi tiết: [soát lần hai](soat-lan-hai-dot-2.md), [duyệt câu chữ](duyet-cau-chu-dot-2.md).
+
 ## Đã kiểm tra
 
 - Kiểm tra máy cả lô: cấu trúc, dẫn nguồn từng đoạn, liên kết ngoài, cụm chép trùng 9 chữ, độ dài. Còn 3 cảnh báo chấp nhận được (tên cơ quan, tên chỉ thị, hai vua ở ngôi rất ngắn).
