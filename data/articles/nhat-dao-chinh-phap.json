@@ -75,6 +75,9 @@
           "refs": [
             "s7",
             "s8"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -128,6 +131,15 @@
       "id": "s8",
       "label": "Bảo tàng Lịch sử Quốc gia · Kỷ niệm 68 năm khởi nghĩa Ba Tơ · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/3097/13813/ky-niem-68-nam-khoi-nghia-ba-to-11-3-1945-11-3-2013.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Sách của Viện Sử học in ngày quyết định khởi nghĩa là 11 tháng 5, có lẽ là in nhầm.",
+      "refs": [
+        "s7"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 252. Theo SGK Lịch sử và Địa lí 9, bài 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết các mốc 223, 253. Hồ sơ proposals/bai-doc/252-nhat-dao-chinh-phap.md lưu căn cứ. Chưa công khai."

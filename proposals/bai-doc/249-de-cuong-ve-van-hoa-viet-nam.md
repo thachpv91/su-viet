@@ -18,3 +18,5 @@ Chưa đối chiếu nguyên văn đề cương trong Văn kiện Đảng toàn 
 AI đã soạn bài và đối chiếu từng nhận định. SGK và sách Viện Sử học đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so với Viện Sử học tập 9 tr. 661–663 và bài Thông báo khoa học của BTLSQG; đổi thứ tự câu để "nghị quyết" được giới thiệu trước, sửa câu cuối cho rõ, cách viết số.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Bảo tàng Lịch sử Quốc gia ghi hội ra đời tháng 4, Viện Sử học ghi giữa năm 1943.

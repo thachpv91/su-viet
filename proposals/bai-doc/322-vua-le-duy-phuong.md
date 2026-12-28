@@ -16,3 +16,7 @@ AI đã soạn bài và đối chiếu từng nhận định với đoạn đã 
 Soát lần hai (28/12/2026, AI): so với tập 4 tr. 266, 590 và Quê Hương mục 12. Câu về miếu hiệu viết lại đúng với niên biểu; sửa số trang tr. 268 thành 266 (đã xem ảnh trang).
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn; chi tiết cụ thể chuyển xuống chú thích cuối trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Câu cuối đoạn là suy luận của người soạn từ các năm được chép.
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "những người hầu trong phủ đã bị thiến" đổi thành "những người hầu nam trong phủ chúa".

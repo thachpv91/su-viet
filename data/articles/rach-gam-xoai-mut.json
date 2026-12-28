@@ -23,6 +23,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -118,6 +121,15 @@
       "id": "s3",
       "label": "Bảo tàng Lịch sử Quốc gia · Di tích lịch sử Rạch Gầm - Xoài Mút · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/1508/48906/di-tich-lich-su-rach-gam-xoai-mut.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Đại Nam thực lục, do Viện Sử học dẫn, chỉ ghi 2 vạn quân thủy.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 185, theo sách giáo khoa Lịch sử và Địa lí 8 bản 2026, Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/185-rach-gam-xoai-mut.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

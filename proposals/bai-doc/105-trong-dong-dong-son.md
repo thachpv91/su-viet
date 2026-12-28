@@ -22,3 +22,5 @@ Trang dữ liệu gắn mốc ở năm 500 TCN, khớp đầu khung 2.500–2.00
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa xem trên ảnh trang. Bản SGK 6 đã tải chỉ có từ tr. 53 nên chưa đối chiếu được bài 5 (thời nguyên thủy, chuyển sang kim khí). Chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so bài với SGK 6 tr. 63–64, tập 1 tr. 98, 102–104, 112–113 và trang Bảo tàng; thêm niên đại theo Viện Sử học (thế kỉ VIII TCN – II) vì lệch với Bảo tàng và với mốc Văn Lang, gắn câu về khuôn đúc vào sách, sửa nhãn nguồn s1. Chưa kiểm phát hiện khuôn đúc sau 2017.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện mới thấy một mảnh khuôn là theo sách in lại năm 2017. Có thể đã có phát hiện mới hơn.

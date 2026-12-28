@@ -21,3 +21,5 @@ Trang SCOV tóm tắt lại sử cũ (nguồn đăng lại ghi ở cuối trang 
 AI đã soạn bài và đối chiếu từng đoạn với văn bản nhận dạng của sách; chưa xem ảnh trang gốc. Số trang Toàn thư là trang PDF. Chưa có người chuyên môn duyệt, chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so trang scov mục 2, Toàn thư PDF 371–375, 381, Viện Sử học tr. 378; không sửa bài.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Đoạn này mới dựa vào một nguồn, chưa có nguồn khác để đối chiếu.

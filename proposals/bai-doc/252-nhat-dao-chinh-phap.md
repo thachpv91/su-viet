@@ -19,3 +19,5 @@ Người duyệt cần xem lại ngày quyết định khởi nghĩa Ba Tơ trê
 AI đã soạn bài và đối chiếu từng nhận định. SGK và sách Viện Sử học đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so với SGK 9, Viện Sử học tập 9 tr. 664–668, 674, 682, 730, bài BTLSQG về Ba Tơ; sửa số trang nguồn s4 thành 666–668. Tr. 682 trong chữ nhận dạng ghi "11/5" cho ngày khởi nghĩa, bài theo 11/3 của BTLSQG.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Sách của Viện Sử học in ngày quyết định khởi nghĩa là 11 tháng 5, có lẽ là in nhầm.

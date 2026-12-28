@@ -19,3 +19,5 @@ Năm 350 của bản ghi là mốc minh họa (approximate). Đền gỗ cuối 
 AI đã soạn bài và đối chiếu từng nhận định. Sách đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Đã chạy kiểm tra cấu trúc bài (kiem-tra.mjs), chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): So từng câu với chữ nhận dạng của Viện Sử học tập 1 tr. 492, 501–504, SGK 6 tr. 89–90 và toàn bài Thánh địa Mỹ Sơn của Bảo tàng Lịch sử Quốc gia; không sửa; chưa xem ảnh trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Cũng trong sách ấy, chỗ khác viết rằng đến đời vua Thần Thành (455–472), trung tâm ở Mỹ Sơn mới được xây.

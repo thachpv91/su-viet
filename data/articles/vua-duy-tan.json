@@ -22,6 +22,9 @@
           "text": "Lớn lên, vua tỏ ra không chịu nghe theo. Năm 1913, ông cho rằng Pháp không giữ đúng hiệp ước kí năm 1884 và muốn cử người sang Pháp đòi xem lại. Không quan nào dám đi.",
           "refs": [
             "s1"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -42,6 +45,9 @@
           "text": "Giờ nổi dậy được hẹn là 1 giờ sáng ngày 3 tháng 5. Nhưng tin lộ từ Quảng Ngãi, và một kẻ phản bội đến báo với toà Khâm sứ. Lính Pháp đóng chặt đồn trại, hiệu lệnh ở kinh thành không phát ra được. Vua cùng Thái Phiên, Trần Cao Vân lánh đi nhưng bị bao vây ở một ngôi chùa.",
           "refs": [
             "s2"
+          ],
+          "notes": [
+            "c2"
           ]
         },
         {
@@ -64,6 +70,9 @@
           "refs": [
             "s1",
             "s4"
+          ],
+          "notes": [
+            "c3"
           ]
         }
       ]
@@ -89,6 +98,31 @@
       "id": "s4",
       "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
       "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện năm 1913 mới có một nguồn chép.",
+      "refs": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Các nguồn kể khác nhau về người làm lộ tin.",
+      "refs": [
+        "s2",
+        "s1"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "Việc đưa hài cốt về Huế mới có một nguồn chép.",
+      "refs": [
+        "s1",
+        "s4"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 338. Hồ sơ proposals/bai-doc/338-vua-duy-tan.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."

@@ -45,6 +45,9 @@
           "refs": [
             "s2",
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -92,6 +95,16 @@
       "id": "s4",
       "label": "Bảo tàng Lịch sử Quốc gia · Nhà Nguyễn - lịch sử thăng trầm của một dòng họ, kỳ 1 (bài đăng lại từ báo Tuổi Trẻ) · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/2001/65046/nha-nguyen-lich-su-thang-tram-cua-mot-dong-ho-ky-1.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Số thuyền của Lập Bạo được chép khác nhau, có sách ghi hơn 60 chiếc, có sách ghi 70.",
+      "refs": [
+        "s2",
+        "s3"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 176. Hồ sơ proposals/bai-doc/176-nguyen-hoang.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."

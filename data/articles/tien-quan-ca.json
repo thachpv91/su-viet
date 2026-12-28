@@ -55,6 +55,9 @@
           "refs": [
             "s4",
             "s5"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -71,6 +74,9 @@
           "refs": [
             "s1",
             "s6"
+          ],
+          "notes": [
+            "c2"
           ]
         }
       ]
@@ -106,6 +112,23 @@
       "id": "s6",
       "label": "Bảo tàng Lịch sử Quốc gia · Bản nhạc “Tiến quân ca” · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/1002/28351/ban-nhac-tien-quan-ca.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Về ngày chọn quốc ca, các bài viết còn ghi khác nhau. Bài này theo Viện Sử học.",
+      "refs": [
+        "s4"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Phần nói về Hiến pháp năm 1946 chưa được so với bản in chính thức.",
+      "refs": [
+        "s1",
+        "s6"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 250. Theo Bảo tàng Lịch sử Quốc gia, Báo Nhân Dân và Viện Sử học. Không đăng lời bài hát. Hồ sơ proposals/bai-doc/250-tien-quan-ca.md lưu căn cứ. Chưa công khai."

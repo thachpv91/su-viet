@@ -15,6 +15,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -99,6 +102,15 @@
       "id": "s4",
       "label": "Bảo tàng Lịch sử Quốc gia · Văn Miếu – Quốc Tử Giám, biểu tượng văn hóa Việt Nam, đoạn Hệ thống bia tiến sĩ · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/3096/17507/van-mieu-quoc-tu-giam-bieu-tuong-van-hoa-viet-nam.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Con số 33 người ở đầu bài do người soạn cộng từ các hạng đỗ chép trong Toàn thư.",
+      "refs": [
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 95. Dựa trên Toàn thư, SGK 7 bài 17 và đơn vị quản lý di tích. Hồ sơ proposals/bai-doc/95-dung-bia-tien-si.md. Chưa công khai."

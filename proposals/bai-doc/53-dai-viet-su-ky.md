@@ -16,3 +16,5 @@ Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đ
 AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so Toàn thư PDF 8–12, 122, 375, Viện Sử học tr. 567, 591, SGK 6 tr. 65, SGK 7 tr. 45 (ảnh trang), 47, 66; bỏ câu "chuyện các đời nằm rải rác", sửa số trang SGK thành 45 và 47.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Câu so sánh cuối đoạn là nhận xét của người soạn, không có trong sách.

@@ -17,3 +17,5 @@ Bản UBNN ghi "Lê Hiến Tông (1498-1504), ở ngôi 6 năm"; bản ghi và T
 AI đã soạn bài và đối chiếu với văn bản nhận dạng tự động của nguồn (có thể sai dấu); chưa xem lại trên ảnh trang. Toàn thư và phần Viện Sử học dẫn Toàn thư không phải hai nguồn độc lập. Chưa chạy `node build.mjs`. Bài giữ `status: draft`.
 
 Soát lần hai (28/12/2026, AI): đã so với Toàn thư (1064-1066, 1095-1096), Viện Sử học tập 3 (tr. 367-374); không sửa bài.
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "mất năm 1504 vì bệnh, sử chép là do ham mê sắc đẹp" đổi thành "mất năm 1504 vì bệnh".

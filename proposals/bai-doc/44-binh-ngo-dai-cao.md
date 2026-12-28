@@ -18,3 +18,5 @@ Bổ sung bài đọc, không sửa bản ghi. Nguồn khớp danh mục trong [
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng tự động, chưa xem trên ảnh trang. Chưa chạy `node build.mjs` (không được giao build). Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với toàn văn trong Toàn thư trang PDF 727–735, tập 3 tr. 346, SGK 7; không sửa. Các nguồn lệch thời điểm soạn (cuối 1427 theo vị trí trong Toàn thư, tháng Tư 1428 theo tập 3); bài ghi khoảng 1427–1428.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Toàn thư xếp bài cáo vào cuối năm 1427. Viện Sử học ghi tháng Tư âm lịch năm 1428.

@@ -22,6 +22,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -81,6 +84,15 @@
       "id": "s3",
       "label": "Bảo tàng Lịch sử Quốc gia · Nhà Mạc: Được mùa thi cử (bài đăng lại), đoạn về khoa thi năm 1535 · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/3096/6367/nha-mac-djuoc-mua-thi-cu.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Viện Sử học ghi Lê Ý bị bắt đầu năm 1531.",
+      "refs": [
+        "s1"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 306. Hồ sơ proposals/bai-doc/306-vua-mac-dang-doanh.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."

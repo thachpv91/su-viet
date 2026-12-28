@@ -30,6 +30,9 @@
           "refs": [
             "e",
             "f"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -86,6 +89,15 @@
       "id": "f",
       "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 106 · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/001-166.pdf#page=107"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện gả công chúa mới có một nguồn chép.",
+      "refs": [
+        "f"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 317. Hồ sơ proposals/bai-doc/317-vua-le-than-tong-1649.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

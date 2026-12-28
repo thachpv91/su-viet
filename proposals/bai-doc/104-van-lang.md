@@ -20,3 +20,5 @@ Cần người duyệt lưu ý: niên đại Đông Sơn trong Viện Sử học
 AI đã soạn bài và đối chiếu từng nhận định. Sách đọc qua chữ nhận dạng tự động, chưa soát lại trên ảnh trang. Chưa chạy `node build.mjs`, chưa xem draft.html. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so bài với SGK 6 tr. 60–64, tập 1 tr. 73, 98, 117–126 và trang Bảo tàng; sửa chủ ngữ "Các nhà khoa học" về đúng sách Viện Sử học, bỏ từ "túc trực". Sách Viện Sử học cho rằng vị trí kinh đô Văn Lang chưa đủ chứng cứ (tr. 125), bài theo Bảo tàng ghi Phong Châu.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Theo Viện Sử học, kinh đô Văn Lang nằm trong vùng Phú Thọ, còn vị trí cụ thể cần được nghiên cứu thêm.

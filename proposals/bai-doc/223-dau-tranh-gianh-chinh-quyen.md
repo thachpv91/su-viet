@@ -21,3 +21,5 @@ AI đã soạn bài và đối chiếu từng nhận định. SGK và sách Vi�
 
 Soát lần hai (28/12/2026, AI): đã so với SGK 9 tr. 30–39, Viện Sử học tập 9 (một phần các trang đã dẫn: 231–244, 390–391, 631–637), bài BTLSQG; sửa mốc phong trào lắng thành "nửa cuối năm 1931" cho khớp Viện Sử học và bài 245. Chưa đọc lại tr. 229–230, 245–260, 489, 681, 730.
 Duyệt sau soát (28/12/2026, AI): phần 1936–1939 đã so với SGK 9 tr. 32–33, khớp.
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "nạn đói đang giết hại rất nhiều người" đổi thành "nạn đói đang cướp đi rất nhiều sinh mạng".

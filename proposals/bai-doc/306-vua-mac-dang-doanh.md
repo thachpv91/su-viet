@@ -16,3 +16,5 @@
 AI đã soạn bài và đối chiếu từng nhận định với văn bản nguồn.  PDF đọc qua chữ nhận dạng, chưa đối chiếu ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so từng câu với tập 3 (tr. 422, 423, 426, 480, 496, 497), Toàn thư (PDF 1191–1193), bài Bảo tàng về khoa thi; bỏ tr. 433 khỏi nhãn nguồn và hồ sơ vì trang đó nói về đồn biên giới, không nói về vua này. Còn lệch: Lê Ý bị bắt tháng 12/1530 âm lịch (Toàn thư) hay đầu 1531 (tập 3); bài ghi "cuối năm".
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Viện Sử học ghi Lê Ý bị bắt đầu năm 1531.

@@ -18,3 +18,5 @@ Bản ghi đang dẫn https://vanmieu.gov.vn/vi/site-history; bài lap-van-mieu 
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng tự động, chưa xem trên ảnh trang. Chưa chạy `node build.mjs` (không được giao build). Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so với Toàn thư (818, 1012-1013), SGK 7, trang Văn Miếu và Bảo tàng Lịch sử Quốc gia; không sửa bài.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Con số 33 người ở đầu bài do người soạn cộng từ các hạng đỗ chép trong Toàn thư.

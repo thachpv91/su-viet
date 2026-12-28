@@ -72,6 +72,9 @@
           "refs": [
             "s2",
             "s4"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -104,6 +107,16 @@
       "id": "s4",
       "label": "Viện Sử học, Tạ Thị Thúy (chủ biên) · Lịch sử Việt Nam, tập 9 (1930–1945), tái bản 2017, chương VI, tr. 663 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/598-761.pdf#page=66"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Bảo tàng Lịch sử Quốc gia ghi hội ra đời tháng 4, Viện Sử học ghi giữa năm 1943.",
+      "refs": [
+        "s2",
+        "s4"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 249. Theo Viện Sử học và bài nghiên cứu của Bảo tàng Lịch sử Quốc gia. SGK Lịch sử và Địa lí 9 không nêu văn bản này. Hồ sơ proposals/bai-doc/249-de-cuong-ve-van-hoa-viet-nam.md lưu căn cứ. Chưa công khai."

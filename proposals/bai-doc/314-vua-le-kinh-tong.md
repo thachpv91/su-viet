@@ -16,3 +16,5 @@ AI đã soạn bài và đối chiếu từng nhận định với đoạn đã 
 Soát lần hai (28/12/2026, AI): so từng câu với Toàn thư trang PDF 1337, 1340, 1352, trang Quê Hương mục 5 và tập 4 tr. 581, 589; không sửa bài.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn; chi tiết cụ thể chuyển xuống chú thích cuối trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Câu cuối đoạn là nhận xét của người soạn, suy từ thời gian bộ sử được viết.

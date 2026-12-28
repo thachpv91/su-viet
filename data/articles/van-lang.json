@@ -15,6 +15,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -98,8 +101,17 @@
     },
     {
       "id": "s3",
-      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, tr. 73, 98, 117–126 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
+      "label": "Viện Sử học, Vũ Duy Mền (chủ biên) · Lịch sử Việt Nam, tập 1, từ khởi thủy đến thế kỷ X, NXB Khoa học xã hội, tái bản 2017, chương II, tr. 73, 98, 125, 117–126 · Bản số Thư viện tỉnh Quảng Ngãi · tra 27/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/Lich-su-Viet-Nam-tap-1.pdf#page=123"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Theo Viện Sử học, kinh đô Văn Lang nằm trong vùng Phú Thọ, còn vị trí cụ thể cần được nghiên cứu thêm.",
+      "refs": [
+        "s3"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 104, theo sách giáo khoa Lịch sử và Địa lí 6 bản 2026, bài 14, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Liên kết mốc 108. Hồ sơ proposals/bai-doc/104-van-lang.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

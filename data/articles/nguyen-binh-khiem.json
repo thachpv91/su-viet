@@ -23,6 +23,9 @@
           "refs": [
             "s3",
             "s5"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -120,6 +123,16 @@
       "id": "s6",
       "label": "Bảo tàng Lịch sử Quốc gia · Những ông trạng tài ba thời Mạc (1) (bài đăng lại), đoạn về Nguyễn Bỉnh Khiêm · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/3098/14623/nhung-ong-trang-tai-ba-thoi-mac-1.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các nguồn ghi khác nhau về tuổi ông khi đỗ: có bài ghi 45, có bài ghi 50.",
+      "refs": [
+        "s5",
+        "s6"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 175. Hồ sơ proposals/bai-doc/175-nguyen-binh-khiem.md lưu căn cứ và điểm chưa rõ. Chưa thẩm định, chưa công khai."

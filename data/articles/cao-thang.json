@@ -15,6 +15,9 @@
           "refs": [
             "s1",
             "s2"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -97,6 +100,16 @@
       "id": "s4",
       "label": "Bảo tàng Lịch sử Quốc gia · Súng trường do Cao Thắng chế tạo trong cuộc khởi nghĩa Hương Khê · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/1002/13780/sung-truong-do-cao-thang-che-tao-trong-cuoc-khoi-nghia-huong-khe-1885-1896.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện thoát tù năm 1885 mới có một công trình chép.",
+      "refs": [
+        "s1",
+        "s2"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 1422. Bản ghi lấy năm sinh 1864 làm mốc. Hồ sơ: proposals/bai-doc/1422-cao-thang.md. Chưa công khai."

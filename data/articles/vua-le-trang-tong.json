@@ -14,6 +14,9 @@
           "text": "Khi nhà Mạc cướp ngôi, Lê Ninh phải lánh đi. Quan võ Nguyễn Kim cho người tìm con cháu nhà Lê, đón ông sang Ai Lao và lập làm vua. Đó là Lê Trang Tông, đặt niên hiệu Nguyên Hòa. Vua giao việc quân cho Nguyễn Kim và dựa vào sự giúp đỡ của vua Ai Lao về lương thực, khí giới.",
           "refs": [
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -45,7 +48,7 @@
             "s2"
           ],
           "notes": [
-            "c1"
+            "c2"
           ]
         },
         {
@@ -78,6 +81,13 @@
   "footnotes": [
     {
       "id": "c1",
+      "text": "Theo Viện Sử học, nhà Mạc từng nói với nhà Minh rằng Lê Ninh là con của Nguyễn Kim.",
+      "refs": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c2",
       "text": "Các sách chép Nguyễn Kim bị một tướng Mạc ra hàng đầu độc.",
       "refs": [
         "s1",

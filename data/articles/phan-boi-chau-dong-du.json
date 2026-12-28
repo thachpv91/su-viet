@@ -23,6 +23,9 @@
           "refs": [
             "s2",
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -58,6 +61,9 @@
             "s1",
             "s2",
             "s3"
+          ],
+          "notes": [
+            "c2"
           ]
         },
         {
@@ -86,6 +92,23 @@
       "id": "s3",
       "label": "Bảo tàng Lịch sử Quốc gia · Phong trào Đông Du (1905–1908), một hình thức xây dựng lực lượng cách mạng · tra ngày 28/12/2026",
       "url": "https://baotanglichsu.vn/VI/Articles/3097/14624/phong-trao-djong-du-1905-1908-mot-hinh-thuc-xay-dung-luc-luong-cach-mang-nhung-nam-djau-the-ky-xx.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Theo Viện Sử học, tên Hội Duy tân đến năm 1906 mới có.",
+      "refs": [
+        "s2"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Viện Sử học ghi hai ông bị trục xuất vào tháng 3, Bảo tàng Lịch sử Quốc gia ghi tháng 2.",
+      "refs": [
+        "s2",
+        "s3"
+      ]
     }
   ],
   "note": "Bản nháp do AI soạn từ các nguồn ghi bên dưới, chưa được người có chuyên môn thẩm định."

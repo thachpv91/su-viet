@@ -46,6 +46,9 @@
           "refs": [
             "b",
             "c"
+          ],
+          "notes": [
+            "c2"
           ]
         }
       ]
@@ -74,6 +77,13 @@
       "text": "Các sách chép ông bị ép phải tự kết liễu.",
       "refs": [
         "a",
+        "b"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Câu cuối đoạn là nhận xét của người soạn, suy từ thời gian bộ sử được viết.",
+      "refs": [
         "b"
       ]
     }

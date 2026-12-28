@@ -30,6 +30,9 @@
             "a",
             "c",
             "d"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -55,6 +58,17 @@
       "id": "d",
       "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 4 (thế kỷ XVII–XVIII), tái bản 2017, tr. 270 · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/167-329.pdf#page=105"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Viện Sử học chỉ ghi vua truyền ngôi, không nói bị ép. Bài theo bản tóm tắt sử của Ủy ban Nhà nước về người Việt Nam ở nước ngoài.",
+      "refs": [
+        "a",
+        "c",
+        "d"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 324. Hồ sơ proposals/bai-doc/324-vua-le-y-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

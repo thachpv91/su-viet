@@ -23,6 +23,9 @@
           "refs": [
             "s2",
             "s5"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -107,6 +110,16 @@
       "id": "s5",
       "label": "Ngô Sĩ Liên và các sử thần · Đại Việt sử ký toàn thư, bản dịch · kỷ Lê Đại Hành, năm 982–983, trang PDF 138–139 · tra 28/12/2026",
       "url": "https://medialib.qlgd.edu.vn/Uploads/THU_VIEN/shn/1/1084/UserFiles/sachmoi.net-dai-viet-su-ky-toan-thu-0e734e77-5c51-4acc-a407-f78ddb153eb3.pdf#page=138"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Chuyện đánh Chiêm Thành năm 982 chủ yếu dựa vào Toàn thư. Sách của Viện Sử học cũng dẫn lại bộ sử này.",
+      "refs": [
+        "s2",
+        "s5"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 3 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, bài 10, đối chiếu Viện Sử học. Liên quan các mốc 980, 981, 1009. Hồ sơ proposals/bai-doc/3-tien-le.md. Chưa công khai."

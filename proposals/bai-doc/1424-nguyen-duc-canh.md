@@ -22,3 +22,5 @@ AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua ch�
 Soát lần hai (28/12/2026, AI): so với Viện Sử học tập 8 tr. 545–546, 553–554, tập 9 tr. 260, 279, trang BTLSQG, Nhân Dân, SGK 9 tr. 23, 25. Sửa: "Hội ra báo" thành "Tổng Công hội ra báo"; thêm tr. 25 vào nhãn s1; thêm s3 cho đoạn có Nghệ Tĩnh.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Bảo tàng Lịch sử Quốc gia ghi Tổng Công hội đỏ Bắc Kỳ ra đời ngày 28 tháng 9 năm 1929.

@@ -19,3 +19,5 @@ Bản ghi hiện có mới có phần tóm tắt. Đề xuất bổ sung bài đ
 AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc qua chữ nhận dạng, chưa xem ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so bài với SGK 6 tr. 65–70, tập 1 tr. 183–216, Toàn thư trang PDF 40–41 và trang Bảo tàng; không sửa bài. Trang PDF 46 của Toàn thư không mở lại.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Toàn thư chép rằng khi hàng nhà Hán, nhà Triệu nộp sổ của ba quận.

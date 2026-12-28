@@ -19,3 +19,5 @@ Lời bài hát không đăng. Người duyệt nên đối chiếu Điều 3 Hi
 AI đã soạn bài và đối chiếu từng nhận định. SGK và sách Viện Sử học đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so với hai bài BTLSQG về Tiến quân ca, bài Báo Nhân Dân, Viện Sử học tập 9 tr. 663, 695, 701; không sửa. Báo Nhân Dân viết Đại hội Tân Trào chọn bài hát cho Mặt trận Việt Minh, Viện Sử học ghi chọn làm quốc ca; bài theo Viện Sử học.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Về ngày chọn quốc ca, các bài viết còn ghi khác nhau. Bài này theo Viện Sử học. / Phần nói về Hiến pháp năm 1946 chưa được so với bản in chính thức.

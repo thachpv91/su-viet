@@ -17,3 +17,5 @@ AI đã soạn bài và đối chiếu từng nhận định với văn bản ng
 Soát lần hai (28/12/2026, AI): so với tập 3 tr. 408, 415, 499–501, Toàn thư (PDF 1194–1221); thêm tr. 408 vào nhãn nguồn (chỗ chép Mạc Đăng Dung cho người giết vua Chiêu Tông, phần mở đầu có nhắc). Không thấy lỗi khác.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn; chi tiết cụ thể chuyển xuống chú thích cuối trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Theo Viện Sử học, nhà Mạc từng nói với nhà Minh rằng Lê Ninh là con của Nguyễn Kim.

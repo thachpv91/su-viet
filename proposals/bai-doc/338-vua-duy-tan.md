@@ -23,3 +23,5 @@ Soát lần hai (28/12/2026, AI): so với trang BTLSQG, Viện Sử học tập
 Duyệt sau soát (28/12/2026, AI): đã mở lại trang Nhân Dân (s3), khớp: bốn người bị chém ở An Hòa ngày 17/5/1916.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện năm 1913 mới có một nguồn chép. / Các nguồn kể khác nhau về người làm lộ tin. / Việc đưa hài cốt về Huế mới có một nguồn chép.

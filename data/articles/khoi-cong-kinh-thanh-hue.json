@@ -49,6 +49,9 @@
           "text": "Lớp ngoài cùng là Kinh thành, gần vuông, chu vi gần 10 ki-lô-mét, có 10 cửa. Thành xây theo kiểu Vauban, một kiểu thành quân sự của châu Âu. Lúc đầu thành đắp bằng đất, đến năm 1818 mới xây gạch.",
           "refs": [
             "s1"
+          ],
+          "notes": [
+            "c2"
           ]
         },
         {
@@ -110,6 +113,13 @@
       "text": "Bảo tàng Lịch sử Quốc gia ghi thời gian xây là 1805 đến 1832. Viện Sử học ghi khởi công năm 1804 và làm liên tục gần 40 năm.",
       "refs": [
         "s2",
+        "s1"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "Sách của Viện Sử học gọi lớp thành này là Cung thành.",
+      "refs": [
         "s1"
       ]
     }

@@ -17,3 +17,5 @@ AI đã soạn bài và đối chiếu từng đoạn với văn bản nhận d�
 Soát lần hai (28/12/2026, AI): đã so với Toàn thư PDF 526–532 và trang SCOV; không sửa. Bài không nhắc chi tiết Toàn thư chép Dụ Tông xuống chiếu đón Nhật Lễ trước khi mất. Không xem ảnh trang.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Chuyện về Nhật Lễ do sử đời sau chép, có thể không hoàn toàn khách quan.

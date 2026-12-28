@@ -20,3 +20,5 @@ Lược đồ 228 chưa đối chiếu hình vẽ với lời bài.
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa so trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với SGK 8 tr. 77–78, tập 6 tr. 97–111 và 122; sửa "nhiều tên" thành "một số tên" sụp hố chông.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Đại Nam thực lục ghi 12 tàu, có sách ghi 14 tàu.

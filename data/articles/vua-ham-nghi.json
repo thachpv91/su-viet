@@ -54,6 +54,9 @@
           "text": "Một người hầu cận tên Nguyễn Đình Tình ra hàng Pháp. Hắn cùng Trương Quang Ngọc dẫn lính đến vây lều vua trong đêm và bắt được ông. Khi bị giải về, vua im lặng, không chịu nhận người quen, làm quân Pháp không dám chắc đó là vua. Chỉ khi gặp thầy học cũ, ông mới đỡ cụ và vái chào.",
           "refs": [
             "s1"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -82,6 +85,15 @@
       "id": "s3",
       "label": "Ủy ban Nhà nước về người Việt Nam ở nước ngoài · XXII. Nhà Nguyễn 143 năm (1802-1945), phần 2 (đăng lại từ Quê Hương) · tra 28/12/2026",
       "url": "https://scov.gov.vn/dat-nuoc-con-nguoi/tom-tat-bien-nien-su-vn/xxii.-nha-nguyen-143-nam-1802-1945-quoc-hieu-viet-nam-tu-minh-mang-la-dai-nam-kinh-do-hue-thua-thien-phan-2-.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các tài liệu ghi ngày vua bị bắt khác nhau: năm 1888, có sách ghi ngày 30 tháng 10, có sách ghi 2 hoặc 14 tháng 11.",
+      "refs": [
+        "s1"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 335. Hồ sơ proposals/bai-doc/335-vua-ham-nghi.md lưu căn cứ và chỗ các nguồn lệch nhau. Chờ người duyệt, chưa công khai."

@@ -64,6 +64,9 @@
           "text": "Chữ ghi trong sách còn khác chữ ngày nay khá nhiều. “Đức chúa Blời” là đức Chúa Trời, “tôi blả” là tôi trả, “iêo” là yêu. Nhờ những chỗ khác này, ta biết thêm người xưa phát âm và ghi âm ra sao.",
           "refs": [
             "s3"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -92,6 +95,15 @@
       "id": "s3",
       "label": "Bảo tàng Lịch sử Quốc gia · 130 năm thăng trầm chữ Việt. Kỳ 1: Hai thế kỷ và một quyết định (bài đăng lại từ tuoitre.vn, 05/01/2012) · tra 28/12/2026",
       "url": "https://baotanglichsu.vn/vi/Articles/2001/65942/130-nam-thang-tram-chu-viet-ky-1-hai-the-ky-va-mot-quyet-djinh.html"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Các ví dụ chữ trong bài lấy lại từ bài viết của Bảo tàng Lịch sử Quốc gia, chưa so với bản chụp cuốn từ điển năm 1651.",
+      "refs": [
+        "s3"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 179 theo SGK Lịch sử và Địa lí 8, đối chiếu Viện Sử học và Bảo tàng Lịch sử Quốc gia. Hồ sơ proposals/bai-doc/179-tu-dien-viet-bo-la.md. Chưa công khai."

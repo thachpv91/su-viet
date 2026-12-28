@@ -17,3 +17,5 @@ Năm kết thúc 968 của bản ghi là năm lên ngôi, còn SGK tính dẹp x
 AI đã soạn bài và đối chiếu từng nhận định với nguồn. Sách đọc qua chữ nhận dạng tự động, chưa đối chiếu ảnh trang, nên tên riêng và con số cần người duyệt xem lại trên bản in. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so với SGK 7 tr. 45–48, Viện Sử học tập 2 tr. 69–77, Toàn thư PDF 110–111. Không sửa.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Tên nơi ngày nay được đối chiếu theo sách giáo khoa. Vài chỗ cần kiểm lại sau khi các tỉnh sáp nhập.

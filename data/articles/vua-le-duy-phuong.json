@@ -15,6 +15,9 @@
           "refs": [
             "a",
             "b"
+          ],
+          "notes": [
+            "c1"
           ]
         }
       ]
@@ -24,14 +27,14 @@
       "blocks": [
         {
           "type": "text",
-          "text": "Trịnh Giang lấn át nhà vua, tin dùng hoạn quan, tức những người hầu trong phủ đã bị thiến. Tháng 8 năm 1732, chúa giáng Duy Phường xuống làm Hôn Đức công, rồi lập người anh của ông là Duy Tường làm vua. Tháng 9 năm 1735, Duy Phường bị bức hại. Trong bảng kê các đời vua của Viện Sử học, ông không có miếu hiệu, tức tên dùng khi thờ cúng.",
+          "text": "Trịnh Giang lấn át nhà vua, tin dùng hoạn quan, tức những người hầu nam trong phủ chúa. Tháng 8 năm 1732, chúa giáng Duy Phường xuống làm Hôn Đức công, rồi lập người anh của ông là Duy Tường làm vua. Tháng 9 năm 1735, Duy Phường bị bức hại. Trong bảng kê các đời vua của Viện Sử học, ông không có miếu hiệu, tức tên dùng khi thờ cúng.",
           "refs": [
             "a",
             "b",
             "c"
           ],
           "notes": [
-            "c1"
+            "c2"
           ]
         }
       ]
@@ -57,6 +60,14 @@
   "footnotes": [
     {
       "id": "c1",
+      "text": "Câu cuối đoạn là suy luận của người soạn từ các năm được chép.",
+      "refs": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "c2",
       "text": "Các sách chép ông bị ép phải tự kết liễu.",
       "refs": [
         "a",

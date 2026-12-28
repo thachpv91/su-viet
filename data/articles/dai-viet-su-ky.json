@@ -27,6 +27,9 @@
           "refs": [
             "s2",
             "s5"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -97,6 +100,16 @@
       "id": "s5",
       "label": "Vũ Minh Giang (Tổng Chủ biên xuyên suốt phần Lịch sử) và các tác giả · Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống, NXB Giáo dục Việt Nam, bản 2026, mục chính sách cai trị của phương Bắc, tr. 65 · tra 28/12/2026",
       "url": "https://taphuan.nxbgd.vn/tap-huan/doc-sach/sgk-lich-su-va-dia-li-6.4830326427"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Câu so sánh cuối đoạn là nhận xét của người soạn, không có trong sách.",
+      "refs": [
+        "s2",
+        "s5"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 53 theo sách giáo khoa Lịch sử và Địa lí 7 bản 2026, đối chiếu Viện Sử học và Đại Việt sử ký toàn thư. Hồ sơ proposals/bai-doc/53-dai-viet-su-ky.md. Chưa công khai."

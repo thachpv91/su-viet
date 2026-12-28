@@ -20,3 +20,5 @@ AI đã soạn bài và đối chiếu từng nhận định. Sách đọc qua c
 Soát lần hai (28/12/2026, AI): so với tập 6 tr. 224–245, SGK 8 tr. 84 và scov phần 2; đổi "Tháng 9 năm 1888" ở lời mở thành "Cuối năm 1888" vì tập 6 ghi có tài liệu chép ngày bắt là 26/9, 30/10, 2/11 hoặc 14/11/1888.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Các tài liệu ghi ngày vua bị bắt khác nhau: năm 1888, có sách ghi ngày 30 tháng 10, có sách ghi 2 hoặc 14 tháng 11.

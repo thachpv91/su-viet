@@ -21,3 +21,5 @@ AI đã soạn bài và đối chiếu từng nhận định. PDF và SGK đọc
 Soát lần hai (28/12/2026, AI): đã so Toàn thư PDF 159, 167, 178–182, các đoạn liên quan trong PDF 184–207, SGK 7 tr. 54–56, chú thích ở Viện Sử học tr. 236; sửa "ba người con của ông" thành "ba vị vương trong họ"; còn lệch nguồn: Viện Sử học tr. 236 ghi cả ba là con Lý Thái Tổ, chú thích Toàn thư PDF 167 (theo Đại Việt sử lược) ngờ Dực Thánh Vương là em vua.
 
 Câu chữ (28/12/2026, người dùng duyệt từng bài): thay từ ngữ nặng bằng cách nói nhẹ hơn.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Viện Sử học ghi cả ba đều là con Lý Thái Tổ. Một chú thích trong Toàn thư ngờ Dực Thánh Vương là em vua.

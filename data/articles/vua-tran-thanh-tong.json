@@ -69,6 +69,9 @@
           "text": "Bấy giờ nhà Nguyên đã mạnh lên và liên tiếp đòi hỏi Đại Việt cống nạp người giỏi và của quý. Chúng còn muốn đặt quan sang giám sát. Vua đối đáp mềm mỏng nhưng không chịu để mất quyền tự chủ. Ở trong nước, triều đình lo luyện quân, tích lương thực và vũ khí.",
           "refs": [
             "s1"
+          ],
+          "notes": [
+            "c1"
           ]
         },
         {
@@ -97,6 +100,15 @@
       "id": "s3",
       "label": "Viện Sử học, Trần Thị Vinh (chủ biên) · Lịch sử Việt Nam, tập 2, chương VIII, tr. 378 · Bản số Thư viện tỉnh Quảng Ngãi · tra 28/12/2026",
       "url": "https://thuvientinh.quangngai.gov.vn/wp-content/uploads/2020/12/357-503.pdf#page=22"
+    }
+  ],
+  "footnotes": [
+    {
+      "id": "c1",
+      "text": "Đoạn này mới dựa vào một nguồn, chưa có nguồn khác để đối chiếu.",
+      "refs": [
+        "s1"
+      ]
     }
   ],
   "note": "AI soạn bản nháp cho ID 29. Hồ sơ proposals/bai-doc/29-vua-tran-thanh-tong.md lưu căn cứ và chỗ các nguồn lệch nhau. Chưa công khai."

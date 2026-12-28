@@ -20,3 +20,5 @@ Không nêu quân số và thương vong: các con số chỉ từ một phía. 
 AI đã soạn bài và đối chiếu từng nhận định. Sách PDF đọc qua chữ nhận dạng tự động, chưa xem lại trên ảnh trang. Chưa chạy `node build.mjs` vì lệnh này ghi đè tệp chung. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): so với tập 4 tr. 59–64, Toàn thư trang PDF 1431–1433, SGK 8. Sửa “chịu khổ nhiều nhất” (quá nguồn), nhãn Toàn thư thành 1431–1433 vì lí do rút quân nằm ở trang 1433. Chi tiết trận Trấn Ninh và thương vong vẫn chỉ có một nguồn (tập 4, theo sử Nguyễn).
+
+Làm nhẹ câu chữ (28/12/2026, người dùng đã duyệt): "quân Nguyễn bắn xuống và chĩa mác đâm" đổi thành "quân Nguyễn bắn xuống, dùng mác chống trả".

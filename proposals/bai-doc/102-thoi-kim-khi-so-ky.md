@@ -20,3 +20,5 @@ Nguồn lệch: Viện Sử học ghi Đồng Đậu khoảng 3.500–3.000 năm
 AI đã soạn bài và đối chiếu từng nhận định. PDF đọc qua chữ nhận dạng, chưa xem trên ảnh trang. Bản SGK 6 đã tải chỉ có từ tr. 53 nên chưa đối chiếu được bài 5 (thời nguyên thủy, chuyển sang kim khí). Chưa chạy `node build.mjs`. Bài giữ `status: draft`, không đặt `visibility`.
 
 Soát lần hai (28/12/2026, AI): đã so bài với tập 1 tr. 88–97 và trang Bảo tàng Tiền Đông Sơn; sửa "tập luyện đồng", thay "lúc đầu" (sách nói cả thời Đồng Đậu đá còn nhiều hơn đồng; Bảo tàng ghi công cụ đá ít, hai nguồn còn lệch). Chưa xem ảnh trang.
+
+Chú thích (28/12/2026, AI thêm theo yêu cầu của người dùng, chưa được duyệt từng câu): Bảo tàng Lịch sử Quốc gia lại cho biết công cụ đá thời Đồng Đậu còn ít.
