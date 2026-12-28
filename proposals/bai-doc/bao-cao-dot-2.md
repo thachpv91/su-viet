@@ -1,12 +1,12 @@
 # Báo cáo đợt 2 (đêm 27 rạng 28/12/2026)
 
-**Trạng thái: BẢN NHÁP, CHỜ XÉT DUYỆT.** Chưa được người có chuyên môn thẩm định, chưa đưa lên trang công khai. 110 bài đủ căn cứ để trình duyệt, 77 bài chờ chuyên gia, 7 bài cần bổ sung nguồn.
+**Trạng thái: BẢN NHÁP, CHỜ XÉT DUYỆT.** Chưa được người có chuyên môn thẩm định. Từ ngày 28/12/2026, 99 bài hiện trên trang công khai với nhãn bản nháp (xem cuối báo cáo). 110 bài đủ căn cứ để trình duyệt, 77 bài chờ chuyên gia, 7 bài cần bổ sung nguồn.
 
 194 bài đọc nháp, khoảng 66.000 chữ, từ thời tiền sử đến năm 1945. Mỗi bài kèm một hồ sơ căn cứ. Tất cả do AI (subagent Sonnet) soạn, chưa người nào thẩm định.
 
 - Nguồn chính: SGK Lịch sử và Địa lí 6–9, Lịch sử Việt Nam của Viện Sử học tập 1–9, Đại Việt sử ký toàn thư, Bảo tàng Lịch sử Quốc gia.
 - Người soạn tự kết luận: 110 đủ căn cứ để trình duyệt, 77 chuyển chuyên gia, 7 cần bổ sung nguồn (107, 67, 33, 313, 189, 193, 229).
-- Bản nháp giữ riêng: không có `visibility`, trang công khai không đổi. Xem bằng `node build.mjs proposals/bai-doc/dot-2.json` rồi mở `draft.html`.
+- 95 bài chưa công khai không có `visibility`. Xem toàn bộ bằng `node build.mjs proposals/bai-doc/dot-2.json` rồi mở `draft.html`.
 
 Nhật ký chi tiết: [soát lần hai](soat-lan-hai-dot-2.md), [duyệt câu chữ](duyet-cau-chu-dot-2.md).
 
@@ -74,10 +74,15 @@ Chi tiết nằm trong cột "Điểm chưa rõ" của từng hồ sơ.
 
 - Nhật ký trong tù (248), Võ Nguyên Giáp (251), Hồ Chí Minh (380), Nam Bộ kháng chiến (255), Bình dân học vụ (360).
 - Toàn bộ mốc từ 1945 đến nay và các mốc riêng về Bác Hồ, Đại tướng Võ Nguyên Giáp (ID 1700–1749).
-- Chưa bài nào được công khai.
 
 ## Bổ sung ngày 28/12/2026
 
 - Thêm 43 chú thích cuối trang vào 39 bài: nguồn ghi khác nhau, chỗ mới có một nguồn, chỗ chưa đối chiếu được và nhận xét của người soạn. AI viết, chưa được duyệt từng câu.
 - Làm nhẹ thêm 6 câu, người dùng đã duyệt. Xem `duyet-cau-chu-dot-2.md`.
 - Đề nghị để sau 11 bài về chiến tranh, lãnh thổ, hiệp ước khi công khai: 3, 171, 176, 178, 185, 220, 228, 230, 310, 335, 1424.
+
+## Công khai 99 bài (28/12/2026)
+
+Theo yêu cầu của chủ dự án, 99 bài kết luận "đủ căn cứ" được hiện trên trang công khai. Các bài vẫn ở trạng thái `draft`: chủ dự án chưa đọc duyệt từng bài và chưa có người chuyên môn thẩm định. 95 bài còn lại của đợt 2, gồm 11 bài nêu ở trên, chưa công khai.
+
+ID: 0, 1, 2, 28, 29, 30, 34, 35, 36, 39, 44, 52, 53, 54, 63, 64, 66, 69, 70, 71, 77, 78, 83, 84, 85, 86, 93, 95, 100, 102, 103, 104, 105, 106, 109, 110, 111, 114, 115, 116, 117, 119, 122, 124, 127, 161, 162, 168, 169, 174, 175, 179, 180, 182, 186, 187, 191, 192, 194, 197, 221, 222, 223, 231, 232, 234, 235, 236, 237, 246, 249, 250, 252, 300, 301, 302, 303, 306, 307, 308, 309, 311, 314, 315, 316, 317, 319, 320, 321, 322, 323, 324, 325, 327, 328, 338, 1410, 1422, 1625.
