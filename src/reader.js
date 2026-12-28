@@ -20,15 +20,18 @@ function closeReader(){
  headerSize.disconnect()
  inlineMaps.disconnect()
  stopRuler?.()
- $('workspace').inert=false
- $('signature').inert=false
+ $('workspace').inert=$('signature').inert=tocOpen()
+ // Đóng hộp thoại sẽ trả tiêu điểm về mục lục và có thể làm cuộn mất chỗ đang tra.
+ const tocTop=tocDialog.scrollTop
  readerDialog.close()
+ tocDialog.scrollTop=tocTop
  syncOverview()
 }
 timelineHeader.addEventListener('click',event=>{
- if(readerOpen()&&event.target.closest('.brand,nav .active')){
+ if((readerOpen()||tocOpen())&&event.target.closest('.brand,nav [data-i=time]')){
   event.stopPropagation()
   closeReader()
+  closeToc()
  }
 },true)
 READER_RULER
@@ -175,7 +178,7 @@ function openReader(id,story=false,section=-1){
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0
- stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record),nearbyMoments(e),{back:closeReader,others:e.a===e.b&&e.r<5?contemporaryLines(e):null,browse:e.r===0&&browseMoments,pick:i=>{jump(i);openReader(i)}})
+ stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record),nearbyMoments(e),{back:closeReader,others:e.a===e.b&&e.r<5?contemporaryLines(e):null,browse:e.r===0&&browseMoments,pick:i=>{const fromToc=tocOpen();jump(i);if(fromToc)showToc();openReader(i)}})
  buttons[section]?.click()
  readerDialog.onscroll()
 }

@@ -861,7 +861,7 @@ body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
 
 </style>
 <header><button class="brand" onclick="resetAll()"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="11" fill="#a83724"/><g stroke="#fff6db" fill="none" stroke-width="2"><path d="M5 31Q13 30 24 21Q35 30 43 31L35 33H13ZM12 26Q20 24 24 15Q28 24 36 26M24 9V16M14 33V39H34V33M21 39V34M27 39V34M10 39H38"/><circle cx="12" cy="14" r="4" fill="#fff6db"/></g></svg>Sử Việt</button>
-<nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
+<nav><button class="active" aria-label="Dòng thời gian" onclick="resetAll()" data-i="time"><span>Dòng thời gian</span></button><button aria-label="Mục lục" title="Mục lục đầy đủ" onclick="showToc()" data-i="list"><span>Mục lục</span></button><button onclick="saved()" data-i="save" aria-label="Đã lưu"><span>Đã lưu</span></button></nav>
 <div class="flex right"><button id="shareView" class="box" aria-label="Chia sẻ · Sao chép liên kết" title="Sao chép liên kết góc nhìn hiện tại" onclick="copyView()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5l7-4M8 13.5l7 4"/></svg><span>Chia sẻ</span></button><button id="feedbackUI" aria-label="Góp ý UI" title="Góp ý UI" class="box" onclick="feedbackFor()">Góp ý UI</button><button class="search" aria-label="Tìm kiếm" data-i="search" onclick="search()"><span>Tìm nhân vật, sự kiện...</span><small class="right">⌘ K</small></button><button class="circle" onclick="help()" aria-label="Hướng dẫn">?</button></div><canvas id="land"></canvas></header><div id="shareNote" role="status"></div><div id="workspace"><main><section class="panel"><div class="tools"><div class="flex"><button class="box primary" data-i="plus" aria-label="Chọn dòng lịch sử" onclick="choose()">Chọn dòng</button><button id="singleName" hidden onclick="chooseFocus()"></button><button class="box" id="solo" onclick="toggleSolo()">Chỉ Việt Nam</button><button class="box" data-i="filter" id="filter" onclick="filters()">Bộ lọc</button></div>
 <div class="flex range"><button data-i="left" onclick="move(-.3)" aria-label="Lùi"></button><button onclick="dates()" id="datesBtn" aria-label="Chọn khoảng năm"></button><button data-i="right" onclick="move(.3)" aria-label="Tiến"></button></div>
 <div class="flex"><div class="group"><button data-i="minus" onclick="stepZoom(false)" aria-label="Thu nhỏ"></button><button id="scale" onclick="levels()" aria-label="Chọn mức thu phóng"></button><button data-i="plus" onclick="stepZoom(true)" aria-label="Phóng to"></button></div><button class="box" data-i="fit" onclick="resetAll()" title="Khôi phục mặc định · Việt Nam và Thế giới" aria-label="Khôi phục mặc định"></button><button id="fullBtn" onclick="setFull()" title="Toàn màn hình" aria-label="Toàn màn hình" aria-pressed="false" data-i="full"></button></div></div>
@@ -870,7 +870,7 @@ body.full #workspace{padding-bottom:env(safe-area-inset-bottom)}
 <div id="signature">Sử Việt · Dự án cộng đồng · <button id="contribute" onclick="showContributions()">Cùng đóng góp</button> · <a href="https://github.com/thachpv91/su-viet" target="_blank" rel="noopener">GitHub</a> · <button onclick="projectInfo()">Giới thiệu</button><span id="install"> · <button onclick="installGuide()">Hướng dẫn cài đặt</button></span></div>
 <dialog id="modal"></dialog>
 <script>
-const $=s=>document.getElementById(s),icons={plus:'M5 12H19M12 5V19',minus:'M5 12H19',left:'M15 5L8 12L15 19',right:'M9 5L16 12L9 19',search:'M18 18L22 22M19 11A8 8 0 1 1 3 11A8 8 0 1 1 19 11',time:'M3 12H21M6 8V16M12 4V20M18 8V16',save:'M6 3H18V21L12 17L6 21Z',fit:'M4 5V10H9M4.6 10A8 8 0 1 1 4 14',full:'M8 3H3V8M16 3H21V8M8 21H3V16M16 21H21V16',shrink:'M9 3V9H3M15 3V9H21M9 21V15H3M15 21V15H21',filter:'M3 7H7M11 7H21M3 17H13M17 17H21M7 5H11V9H7ZM13 15H17V19H13Z',world:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',vn:'M12 1V4M4 9Q10 8 12 4Q14 8 20 9H4M6 10V12M18 10V12M2 14Q9 13 12 10Q15 13 22 14L20 16H4ZM5 16V21H19V16M10 21V17H14V21M2 22H22',x:'M6 6L18 18M18 6L6 18'}
+const $=s=>document.getElementById(s),icons={plus:'M5 12H19M12 5V19',minus:'M5 12H19',left:'M15 5L8 12L15 19',right:'M9 5L16 12L9 19',search:'M18 18L22 22M19 11A8 8 0 1 1 3 11A8 8 0 1 1 19 11',list:'M4 6H5M9 6H20M4 12H5M9 12H20M4 18H5M9 18H20',time:'M3 12H21M6 8V16M12 4V20M18 8V16',save:'M6 3H18V21L12 17L6 21Z',fit:'M4 5V10H9M4.6 10A8 8 0 1 1 4 14',full:'M8 3H3V8M16 3H21V8M8 21H3V16M16 21H21V16',shrink:'M9 3V9H3M15 3V9H21M9 21V15H3M15 21V15H21',filter:'M3 7H7M11 7H21M3 17H13M17 17H21M7 5H11V9H7ZM13 15H17V19H13Z',world:'M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2',vn:'M12 1V4M4 9Q10 8 12 4Q14 8 20 9H4M6 10V12M18 10V12M2 14Q9 13 12 10Q15 13 22 14L20 16H4ZM5 16V21H19V16M10 21V17H14V21M2 22H22',x:'M6 6L18 18M18 6L6 18'}
 const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[k]+'"/></svg>'
 document.querySelectorAll('[data-i]').forEach(b=>b.insertAdjacentHTML('afterbegin',icon(b.dataset.i)))
 const names=['Việt Nam','Thế giới','Trung Quốc','Nhật Bản','Anh','Phật giáo','Chủ tịch Hồ Chí Minh'],colors=['#a63726','#286353','#435881','#976223','#765187','#89600e','#953927'],pal=[['#ede0c1','#705222'],['#d5e6de','#28594d'],['#f4d8cb','#913c2a'],['#e7e0ef','#624e79'],['#d6e4ee','#345570']]
@@ -1091,15 +1091,18 @@ function closeReader(){
  headerSize.disconnect()
  inlineMaps.disconnect()
  stopRuler?.()
- $('workspace').inert=false
- $('signature').inert=false
+ $('workspace').inert=$('signature').inert=tocOpen()
+ // Đóng hộp thoại sẽ trả tiêu điểm về mục lục và có thể làm cuộn mất chỗ đang tra.
+ const tocTop=tocDialog.scrollTop
  readerDialog.close()
+ tocDialog.scrollTop=tocTop
  syncOverview()
 }
 timelineHeader.addEventListener('click',event=>{
- if(readerOpen()&&event.target.closest('.brand,nav .active')){
+ if((readerOpen()||tocOpen())&&event.target.closest('.brand,nav [data-i=time]')){
   event.stopPropagation()
   closeReader()
+  closeToc()
  }
 },true)
 // Thước năm: thời kỳ ở trên, mốc sự kiện nối từ đúng năm xuống nhãn chia đều để không chồng chữ.
@@ -1690,9 +1693,189 @@ function openReader(id,story=false,section=-1){
  $('workspace').inert=true
  $('signature').inert=true
  readerDialog.scrollTop=0
- stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record),nearbyMoments(e),{back:closeReader,others:e.a===e.b&&e.r<5?contemporaryLines(e):null,browse:e.r===0&&browseMoments,pick:i=>{jump(i);openReader(i)}})
+ stopRuler=mountRuler(get('.ruler'),timeline,periods.map(x=>x.record),nearbyMoments(e),{back:closeReader,others:e.a===e.b&&e.r<5?contemporaryLines(e):null,browse:e.r===0&&browseMoments,pick:i=>{const fromToc=tocOpen();jump(i);if(fromToc)showToc();openReader(i)}})
  buttons[section]?.click()
  readerDialog.onscroll()
+}
+
+// Mục lục đầy đủ, dùng chung dữ liệu với dòng thời gian. Nằm dưới trang đọc để đóng bài là về đúng chỗ đang tra.
+const tocHost=document.createElement('div')
+document.body.append(tocHost)
+const tocRoot=tocHost.attachShadow({mode:'open'})
+const tocStyle=document.createElement('style')
+tocStyle.textContent="*{box-sizing:border-box}\ndialog{--red:#993521;--line:#e4ded1;position:fixed;z-index:99;inset:var(--header-height) 0 0;margin:0;width:100%;height:calc(100% - var(--header-height));max-width:none;max-height:none;border:0;padding:0;overflow:auto;overscroll-behavior:contain;background:#faf8f1;color:#342e25;font:16px/1.5 Arial,sans-serif}\nmain{width:min(1080px,92%);margin:30px auto 72px}\nh1,h2{font-family:Georgia,serif;line-height:1.2;margin:0}\nh1{font-size:clamp(32px,5vw,46px);outline:0}\n.lead{margin:10px 0 0;max-width:760px;color:#645c50}\nbutton,input,select{font:inherit;color:inherit}\nbutton{border:0;background:none;padding:0;cursor:pointer}\n.controls{position:sticky;top:0;z-index:2;margin:18px 0 0;padding:10px 0;background:#faf8f1;border-bottom:1px solid var(--line)}\ninput[type=search],select{border:1px solid #cfc6b4;border-radius:8px;background:#fffefa;min-height:42px;padding:0 12px}\ninput[type=search]{width:100%;font-size:17px}\n.pickers{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:10px;font-size:15px}\n.pickers label{display:flex;align-items:center;gap:7px}\n.pickers label>span{color:#6b6255}\n.goto{display:none!important}\n.check{min-height:42px;cursor:pointer}\n.check input{width:18px;height:18px;margin:0;accent-color:var(--red)}\n.order{display:flex;margin-left:auto;border:1px solid #cfc6b4;border-radius:8px;overflow:hidden;background:#fffefa}\n.order button{min-height:40px;padding:0 14px}\n.order button[aria-pressed=true]{background:var(--red);color:#fff}\n#tocCount{margin:14px 0;color:#645c50}\n.reset{color:var(--red);text-decoration:underline;text-underline-offset:3px;min-height:32px;margin-left:6px}\n.columns{display:grid;grid-template-columns:225px minmax(0,1fr);gap:36px;align-items:start}\nnav{position:sticky;top:130px;max-height:calc(100vh - var(--header-height) - 150px);overflow:auto;font-size:14px;scrollbar-width:thin}\nnav strong{display:block;margin:14px 0 3px;font-size:12px;color:#6b6255}\nnav strong:first-child{margin-top:0}\nnav button{display:block;width:100%;padding:6px 9px;border-radius:6px;text-align:left;line-height:1.35}\nnav button:hover{background:#f3e8dd;color:var(--red)}\nnav.letters{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}\nnav.letters button{min-height:40px;text-align:center;font-weight:600}\nsection{margin-bottom:30px}\nh2{font-size:23px;padding-bottom:8px;border-bottom:2px solid #d8cdb8;scroll-margin-top:136px;outline:0}\nh2 small{font:14px Arial,sans-serif;color:#6b6255;margin-left:6px}\nol{list-style:none;margin:0;padding:0}\nli a{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;align-items:baseline;padding:9px 8px;border-bottom:1px solid #ebe5d8;color:inherit;text-decoration:none;scroll-margin-top:140px}\nli a:hover{background:#f5f0e6}\nli a:hover b{color:var(--red);text-decoration:underline;text-underline-offset:3px}\n.when{font-size:14px;color:#6b6255;font-variant-numeric:tabular-nums}\n.what{display:flex;align-items:baseline;gap:2px 9px}\n.what b{font:600 17px/1.35 Georgia,serif}\n.what small{font-size:13px;color:#6b6255;white-space:nowrap}\n.tags{display:flex;gap:5px;margin-left:auto}\n.tag{padding:1px 7px;border-radius:5px;background:#ece6d9;color:#5b5346;font-size:12px;line-height:1.6;white-space:nowrap}\n.tag.read{background:#f6dfd3;color:#7f2a19}\n:is(button,a,select,input):focus-visible{outline:2px solid var(--red);outline-offset:1px}\n@media(max-width:830px){\nmain{margin-top:20px}\n.columns{display:block}nav{display:none}.goto{display:flex!important}\nh2{scroll-margin-top:12px}li a{scroll-margin-top:20px}\n.controls{position:static}\n.pickers{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n.pickers label>span{display:none}.pickers select{width:100%;min-width:0}\n.pickers .goto{grid-column:auto}.order{margin:0;grid-column:1/-1}.order button{flex:1}\n}\n@media(max-width:600px){\nli a{grid-template-columns:86px minmax(0,1fr);gap:2px 12px;padding:10px 2px}\n.when{font-size:13px}.what{flex-wrap:wrap}.what b{flex-basis:100%}\n.tags{margin:0;flex-wrap:wrap}\nh2{font-size:21px}h2 small{display:block;margin:4px 0 0}\n}\n@media print{dialog{position:static;height:auto;overflow:visible}.controls,nav,#tocCount{display:none}.columns{display:block}}\naside{margin-top:44px;padding:24px 26px;border:1px solid #dccfb8;border-radius:12px;background:#f5efe2}\naside h2{border:0;padding:0}\naside p{margin:10px 0 16px;max-width:700px}\n.join{min-height:44px;padding:0 20px;border-radius:8px;background:var(--red);color:#fff;font-weight:600}\n.join:hover{background:#7f2a19}\n@media print{aside{display:none}}\n"
+const tocDialog=document.createElement('dialog')
+tocDialog.setAttribute('aria-labelledby','tocTitle')
+tocRoot.append(tocStyle,tocDialog)
+const tocOpen=()=>tocDialog.open
+const tocState={line:'0',type:'',read:false,order:'time',q:''}
+let tocScroll=0,tocEntries
+new ResizeObserver(()=>tocHost.style.setProperty('--header-height',timelineHeader.getBoundingClientRect().bottom+'px')).observe(timelineHeader)
+function markTocTab(){
+ for(const b of document.querySelectorAll('nav button')){
+  const here=tocOpen()?b.dataset.i==='list':b.dataset.i==='time'
+  b.classList.toggle('active',here)
+  if(here)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')
+ }
+}
+function closeToc(){
+ if(!tocOpen())return
+ tocScroll=tocDialog.scrollTop
+ tocDialog.close()
+ $('workspace').inert=$('signature').inert=readerOpen()
+ if(location.hash==='#muc-luc')try{history.replaceState(null,'',location.pathname+location.search)}catch{}
+ markTocTab()
+}
+function showToc(){
+ modal.close()
+ closeReader()
+ if(tocOpen())return
+ if(!tocDialog.firstChild)buildToc()
+ tocDialog.show()
+ $('workspace').inert=$('signature').inert=true
+ tocDialog.scrollTop=tocScroll
+ try{history.replaceState(null,'','#muc-luc')}catch{}
+ markTocTab()
+}
+// Mỗi mốc là một mục. Truyền thuyết và tác phẩm chưa rõ năm đi theo thời kỳ chứa chúng.
+function listEntries(){
+ const list=[]
+ const add=(e,x)=>list.push({e,line:e.r,title:e.record.title,type:e.type,when:stamp(e),find:'',...x})
+ for(const e of db.filter(Boolean).sort((a,b)=>a.a-b.a||a.b-b.b)){
+  if(e.record.status==='draft')continue
+  const r=e.record
+  add(e,{read:!!r.article,text:!!pack.works[r.work?.workId],map:!!r.campaign,video:!!r.videos?.length,find:r.work?.author||''})
+  for(const w of legendsOf(e))add(e,{title:w.title,type:'Truyền thuyết',when:'Thời '+e.t,read:true,tale:w.id})
+  for(const w of r.undatedWorks||[])add(e,{title:w.title,type:'Văn học',when:'Chưa rõ năm',text:!!pack.works[w.workId],find:w.author||'',undated:true})
+ }
+ return list.map((x,i)=>({...x,i,key:normalizeSearch(x.title),find:normalizeSearch(x.find),note:normalizeSearch(x.tale||x.undated?'':x.e.record.summary)}))
+}
+function entryURL({e}){
+ const pad=e.a===e.b?100:0,a=Math.max(MIN,e.a-pad),b=Math.min(MAX,Math.max(e.b+pad,a+24))
+ return '#'+new URLSearchParams({view:'1',rows:String(e.r),from:Math.min(a,b-24),to:b,year:e.a,id:e.id,read:e.id})
+}
+function openEntry(x){
+ openReader(x.e.id)
+ if(!x.tale&&!x.undated)return
+ const target=x.tale?readerDialog.querySelector('[data-tale="'+x.tale+'"]')
+  :[...readerDialog.querySelectorAll('.workText h3,.work b')].find(n=>n.textContent===x.title)
+ if(!target)return
+ for(let box=target.closest('details');box;box=box.parentElement.closest('details'))box.open=true
+ target.scrollIntoView({block:'start'})
+}
+function buildToc(){
+ tocEntries=listEntries()
+ const lines=[...new Set(tocEntries.map(x=>x.line))].sort((a,b)=>a-b)
+ const types=['Giai đoạn','Vua','Nhân vật','Sự kiện','Văn học','Văn hóa','Nghệ thuật','Truyền thuyết']
+ const count=f=>tocEntries.filter(f).length
+ tocDialog.innerHTML=`<main>
+<h1 id="tocTitle" tabindex="-1" autofocus>Mục lục</h1>
+<p class="lead">${tocEntries.length} mục, từ tiền sử đến nay. Mục có nhãn <span class="tag read">Bài đọc</span> có bài viết riêng, ${tocEntries.some(x=>x.read&&x.e.record.article?.status==='published')?'một số còn':'hiện đều'} là bản nháp chờ thẩm định. Các mục khác có tóm tắt ngắn.</p>
+<div class="controls">
+<input type="search" id="tocFind" placeholder="Tên, tác giả hoặc năm (1288)" aria-label="Tìm trong mục lục" autocomplete="off">
+<div class="pickers">
+<label><span>Dòng</span><select id="tocLine">${lines.map(n=>`<option value="${n}">${names[n]} (${count(x=>x.line===n)})</option>`).join('')}<option value="">Tất cả (${tocEntries.length})</option></select></label>
+<label><span>Loại</span><select id="tocType"><option value="">Mọi loại</option>${types.map(t=>`<option>${t}</option>`).join('')}</select></label>
+<label class="goto"><span>Đến</span><select id="tocGoto"></select></label>
+<label class="check"><input type="checkbox" id="tocRead"> Có bài đọc</label>
+<div class="order" role="group" aria-label="Cách xếp"><button data-order="time">Theo thời kỳ</button><button data-order="name">A–Z</button></div>
+</div></div>
+<p id="tocCount" role="status"></p>
+<div class="columns"><nav aria-label="Đi nhanh"></nav><div id="tocList"></div></div>
+<aside><h2>Mục lục này còn dài thêm</h2>
+<p>Nhiều mục mới có vài dòng tóm tắt, nhiều bài còn chờ đối chiếu nguồn. Nếu bạn yêu sử Việt, hãy góp một tay: viết một bài, bổ sung một nguồn, hay chỉ ra một chỗ sai. Mỗi đóng góp nhỏ giúp người đọc sau hiểu đúng hơn.</p>
+<button class="join">Cùng đóng góp</button></aside>
+</main>`
+ const get=s=>tocDialog.querySelector(s)
+ const redraw=()=>{drawToc();tocDialog.scrollTop=0}
+ get('#tocFind').oninput=e=>{tocState.q=e.target.value;redraw()}
+ get('#tocLine').onchange=e=>{tocState.line=e.target.value;redraw()}
+ get('#tocType').onchange=e=>{tocState.type=e.target.value;redraw()}
+ get('#tocRead').onchange=e=>{tocState.read=e.target.checked;redraw()}
+ const go=id=>{
+  const target=get('#'+id)
+  target?.scrollIntoView({block:'start'})
+  target?.focus({preventScroll:true})
+ }
+ get('#tocGoto').onchange=e=>go(e.target.value)
+ tocDialog.onclick=ev=>{
+  const order=ev.target.closest('[data-order]'),part=ev.target.closest('[data-part]'),link=ev.target.closest('a[data-entry]')
+  if(ev.target.closest('.join'))showContributions()
+  else if(order){tocState.order=order.dataset.order;redraw()}
+  else if(part)go(part.dataset.part)
+  else if(ev.target.closest('.reset')){
+   Object.assign(tocState,{line:'',type:'',read:false})
+   get('#tocLine').value=get('#tocType').value='';get('#tocRead').checked=false
+   redraw()
+  }else if(link&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey){
+   ev.preventDefault()
+   openEntry(tocEntries[link.dataset.entry])
+  }
+ }
+ tocDialog.onkeydown=ev=>{
+  if(ev.key==='Escape'&&ev.target.id==='tocFind'&&ev.target.value)ev.stopPropagation()
+  else if(ev.key!=='Escape'&&!((ev.metaKey||ev.ctrlKey)&&ev.key==='k'))ev.stopPropagation()
+ }
+ drawToc()
+}
+function matchToc(x,q,y){
+ if(!q)return 1
+ if(y!=null)return !x.tale&&!x.undated&&x.e.a<=y&&y<=x.e.b?1:0
+ return x.key.includes(q)||x.find.includes(q)?1:x.note.includes(q)?2:0
+}
+function drawToc(){
+ const get=s=>tocDialog.querySelector(s),{line,type,read,order}=tocState
+ const q=normalizeSearch(tocState.q).replace(/^nam\s+(?=-?\d)/,''),match=q.match(/^(-?\d+)\s*(tcn)?$/)
+ const y=match?Number(match[1])*(match[2]?-1:1):null
+ const hits=tocEntries.map(x=>({x,rank:matchToc(x,q,y)})).filter(h=>h.rank)
+ const shown=hits.filter(({x})=>(line===''||x.line===+line)&&(!type||x.type===type)&&(!read||x.read))
+ const groups=[]
+ const collator=new Intl.Collator('vi')
+ // Chữ cái đầu bỏ dấu, riêng Đ đứng sau D.
+ const letter=t=>/^đ/i.test(t)?'Đ':/^[a-z]/.exec(normalizeSearch(t))?.[0].toUpperCase()||'0–9'
+ const list=shown.filter(h=>h.rank===1).map(h=>h.x)
+ if(order==='name'){
+  for(const x of list.slice().sort((a,b)=>collator.compare(a.title,b.title)||a.e.a-b.e.a)){
+   const name=letter(x.title)
+   let g=groups.find(g=>g.name===name)
+   if(!g)groups.push(g={name,items:[]})
+   g.items.push(x)
+  }
+  groups.sort((a,b)=>(a.name==='0–9'?-1:b.name==='0–9'?1:collator.compare(a.name,b.name)))
+ }else for(const n of [...new Set(list.map(x=>x.line))].sort((a,b)=>a-b)){
+  // Xếp thời kỳ trên toàn bộ mốc rồi mới lọc, để mốc không đổi nhóm khi đổi bộ lọc.
+  const mine=new Map()
+  for(const x of list)if(x.line===n){if(!mine.has(x.e.id))mine.set(x.e.id,[]);mine.get(x.e.id).push(x)}
+  const all=tocEntries.filter(x=>x.line===n&&!x.tale&&!x.undated).map(x=>x.e.record)
+  for(const {period,items} of periodGroups(all)){
+   const own=items.flatMap(r=>mine.get(r.id)||[])
+   if(own.length)groups.push({
+    name:period.id==null?(line===''?names[n]+' · ':'')+'Ngoài các thời kỳ trên':period.title,line:n,own:period.id,
+    when:period.id==null?'':stamp(db[period.id]),items:own,
+    top:n?names[n]:period.id==null?'Khác':eraList.findLast(([,from])=>from<=period.start)[0]
+   })
+  }
+ }
+ const near=shown.filter(h=>h.rank===2).map(h=>h.x)
+ if(near.length)groups.push({name:'Có nhắc đến trong tóm tắt',items:near,top:'Liên quan'})
+ const row=(x,own)=>{
+  const lead=x.e.id===own&&!x.tale&&!x.undated
+  const tag=(on,text,cls='')=>on?'<span class="tag '+cls+'">'+text+'</span>':''
+  return '<li><a data-entry="'+x.i+'" href="'+safe(entryURL(x))+'"><span class="when">'+(lead?'Cả thời kỳ':x.when)+'</span><span class="what"><b>'+safe(x.title)+'</b><small>'+(lead?'Tổng quan':x.type)+(line===''?' · '+names[x.line]:'')+'</small><span class="tags">'+
+   tag(x.read&&!x.tale,'Bài đọc','read')+tag(x.text,'Nguyên văn')+tag(x.map,'Lược đồ')+tag(x.video,'Video')+'</span></span></a></li>'
+ }
+ let top
+ get('#tocList').innerHTML=groups.map((g,i)=>'<section><h2 id="muc-'+i+'" tabindex="-1">'+safe(g.name)+' <small>'+(g.when?g.when+' · ':'')+g.items.length+' mục</small></h2><ol>'+g.items.map(x=>row(x,g.own)).join('')+'</ol></section>').join('')
+ get('nav').className=order==='name'?'letters':''
+ get('nav').innerHTML=groups.map((g,i)=>{
+  const head=order==='time'&&g.top&&g.top!==top?'<strong>'+(top=g.top)+'</strong>':''
+  return head+'<button data-part="muc-'+i+'">'+safe(g.name)+'</button>'
+ }).join('')
+ get('#tocGoto').innerHTML='<option value="">'+(order==='name'?'Chữ cái…':'Thời kỳ…')+'</option>'+groups.map((g,i)=>'<option value="muc-'+i+'">'+safe(g.name)+'</option>').join('')
+ for(const b of tocDialog.querySelectorAll('[data-order]'))b.setAttribute('aria-pressed',String(b.dataset.order===order))
+ const other=hits.length-shown.length,filtered=line!==''||type||read
+ const wider=q&&other&&filtered?' <button class="reset">Xem thêm '+other+' kết quả ngoài bộ lọc</button>':!shown.length&&filtered?' <button class="reset">Bỏ bộ lọc</button>':''
+ get('#tocCount').innerHTML=(shown.length?shown.length+' mục':'Chưa tìm thấy mục nào.')+wider
 }
 
 // The checklist uses the same in-memory records as the timeline.
@@ -1700,6 +1883,8 @@ let contributionDialog
 function showContributions(){
  if(!contributionDialog)contributionDialog=createContributionDialog(pack.records,names,eraList)
  const page=contributionDialog
+ page.querySelector('#backToTimeline').textContent=tocOpen()?'← Mục lục':'← Dòng thời gian'
+ const tocTop=tocDialog.scrollTop
  const fit=()=>page.style.top=timelineHeader.getBoundingClientRect().bottom+'px'
  const resize=new ResizeObserver(fit)
  fit()
@@ -1709,9 +1894,12 @@ function showContributions(){
   resize.disconnect()
   timelineHeader.removeEventListener('click',leave,true)
   document.removeEventListener('keydown',escape,true)
-  $('workspace').inert=$('signature').inert=false
+  $('workspace').inert=$('signature').inert=tocOpen()
   page.close()
-  $('contribute').focus()
+  if(tocOpen()){
+   tocDialog.querySelector('.join').focus({preventScroll:true})
+   tocDialog.scrollTop=tocTop
+  }else $('contribute').focus()
  }
  function escape(e){
   if(e.key==='Escape'&&!modal.open){e.stopPropagation();leave()}
@@ -1720,6 +1908,17 @@ function showContributions(){
  timelineHeader.addEventListener('click',leave,true)
  document.addEventListener('keydown',escape,true)
  page.show()
+}
+// Xếp các mốc của một dòng vào thời kỳ. Mục lục và trang đóng góp dùng chung.
+function periodGroups(rows){
+ const periods=rows.filter(r=>r.type==='Giai đoạn').map(period=>({period,items:[period]}))
+ const rest=[]
+ for(const r of rows.filter(r=>r.type!=='Giai đoạn')){
+  const g=(r.closesPeriod&&periods.find(g=>g.period.end===r.start))||periods.findLast(g=>g.period.start<=r.start&&g.period.end>=r.start)
+  if(g)g.items.push(r);else rest.push(r)
+ }
+ if(rest.length)periods.push({period:{title:'Chưa xếp thời kỳ'},items:rest})
+ return periods
 }
 function createContributionDialog(input,labels,eras){
  const records=input.filter(r=>r.status!=='draft').sort((a,b)=>a.start-b.start)
@@ -1814,13 +2013,7 @@ function createContributionDialog(input,labels,eras){
   bar.append(copy,link);return bar
  }
  function group(country,rows,root){
-  const periods=rows.filter(r=>r.type==='Giai đoạn').map(period=>({period,items:[period]}))
-  const rest=[]
-  for(const r of rows.filter(r=>r.type!=='Giai đoạn')){
-   const g=(r.closesPeriod&&periods.find(g=>g.period.end===r.start))||periods.findLast(g=>g.period.start<=r.start&&g.period.end>=r.start)
-   if(g)g.items.push(r);else rest.push(r)
-  }
-  if(rest.length)periods.push({period:{title:'Chưa xếp thời kỳ'},items:rest})
+  const periods=periodGroups(rows)
   // Việt Nam gom theo đúng các nhóm trên thanh dòng thời gian; nhóm chỉ có một thời kỳ thì hiện thẳng thời kỳ đó.
   const eraOf=p=>p.id==null?-1:eras.findLastIndex(([,from])=>from<=p.start)
   const boxes=new Map()
@@ -3073,7 +3266,7 @@ function heatLink(event,on){
 }
 for(const [name,on] of [['mouseover',true],['mouseout',false],['focusin',true],['focusout',false]])article.addEventListener(name,ev=>heatLink(ev,on))
 
-function dismiss(){closeReader();$("dock").hidden=true;side.hidden=true;selected=-1;trail=[];draw()}
+function dismiss(){closeReader();closeToc();$("dock").hidden=true;side.hidden=true;selected=-1;trail=[];draw()}
 function goBack(){jump(trail.pop(),true)}
 const deck=$('deck')
 function slide(sign){deck.scrollBy({left:sign*(deck.firstElementChild.offsetWidth+10),behavior:'smooth'})}
@@ -3309,6 +3502,7 @@ function locate(i){let e=db[i];if(!rows.includes(lineFor(e)))rows.push(e.r);year
 function detail(i,back=false,track=true){
 const newView=track&&(side.hidden||selected!==i)
 closeReader()
+closeToc()
 modal.close()
 if(!back&&selected!==i&&selected>=0)trail.push(selected)
 if(side.hidden||side.offsetHeight<140)side.style.height=''
@@ -3366,6 +3560,7 @@ let f=g.createLinearGradient(0,0,1600,0);f.addColorStop(0,'#f8f6ef');f.addColorS
 function sharedViewURL(){
  const url=new URL(location.protocol==='file:'?'https://thachpv91.github.io/su-viet/':location.href)
  url.search=''
+ if(tocOpen()&&!readerOpen()){url.hash='muc-luc';return url.href}
  const p=new URLSearchParams({view:'1',rows:rows.join(','),from:start,to:end,year})
  if(cat)p.set('type',cat)
  if(compact)p.set('compact','1')
@@ -3411,6 +3606,7 @@ function restoreSharedView(){
  const a=number('from'),b=number('to'),y=number('year')
  if(!(MIN<=a&&a<b&&b<=MAX&&MIN<=y&&y<=MAX))return false
  closeReader()
+ closeToc()
  modal.close()
  $('dock').hidden=side.hidden=true
  selected=-1
@@ -4099,7 +4295,7 @@ if(location.hash==='#the-gioi')rows=[0,1]
 window.addEventListener('hashchange',()=>{
  comparisonOrigin=null
  if(location.pathname.startsWith('/admin'))return
- if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}if(location.hash==='#cai-dat'){installGuide();return}modal.close()
+ if(location.hash==='#muc-luc'){showToc();return}if(location.hash==='#trieu-dai'){houseIndex();return}if(location.hash==='#theravada'){showThera();return}if(location.hash==='#luoc-do'){atlas();return}if(location.hash==='#cai-dat'){installGuide();return}modal.close()
  if(restoreSharedView())return
  if(initialLine()){cat='';dismiss();openLessonHash();return}
  rows=location.hash==='#trung-quoc'?[0,2]:location.hash==='#viet-nam'?[0]:[0,1];cat='';dismiss();home()
@@ -4123,6 +4319,7 @@ function initFeedback(){
 initFeedback()
 if(location.hash==='#trieu-dai'&&!location.pathname.startsWith('/admin'))houseIndex()
 if(location.hash==='#theravada'&&!location.pathname.startsWith('/admin'))showThera()
+if(location.hash==='#muc-luc'&&!location.pathname.startsWith('/admin'))showToc()
 if(location.hash==='#cai-dat'&&!location.pathname.startsWith('/admin'))installGuide()
 if(!location.pathname.startsWith("/admin")){new ResizeObserver(()=>chart.style.setProperty('--space',side.offsetHeight+'px')).observe(side);paint();draw();window.onresize=()=>{if(innerWidth>800)side.style.height="";draw()};new ResizeObserver(draw).observe(chart)}
 if(!location.pathname.startsWith('/admin')){restoreSharedView();welcome()}
